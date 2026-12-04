@@ -29,11 +29,20 @@ rule are therefore **not** inherited by citation below; they are restated, dated
 research reading changes them, the change is flagged as a **proposed refinement requiring owner
 ratification** (§6.2).
 
+**Inherited vs new (E4):** Inherited deliberately for comparability: the isotonic/1 artifact of record,
+10 equal-width ECE bins (`spec/calibration_tools.py:220`), percentile bootstrap n=2000/seed=42
+(`spec/calibration_ci.py:40-41`, `spec/transfer_eval.py:37-38`), the within-set fit method, and the
+offline apply path (E2). New here: the corpus (≥5 held-out label sets the artifact never saw — Q2,
+binding constraint), the decision rule (equivalence bound instead of non-inferiority — Q1), the
+primary unit of evidence (per-set results primary; cluster interval supporting, K=5 fragility stated),
+and the parse-code contract (§3.5) as a frozen artefact.
+
 ## 1. Question (one falsifiable statement)
 
 > For the calibration artifact of record, and for **each** of **≥5 held-out label sets** that the
-> artifact was not fitted on: is the calibrated confidence **equivalent** (within a **±2 point**
-> margin, §4) to a calibration fitted within that same set — i.e. does the artifact's calibration
+> artifact was not fitted on: is the calibrated confidence **equivalent** (within the **frozen
+> margin of 0.02 absolute in each metric's own units** — 2 points on the ECE scale; see E1) to a
+> calibration fitted within that same set — i.e. does the artifact's calibration
 > **transfer** to a new label set, rather than merely "not be shown to fail" on one?
 
 - **Unit of generalisation:** the **label set**. Rows within a set are not independent evidence about
@@ -60,6 +69,7 @@ Every item below is pinned by hash **before** any decode. A drift in any of them
 | ECE definition | 10 equal-width bins (the artifact's own definition) | `spec/calibration_tools.py:220` (`ece(..., bins=10)`) |
 | corpus of record (fit side) | `calibration/corpus-v2.jsonl`, 480 examples, 240/120/120 split, seed `20261023`; v3 is the 2026-10-24 quiescent recapture of the same corpus | `calibration/README.md` §Corpus; `calibration/corpus-v3.capture.meta.json` |
 | new held-out sets | **≥5 label sets**, each hashed in `calibration/g3/<set_id>/` with its own manifest — **to be authored; see §3.2, this is the open owner question** | §3.2 |
+| apply-path code pin | `spec/calibration_tools.py` (`isotonic_apply`), sha256 recorded in corpus manifest before first decode; any drift aborts (§7) | E2; §3.5 |
 
 **Existing measurements that fix the power calculation** (all from the repo, not from this card):
 the v3 test split is **120 rows**; accuracy **0.7083**; ECE raw-entropy **0.2106** / raw-top **0.2473**
@@ -153,6 +163,14 @@ first decode**. Required behaviour:
 - **Per-set rows in the output**, not only pooled (§6.1) — the verdict JSON carries one record per
   set plus the aggregate, and the aggregate is recomputed from the per-set records.
 - **Refuses** to score if any input's hash differs from the pinned manifest.
+- **Applies the artifact offline, on recorded top probabilities**, via `isotonic_apply` with
+  `artifact["isotonic"]["points"]` — the same function and fields that `spec/transfer_eval.py:78`
+  uses for the existing probe. The manifest must pin the sha256 of `spec/calibration_tools.py` as
+  well as the evaluator. A confidence taken from the **live server** path
+  (`decide(..., calibration=artifact)` → `calibrated` sidecar) is a **different code path**: not the
+  artifact of record as applied offline, not comparable to P5's A1/A2 numbers, and must not be mixed
+  into the reported Δ. If the owner wants server-side calibration measured, that is a **separate arm
+  with its own hash pin and comparability caveat** — never a silent substitution.
 - The implementing lane fixes the filename and records its sha256 in the manifest; the **contract**
   is what this card freezes.
 
@@ -168,7 +186,7 @@ per row:
 - **Brier(S)** = (1/|S|) · Σ (c_i − y_i)².
 - **Log-loss(S)** = −(1/|S|) · Σ [ y_i·ln c_i + (1−y_i)·ln(1−c_i) ], with `c` clipped to
   `[1e-6, 1−1e-6]` before the log (clip value frozen here; the clip is recorded in the output).
-- **Accuracy(S)** = (1/|S|)) · Σ y_i.
+- **Accuracy(S)** = (1/|S|) · Σ y_i.
 - **Transfer penalty** Δ(S) = metric(**artifact unchanged**, S) − metric(**T_i**, S), per metric.
   Positive Δ means the artifact is worse than a set-specific fit on that set.
 
@@ -225,8 +243,10 @@ and is not averaged away.
 robustness metric, ECE secondary):
 
 1. the **cluster-bootstrap 95 % interval** for the aggregate Δ has its **upper bound ≤ +0.02**
-   (the ±2-point margin, absolute, in the metric's own units) — i.e. the artifact loses **at most**
-   the margin against a set-specific fit, and
+   (the frozen margin, **0.02 absolute in the metric's own units**; on the ECE scale this is the
+   ±2-point margin inherited from P5 — `ctxvm/reports/RR-P5CAL-20261110.md:60` — and on Brier/log-loss
+   scales it is the same numeric constant in that metric's units, **not** a "2-point" quantity) — i.e.
+   the artifact loses **at most** the margin against a set-specific fit, and
 2. **no single set** has a point-estimate Δ above **+0.04** (twice the margin), and
 3. the artifact is **not worse than the raw top probability** beyond the margin on any set
    (condition 1 applied per set), and
@@ -262,7 +282,7 @@ that is only publishable after dropping a set is not publishable.
 
 | outcome | what may be said | what may not be said |
 |---|---|---|
-| PASS | "calibrated confidence fit on umpire's corpus is **equivalent within ±2 points** to a set-specific fit across K new label sets, with the per-set records published" | no guarantee beyond the tested sets/domains/model/seed; not a correctness guarantee; no production claim |
+| PASS | "calibrated confidence fit on umpire's corpus is **equivalent within the frozen margin (0.02 absolute in each metric's own units; 2 points on the ECE scale)** to a set-specific fit across K new label sets, with the per-set records published" | no guarantee beyond the tested sets/domains/model/seed; not a correctness guarantee; no production claim |
 | FAIL | "the artifact does **not** transfer to new label sets at this margin; the measured penalty is X (interval …)" | no "no detectable degradation" wording; no null claim |
 | INCONCLUSIVE | "the test could not separate transfer from degradation at this n" | no transfer claim, and no claim that transfer failed |
 
@@ -304,7 +324,9 @@ PASS (`ctxvm/reports/RR-P5CAL-20261110.md` §Verdict 3).
 ## 9. Owner decisions requested (blocking before any run)
 
 1. **Q1 — the decision rule.** Ratify §6.1 (equivalence bound, with per-set results primary) as the
-   rule, or keep the inherited non-inferiority shape of §6.2. *Recommendation: §6.1* — the inherited
+   rule, or keep the inherited non-inferiority shape of §6.2. Ratify the margin **per metric**: the
+   ECE arm's 0.02 absolute is the inherited P5 margin; the Brier/log-loss arms' 0.02 absolute is this
+   card's proposal and is **not** derived from any P5 measurement. *Recommendation: §6.1* — the inherited
    rule would have labelled the existing A1 point estimate (+4.7 pt, outside the ±2 pt margin) as
    "no detectable degradation".
 2. **Q2 — the corpus.** Who authors the ≥5 new label sets, at what cost, on what authoring
@@ -321,7 +343,7 @@ PASS (`ctxvm/reports/RR-P5CAL-20261110.md` §Verdict 3).
 
 - Corpus manifest + hashes: `calibration/g3/` (to be created; hash quoted in the result report).
 - Verdict JSON: `calibration/g3/verdict.json`.
-- Result report: `reports/RR-W9G3-<date>.md` (umber house convention) — with the per-set table, the
+- Result report: `reports/RR-W9G3-<date>.md` (umbrella house convention: `reports/RR-<CARD>-<date>.md`, umpire `AGENTS.md:59,108`; shape matches `RR-W9TRANSFER-20261101.md`/`RR-W9DESIGN-20261101.md`, name unchanged) — with the per-set table, the
   intervals, the deviations, and the outcome word from §6.1.
 - Gate: `bash tools/run-ci.sh` → `ALL GATES GREEN`.
 - Ledger row: `reports/LOG.md` (append-only) and a day-file section, both per umpire `AGENTS.md` §6.

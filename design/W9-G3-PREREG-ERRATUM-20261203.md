@@ -2,6 +2,7 @@
 
 **Status: PROPOSED erratum to a PROPOSED preregistration. It ratifies nothing, authorises no run, no
 capture, no spend, and no write to any frozen input.**
+**Folded into `design/W9-G3-PREREG.md` on 2026-12-03 (owner direction “go with these”, option 2); this file remains the audit record.**
 Date: 2026-12-03. Lane: ctxvm research lane (drafted outside both repos; owner places it).
 Target: `design/W9-G3-PREREG.md` (committed `ef9a651`, status PROPOSED, dated 2026-12-02).
 
