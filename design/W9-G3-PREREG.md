@@ -6,6 +6,21 @@ Date frozen for routing purposes: **2026-12-02** (after the design approval of 2
 Repo/lane: **umpire** (`design/` is the pre-registration home per umpire `AGENTS.md` §3).
 Author of this draft: ctxvm research lane (drafted outside both repos; owner places it).
 
+---
+
+**RATIFIED 2026-12-04 (owner).** The object of this ratification is this card as of its draft date
+**2026-12-02** (`ef9a651`) **as amended by** `design/W9-G3-PREREG-ERRATUM-20261203.md` (E1–E4) and the
+answers of record for Q1–Q5, which are held in `design/W9-G3-RATIFICATION-20261204.md` and in
+`ctxvm/reports/RR-G3D19-DECISIONSET-20261203.md`. The Q2 corpus plan is
+`design/W9-G3-CORPUS-PLAN-20261204.md`.
+
+Ratification closes the **governance** gate only. It authorises **no** capture, decode, evaluator run,
+model call or spend: §3.4 (corpus freeze) and §3.5 (the hash-pinned evaluator) still bind, and the
+actual sets, capture and decode remain separately owner-authorized.
+
+After this date, any change to a threshold, margin, metric, exclusion, set floor, row budget or decision
+cap is a **deviation** under §7 unless it is recorded as a new dated amendment card.
+
 ## 0. Authority and what this card is
 
 - Owner approval of the **design**: `approve g3`, 2026-11-18 — `ctxvm/reports/RR-G3APPROVE-20261118.md`.
@@ -338,6 +353,9 @@ PASS (`ctxvm/reports/RR-P5CAL-20261110.md` §Verdict 3).
    the owner's to run and does not survive a reboot).
 5. **Q5 — placement and ratification.** Confirm this card's path in umpire `design/` and ratify the
    date; then G3's *Done when* is satisfiable.
+   **ANSWER (2026-12-04, owner):** placement confirmed (umpire `design/`); the card's date stays
+   2026-12-02; ratification recorded in `design/W9-G3-RATIFICATION-20261204.md` and in
+   `ctxvm/reports/RR-G3D19-DECISIONSET-20261203.md`. Q1–Q4 answered as recorded there.
 
 ## 10. Receipts (private paths only)
 
