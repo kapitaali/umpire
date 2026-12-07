@@ -44,6 +44,7 @@ printf '  checksums: v1 + v2 + v3 families OK\n'
 log "gate 2/3: unit suites"
 "$PY" -m unittest mcp_server_test.py 2>&1 | tail -3
 "$PY" -m unittest calibration/test_calibration.py 2>&1 | tail -3
+"$PY" -m unittest discover -s spec -p 'test_g3_eval.py' 2>&1 | tail -3
 "$PY" -m unittest harness/test_replay_audit.py 2>&1 | tail -3
 "$PY" -m unittest tools/install_pins_test.py 2>&1 | tail -3
 
@@ -55,6 +56,11 @@ log "gate 2/3: calibration precision (absolute ECE/Brier with bootstrap CIs)"
 
 log "gate 2/3: transfer verdict (W9 label-set arms, drift-checked)"
 "$PY" spec/transfer_eval.py check calibration/transfer/verdict.json 2>&1 | tail -1
+if [ -f calibration/g3/verdict.json ]; then
+  "$PY" spec/g3_eval.py check calibration/g3/verdict.json 2>&1 | tail -1
+else
+  echo "g3 verdict: not run yet - skipped"
+fi
 
 log "gate 2/3: packaging invariants (stdlib-only offline gates)"
 "$PY" spec/test_packaging.py 2>&1 | tail -3
