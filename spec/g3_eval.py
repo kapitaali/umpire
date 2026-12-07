@@ -39,16 +39,20 @@ non-inferiority shape):
   and reported beside it; they never override the headline (the card does not give them that
   power), and a disagreement is flagged rather than silently absorbed.
 
-INTERPRETATIONS (stated because the card's wording admits more than one reading):
+INTERPRETATIONS (stated because the card's wording admits more than one reading; BOTH READINGS WERE
+CONFIRMED BY THE OWNER ON 2026-12-07 and are recorded in `design/W9-G3-RATIFICATION-20261204.md`
+section 7 and in `ctxvm/reports/RR-G3-READINGS-CONFIRMED-20261207.md`):
   * section 3.3 cross-fitting — the fit part is divided into 5 folds; for each fold an isotonic/1
     map is fitted on the OTHER four folds; each held-out row's T_i confidence is the MEAN of the
     five leave-one-fold-out maps applied to it. No held-out row is in the fit part, and no fit-part
     row is scored by a map that saw it. The card's phrase "out-of-fold prediction set" is read as
     this cross-fitted prediction. Fold assignment is derived from the set's own recorded seed.
+    CONFIRMED BY THE OWNER 2026-12-07.
   * section 4.2 exclusions — "attempted" is the number of corpus rows, "decoded" the number of
     corpus ids present in the capture, "excluded" the difference; raw rows with no corpus id are
     reported separately as `unexpected_rows`. A set with more than 2% excluded rows is
     INCONCLUSIVE, and it is not evaluated, so it cannot contribute to the aggregate.
+    CONFIRMED BY THE OWNER 2026-12-07.
   * the within-set bootstrap uses the card's literal constants (n=2000, seed=42) for every set, so
     two sets of equal length share an index pattern; the resampled units are different rows, so
     this is harmless, and the card's constants are honoured literally.

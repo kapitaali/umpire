@@ -133,3 +133,30 @@ Any change to a threshold, margin, metric, exclusion, floor, budget or cap after
 - The two open operational gates in §4 are stated here so that "ratified" is not read as "runnable".
 - No cost, paging-quality, model-quality, safety, availability, redaction or model-determinism claim; the
   only determinism asserted in the referenced work is page-table derivation.
+
+## 7. Readings confirmed (owner, 2026-12-07)
+
+The prereg's own bytes are **unchanged**: `design/W9-G3-PREREG.md` stays as drafted on 2026-12-02 and
+amended by E1–E4. What the owner confirmed on **2026-12-07** is how two passages of that frozen text
+are to be **read** when the evaluator implements them — the readings the evaluator's header had flagged
+as interpretations.
+
+| # | frozen text | the confirmed reading |
+|---|---|---|
+| 1 | prereg §3.3 — *"split its fit part into K = 5 folds … T_i's score on R_i's held-out rows is the out-of-fold prediction set"* | **cross-fit = 5 leave-one-fold-out maps averaged per held-out row**: for each fold an isotonic/1 map is fitted on the **other four** folds; each held-out row's T_i confidence is the **mean** of the five maps applied to it. No held-out row is in the fit part, and no fit-part row is scored by a map that saw it. Fold assignment derives from the set's own recorded seed |
+| 2 | prereg §4.2 — *"the report states `decoded / attempted / excluded` per set, and a set with >2 % excluded rows is inconclusive"* | **exclusions = attempted corpus rows, decoded present, excluded the difference**; raw rows with no corpus id are reported **separately** as `unexpected_rows`. A set above 2 % excluded is **not evaluated**, so it cannot enter the aggregate |
+
+**What this confirmation does and does not do.**
+
+- It settles an **interpretation**, not a threshold: the margin, the set floor, the row budget, the
+  capture cap, the decision rule and the per-set guard are unchanged (§5), and no number in this record
+  moves.
+- It authorises **no** capture, decode, evaluator run, server start, model call or spend. **Capture,
+  decode and spend remain separately owner-authorized**; the corpus (`calibration/g3/`) still does not
+  exist, and the two operational gates in §4 are still open.
+- The readings are recorded in three places: this section, the evaluator's header
+  (`spec/g3_eval.py`), and the research-lane record `ctxvm/reports/RR-G3-READINGS-CONFIRMED-20261207.md`.
+- Because the evaluator's bytes change with the header note, its sha256 changes; the corpus manifest
+  (which does not exist yet) will pin the **new** hash at freeze time, and any manifest pinning the old
+  hash will be refused by the evaluator's drift check — which is the intended behaviour.
+
