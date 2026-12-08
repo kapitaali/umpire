@@ -240,6 +240,7 @@ def finalize(stage: str, cap: int, per_set_cap: int) -> int:
             "labels": spec["labels"],
             "population": spec.get("population"),
             "independence": spec.get("independence", "blind-single-author"),
+            "blind_to_artifact_output": spec.get("blind_to_artifact_output"),
             "authored_by": spec.get("authored_by"),
             "reviewed_by": spec.get("reviewed_by"),
             "attested_on": spec.get("attested_on"),

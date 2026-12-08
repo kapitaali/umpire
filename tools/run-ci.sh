@@ -44,6 +44,7 @@ printf '  checksums: v1 + v2 + v3 families OK\n'
 log "gate 2/3: unit suites"
 "$PY" -m unittest mcp_server_test.py 2>&1 | tail -3
 "$PY" -m unittest calibration/test_calibration.py 2>&1 | tail -3
+"$PY" -m unittest calibration/test_make_corpus_g3.py 2>&1 | tail -3
 "$PY" -m unittest discover -s spec -p 'test_g3_eval.py' 2>&1 | tail -3
 "$PY" -m unittest harness/test_replay_audit.py 2>&1 | tail -3
 "$PY" -m unittest tools/install_pins_test.py 2>&1 | tail -3
