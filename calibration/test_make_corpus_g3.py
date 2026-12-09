@@ -3,6 +3,13 @@
 
 Run:
     python3 -m unittest calibration/test_make_corpus_g3.py -v
+
+2026-12-08 (research lane): the three manifest cases below are the other lane's, UNCHANGED, and
+still pass against the amended builder. The amendment adds build-time enforcement only — the A4
+fields must be filled, a contradictory blind flag is refused, and the decision prompt must name the
+set's vocabulary — plus the build-time cases at the end of this file. The freeze step (finalize)
+carries whatever the set's authoring.json holds and WARNS about placeholders; it does not refuse,
+so nothing here had to change.
 """
 
 import json
@@ -16,7 +23,6 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 
 import make_corpus_g3 as g3build  # noqa: E402
-
 
 class ManifestEntryTests(unittest.TestCase):
     def _finalize_in_temp_root(self, authoring_overrides):
@@ -80,6 +86,77 @@ class ManifestEntryTests(unittest.TestCase):
         entry = self._finalize_in_temp_root({})
         self.assertIn("blind_to_artifact_output", entry)
         self.assertIsNone(entry["blind_to_artifact_output"])
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+
+class BuildRefusalTests(unittest.TestCase):
+    """The builder's build-time refusals (load_authoring)."""
+
+    def _build_in_temp_root(self, authoring_overrides, expect_refusal=False):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            set_dir = root / "calibration" / "g3" / "g3-t"
+            set_dir.mkdir(parents=True)
+            spec = {
+                "set_id": "g3-t",
+                "labels": ["approve", "reject"],
+                "rows": [{"id": "r1", "text": "ship it", "gold": "approve"},
+                         {"id": "r2", "text": "looks good", "gold": "approve"},
+                         {"id": "r3", "text": "lgtm", "gold": "approve"},
+                         {"id": "r4", "text": "needs work", "gold": "reject"},
+                         {"id": "r5", "text": "reject this", "gold": "reject"},
+                         {"id": "r6", "text": "no", "gold": "reject"}],
+                "guide_text": "Choose one of: approve, reject. Examples:\nship it -> approve\nneeds work -> reject\nMessage: ",
+                "independence": "blind-single-author",
+                "blind_to_artifact_output": True,
+                "authored_by": "author",
+                "reviewed_by": "reviewer",
+                "attested_on": "2026-12-08",
+                "authored_on": "2026-12-08",
+            }
+            spec.update(authoring_overrides)
+            path = set_dir / "authoring.json"
+            path.write_text(json.dumps(spec), encoding="utf-8")
+            patched = {"ROOT": root, "G3": root / "calibration" / "g3", "TEMPLATE": root / "missing.md"}
+            saved = {k: getattr(g3build, k) for k in patched}
+            try:
+                for key, value in patched.items():
+                    setattr(g3build, key, value)
+                if expect_refusal:
+                    with self.assertRaises(SystemExit) as ctx:
+                        g3build.build(path, 2.0, 1)
+                    return str(ctx.exception)
+                g3build.build(path, 2.0, 1)
+            finally:
+                for key, value in saved.items():
+                    setattr(g3build, key, value)
+            return (set_dir / "policy.md").read_text(encoding="utf-8")
+
+    def test_guide_must_name_the_vocabulary(self):
+        message = self._build_in_temp_root(
+            {"guide_text": "Read the message and choose exactly one label. Message: "}, expect_refusal=True)
+        self.assertIn("does not name the label", message)
+
+    def test_unfilled_a4_field_is_refused(self):
+        message = self._build_in_temp_root({"authored_by": "TBD"}, expect_refusal=True)
+        self.assertIn("A4 field", message)
+
+    def test_contradictory_pair_is_refused(self):
+        message = self._build_in_temp_root({"blind_to_artifact_output": False}, expect_refusal=True)
+        self.assertIn("contradicts", message)
+
+    def test_guide_examples_are_composed_when_guide_text_is_absent(self):
+        policy = self._build_in_temp_root({"guide_text": None,
+                                           "guide_examples": [{"text": "ship it", "label": "approve"},
+                                                              {"text": "needs work", "label": "reject"}]})
+        self.assertIn("Independence tag", policy)
+
+    def test_policy_renders_the_blind_flag(self):
+        policy = self._build_in_temp_root({})
+        self.assertIn("Blind to the artifact's calibrated output", policy)
 
 
 if __name__ == "__main__":

@@ -67,6 +67,45 @@ def die(msg: str) -> None:
 
 
 # ---- authoring-file validation ---------------------------------------------------------
+def _mentions_label(text: str, label: str) -> bool:
+    """Does the guide name the label as a token? A bare substring match would accept a guide that
+    merely contains the label's letters (the article "a" in an English sentence), so the match is
+    token-bounded. A label that is itself a common word can still false-pass; D4 keeps such labels
+    (the fit corpus's "other") out of the roster anyway."""
+    import re
+    return re.search(r"(?<![A-Za-z0-9_-])" + re.escape(label) + r"(?![A-Za-z0-9_-])", text) is not None
+
+
+def compose_guide(labels: list, examples: list, path: pathlib.Path) -> str:
+    """Compose the decision prompt from the set's vocabulary and one example per label.
+
+    The fit corpus's guide names the labels and shows an example each ("... -> billing"); a guide
+    that does not name the vocabulary gives the model nothing to choose from, so the capture would
+    not be about the set's labels at all."""
+    by_label = {lab: [] for lab in labels}
+    for ex in examples:
+        if not isinstance(ex, dict) or "text" not in ex or "label" not in ex:
+            die(f"{path}: each guide_examples entry needs 'text' and 'label'")
+        lab = ex["label"]
+        if lab not in by_label:
+            die(f"{path}: guide_examples has a label {lab!r} outside the vocabulary")
+        text = ex["text"]
+        if not isinstance(text, str) or not text or text != text.strip():
+            die(f"{path}: guide_examples text is blank or padded")
+        if "\n" in text or "\r" in text or not text.isascii():
+            die(f"{path}: guide_examples text must be single-line ASCII")
+        by_label[lab].append(text)
+    missing = [lab for lab in labels if not by_label[lab]]
+    if missing:
+        die(f"{path}: guide_examples must cover every label; missing {missing}")
+    lines = ["Read the message and choose exactly one of: " + ", ".join(labels) + ".", "Examples:"]
+    for lab in labels:
+        for text in by_label[lab]:
+            lines.append(f"{text} -> {lab}")
+    lines.append("Message: ")
+    return "\n".join(lines)
+
+
 def load_authoring(path: pathlib.Path) -> dict:
     spec = json.loads(path.read_text(encoding="utf-8"))
     for key in ("set_id", "labels", "rows", "guide_text"):
@@ -77,9 +116,35 @@ def load_authoring(path: pathlib.Path) -> dict:
         die(f"{path}: labels must be a list of 2-5 names (card 3.2.1)")
     if len(set(labels)) != len(labels):
         die(f"{path}: duplicate label names")
-    guide = spec["guide_text"]
+    guide = spec.get("guide_text")
+    if guide is None:
+        examples = spec.get("guide_examples")
+        if not examples:
+            die(f"{path}: provide guide_text, or guide_examples (one per label) so the guide can be composed")
+        guide = compose_guide(labels, examples, path)
     if not isinstance(guide, str) or not guide.endswith("Message: "):
         die(f"{path}: guide_text must end with 'Message: ' (the capture's state shape)")
+    spec["guide_text"] = guide          # keep the composed guide: the corpus rows use it
+    if not guide.isascii():
+        die(f"{path}: guide_text must be ASCII")
+    missing = [lab for lab in labels if not _mentions_label(guide, lab)]
+    if missing:
+        die(f"{path}: guide_text does not name the label(s) {missing} — the decision prompt must carry the "
+            "set's own vocabulary, as the fit corpus's guide does")
+    # A4 provenance: the fields must be filled, and they must not contradict each other.
+    for key in ("authored_by", "reviewed_by", "attested_on", "authored_on"):
+        val = spec.get(key)
+        if not val or (isinstance(val, str) and val.strip().upper().startswith("TBD")):
+            die(f"{path}: A4 field {key!r} is not filled — name the author/reviewer and the dates "
+                "(A4 provenance, not attestation; the single-author ceiling stays attached)")
+    flag = spec.get("blind_to_artifact_output")
+    if not isinstance(flag, bool):
+        die(f"{path}: A4 field 'blind_to_artifact_output' must be true or false")
+    tag = spec.get("independence")
+    if tag not in ("blind-single-author", "blind-second-reviewer", "external-import"):
+        die(f"{path}: independence must be one of blind-single-author / blind-second-reviewer / external-import")
+    if tag.startswith("blind") and not flag:
+        die(f"{path}: independence {tag!r} contradicts blind_to_artifact_output=false")
     rows = spec["rows"]
     if not rows:
         die(f"{path}: no rows")
@@ -196,7 +261,10 @@ def render_policy(spec: dict, counts: dict, per_label: dict, per_set_seed: int,
                 "## Label vocabulary\n\n{labels}\n\n"
                 "## Gold-label policy\n\n{policy_text}\n\n"
                 "## Population and limitations\n\n{population_note}\n\n{limitations}\n\n"
-                "## Authorship and independence\n\n{authored_by}\n\n{reviewed_by}\n\n{attested_on}\n")
+                "## Authorship and independence\n\n{authored_by}\n\n{reviewed_by}\n\n"
+                "Independence tag: `{independence}`\n\n"
+                "Blind to the artifact's calibrated output: `{blind_to_artifact_output}`\n\n"
+                "{attested_on}\n")
     limitations = "\n".join(f"- {x}" for x in spec.get("known_limitations", [])) or "- (none recorded)"
     return head.format(
         set_id=spec["set_id"],
@@ -209,6 +277,8 @@ def render_policy(spec: dict, counts: dict, per_label: dict, per_set_seed: int,
         reviewed_by=spec.get("reviewed_by", "(reviewer not recorded — a second person who did not run "
                                               "the evaluation, or the single-author tag)"),
         attested_on=spec.get("attested_on", "(attestation date not recorded)"),
+        independence=spec.get("independence", "(independence tag not recorded)"),
+        blind_to_artifact_output=spec.get("blind_to_artifact_output", "(blind flag not recorded)"),
         counts=json.dumps(counts, sort_keys=True),
         per_label=json.dumps(per_label, sort_keys=True),
         per_set_seed=per_set_seed,
@@ -246,6 +316,21 @@ def finalize(stage: str, cap: int, per_set_cap: int) -> int:
             "attested_on": spec.get("attested_on"),
             "authored_on": spec.get("authored_on"),
         }
+        for key in ("authored_by", "reviewed_by", "attested_on", "authored_on"):
+            val = entry.get(key)
+            if not val or (isinstance(val, str) and val.strip().upper().startswith("TBD")):
+                print(f"NOTE: {rel(d / 'authoring.json')}: A4 field {key!r} is not filled — the manifest "
+                      "carries it as it stands. The build step refuses such a set; a set assembled by "
+                      "hand is warned about here, not blocked.")
+        if entry.get("blind_to_artifact_output") is not None \
+                and not isinstance(entry["blind_to_artifact_output"], bool):
+            print(f"NOTE: {rel(d / 'authoring.json')}: blind_to_artifact_output is not a boolean — "
+                  "the manifest carries it as it stands.")
+        if str(entry.get("independence", "")).startswith("blind") \
+                and entry.get("blind_to_artifact_output") is False:
+            print(f"NOTE: {rel(d / 'authoring.json')}: independence {entry.get('independence')!r} "
+                  "contradicts blind_to_artifact_output=false — the build step refuses this; a set "
+                  "assembled by hand is warned about here, not blocked.")
         for key, name in (("corpus", "corpus.jsonl"), ("split", "split.json"), ("policy", "policy.md")):
             p = d / name
             if not p.exists():

@@ -29,13 +29,18 @@
 
 - Authored by: {authored_by}
 - Reviewed by: {reviewed_by}
-- Independence tag: `blind-single-author` / `blind-second-reviewer` / `external-import`
+- Independence tag: `{independence}`
+- Blind to the artifact's calibrated output: `{blind_to_artifact_output}`
 - Attested on: {attested_on}
 
 The authoring and the review are by people who **did not run the evaluation**, and the set was
 authored, edited and selected **blind** to the artifact's calibrated output (card 3.2.2). If no second
 person exists, the tag is `blind-single-author` and the result may only be reported as *"five new label
 sets authored by one party, blind to the artifact's output"* — not as independent validation.
+
+These fields are **provenance, not attestation** (A4): a checksum records what was written, not that
+the claim is true. The blind flag and the independence tag are copied into the corpus manifest, so a
+referee can see them next to the hashes they describe.
 
 ## 5. Construction record (written by the builder)
 
