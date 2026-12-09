@@ -17,7 +17,7 @@ fields the plan leaves to the owner carry the proposed values.
 | `g3-01` | synthetic code-review comments | `approve`, `request_changes`, `comment` | code-review register | ratified |
 | `g3-02` | synthetic issue-tracker entries | `defect`, `feature`, `inquiry` | tracker register | ratified |
 | `g3-03` | synthetic internal documents | `policy`, `procedure`, `reference` | formal-document register | ratified |
-| `g3-04` | real de-identified product reviews if available, else synthetic+tagged | `positive`, `negative`, `mixed` | review register | ratified |
+| `g3-04` | real de-identified product reviews if available, else synthetic+tagged | `reply`, `escalate`, `no_action` | review register | amended 2026-12-09 |
 | `g3-05` | synthetic operations alerts | `critical`, `high`, `low` | terse-alert register | ratified |
 
 - Set ids `g3-01`…`g3-05` are provisional placeholders; rename before the freeze if preferred
@@ -65,6 +65,15 @@ similar data (prereg §3.2.2).
   attestation (checksum ≠ attestation); the single-author claim ceiling stays attached.
 - Capture/decode/spend: **not authorized by this roster**; separate owner authorization required
   after the freeze.
+
+## 3.1 Amendment record (owner, append-only)
+
+| date | set | change | reason |
+|---|---|---|---|
+| 2026-12-09 | `g3-04` | vocabulary `positive`, `negative`, `mixed` → `reply`, `escalate`, `no_action` | decision relevance (A3): routing actions, not sentiment labelling; not artifact behaviour. No set was authored or captured under the old vocabulary. |
+
+The amendment changes only the vocabulary of a set that was never authored, built or captured; the
+population, the K = 5 roster and every other set are unchanged.
 
 ## 4. Freeze record
 
