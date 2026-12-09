@@ -1,0 +1,29 @@
+{
+  "set_id": "g3-03",
+  "set_index": 2,
+  "labels": [
+    "policy",
+    "procedure",
+    "reference"
+  ],
+  "guide_text": "Read the message and choose exactly one of: policy, procedure, reference. Message: ",
+  "rows": [],
+  "policy_text": "DRAFT (owner to review). Decide the document's primary function.\n- `policy`: primarily normative rules - what must, may or must not be done (standards, decision authority).\n- `procedure`: primarily task instructions - steps to perform (runbooks, checklists).\n- `reference`: primarily lookup material - definitions, tables, background, glossaries.\nThere is no universal priority chain: the primary function decides. Worked examples: a runbook that contains rules stays `procedure` when task execution is primary; a policy document with an example checklist stays `policy` when the rules are primary; a glossary with a sample procedure stays `reference` when lookup is primary.\n\nCross-cutting rules (all sets):\n- Exactly one label per row. Apply the tie-breaks; if the row stays ambiguous, exclude it and record it with its reason rather than force-fitting.\n- Authoring exclusions are recorded in a separate list with reasons. They are NOT the prereg \u00a74.2 capture exclusions (attempted corpus rows vs decoded capture rows): they are not part of that denominator and do not consume the 2% allowance.\n- Boundary examples (one positive and one negative per label, plus the key tie-breaks) are written in the worksheet before the pilot. They improve consistency but do not prove that two authors would label identically.\n- If a second reviewer exists, double-label a small pre-declared pilot and record disagreements before full authoring; otherwise the single-author claim ceiling stays attached.\n- No post-freeze re-labelling: a label is resolved before the freeze, or the row is excluded and counted.",
+  "population": "synthetic internal documents",
+  "population_note": "synthetic internal documents, authored by the owner (tagged synthetic)",
+  "known_limitations": [
+    "synthetic population (tagged)",
+    "single domain/register per set",
+    "3-label vocabulary (uniform arity across the roster; the arity effect is untested)",
+    "no power claim: power is unmeasurable until the corpus exists",
+    "single-author claim ceiling unless a second reviewer is recorded (A4 provenance is visible, not verified)",
+    "class balance is a function of the authored rows (recorded after authoring)"
+  ],
+  "authored_by": "TBD",
+  "reviewed_by": "TBD (a second person who did not run the evaluation, or the single-author tag)",
+  "blind_to_artifact_output": true,
+  "independence": "blind-single-author",
+  "attested_on": "TBD",
+  "authored_on": "TBD",
+  "_note": "Skeleton only: fill policy/population/limitations/authored_by/reviewed_by/attested_on/authored_on and author rows before running make_corpus_g3.py build. The builder refuses TBD A4 fields and an empty rows list by design."
+}
