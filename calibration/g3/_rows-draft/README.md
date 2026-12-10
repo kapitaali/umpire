@@ -48,3 +48,21 @@ python3 calibration/make_corpus_g3.py finalize --stage freeze
 sha256sum -c calibration/g3/checksums.sha256
 ```
 Then capture/decode only with separate owner authorization (Q4 caps 450/set, 2,200/run).
+
+## Final mechanics (2026-12-10): built and frozen, capture NOT run
+
+- Build: 5/5 sets built - 288 fit / 144 held-out each (48 held-out per label, held-out floor 100 passes); near-duplicate guard silent.
+- Freeze: `calibration/g3/manifest.json` (stage `freeze`, k=5, Q4 budget 450/set + 2,200/run) pins the artifact, apply path + deps, evaluator, and every set file. `sha256sum -c calibration/g3/checksums.sha256` - all OK. Re-running finalize is idempotent (same manifest hash).
+- Manifest sha256: b6d7b386367d0f8134595bde6c83a70edeb894c81df4759d0281b720620b4919. Corpus sha256: g3-01 8899f4c4..., g3-02 db0acec8..., g3-03 9a4d7d3f..., g3-04 9d24b182..., g3-05 68d4ce8f... (full hashes in checksums.sha256).
+- Drift probe: one flipped byte in g3-01/corpus.jsonl made the evaluator die with `DRIFT on set g3-01 corpus` (rc 1); the file was restored byte-identically and checksums verify again.
+- Evaluator dry-run: `spec/g3_eval.py report` (and `--help`, which is not a supported flag) refuse with "set g3-01 has no pinned 'capture' - the capture stage ... is required before scoring". No scoring occurred. Confirmed readings are implemented in the evaluator header/constants: cross-fit = mean of 5 leave-one-fold-out maps; attempted/decoded/excluded + `unexpected_rows`; excluded fraction limit 0.02 -> INCONCLUSIVE.
+- CI: `bash tools/run-ci.sh` - ALL GATES GREEN.
+
+**Capture, decode and scoring were NOT run.** Capture needs the owner's separate authorization
+(Q4 caps; owner-run pinned CPU server). Hand back for that decision.
+
+Claim ceiling: synthetic agent-assisted single-author corpus (`blind-single-author`, no second
+reviewer; A4 provenance visible not verified); per-set results primary, aggregate supporting;
+INCONCLUSIVE is never PASS; no cost, paging-quality, model-quality, safety, availability,
+redaction or model-determinism claim. Page-table derivation determinism only, where stated.
+Post-freeze edits = new set id.
