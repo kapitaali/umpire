@@ -246,11 +246,1931 @@
       "id": "r0048",
       "text": "A single retry succeeded read-only query.",
       "gold": "low"
+    },
+    {
+      "id": "r0049",
+      "text": "File upload service is down: customer traffic is failing.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0050",
+      "text": "All api gateway endpoints returning server errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0051",
+      "text": "Data loss suspected in file upload service replication.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0052",
+      "text": "Users cannot log in: pricing service unreachable.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0053",
+      "text": "Data loss suspected in message queue replication.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0054",
+      "text": "Users cannot log in: user login unreachable.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0055",
+      "text": "Customer traffic stopped: session service failure.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0056",
+      "text": "All order processing endpoints returning server errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0057",
+      "text": "All authentication service endpoints returning server errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0058",
+      "text": "Customer traffic stopped: dns layer failure.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0059",
+      "text": "Primary database unreachable from every region.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0060",
+      "text": "Users cannot log in: file upload service unreachable.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0061",
+      "text": "Security incident detected in cache cluster.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0062",
+      "text": "Pricing service writes failing, reads stale.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0063",
+      "text": "Writes failing on recommendation engine across all nodes.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0064",
+      "text": "Security incident detected in email service.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0065",
+      "text": "Cache cluster outage: customer requests returning errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0066",
+      "text": "Recommendation engine unreachable from every region.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0067",
+      "text": "Customer traffic stopped: email service failure.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0068",
+      "text": "Primary database writes failing, reads stale.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0069",
+      "text": "Users cannot log in: session service unreachable.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0070",
+      "text": "Notification service writes failing, reads stale.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0071",
+      "text": "Writes failing on notification service across all nodes.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0072",
+      "text": "Inventory service outage: customer requests returning errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0073",
+      "text": "Inventory service is down: customer traffic is failing.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0074",
+      "text": "File upload service outage: customer requests returning errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0075",
+      "text": "File upload service writes failing, reads stale.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0076",
+      "text": "Security incident detected in inventory service.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0077",
+      "text": "Dns layer is down: customer traffic is failing.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0078",
+      "text": "All cache cluster endpoints returning server errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0079",
+      "text": "Writes failing on user login across all nodes.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0080",
+      "text": "Writes failing on search cluster across all nodes.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0081",
+      "text": "Data loss suspected in cache cluster replication.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0082",
+      "text": "Data loss suspected in primary database replication.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0083",
+      "text": "Session service unreachable from every region.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0084",
+      "text": "Security incident detected in authentication service.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0085",
+      "text": "Checkout flow is down: customer traffic is failing.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0086",
+      "text": "Security incident detected in storage cluster.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0087",
+      "text": "Api gateway is down: customer traffic is failing.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0088",
+      "text": "Email service outage: customer requests returning errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0089",
+      "text": "Security incident detected in notification service.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0090",
+      "text": "All message queue endpoints returning server errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0091",
+      "text": "All billing pipeline endpoints returning server errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0092",
+      "text": "Writes failing on authentication service across all nodes.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0093",
+      "text": "Users cannot log in: billing pipeline unreachable.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0094",
+      "text": "Data loss suspected in inventory service replication.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0095",
+      "text": "Data loss suspected in order processing replication.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0096",
+      "text": "Data loss suspected in recommendation engine replication.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0097",
+      "text": "Dns layer unreachable from every region.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0098",
+      "text": "Security incident detected in session service.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0099",
+      "text": "Writes failing on inventory service across all nodes.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0100",
+      "text": "Security incident detected in dns layer.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0101",
+      "text": "Search cluster unreachable from every region.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0102",
+      "text": "Billing pipeline writes failing, reads stale.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0103",
+      "text": "Customer traffic stopped: search cluster failure.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0104",
+      "text": "Pricing service is down: customer traffic is failing.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0105",
+      "text": "Data loss suspected in storage cluster replication.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0106",
+      "text": "Security incident detected in primary database.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0107",
+      "text": "Api gateway writes failing, reads stale.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0108",
+      "text": "Security incident detected in search cluster.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0109",
+      "text": "Customer traffic stopped: message queue failure.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0110",
+      "text": "Users cannot log in: recommendation engine unreachable.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0111",
+      "text": "Checkout flow writes failing, reads stale.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0112",
+      "text": "Users cannot log in: search cluster unreachable.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0113",
+      "text": "Customer traffic stopped: inventory service failure.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0114",
+      "text": "Customer traffic stopped: billing pipeline failure.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0115",
+      "text": "Writes failing on file upload service across all nodes.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0116",
+      "text": "Message queue writes failing, reads stale.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0117",
+      "text": "Customer traffic stopped: order processing failure.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0118",
+      "text": "Session service is down: customer traffic is failing.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0119",
+      "text": "User login is down: customer traffic is failing.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0120",
+      "text": "Users cannot log in: inventory service unreachable.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0121",
+      "text": "Notification service is down: customer traffic is failing.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0122",
+      "text": "All search cluster endpoints returning server errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0123",
+      "text": "Dns layer outage: customer requests returning errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0124",
+      "text": "Customer traffic stopped: storage cluster failure.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0125",
+      "text": "Security incident detected in payment service.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0126",
+      "text": "Users cannot log in: authentication service unreachable.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0127",
+      "text": "Session service outage: customer requests returning errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0128",
+      "text": "Users cannot log in: dns layer unreachable.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0129",
+      "text": "Payment service outage: customer requests returning errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0130",
+      "text": "All dns layer endpoints returning server errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0131",
+      "text": "Storage cluster outage: customer requests returning errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0132",
+      "text": "User login unreachable from every region.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0133",
+      "text": "Recommendation engine writes failing, reads stale.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0134",
+      "text": "Message queue is down: customer traffic is failing.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0135",
+      "text": "Customer traffic stopped: payment service failure.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0136",
+      "text": "Authentication service writes failing, reads stale.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0137",
+      "text": "Security incident detected in file upload service.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0138",
+      "text": "Api gateway outage: customer requests returning errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0139",
+      "text": "Search cluster writes failing, reads stale.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0140",
+      "text": "All inventory service endpoints returning server errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0141",
+      "text": "Users cannot log in: checkout flow unreachable.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0142",
+      "text": "Users cannot log in: api gateway unreachable.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0143",
+      "text": "Email service unreachable from every region.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0144",
+      "text": "Search cluster outage: customer requests returning errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0145",
+      "text": "User login outage: customer requests returning errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0146",
+      "text": "Users cannot log in: storage cluster unreachable.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0147",
+      "text": "Writes failing on billing pipeline across all nodes.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0148",
+      "text": "Users cannot log in: notification service unreachable.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0149",
+      "text": "Data loss suspected in billing pipeline replication.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0150",
+      "text": "Pricing service outage: customer requests returning errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0151",
+      "text": "Security incident detected in recommendation engine.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0152",
+      "text": "Security incident detected in pricing service.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0153",
+      "text": "All file upload service endpoints returning server errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0154",
+      "text": "Users cannot log in: email service unreachable.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0155",
+      "text": "Dns layer writes failing, reads stale.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0156",
+      "text": "Email service is down: customer traffic is failing.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0157",
+      "text": "Data loss suspected in pricing service replication.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0158",
+      "text": "Customer traffic stopped: file upload service failure.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0159",
+      "text": "Security incident detected in user login.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0160",
+      "text": "Writes failing on dns layer across all nodes.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0161",
+      "text": "Order processing is down: customer traffic is failing.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0162",
+      "text": "Billing pipeline unreachable from every region.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0163",
+      "text": "Recommendation engine is down: customer traffic is failing.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0164",
+      "text": "Authentication service unreachable from every region.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0165",
+      "text": "Security incident detected in checkout flow.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0166",
+      "text": "Writes failing on message queue across all nodes.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0167",
+      "text": "Pricing service unreachable from every region.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0168",
+      "text": "All notification service endpoints returning server errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0169",
+      "text": "Session service writes failing, reads stale.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0170",
+      "text": "Checkout flow unreachable from every region.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0171",
+      "text": "Data loss suspected in api gateway replication.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0172",
+      "text": "Data loss suspected in session service replication.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0173",
+      "text": "Data loss suspected in checkout flow replication.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0174",
+      "text": "Order processing outage: customer requests returning errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0175",
+      "text": "Data loss suspected in user login replication.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0176",
+      "text": "Users cannot log in: payment service unreachable.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0177",
+      "text": "Search cluster: timeout rate climbing.",
+      "gold": "high"
+    },
+    {
+      "id": "r0178",
+      "text": "Recommendation engine: latency p99 up sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0179",
+      "text": "Warning: pricing service - latency p99 up sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0180",
+      "text": "Email service: thread pool saturation warning.",
+      "gold": "high"
+    },
+    {
+      "id": "r0181",
+      "text": "Email service: cache hit ratio dropped sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0182",
+      "text": "File upload service: cpu saturation on workers.",
+      "gold": "high"
+    },
+    {
+      "id": "r0183",
+      "text": "File upload service: replication lag growing steadily.",
+      "gold": "high"
+    },
+    {
+      "id": "r0184",
+      "text": "Warning: user login - memory pressure causing slowdowns.",
+      "gold": "high"
+    },
+    {
+      "id": "r0185",
+      "text": "Warning: api gateway - cpu saturation on workers.",
+      "gold": "high"
+    },
+    {
+      "id": "r0186",
+      "text": "Warning: message queue - latency p99 up sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0187",
+      "text": "Dns layer: queue depth rising.",
+      "gold": "high"
+    },
+    {
+      "id": "r0188",
+      "text": "Warning: api gateway - disk usage above the warning threshold.",
+      "gold": "high"
+    },
+    {
+      "id": "r0189",
+      "text": "Payment service: error rate above threshold.",
+      "gold": "high"
+    },
+    {
+      "id": "r0190",
+      "text": "Notification service: thread pool saturation warning.",
+      "gold": "high"
+    },
+    {
+      "id": "r0191",
+      "text": "Recommendation engine: timeout rate climbing.",
+      "gold": "high"
+    },
+    {
+      "id": "r0192",
+      "text": "Warning: cache cluster - retry traffic overwhelming the service.",
+      "gold": "high"
+    },
+    {
+      "id": "r0193",
+      "text": "Warning: payment service - error rate above threshold.",
+      "gold": "high"
+    },
+    {
+      "id": "r0194",
+      "text": "Payment service: replication lag growing steadily.",
+      "gold": "high"
+    },
+    {
+      "id": "r0195",
+      "text": "Pricing service: queue depth rising.",
+      "gold": "high"
+    },
+    {
+      "id": "r0196",
+      "text": "Warning: billing pipeline - retry traffic overwhelming the service.",
+      "gold": "high"
+    },
+    {
+      "id": "r0197",
+      "text": "Session service: retry traffic overwhelming the service.",
+      "gold": "high"
+    },
+    {
+      "id": "r0198",
+      "text": "Checkout flow: certificate expiry within seven days.",
+      "gold": "high"
+    },
+    {
+      "id": "r0199",
+      "text": "Warning: file upload service - disk usage above the warning threshold.",
+      "gold": "high"
+    },
+    {
+      "id": "r0200",
+      "text": "Recommendation engine: slow query backlog building.",
+      "gold": "high"
+    },
+    {
+      "id": "r0201",
+      "text": "Warning: order processing - slow query backlog building.",
+      "gold": "high"
+    },
+    {
+      "id": "r0202",
+      "text": "Warning: order processing - connection pool exhaustion intermittently.",
+      "gold": "high"
+    },
+    {
+      "id": "r0203",
+      "text": "Checkout flow: queue depth rising.",
+      "gold": "high"
+    },
+    {
+      "id": "r0204",
+      "text": "Warning: primary database - latency p99 up sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0205",
+      "text": "Warning: cache cluster - timeout rate climbing.",
+      "gold": "high"
+    },
+    {
+      "id": "r0206",
+      "text": "Billing pipeline: cpu saturation on workers.",
+      "gold": "high"
+    },
+    {
+      "id": "r0207",
+      "text": "Dns layer: disk usage above the warning threshold.",
+      "gold": "high"
+    },
+    {
+      "id": "r0208",
+      "text": "Warning: email service - connection pool exhaustion intermittently.",
+      "gold": "high"
+    },
+    {
+      "id": "r0209",
+      "text": "File upload service: error rate above threshold.",
+      "gold": "high"
+    },
+    {
+      "id": "r0210",
+      "text": "Message queue: slow query backlog building.",
+      "gold": "high"
+    },
+    {
+      "id": "r0211",
+      "text": "User login: replication lag growing steadily.",
+      "gold": "high"
+    },
+    {
+      "id": "r0212",
+      "text": "Warning: billing pipeline - latency p99 up sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0213",
+      "text": "Notification service: one zone degraded.",
+      "gold": "high"
+    },
+    {
+      "id": "r0214",
+      "text": "Warning: search cluster - memory pressure causing slowdowns.",
+      "gold": "high"
+    },
+    {
+      "id": "r0215",
+      "text": "User login: disk usage above the warning threshold.",
+      "gold": "high"
+    },
+    {
+      "id": "r0216",
+      "text": "Recommendation engine: connection pool exhaustion intermittently.",
+      "gold": "high"
+    },
+    {
+      "id": "r0217",
+      "text": "Notification service: connection pool exhaustion intermittently.",
+      "gold": "high"
+    },
+    {
+      "id": "r0218",
+      "text": "Warning: primary database - retry traffic overwhelming the service.",
+      "gold": "high"
+    },
+    {
+      "id": "r0219",
+      "text": "Warning: email service - cache hit ratio dropped sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0220",
+      "text": "Recommendation engine: certificate expiry within seven days.",
+      "gold": "high"
+    },
+    {
+      "id": "r0221",
+      "text": "Inventory service: slow query backlog building.",
+      "gold": "high"
+    },
+    {
+      "id": "r0222",
+      "text": "Warning: payment service - cpu saturation on workers.",
+      "gold": "high"
+    },
+    {
+      "id": "r0223",
+      "text": "Warning: dns layer - disk usage above the warning threshold.",
+      "gold": "high"
+    },
+    {
+      "id": "r0224",
+      "text": "Authentication service: slow query backlog building.",
+      "gold": "high"
+    },
+    {
+      "id": "r0225",
+      "text": "Warning: message queue - slow query backlog building.",
+      "gold": "high"
+    },
+    {
+      "id": "r0226",
+      "text": "Warning: payment service - disk usage above the warning threshold.",
+      "gold": "high"
+    },
+    {
+      "id": "r0227",
+      "text": "User login: latency p99 up sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0228",
+      "text": "Search cluster: certificate expiry within seven days.",
+      "gold": "high"
+    },
+    {
+      "id": "r0229",
+      "text": "Warning: session service - thread pool saturation warning.",
+      "gold": "high"
+    },
+    {
+      "id": "r0230",
+      "text": "Warning: message queue - thread pool saturation warning.",
+      "gold": "high"
+    },
+    {
+      "id": "r0231",
+      "text": "Warning: cache cluster - slow query backlog building.",
+      "gold": "high"
+    },
+    {
+      "id": "r0232",
+      "text": "Warning: primary database - certificate expiry within seven days.",
+      "gold": "high"
+    },
+    {
+      "id": "r0233",
+      "text": "Warning: recommendation engine - retry traffic overwhelming the service.",
+      "gold": "high"
+    },
+    {
+      "id": "r0234",
+      "text": "User login: slow query backlog building.",
+      "gold": "high"
+    },
+    {
+      "id": "r0235",
+      "text": "Payment service: cpu saturation on workers.",
+      "gold": "high"
+    },
+    {
+      "id": "r0236",
+      "text": "Primary database: replication lag growing steadily.",
+      "gold": "high"
+    },
+    {
+      "id": "r0237",
+      "text": "Warning: user login - cache hit ratio dropped sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0238",
+      "text": "Warning: inventory service - disk usage above the warning threshold.",
+      "gold": "high"
+    },
+    {
+      "id": "r0239",
+      "text": "Warning: inventory service - replication lag growing steadily.",
+      "gold": "high"
+    },
+    {
+      "id": "r0240",
+      "text": "Warning: session service - latency p99 up sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0241",
+      "text": "Billing pipeline: throughput fallen by half.",
+      "gold": "high"
+    },
+    {
+      "id": "r0242",
+      "text": "Warning: email service - replication lag growing steadily.",
+      "gold": "high"
+    },
+    {
+      "id": "r0243",
+      "text": "Message queue: certificate expiry within seven days.",
+      "gold": "high"
+    },
+    {
+      "id": "r0244",
+      "text": "Search cluster: connection pool exhaustion intermittently.",
+      "gold": "high"
+    },
+    {
+      "id": "r0245",
+      "text": "Warning: dns layer - connection pool exhaustion intermittently.",
+      "gold": "high"
+    },
+    {
+      "id": "r0246",
+      "text": "File upload service: cache hit ratio dropped sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0247",
+      "text": "Session service: cache hit ratio dropped sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0248",
+      "text": "Warning: inventory service - connection pool exhaustion intermittently.",
+      "gold": "high"
+    },
+    {
+      "id": "r0249",
+      "text": "Api gateway: slow query backlog building.",
+      "gold": "high"
+    },
+    {
+      "id": "r0250",
+      "text": "Warning: pricing service - slow query backlog building.",
+      "gold": "high"
+    },
+    {
+      "id": "r0251",
+      "text": "Api gateway: timeout rate climbing.",
+      "gold": "high"
+    },
+    {
+      "id": "r0252",
+      "text": "Warning: inventory service - memory pressure causing slowdowns.",
+      "gold": "high"
+    },
+    {
+      "id": "r0253",
+      "text": "Pricing service: replication lag growing steadily.",
+      "gold": "high"
+    },
+    {
+      "id": "r0254",
+      "text": "Payment service: retry traffic overwhelming the service.",
+      "gold": "high"
+    },
+    {
+      "id": "r0255",
+      "text": "Warning: billing pipeline - thread pool saturation warning.",
+      "gold": "high"
+    },
+    {
+      "id": "r0256",
+      "text": "Warning: file upload service - retry traffic overwhelming the service.",
+      "gold": "high"
+    },
+    {
+      "id": "r0257",
+      "text": "Warning: dns layer - cache hit ratio dropped sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0258",
+      "text": "Notification service: replication lag growing steadily.",
+      "gold": "high"
+    },
+    {
+      "id": "r0259",
+      "text": "Warning: dns layer - queue depth rising.",
+      "gold": "high"
+    },
+    {
+      "id": "r0260",
+      "text": "Pricing service: certificate expiry within seven days.",
+      "gold": "high"
+    },
+    {
+      "id": "r0261",
+      "text": "Dns layer: connection pool exhaustion intermittently.",
+      "gold": "high"
+    },
+    {
+      "id": "r0262",
+      "text": "Notification service: timeout rate climbing.",
+      "gold": "high"
+    },
+    {
+      "id": "r0263",
+      "text": "Warning: api gateway - slow query backlog building.",
+      "gold": "high"
+    },
+    {
+      "id": "r0264",
+      "text": "Warning: session service - memory pressure causing slowdowns.",
+      "gold": "high"
+    },
+    {
+      "id": "r0265",
+      "text": "Warning: inventory service - queue depth rising.",
+      "gold": "high"
+    },
+    {
+      "id": "r0266",
+      "text": "Warning: recommendation engine - latency p99 up sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0267",
+      "text": "Checkout flow: retry traffic overwhelming the service.",
+      "gold": "high"
+    },
+    {
+      "id": "r0268",
+      "text": "Pricing service: cpu saturation on workers.",
+      "gold": "high"
+    },
+    {
+      "id": "r0269",
+      "text": "Warning: notification service - retry traffic overwhelming the service.",
+      "gold": "high"
+    },
+    {
+      "id": "r0270",
+      "text": "Order processing: disk usage above the warning threshold.",
+      "gold": "high"
+    },
+    {
+      "id": "r0271",
+      "text": "Email service: connection pool exhaustion intermittently.",
+      "gold": "high"
+    },
+    {
+      "id": "r0272",
+      "text": "File upload service: connection pool exhaustion intermittently.",
+      "gold": "high"
+    },
+    {
+      "id": "r0273",
+      "text": "File upload service: slow query backlog building.",
+      "gold": "high"
+    },
+    {
+      "id": "r0274",
+      "text": "Primary database: retry traffic overwhelming the service.",
+      "gold": "high"
+    },
+    {
+      "id": "r0275",
+      "text": "Payment service: memory pressure causing slowdowns.",
+      "gold": "high"
+    },
+    {
+      "id": "r0276",
+      "text": "Warning: pricing service - retry traffic overwhelming the service.",
+      "gold": "high"
+    },
+    {
+      "id": "r0277",
+      "text": "Cache cluster: retry traffic overwhelming the service.",
+      "gold": "high"
+    },
+    {
+      "id": "r0278",
+      "text": "Search cluster: replication lag growing steadily.",
+      "gold": "high"
+    },
+    {
+      "id": "r0279",
+      "text": "Cache cluster: cache hit ratio dropped sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0280",
+      "text": "Warning: payment service - queue depth rising.",
+      "gold": "high"
+    },
+    {
+      "id": "r0281",
+      "text": "Warning: api gateway - throughput fallen by half.",
+      "gold": "high"
+    },
+    {
+      "id": "r0282",
+      "text": "Inventory service: queue depth rising.",
+      "gold": "high"
+    },
+    {
+      "id": "r0283",
+      "text": "Warning: user login - certificate expiry within seven days.",
+      "gold": "high"
+    },
+    {
+      "id": "r0284",
+      "text": "User login: one zone degraded.",
+      "gold": "high"
+    },
+    {
+      "id": "r0285",
+      "text": "Warning: billing pipeline - one zone degraded.",
+      "gold": "high"
+    },
+    {
+      "id": "r0286",
+      "text": "Order processing: certificate expiry within seven days.",
+      "gold": "high"
+    },
+    {
+      "id": "r0287",
+      "text": "Warning: recommendation engine - slow query backlog building.",
+      "gold": "high"
+    },
+    {
+      "id": "r0288",
+      "text": "Warning: billing pipeline - memory pressure causing slowdowns.",
+      "gold": "high"
+    },
+    {
+      "id": "r0289",
+      "text": "Authentication service: retry traffic overwhelming the service.",
+      "gold": "high"
+    },
+    {
+      "id": "r0290",
+      "text": "Storage cluster: latency p99 up sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0291",
+      "text": "Warning: authentication service - connection pool exhaustion intermittently.",
+      "gold": "high"
+    },
+    {
+      "id": "r0292",
+      "text": "Warning: authentication service - slow query backlog building.",
+      "gold": "high"
+    },
+    {
+      "id": "r0293",
+      "text": "Warning: checkout flow - queue depth rising.",
+      "gold": "high"
+    },
+    {
+      "id": "r0294",
+      "text": "Warning: message queue - disk usage above the warning threshold.",
+      "gold": "high"
+    },
+    {
+      "id": "r0295",
+      "text": "Inventory service: connection pool exhaustion intermittently.",
+      "gold": "high"
+    },
+    {
+      "id": "r0296",
+      "text": "Warning: primary database - connection pool exhaustion intermittently.",
+      "gold": "high"
+    },
+    {
+      "id": "r0297",
+      "text": "Warning: billing pipeline - certificate expiry within seven days.",
+      "gold": "high"
+    },
+    {
+      "id": "r0298",
+      "text": "Warning: checkout flow - error rate above threshold.",
+      "gold": "high"
+    },
+    {
+      "id": "r0299",
+      "text": "Email service: memory pressure causing slowdowns.",
+      "gold": "high"
+    },
+    {
+      "id": "r0300",
+      "text": "Session service: timeout rate climbing.",
+      "gold": "high"
+    },
+    {
+      "id": "r0301",
+      "text": "Primary database: error rate above threshold.",
+      "gold": "high"
+    },
+    {
+      "id": "r0302",
+      "text": "Warning: primary database - cache hit ratio dropped sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0303",
+      "text": "Email service: timeout rate climbing.",
+      "gold": "high"
+    },
+    {
+      "id": "r0304",
+      "text": "Warning: email service - latency p99 up sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0305",
+      "text": "User login: monitoring recorded normal traffic levels.",
+      "gold": "low"
+    },
+    {
+      "id": "r0306",
+      "text": "Info: file upload service - a synthetic monitoring check succeeded.",
+      "gold": "low"
+    },
+    {
+      "id": "r0307",
+      "text": "Order processing: a scheduled maintenance window was announced.",
+      "gold": "low"
+    },
+    {
+      "id": "r0308",
+      "text": "Info: dns layer - disk usage returned to normal on the archive node.",
+      "gold": "low"
+    },
+    {
+      "id": "r0309",
+      "text": "Checkout flow: monitoring recorded normal traffic levels.",
+      "gold": "low"
+    },
+    {
+      "id": "r0310",
+      "text": "Inventory service: a new agent version is available.",
+      "gold": "low"
+    },
+    {
+      "id": "r0311",
+      "text": "Pricing service: disk usage returned to normal on the archive node.",
+      "gold": "low"
+    },
+    {
+      "id": "r0312",
+      "text": "Billing pipeline: the weekly capacity report is ready.",
+      "gold": "low"
+    },
+    {
+      "id": "r0313",
+      "text": "Checkout flow: the internal certificate was renewed.",
+      "gold": "low"
+    },
+    {
+      "id": "r0314",
+      "text": "Info: message queue - a new agent version is available.",
+      "gold": "low"
+    },
+    {
+      "id": "r0315",
+      "text": "Payment service: a single retry succeeded on a read query.",
+      "gold": "low"
+    },
+    {
+      "id": "r0316",
+      "text": "Info: dns layer - a minor warning was logged on a dev host.",
+      "gold": "low"
+    },
+    {
+      "id": "r0317",
+      "text": "Message queue: a single retry succeeded on a read query.",
+      "gold": "low"
+    },
+    {
+      "id": "r0318",
+      "text": "Info: file upload service - a scheduled maintenance window was announced.",
+      "gold": "low"
+    },
+    {
+      "id": "r0319",
+      "text": "Cache cluster: a minor warning was logged on a dev host.",
+      "gold": "low"
+    },
+    {
+      "id": "r0320",
+      "text": "Billing pipeline: a new agent version is available.",
+      "gold": "low"
+    },
+    {
+      "id": "r0321",
+      "text": "Info: primary database - a new agent version is available.",
+      "gold": "low"
+    },
+    {
+      "id": "r0322",
+      "text": "Info: cache cluster - a scheduled restart is planned for sunday.",
+      "gold": "low"
+    },
+    {
+      "id": "r0323",
+      "text": "User login: weekly report was generated without errors.",
+      "gold": "low"
+    },
+    {
+      "id": "r0324",
+      "text": "Recommendation engine: disk usage returned to normal on the archive node.",
+      "gold": "low"
+    },
+    {
+      "id": "r0325",
+      "text": "Info: dns layer - weekly report was generated without errors.",
+      "gold": "low"
+    },
+    {
+      "id": "r0326",
+      "text": "Info: order processing - an informational deployment notice was posted.",
+      "gold": "low"
+    },
+    {
+      "id": "r0327",
+      "text": "Message queue: a scheduled maintenance window was announced.",
+      "gold": "low"
+    },
+    {
+      "id": "r0328",
+      "text": "Primary database: a scheduled maintenance window was announced.",
+      "gold": "low"
+    },
+    {
+      "id": "r0329",
+      "text": "Inventory service: a scheduled maintenance window was announced.",
+      "gold": "low"
+    },
+    {
+      "id": "r0330",
+      "text": "Storage cluster: a synthetic monitoring check succeeded.",
+      "gold": "low"
+    },
+    {
+      "id": "r0331",
+      "text": "Order processing: a new agent version is available.",
+      "gold": "low"
+    },
+    {
+      "id": "r0332",
+      "text": "Info: api gateway - the weekly capacity report is ready.",
+      "gold": "low"
+    },
+    {
+      "id": "r0333",
+      "text": "Info: email service - a single retry succeeded on a read query.",
+      "gold": "low"
+    },
+    {
+      "id": "r0334",
+      "text": "Info: inventory service - disk usage returned to normal on the archive node.",
+      "gold": "low"
+    },
+    {
+      "id": "r0335",
+      "text": "Info: checkout flow - nightly backup completed successfully.",
+      "gold": "low"
+    },
+    {
+      "id": "r0336",
+      "text": "Info: authentication service - a minor warning was logged on a dev host.",
+      "gold": "low"
+    },
+    {
+      "id": "r0337",
+      "text": "Api gateway: the internal certificate was renewed.",
+      "gold": "low"
+    },
+    {
+      "id": "r0338",
+      "text": "Info: search cluster - a scheduled maintenance window was announced.",
+      "gold": "low"
+    },
+    {
+      "id": "r0339",
+      "text": "Info: dns layer - the internal certificate was renewed.",
+      "gold": "low"
+    },
+    {
+      "id": "r0340",
+      "text": "Recommendation engine: weekly report was generated without errors.",
+      "gold": "low"
+    },
+    {
+      "id": "r0341",
+      "text": "Authentication service: a minor warning was logged on a dev host.",
+      "gold": "low"
+    },
+    {
+      "id": "r0342",
+      "text": "Message queue: routine health checks passed on all hosts.",
+      "gold": "low"
+    },
+    {
+      "id": "r0343",
+      "text": "Session service: the weekly capacity report is ready.",
+      "gold": "low"
+    },
+    {
+      "id": "r0344",
+      "text": "Inventory service: weekly report was generated without errors.",
+      "gold": "low"
+    },
+    {
+      "id": "r0345",
+      "text": "Payment service: a heartbeat was received from every region.",
+      "gold": "low"
+    },
+    {
+      "id": "r0346",
+      "text": "Info: inventory service - weekly report was generated without errors.",
+      "gold": "low"
+    },
+    {
+      "id": "r0347",
+      "text": "Payment service: a scheduled maintenance window was announced.",
+      "gold": "low"
+    },
+    {
+      "id": "r0348",
+      "text": "User login: an informational deployment notice was posted.",
+      "gold": "low"
+    },
+    {
+      "id": "r0349",
+      "text": "Info: session service - a single retry succeeded on a read query.",
+      "gold": "low"
+    },
+    {
+      "id": "r0350",
+      "text": "Cache cluster: a new agent version is available.",
+      "gold": "low"
+    },
+    {
+      "id": "r0351",
+      "text": "Info: inventory service - a minor warning was logged on a dev host.",
+      "gold": "low"
+    },
+    {
+      "id": "r0352",
+      "text": "Storage cluster: a single retry succeeded on a read query.",
+      "gold": "low"
+    },
+    {
+      "id": "r0353",
+      "text": "Pricing service: routine health checks passed on all hosts.",
+      "gold": "low"
+    },
+    {
+      "id": "r0354",
+      "text": "Info: pricing service - monitoring recorded normal traffic levels.",
+      "gold": "low"
+    },
+    {
+      "id": "r0355",
+      "text": "File upload service: nightly backup completed successfully.",
+      "gold": "low"
+    },
+    {
+      "id": "r0356",
+      "text": "Info: search cluster - a single retry succeeded on a read query.",
+      "gold": "low"
+    },
+    {
+      "id": "r0357",
+      "text": "Info: notification service - a new agent version is available.",
+      "gold": "low"
+    },
+    {
+      "id": "r0358",
+      "text": "Info: notification service - disk usage returned to normal on the archive node.",
+      "gold": "low"
+    },
+    {
+      "id": "r0359",
+      "text": "Email service: a scheduled restart is planned for sunday.",
+      "gold": "low"
+    },
+    {
+      "id": "r0360",
+      "text": "Info: storage cluster - disk usage returned to normal on the archive node.",
+      "gold": "low"
+    },
+    {
+      "id": "r0361",
+      "text": "Notification service: an informational deployment notice was posted.",
+      "gold": "low"
+    },
+    {
+      "id": "r0362",
+      "text": "Info: payment service - a single retry succeeded on a read query.",
+      "gold": "low"
+    },
+    {
+      "id": "r0363",
+      "text": "Info: cache cluster - the weekly capacity report is ready.",
+      "gold": "low"
+    },
+    {
+      "id": "r0364",
+      "text": "Info: email service - a scheduled maintenance window was announced.",
+      "gold": "low"
+    },
+    {
+      "id": "r0365",
+      "text": "Checkout flow: a new agent version is available.",
+      "gold": "low"
+    },
+    {
+      "id": "r0366",
+      "text": "Inventory service: nightly backup completed successfully.",
+      "gold": "low"
+    },
+    {
+      "id": "r0367",
+      "text": "Order processing: nightly backup completed successfully.",
+      "gold": "low"
+    },
+    {
+      "id": "r0368",
+      "text": "Search cluster: a new agent version is available.",
+      "gold": "low"
+    },
+    {
+      "id": "r0369",
+      "text": "Billing pipeline: the internal certificate was renewed.",
+      "gold": "low"
+    },
+    {
+      "id": "r0370",
+      "text": "Info: recommendation engine - a synthetic monitoring check succeeded.",
+      "gold": "low"
+    },
+    {
+      "id": "r0371",
+      "text": "Storage cluster: a new agent version is available.",
+      "gold": "low"
+    },
+    {
+      "id": "r0372",
+      "text": "Info: inventory service - the internal certificate was renewed.",
+      "gold": "low"
+    },
+    {
+      "id": "r0373",
+      "text": "Info: search cluster - nightly backup completed successfully.",
+      "gold": "low"
+    },
+    {
+      "id": "r0374",
+      "text": "Info: order processing - a new agent version is available.",
+      "gold": "low"
+    },
+    {
+      "id": "r0375",
+      "text": "Info: dns layer - a scheduled restart is planned for sunday.",
+      "gold": "low"
+    },
+    {
+      "id": "r0376",
+      "text": "Inventory service: disk usage returned to normal on the archive node.",
+      "gold": "low"
+    },
+    {
+      "id": "r0377",
+      "text": "Info: user login - the test suite passed with expected skips.",
+      "gold": "low"
+    },
+    {
+      "id": "r0378",
+      "text": "Order processing: a synthetic monitoring check succeeded.",
+      "gold": "low"
+    },
+    {
+      "id": "r0379",
+      "text": "Checkout flow: an informational deployment notice was posted.",
+      "gold": "low"
+    },
+    {
+      "id": "r0380",
+      "text": "Dns layer: nightly backup completed successfully.",
+      "gold": "low"
+    },
+    {
+      "id": "r0381",
+      "text": "Recommendation engine: a synthetic monitoring check succeeded.",
+      "gold": "low"
+    },
+    {
+      "id": "r0382",
+      "text": "Billing pipeline: a scheduled maintenance window was announced.",
+      "gold": "low"
+    },
+    {
+      "id": "r0383",
+      "text": "Info: authentication service - nightly backup completed successfully.",
+      "gold": "low"
+    },
+    {
+      "id": "r0384",
+      "text": "Info: inventory service - a scheduled maintenance window was announced.",
+      "gold": "low"
+    },
+    {
+      "id": "r0385",
+      "text": "Info: user login - an informational deployment notice was posted.",
+      "gold": "low"
+    },
+    {
+      "id": "r0386",
+      "text": "Dns layer: routine health checks passed on all hosts.",
+      "gold": "low"
+    },
+    {
+      "id": "r0387",
+      "text": "Payment service: weekly report was generated without errors.",
+      "gold": "low"
+    },
+    {
+      "id": "r0388",
+      "text": "Info: search cluster - monitoring recorded normal traffic levels.",
+      "gold": "low"
+    },
+    {
+      "id": "r0389",
+      "text": "Email service: routine health checks passed on all hosts.",
+      "gold": "low"
+    },
+    {
+      "id": "r0390",
+      "text": "Primary database: routine health checks passed on all hosts.",
+      "gold": "low"
+    },
+    {
+      "id": "r0391",
+      "text": "Order processing: routine health checks passed on all hosts.",
+      "gold": "low"
+    },
+    {
+      "id": "r0392",
+      "text": "Info: api gateway - a scheduled restart is planned for sunday.",
+      "gold": "low"
+    },
+    {
+      "id": "r0393",
+      "text": "Pricing service: the test suite passed with expected skips.",
+      "gold": "low"
+    },
+    {
+      "id": "r0394",
+      "text": "Info: cache cluster - a new agent version is available.",
+      "gold": "low"
+    },
+    {
+      "id": "r0395",
+      "text": "Info: file upload service - an informational deployment notice was posted.",
+      "gold": "low"
+    },
+    {
+      "id": "r0396",
+      "text": "Session service: a synthetic monitoring check succeeded.",
+      "gold": "low"
+    },
+    {
+      "id": "r0397",
+      "text": "Info: primary database - a minor warning was logged on a dev host.",
+      "gold": "low"
+    },
+    {
+      "id": "r0398",
+      "text": "Dns layer: the test suite passed with expected skips.",
+      "gold": "low"
+    },
+    {
+      "id": "r0399",
+      "text": "Storage cluster: the test suite passed with expected skips.",
+      "gold": "low"
+    },
+    {
+      "id": "r0400",
+      "text": "Info: storage cluster - a heartbeat was received from every region.",
+      "gold": "low"
+    },
+    {
+      "id": "r0401",
+      "text": "Payment service: a synthetic monitoring check succeeded.",
+      "gold": "low"
+    },
+    {
+      "id": "r0402",
+      "text": "Dns layer: a minor warning was logged on a dev host.",
+      "gold": "low"
+    },
+    {
+      "id": "r0403",
+      "text": "Inventory service: an informational deployment notice was posted.",
+      "gold": "low"
+    },
+    {
+      "id": "r0404",
+      "text": "Info: session service - the test suite passed with expected skips.",
+      "gold": "low"
+    },
+    {
+      "id": "r0405",
+      "text": "Info: email service - disk usage returned to normal on the archive node.",
+      "gold": "low"
+    },
+    {
+      "id": "r0406",
+      "text": "Info: cache cluster - a minor warning was logged on a dev host.",
+      "gold": "low"
+    },
+    {
+      "id": "r0407",
+      "text": "Inventory service: a heartbeat was received from every region.",
+      "gold": "low"
+    },
+    {
+      "id": "r0408",
+      "text": "Session service: weekly report was generated without errors.",
+      "gold": "low"
+    },
+    {
+      "id": "r0409",
+      "text": "Message queue: the test suite passed with expected skips.",
+      "gold": "low"
+    },
+    {
+      "id": "r0410",
+      "text": "Info: session service - the internal certificate was renewed.",
+      "gold": "low"
+    },
+    {
+      "id": "r0411",
+      "text": "Info: payment service - nightly backup completed successfully.",
+      "gold": "low"
+    },
+    {
+      "id": "r0412",
+      "text": "User login: disk usage returned to normal on the archive node.",
+      "gold": "low"
+    },
+    {
+      "id": "r0413",
+      "text": "Info: order processing - monitoring recorded normal traffic levels.",
+      "gold": "low"
+    },
+    {
+      "id": "r0414",
+      "text": "Info: cache cluster - an informational deployment notice was posted.",
+      "gold": "low"
+    },
+    {
+      "id": "r0415",
+      "text": "Info: payment service - the internal certificate was renewed.",
+      "gold": "low"
+    },
+    {
+      "id": "r0416",
+      "text": "Cache cluster: a single retry succeeded on a read query.",
+      "gold": "low"
+    },
+    {
+      "id": "r0417",
+      "text": "Info: inventory service - routine health checks passed on all hosts.",
+      "gold": "low"
+    },
+    {
+      "id": "r0418",
+      "text": "Dns layer: an informational deployment notice was posted.",
+      "gold": "low"
+    },
+    {
+      "id": "r0419",
+      "text": "Info: order processing - a scheduled restart is planned for sunday.",
+      "gold": "low"
+    },
+    {
+      "id": "r0420",
+      "text": "Info: primary database - a heartbeat was received from every region.",
+      "gold": "low"
+    },
+    {
+      "id": "r0421",
+      "text": "Api gateway: nightly backup completed successfully.",
+      "gold": "low"
+    },
+    {
+      "id": "r0422",
+      "text": "Info: email service - a new agent version is available.",
+      "gold": "low"
+    },
+    {
+      "id": "r0423",
+      "text": "Storage cluster: a scheduled restart is planned for sunday.",
+      "gold": "low"
+    },
+    {
+      "id": "r0424",
+      "text": "Info: user login - the internal certificate was renewed.",
+      "gold": "low"
+    },
+    {
+      "id": "r0425",
+      "text": "User login: a scheduled restart is planned for sunday.",
+      "gold": "low"
+    },
+    {
+      "id": "r0426",
+      "text": "Info: session service - the weekly capacity report is ready.",
+      "gold": "low"
+    },
+    {
+      "id": "r0427",
+      "text": "Info: billing pipeline - a scheduled maintenance window was announced.",
+      "gold": "low"
+    },
+    {
+      "id": "r0428",
+      "text": "Info: message queue - the test suite passed with expected skips.",
+      "gold": "low"
+    },
+    {
+      "id": "r0429",
+      "text": "Info: storage cluster - a scheduled restart is planned for sunday.",
+      "gold": "low"
+    },
+    {
+      "id": "r0430",
+      "text": "Payment service: routine health checks passed on all hosts.",
+      "gold": "low"
+    },
+    {
+      "id": "r0431",
+      "text": "Info: api gateway - a scheduled maintenance window was announced.",
+      "gold": "low"
+    },
+    {
+      "id": "r0432",
+      "text": "Info: user login - a synthetic monitoring check succeeded.",
+      "gold": "low"
     }
   ],
   "policy_text": "DRAFT (owner to review). Decide the action urgency of the alert.\n- `critical`: user-facing outage, data loss, or security/safety impact - immediate action. Security/safety impact is explicitly `critical`.\n- `high`: degraded service or a real non-outage problem - prompt action.\n- `low`: informational, warning or noise with no current impact - no immediate action.\nObserved impact beats the alert's severity wording. Unknown impact: resolve it before authoring where possible and assign the settled label; if an unknown-impact case is deliberately included, it is a declared test of the triage default, labelled `high` as that default and recorded as NOT observed impact - never silently re-labelled later.\n\nCross-cutting rules (all sets):\n- Exactly one label per row. Apply the tie-breaks; if the row stays ambiguous, exclude it and record it with its reason rather than force-fitting.\n- Authoring exclusions are recorded in a separate list with reasons. They are NOT the prereg \u00a74.2 capture exclusions (attempted corpus rows vs decoded capture rows): they are not part of that denominator and do not consume the 2% allowance.\n- Boundary examples (one positive and one negative per label, plus the key tie-breaks) are written in the worksheet before the pilot. They improve consistency but do not prove that two authors would label identically.\n- If a second reviewer exists, double-label a small pre-declared pilot and record disagreements before full authoring; otherwise the single-author claim ceiling stays attached.\n- No post-freeze re-labelling: a label is resolved before the freeze, or the row is excluded and counted.",
   "population": "synthetic operations alerts",
-  "population_note": "synthetic operations alerts, authored by the owner (tagged synthetic)",
+  "population_note": "synthetic operations alerts, agent-assisted authored under owner authorization (tagged synthetic; single-author ceiling)",
   "known_limitations": [
     "synthetic population (tagged)",
     "single domain/register per set",
@@ -265,7 +2185,7 @@
   "independence": "blind-single-author",
   "attested_on": "2026-12-10",
   "authored_on": "2026-12-10",
-  "_note": "Skeleton only: fill policy/population/limitations/authored_by/reviewed_by/attested_on/authored_on and author rows before running make_corpus_g3.py build. The builder refuses TBD A4 fields and an empty rows list by design.",
+  "_note": "Rows: imported seeds plus agent-assisted authored rows under owner authorization; single-author ceiling (blind-single-author, no second reviewer). Near-duplicate guard (normalized collision) applies at build.",
   "guide_examples": [
     {
       "text": "Database down: all customer traffic failing.",

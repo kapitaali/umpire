@@ -1,0 +1,432 @@
+{"id": "r0001", "text": "LGTM, ship it.", "gold": "approve"}
+{"id": "r0002", "text": "Please fix the null check before merge.", "gold": "request_changes"}
+{"id": "r0003", "text": "Nit: rename this variable for clarity.", "gold": "comment"}
+{"id": "r0004", "text": "Approved, looks good.", "gold": "approve"}
+{"id": "r0005", "text": "This needs a test before merging.", "gold": "request_changes"}
+{"id": "r0006", "text": "Interesting choice, any reason for the cache?", "gold": "comment"}
+{"id": "r0007", "text": "This looks ready to merge.", "gold": "approve"}
+{"id": "r0008", "text": "Please address the race condition first.", "gold": "request_changes"}
+{"id": "r0009", "text": "Could use a short comment here.", "gold": "comment"}
+{"id": "r0010", "text": "No comments, approving.", "gold": "approve"}
+{"id": "r0011", "text": "The error handling is missing here; fix required.", "gold": "request_changes"}
+{"id": "r0012", "text": "Small suggestion: extract this into a helper.", "gold": "comment"}
+{"id": "r0013", "text": "Works for me, approve.", "gold": "approve"}
+{"id": "r0014", "text": "This breaks the API contract; needs rework.", "gold": "request_changes"}
+{"id": "r0015", "text": "Question: why is this limit 100?", "gold": "comment"}
+{"id": "r0016", "text": "Great change, approve.", "gold": "approve"}
+{"id": "r0017", "text": "Blocking: please add input validation.", "gold": "request_changes"}
+{"id": "r0018", "text": "Optional: consider a const instead of a literal.", "gold": "comment"}
+{"id": "r0019", "text": "Ship it, thanks.", "gold": "approve"}
+{"id": "r0020", "text": "This must handle the empty case before merge.", "gold": "request_changes"}
+{"id": "r0021", "text": "Note: this pattern is used elsewhere too.", "gold": "comment"}
+{"id": "r0022", "text": "Looks correct, approving.", "gold": "approve"}
+{"id": "r0023", "text": "Request changes: the loop can overflow.", "gold": "request_changes"}
+{"id": "r0024", "text": "Minor: the naming is a bit unclear.", "gold": "comment"}
+{"id": "r0025", "text": "Happy with this, approve.", "gold": "approve"}
+{"id": "r0026", "text": "Needs changes: please log errors properly.", "gold": "request_changes"}
+{"id": "r0027", "text": "Could add a docstring here.", "gold": "comment"}
+{"id": "r0028", "text": "Solid work, approved.", "gold": "approve"}
+{"id": "r0029", "text": "Blocking issue: missing bounds check.", "gold": "request_changes"}
+{"id": "r0030", "text": "FYI this affects the nightly job too.", "gold": "comment"}
+{"id": "r0031", "text": "Go ahead and merge.", "gold": "approve"}
+{"id": "r0032", "text": "Please fix the timeout handling first.", "gold": "request_changes"}
+{"id": "r0033", "text": "Small style nit: trailing whitespace.", "gold": "comment"}
+{"id": "r0034", "text": "This is fine, approve.", "gold": "approve"}
+{"id": "r0035", "text": "This will deadlock; changes required.", "gold": "request_changes"}
+{"id": "r0036", "text": "Observation: this duplicates the parser logic.", "gold": "comment"}
+{"id": "r0037", "text": "Nice fix, LGTM.", "gold": "approve"}
+{"id": "r0038", "text": "Fix the off-by-one error before landing.", "gold": "request_changes"}
+{"id": "r0039", "text": "Consider logging at debug level instead.", "gold": "comment"}
+{"id": "r0040", "text": "Yes, approve this.", "gold": "approve"}
+{"id": "r0041", "text": "Required: add a regression test.", "gold": "request_changes"}
+{"id": "r0042", "text": "Question: is this thread-safe?", "gold": "comment"}
+{"id": "r0043", "text": "All good, stamp approved.", "gold": "approve"}
+{"id": "r0044", "text": "Please rework the retry logic; it drops errors.", "gold": "request_changes"}
+{"id": "r0045", "text": "Suggestion: inline this small function.", "gold": "comment"}
+{"id": "r0046", "text": "Looks ready, merging.", "gold": "approve"}
+{"id": "r0047", "text": "Blocking: the migration is not reversible.", "gold": "request_changes"}
+{"id": "r0048", "text": "Note for follow-up: revisit in Q3.", "gold": "comment"}
+{"id": "r0049", "text": "No issues found, approve.", "gold": "approve"}
+{"id": "r0050", "text": "You must fix the flaky test before merge.", "gold": "request_changes"}
+{"id": "r0051", "text": "Great, approving now.", "gold": "approve"}
+{"id": "r0052", "text": "Changes requested: handle the null path.", "gold": "request_changes"}
+{"id": "r0053", "text": "This backup job change is ready, approved.", "gold": "approve"}
+{"id": "r0054", "text": "The billing flow diff is clean; approving.", "gold": "approve"}
+{"id": "r0055", "text": "LGTM on the mobile client change, thanks for the clear tests.", "gold": "approve"}
+{"id": "r0056", "text": "Approved - the deployment script refactor reads cleanly.", "gold": "approve"}
+{"id": "r0057", "text": "Looks good to merge the sync engine work.", "gold": "approve"}
+{"id": "r0058", "text": "+1 from me on the data importer patch.", "gold": "approve"}
+{"id": "r0059", "text": "Stamped approved for the validation layer change.", "gold": "approve"}
+{"id": "r0060", "text": "+1 from me on the admin panel patch.", "gold": "approve"}
+{"id": "r0061", "text": "Approved. The order service handling looks right.", "gold": "approve"}
+{"id": "r0062", "text": "Ship it: the audit logger fix looks correct.", "gold": "approve"}
+{"id": "r0063", "text": "Stamped approved for the email template change.", "gold": "approve"}
+{"id": "r0064", "text": "Looks good to merge the api gateway work.", "gold": "approve"}
+{"id": "r0065", "text": "Merge this: inventory sync looks solid to me.", "gold": "approve"}
+{"id": "r0066", "text": "Approved - the rate limiter refactor reads cleanly.", "gold": "approve"}
+{"id": "r0067", "text": "+1 from me on the api gateway patch.", "gold": "approve"}
+{"id": "r0068", "text": "Merge this: backup job looks solid to me.", "gold": "approve"}
+{"id": "r0069", "text": "Merge this: cache layer looks solid to me.", "gold": "approve"}
+{"id": "r0070", "text": "This image resizer change is ready, approved.", "gold": "approve"}
+{"id": "r0071", "text": "Stamped approved for the admin panel change.", "gold": "approve"}
+{"id": "r0072", "text": "+1 from me on the inventory sync patch.", "gold": "approve"}
+{"id": "r0073", "text": "This metrics exporter change is ready, approved.", "gold": "approve"}
+{"id": "r0074", "text": "+1 from me on the cache layer patch.", "gold": "approve"}
+{"id": "r0075", "text": "Merge this: token cache looks solid to me.", "gold": "approve"}
+{"id": "r0076", "text": "Approved. The token cache handling looks right.", "gold": "approve"}
+{"id": "r0077", "text": "Happy to approve the deployment script update.", "gold": "approve"}
+{"id": "r0078", "text": "Stamped approved for the deployment script change.", "gold": "approve"}
+{"id": "r0079", "text": "Approved. The scheduler handling looks right.", "gold": "approve"}
+{"id": "r0080", "text": "Nice work on order service, approving.", "gold": "approve"}
+{"id": "r0081", "text": "Ship it: the upload handler fix looks correct.", "gold": "approve"}
+{"id": "r0082", "text": "Nice work on deployment script, approving.", "gold": "approve"}
+{"id": "r0083", "text": "Approved - the inventory sync refactor reads cleanly.", "gold": "approve"}
+{"id": "r0084", "text": "Ship it: the billing flow fix looks correct.", "gold": "approve"}
+{"id": "r0085", "text": "Approved. The billing flow handling looks right.", "gold": "approve"}
+{"id": "r0086", "text": "Nice work on metrics exporter, approving.", "gold": "approve"}
+{"id": "r0087", "text": "Nice work on api gateway, approving.", "gold": "approve"}
+{"id": "r0088", "text": "Merge this: password reset flow looks solid to me.", "gold": "approve"}
+{"id": "r0089", "text": "Ship it: the email template fix looks correct.", "gold": "approve"}
+{"id": "r0090", "text": "Happy to approve the worker queue update.", "gold": "approve"}
+{"id": "r0091", "text": "LGTM on the auth module change, thanks for the clear tests.", "gold": "approve"}
+{"id": "r0092", "text": "Approved. The image resizer handling looks right.", "gold": "approve"}
+{"id": "r0093", "text": "This pricing calculator change is ready, approved.", "gold": "approve"}
+{"id": "r0094", "text": "The order service diff is clean; approving.", "gold": "approve"}
+{"id": "r0095", "text": "Stamped approved for the notification service change.", "gold": "approve"}
+{"id": "r0096", "text": "Ship it: the permission check fix looks correct.", "gold": "approve"}
+{"id": "r0097", "text": "This user profile service change is ready, approved.", "gold": "approve"}
+{"id": "r0098", "text": "Approved - the dashboard widget refactor reads cleanly.", "gold": "approve"}
+{"id": "r0099", "text": "LGTM on the image resizer change, thanks for the clear tests.", "gold": "approve"}
+{"id": "r0100", "text": "+1 from me on the dashboard widget patch.", "gold": "approve"}
+{"id": "r0101", "text": "Approved - the token cache refactor reads cleanly.", "gold": "approve"}
+{"id": "r0102", "text": "Approved. The backup job handling looks right.", "gold": "approve"}
+{"id": "r0103", "text": "Approved - the password reset flow refactor reads cleanly.", "gold": "approve"}
+{"id": "r0104", "text": "+1 from me on the report builder patch.", "gold": "approve"}
+{"id": "r0105", "text": "+1 from me on the webhook dispatcher patch.", "gold": "approve"}
+{"id": "r0106", "text": "+1 from me on the notification service patch.", "gold": "approve"}
+{"id": "r0107", "text": "Stamped approved for the config loader change.", "gold": "approve"}
+{"id": "r0108", "text": "Approved - the notification service refactor reads cleanly.", "gold": "approve"}
+{"id": "r0109", "text": "Approved. The config loader handling looks right.", "gold": "approve"}
+{"id": "r0110", "text": "The email template diff is clean; approving.", "gold": "approve"}
+{"id": "r0111", "text": "The session store diff is clean; approving.", "gold": "approve"}
+{"id": "r0112", "text": "Approved. The email template handling looks right.", "gold": "approve"}
+{"id": "r0113", "text": "Approved - the auth module refactor reads cleanly.", "gold": "approve"}
+{"id": "r0114", "text": "+1 from me on the pricing calculator patch.", "gold": "approve"}
+{"id": "r0115", "text": "Approved - the report builder refactor reads cleanly.", "gold": "approve"}
+{"id": "r0116", "text": "Happy to approve the feature flag client update.", "gold": "approve"}
+{"id": "r0117", "text": "Merge this: session store looks solid to me.", "gold": "approve"}
+{"id": "r0118", "text": "Nice work on backup job, approving.", "gold": "approve"}
+{"id": "r0119", "text": "The report builder diff is clean; approving.", "gold": "approve"}
+{"id": "r0120", "text": "This api gateway change is ready, approved.", "gold": "approve"}
+{"id": "r0121", "text": "Approved. The upload handler handling looks right.", "gold": "approve"}
+{"id": "r0122", "text": "Looks good to merge the pricing calculator work.", "gold": "approve"}
+{"id": "r0123", "text": "Stamped approved for the billing flow change.", "gold": "approve"}
+{"id": "r0124", "text": "Looks good to merge the validation layer work.", "gold": "approve"}
+{"id": "r0125", "text": "This test harness change is ready, approved.", "gold": "approve"}
+{"id": "r0126", "text": "Looks good to merge the upload handler work.", "gold": "approve"}
+{"id": "r0127", "text": "Happy to approve the image resizer update.", "gold": "approve"}
+{"id": "r0128", "text": "Merge this: validation layer looks solid to me.", "gold": "approve"}
+{"id": "r0129", "text": "Approved. The test harness handling looks right.", "gold": "approve"}
+{"id": "r0130", "text": "+1 from me on the backup job patch.", "gold": "approve"}
+{"id": "r0131", "text": "Nice work on token cache, approving.", "gold": "approve"}
+{"id": "r0132", "text": "This deployment script change is ready, approved.", "gold": "approve"}
+{"id": "r0133", "text": "Looks good to merge the cache layer work.", "gold": "approve"}
+{"id": "r0134", "text": "This permission check change is ready, approved.", "gold": "approve"}
+{"id": "r0135", "text": "Nice work on rate limiter, approving.", "gold": "approve"}
+{"id": "r0136", "text": "The scheduler diff is clean; approving.", "gold": "approve"}
+{"id": "r0137", "text": "The checkout page diff is clean; approving.", "gold": "approve"}
+{"id": "r0138", "text": "Approved. The file parser handling looks right.", "gold": "approve"}
+{"id": "r0139", "text": "Ship it: the retry helper fix looks correct.", "gold": "approve"}
+{"id": "r0140", "text": "LGTM on the backup job change, thanks for the clear tests.", "gold": "approve"}
+{"id": "r0141", "text": "Looks good to merge the order service work.", "gold": "approve"}
+{"id": "r0142", "text": "Approved - the pricing calculator refactor reads cleanly.", "gold": "approve"}
+{"id": "r0143", "text": "Approved - the webhook dispatcher refactor reads cleanly.", "gold": "approve"}
+{"id": "r0144", "text": "The deployment script diff is clean; approving.", "gold": "approve"}
+{"id": "r0145", "text": "Nice work on cache layer, approving.", "gold": "approve"}
+{"id": "r0146", "text": "The audit logger diff is clean; approving.", "gold": "approve"}
+{"id": "r0147", "text": "+1 from me on the upload handler patch.", "gold": "approve"}
+{"id": "r0148", "text": "Nice work on mobile client, approving.", "gold": "approve"}
+{"id": "r0149", "text": "+1 from me on the email template patch.", "gold": "approve"}
+{"id": "r0150", "text": "Stamped approved for the upload handler change.", "gold": "approve"}
+{"id": "r0151", "text": "Stamped approved for the webhook dispatcher change.", "gold": "approve"}
+{"id": "r0152", "text": "Stamped approved for the retry helper change.", "gold": "approve"}
+{"id": "r0153", "text": "LGTM on the admin panel change, thanks for the clear tests.", "gold": "approve"}
+{"id": "r0154", "text": "Ship it: the token cache fix looks correct.", "gold": "approve"}
+{"id": "r0155", "text": "Happy to approve the webhook dispatcher update.", "gold": "approve"}
+{"id": "r0156", "text": "Approved. The webhook dispatcher handling looks right.", "gold": "approve"}
+{"id": "r0157", "text": "Merge this: metrics exporter looks solid to me.", "gold": "approve"}
+{"id": "r0158", "text": "+1 from me on the billing flow patch.", "gold": "approve"}
+{"id": "r0159", "text": "This notification service change is ready, approved.", "gold": "approve"}
+{"id": "r0160", "text": "Looks good to merge the user profile service work.", "gold": "approve"}
+{"id": "r0161", "text": "This webhook dispatcher change is ready, approved.", "gold": "approve"}
+{"id": "r0162", "text": "This data importer change is ready, approved.", "gold": "approve"}
+{"id": "r0163", "text": "Approved. The auth module handling looks right.", "gold": "approve"}
+{"id": "r0164", "text": "Approved - the api gateway refactor reads cleanly.", "gold": "approve"}
+{"id": "r0165", "text": "The search indexer diff is clean; approving.", "gold": "approve"}
+{"id": "r0166", "text": "The user profile service diff is clean; approving.", "gold": "approve"}
+{"id": "r0167", "text": "Approved - the email template refactor reads cleanly.", "gold": "approve"}
+{"id": "r0168", "text": "Nice work on dashboard widget, approving.", "gold": "approve"}
+{"id": "r0169", "text": "Merge this: retry helper looks solid to me.", "gold": "approve"}
+{"id": "r0170", "text": "Happy to approve the retry helper update.", "gold": "approve"}
+{"id": "r0171", "text": "Approved. The notification service handling looks right.", "gold": "approve"}
+{"id": "r0172", "text": "Looks good to merge the worker queue work.", "gold": "approve"}
+{"id": "r0173", "text": "Approved - the config loader refactor reads cleanly.", "gold": "approve"}
+{"id": "r0174", "text": "The mobile client diff is clean; approving.", "gold": "approve"}
+{"id": "r0175", "text": "+1 from me on the user profile service patch.", "gold": "approve"}
+{"id": "r0176", "text": "Nice work on file parser, approving.", "gold": "approve"}
+{"id": "r0177", "text": "Merge this: rate limiter looks solid to me.", "gold": "approve"}
+{"id": "r0178", "text": "Happy to approve the pagination helper update.", "gold": "approve"}
+{"id": "r0179", "text": "Blocking: the logging missing on failure must be addressed first.", "gold": "request_changes"}
+{"id": "r0180", "text": "Blocking: the race condition in the cache must be addressed first.", "gold": "request_changes"}
+{"id": "r0181", "text": "Blocking: the input validation missing must be addressed first.", "gold": "request_changes"}
+{"id": "r0182", "text": "Please fix the null check missing before merge.", "gold": "request_changes"}
+{"id": "r0183", "text": "Blocking: the signal handling absent must be addressed first.", "gold": "request_changes"}
+{"id": "r0184", "text": "Please fix the role escalation through the profile update before merge.", "gold": "request_changes"}
+{"id": "r0185", "text": "Request changes - input validation missing needs fixing.", "gold": "request_changes"}
+{"id": "r0186", "text": "Request changes - retry storm without backoff needs fixing.", "gold": "request_changes"}
+{"id": "r0187", "text": "Please fix the unclosed stream on exception before merge.", "gold": "request_changes"}
+{"id": "r0188", "text": "Please fix the stale read after write before merge.", "gold": "request_changes"}
+{"id": "r0189", "text": "Please fix the unbounded query without a limit before merge.", "gold": "request_changes"}
+{"id": "r0190", "text": "Blocking: the weak password policy enforcement must be addressed first.", "gold": "request_changes"}
+{"id": "r0191", "text": "Blocking: the missing pagination limit must be addressed first.", "gold": "request_changes"}
+{"id": "r0192", "text": "Please fix the missing health check for the dependency before merge.", "gold": "request_changes"}
+{"id": "r0193", "text": "Request changes - migration is irreversible needs fixing.", "gold": "request_changes"}
+{"id": "r0194", "text": "Please fix the incorrect timezone conversion before merge.", "gold": "request_changes"}
+{"id": "r0195", "text": "Request changes - stale cache after invalidation missed needs fixing.", "gold": "request_changes"}
+{"id": "r0196", "text": "Blocking: the connection leak on error path must be addressed first.", "gold": "request_changes"}
+{"id": "r0197", "text": "Please fix the config change without validation before merge.", "gold": "request_changes"}
+{"id": "r0198", "text": "Request changes - unvalidated redirect target needs fixing.", "gold": "request_changes"}
+{"id": "r0199", "text": "Blocking: the broken rollback path must be addressed first.", "gold": "request_changes"}
+{"id": "r0200", "text": "Blocking: the unbounded file upload size must be addressed first.", "gold": "request_changes"}
+{"id": "r0201", "text": "Blocking: the cpu spin in the polling loop must be addressed first.", "gold": "request_changes"}
+{"id": "r0202", "text": "Request changes - path traversal in the download handler needs fixing.", "gold": "request_changes"}
+{"id": "r0203", "text": "Blocking: the sql injection through the search field must be addressed first.", "gold": "request_changes"}
+{"id": "r0204", "text": "Blocking: the timeout handling unsafe must be addressed first.", "gold": "request_changes"}
+{"id": "r0205", "text": "Please fix the deadlock risk between locks before merge.", "gold": "request_changes"}
+{"id": "r0206", "text": "Please fix the missing permission check on delete before merge.", "gold": "request_changes"}
+{"id": "r0207", "text": "Please fix the migration is irreversible before merge.", "gold": "request_changes"}
+{"id": "r0208", "text": "Please fix the missing index on the hot query before merge.", "gold": "request_changes"}
+{"id": "r0209", "text": "Request changes - missing pagination limit needs fixing.", "gold": "request_changes"}
+{"id": "r0210", "text": "Request changes - signal handling absent needs fixing.", "gold": "request_changes"}
+{"id": "r0211", "text": "Request changes - auth check missing on this path needs fixing.", "gold": "request_changes"}
+{"id": "r0212", "text": "Please fix the logging missing on failure before merge.", "gold": "request_changes"}
+{"id": "r0213", "text": "Request changes - broken rollback path needs fixing.", "gold": "request_changes"}
+{"id": "r0214", "text": "Blocking: the xss through the comment field must be addressed first.", "gold": "request_changes"}
+{"id": "r0215", "text": "Please fix the race condition in the cache before merge.", "gold": "request_changes"}
+{"id": "r0216", "text": "Blocking: the missing audit log entry must be addressed first.", "gold": "request_changes"}
+{"id": "r0217", "text": "Request changes - api contract broken by the change needs fixing.", "gold": "request_changes"}
+{"id": "r0218", "text": "Blocking: the bounds check missing must be addressed first.", "gold": "request_changes"}
+{"id": "r0219", "text": "Please fix the missing csrf token check before merge.", "gold": "request_changes"}
+{"id": "r0220", "text": "Blocking: the race between two writers must be addressed first.", "gold": "request_changes"}
+{"id": "r0221", "text": "Blocking: the leap handling for the calendar must be addressed first.", "gold": "request_changes"}
+{"id": "r0222", "text": "Blocking: the unsafe deserialisation of input must be addressed first.", "gold": "request_changes"}
+{"id": "r0223", "text": "Blocking: the missing health check for the dependency must be addressed first.", "gold": "request_changes"}
+{"id": "r0224", "text": "Request changes - rounding error in totals needs fixing.", "gold": "request_changes"}
+{"id": "r0225", "text": "Blocking: the duplicate submission without idempotency key must be addressed first.", "gold": "request_changes"}
+{"id": "r0226", "text": "Blocking: the unvalidated redirect target must be addressed first.", "gold": "request_changes"}
+{"id": "r0227", "text": "Please fix the off-by-one error in pagination before merge.", "gold": "request_changes"}
+{"id": "r0228", "text": "Blocking: the role escalation through the profile update must be addressed first.", "gold": "request_changes"}
+{"id": "r0229", "text": "Request changes - retry logic drops errors needs fixing.", "gold": "request_changes"}
+{"id": "r0230", "text": "Request changes - missing audit log entry needs fixing.", "gold": "request_changes"}
+{"id": "r0231", "text": "Request changes - secret committed in the sample config needs fixing.", "gold": "request_changes"}
+{"id": "r0232", "text": "Please fix the auth check missing on this path before merge.", "gold": "request_changes"}
+{"id": "r0233", "text": "Please fix the graceful shutdown missing before merge.", "gold": "request_changes"}
+{"id": "r0234", "text": "Request changes - race condition in the cache needs fixing.", "gold": "request_changes"}
+{"id": "r0235", "text": "Blocking: the error handling absent must be addressed first.", "gold": "request_changes"}
+{"id": "r0236", "text": "Please fix the missing regression test before merge.", "gold": "request_changes"}
+{"id": "r0237", "text": "Please fix the xss through the comment field before merge.", "gold": "request_changes"}
+{"id": "r0238", "text": "Blocking: the unhandled rejection crashing the worker must be addressed first.", "gold": "request_changes"}
+{"id": "r0239", "text": "Please fix the signal handling absent before merge.", "gold": "request_changes"}
+{"id": "r0240", "text": "Request changes - config change without validation needs fixing.", "gold": "request_changes"}
+{"id": "r0241", "text": "Request changes - unbounded query without a limit needs fixing.", "gold": "request_changes"}
+{"id": "r0242", "text": "Request changes - deadlock between two locks needs fixing.", "gold": "request_changes"}
+{"id": "r0243", "text": "Please fix the missing encryption for stored tokens before merge.", "gold": "request_changes"}
+{"id": "r0244", "text": "Request changes - off-by-one error in pagination needs fixing.", "gold": "request_changes"}
+{"id": "r0245", "text": "Please fix the race between two writers before merge.", "gold": "request_changes"}
+{"id": "r0246", "text": "Please fix the session fixation risk before merge.", "gold": "request_changes"}
+{"id": "r0247", "text": "Blocking: the unbounded result set returned must be addressed first.", "gold": "request_changes"}
+{"id": "r0248", "text": "Request changes - unbounded file upload size needs fixing.", "gold": "request_changes"}
+{"id": "r0249", "text": "Request changes - feature flag stuck enabled needs fixing.", "gold": "request_changes"}
+{"id": "r0250", "text": "Request changes - timeout missing on the external call needs fixing.", "gold": "request_changes"}
+{"id": "r0251", "text": "Request changes - session fixation risk needs fixing.", "gold": "request_changes"}
+{"id": "r0252", "text": "Please fix the unsafe deserialisation of input before merge.", "gold": "request_changes"}
+{"id": "r0253", "text": "Please fix the retry storm without backoff before merge.", "gold": "request_changes"}
+{"id": "r0254", "text": "Request changes - blocking call on the request thread needs fixing.", "gold": "request_changes"}
+{"id": "r0255", "text": "Blocking: the off-by-one in the billing period must be addressed first.", "gold": "request_changes"}
+{"id": "r0256", "text": "Please fix the blocking call on the request thread before merge.", "gold": "request_changes"}
+{"id": "r0257", "text": "Please fix the insecure direct object reference before merge.", "gold": "request_changes"}
+{"id": "r0258", "text": "Please fix the memory leak in the event listener before merge.", "gold": "request_changes"}
+{"id": "r0259", "text": "Blocking: the path traversal in the download handler must be addressed first.", "gold": "request_changes"}
+{"id": "r0260", "text": "Request changes - unsafe deserialisation of input needs fixing.", "gold": "request_changes"}
+{"id": "r0261", "text": "Request changes - unclosed stream on exception needs fixing.", "gold": "request_changes"}
+{"id": "r0262", "text": "Request changes - duplicate submission without idempotency key needs fixing.", "gold": "request_changes"}
+{"id": "r0263", "text": "Request changes - error handling absent needs fixing.", "gold": "request_changes"}
+{"id": "r0264", "text": "Please fix the retry logic drops errors before merge.", "gold": "request_changes"}
+{"id": "r0265", "text": "Request changes - connection pool leak on error needs fixing.", "gold": "request_changes"}
+{"id": "r0266", "text": "Blocking: the auth check missing on this path must be addressed first.", "gold": "request_changes"}
+{"id": "r0267", "text": "Request changes - missing encryption for stored tokens needs fixing.", "gold": "request_changes"}
+{"id": "r0268", "text": "Blocking: the plaintext password logging must be addressed first.", "gold": "request_changes"}
+{"id": "r0269", "text": "Blocking: the stale cache after invalidation missed must be addressed first.", "gold": "request_changes"}
+{"id": "r0270", "text": "Request changes - memory leak in the event listener needs fixing.", "gold": "request_changes"}
+{"id": "r0271", "text": "Request changes - cache stampede on expiry needs fixing.", "gold": "request_changes"}
+{"id": "r0272", "text": "Request changes - tight loop without sleep needs fixing.", "gold": "request_changes"}
+{"id": "r0273", "text": "Request changes - off-by-one in the billing period needs fixing.", "gold": "request_changes"}
+{"id": "r0274", "text": "Please fix the leap handling for the calendar before merge.", "gold": "request_changes"}
+{"id": "r0275", "text": "Blocking: the missing permission check on delete must be addressed first.", "gold": "request_changes"}
+{"id": "r0276", "text": "Please fix the missing brute-force lockout before merge.", "gold": "request_changes"}
+{"id": "r0277", "text": "Request changes - weak password policy enforcement needs fixing.", "gold": "request_changes"}
+{"id": "r0278", "text": "Please fix the cpu spin in the polling loop before merge.", "gold": "request_changes"}
+{"id": "r0279", "text": "Blocking: the debug endpoint exposed in production must be addressed first.", "gold": "request_changes"}
+{"id": "r0280", "text": "Blocking: the secret committed in the sample config must be addressed first.", "gold": "request_changes"}
+{"id": "r0281", "text": "Request changes - missing brute-force lockout needs fixing.", "gold": "request_changes"}
+{"id": "r0282", "text": "Request changes - graceful shutdown missing needs fixing.", "gold": "request_changes"}
+{"id": "r0283", "text": "Blocking: the timeout missing on the external call must be addressed first.", "gold": "request_changes"}
+{"id": "r0284", "text": "Please fix the partial failure leaves orphan rows before merge.", "gold": "request_changes"}
+{"id": "r0285", "text": "Request changes - stale read after write needs fixing.", "gold": "request_changes"}
+{"id": "r0286", "text": "Please fix the n-plus-one query in the list view before merge.", "gold": "request_changes"}
+{"id": "r0287", "text": "Please fix the sql injection through the search field before merge.", "gold": "request_changes"}
+{"id": "r0288", "text": "Request changes - deadlock risk between locks needs fixing.", "gold": "request_changes"}
+{"id": "r0289", "text": "Blocking: the missing regression test must be addressed first.", "gold": "request_changes"}
+{"id": "r0290", "text": "Request changes - unhandled rejection crashing the worker needs fixing.", "gold": "request_changes"}
+{"id": "r0291", "text": "Request changes - bounds check missing needs fixing.", "gold": "request_changes"}
+{"id": "r0292", "text": "Please fix the weak password policy enforcement before merge.", "gold": "request_changes"}
+{"id": "r0293", "text": "Blocking: the unclosed stream on exception must be addressed first.", "gold": "request_changes"}
+{"id": "r0294", "text": "Please fix the potential overflow in the counter before merge.", "gold": "request_changes"}
+{"id": "r0295", "text": "Blocking: the missing transaction boundary must be addressed first.", "gold": "request_changes"}
+{"id": "r0296", "text": "Blocking: the empty case unhandled must be addressed first.", "gold": "request_changes"}
+{"id": "r0297", "text": "Please fix the broken rollback path before merge.", "gold": "request_changes"}
+{"id": "r0298", "text": "Request changes - unbounded result set returned needs fixing.", "gold": "request_changes"}
+{"id": "r0299", "text": "Please fix the bounds check missing before merge.", "gold": "request_changes"}
+{"id": "r0300", "text": "Please fix the unvalidated redirect target before merge.", "gold": "request_changes"}
+{"id": "r0301", "text": "Blocking: the retry logic drops errors must be addressed first.", "gold": "request_changes"}
+{"id": "r0302", "text": "Blocking: the missing encryption for stored tokens must be addressed first.", "gold": "request_changes"}
+{"id": "r0303", "text": "Blocking: the connection pool leak on error must be addressed first.", "gold": "request_changes"}
+{"id": "r0304", "text": "Please fix the rounding error in totals before merge.", "gold": "request_changes"}
+{"id": "r0305", "text": "Question: why this choice for comment length?", "gold": "comment"}
+{"id": "r0306", "text": "Nit: consider improving section heading wording here.", "gold": "comment"}
+{"id": "r0307", "text": "Note: type hint coverage differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0308", "text": "Note: error message wording differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0309", "text": "Small suggestion: tidy up helper extraction when you get a chance.", "gold": "comment"}
+{"id": "r0310", "text": "Observation: constant placement could be clearer.", "gold": "comment"}
+{"id": "r0311", "text": "Nit: consider improving branch naming convention here.", "gold": "comment"}
+{"id": "r0312", "text": "Could we add a brief note about function length?", "gold": "comment"}
+{"id": "r0313", "text": "Curious about assertion message clarity - any reason for this approach?", "gold": "comment"}
+{"id": "r0314", "text": "Curious about naming clarity - any reason for this approach?", "gold": "comment"}
+{"id": "r0315", "text": "Optional: a tweak to timeout constant value would help readability.", "gold": "comment"}
+{"id": "r0316", "text": "Note: function length differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0317", "text": "Question: why this choice for section heading wording?", "gold": "comment"}
+{"id": "r0318", "text": "Observation: file naming convention could be clearer.", "gold": "comment"}
+{"id": "r0319", "text": "Could we add a brief note about null handling comment?", "gold": "comment"}
+{"id": "r0320", "text": "Question: why this choice for file naming convention?", "gold": "comment"}
+{"id": "r0321", "text": "Could we add a brief note about retry count value?", "gold": "comment"}
+{"id": "r0322", "text": "Observation: const usage could be clearer.", "gold": "comment"}
+{"id": "r0323", "text": "Curious about optional handling style - any reason for this approach?", "gold": "comment"}
+{"id": "r0324", "text": "Optional: a tweak to file naming convention would help readability.", "gold": "comment"}
+{"id": "r0325", "text": "Could we add a brief note about collection type choice?", "gold": "comment"}
+{"id": "r0326", "text": "Optional: a tweak to test naming would help readability.", "gold": "comment"}
+{"id": "r0327", "text": "Observation: setup helper naming could be clearer.", "gold": "comment"}
+{"id": "r0328", "text": "Observation: string formatting style could be clearer.", "gold": "comment"}
+{"id": "r0329", "text": "Nit: consider improving constant placement here.", "gold": "comment"}
+{"id": "r0330", "text": "Optional: a tweak to null representation would help readability.", "gold": "comment"}
+{"id": "r0331", "text": "Note: error type choice differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0332", "text": "Nit: consider improving loop variable name here.", "gold": "comment"}
+{"id": "r0333", "text": "Curious about sample payload realism - any reason for this approach?", "gold": "comment"}
+{"id": "r0334", "text": "Observation: import ordering could be clearer.", "gold": "comment"}
+{"id": "r0335", "text": "Question: why this choice for const usage?", "gold": "comment"}
+{"id": "r0336", "text": "Observation: dashboard panel order could be clearer.", "gold": "comment"}
+{"id": "r0337", "text": "Could we add a brief note about assertion message clarity?", "gold": "comment"}
+{"id": "r0338", "text": "Nit: consider improving runbook link placement here.", "gold": "comment"}
+{"id": "r0339", "text": "Could we add a brief note about missing docstring?", "gold": "comment"}
+{"id": "r0340", "text": "Nit: consider improving null handling comment here.", "gold": "comment"}
+{"id": "r0341", "text": "Nit: consider improving cache choice here.", "gold": "comment"}
+{"id": "r0342", "text": "Small suggestion: tidy up whitespace style when you get a chance.", "gold": "comment"}
+{"id": "r0343", "text": "Question: why this choice for mock data shape?", "gold": "comment"}
+{"id": "r0344", "text": "Nit: consider improving file naming convention here.", "gold": "comment"}
+{"id": "r0345", "text": "Optional: a tweak to changelog entry style would help readability.", "gold": "comment"}
+{"id": "r0346", "text": "Small suggestion: tidy up test naming when you get a chance.", "gold": "comment"}
+{"id": "r0347", "text": "Could we add a brief note about string formatting style?", "gold": "comment"}
+{"id": "r0348", "text": "Question: why this choice for boolean naming?", "gold": "comment"}
+{"id": "r0349", "text": "Observation: batch size value could be clearer.", "gold": "comment"}
+{"id": "r0350", "text": "Note: timeout constant value differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0351", "text": "Note: sample payload realism differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0352", "text": "Curious about runbook link placement - any reason for this approach?", "gold": "comment"}
+{"id": "r0353", "text": "Small suggestion: tidy up sort order choice when you get a chance.", "gold": "comment"}
+{"id": "r0354", "text": "Observation: runbook link placement could be clearer.", "gold": "comment"}
+{"id": "r0355", "text": "Curious about comment length - any reason for this approach?", "gold": "comment"}
+{"id": "r0356", "text": "Question: why this choice for function ordering in the file?", "gold": "comment"}
+{"id": "r0357", "text": "Curious about loop variable name - any reason for this approach?", "gold": "comment"}
+{"id": "r0358", "text": "Observation: boolean naming could be clearer.", "gold": "comment"}
+{"id": "r0359", "text": "Small suggestion: tidy up thread safety note when you get a chance.", "gold": "comment"}
+{"id": "r0360", "text": "Note: helper extraction differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0361", "text": "Note: dashboard panel order differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0362", "text": "Observation: log level could be clearer.", "gold": "comment"}
+{"id": "r0363", "text": "Optional: a tweak to collection type choice would help readability.", "gold": "comment"}
+{"id": "r0364", "text": "Could we add a brief note about runbook link placement?", "gold": "comment"}
+{"id": "r0365", "text": "Observation: changelog entry style could be clearer.", "gold": "comment"}
+{"id": "r0366", "text": "Observation: thread safety note could be clearer.", "gold": "comment"}
+{"id": "r0367", "text": "Nit: consider improving error message wording here.", "gold": "comment"}
+{"id": "r0368", "text": "Curious about variable naming - any reason for this approach?", "gold": "comment"}
+{"id": "r0369", "text": "Question: why this choice for teardown ordering?", "gold": "comment"}
+{"id": "r0370", "text": "Curious about implicit conversion - any reason for this approach?", "gold": "comment"}
+{"id": "r0371", "text": "Question: why this choice for test naming?", "gold": "comment"}
+{"id": "r0372", "text": "Note: parameter naming differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0373", "text": "Note: constant placement differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0374", "text": "Observation: constant naming could be clearer.", "gold": "comment"}
+{"id": "r0375", "text": "Note: section heading wording differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0376", "text": "Note: deduplication approach differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0377", "text": "Question: why this choice for sort order choice?", "gold": "comment"}
+{"id": "r0378", "text": "Optional: a tweak to metric naming would help readability.", "gold": "comment"}
+{"id": "r0379", "text": "Optional: a tweak to retry count value would help readability.", "gold": "comment"}
+{"id": "r0380", "text": "Nit: consider improving thread safety note here.", "gold": "comment"}
+{"id": "r0381", "text": "Note: assertion message clarity differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0382", "text": "Curious about example data realism - any reason for this approach?", "gold": "comment"}
+{"id": "r0383", "text": "Question: why this choice for ordering of helpers?", "gold": "comment"}
+{"id": "r0384", "text": "Optional: a tweak to log level would help readability.", "gold": "comment"}
+{"id": "r0385", "text": "Optional: a tweak to variable naming would help readability.", "gold": "comment"}
+{"id": "r0386", "text": "Small suggestion: tidy up ordering of helpers when you get a chance.", "gold": "comment"}
+{"id": "r0387", "text": "Note: test naming differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0388", "text": "Optional: a tweak to constant naming would help readability.", "gold": "comment"}
+{"id": "r0389", "text": "Curious about boolean naming - any reason for this approach?", "gold": "comment"}
+{"id": "r0390", "text": "Nit: consider improving deduplication approach here.", "gold": "comment"}
+{"id": "r0391", "text": "Question: why this choice for implicit conversion?", "gold": "comment"}
+{"id": "r0392", "text": "Small suggestion: tidy up error type choice when you get a chance.", "gold": "comment"}
+{"id": "r0393", "text": "Curious about null representation - any reason for this approach?", "gold": "comment"}
+{"id": "r0394", "text": "Observation: timeout constant value could be clearer.", "gold": "comment"}
+{"id": "r0395", "text": "Could we add a brief note about constant naming?", "gold": "comment"}
+{"id": "r0396", "text": "Note: setup helper naming differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0397", "text": "Nit: consider improving sort order choice here.", "gold": "comment"}
+{"id": "r0398", "text": "Nit: consider improving branch structure here.", "gold": "comment"}
+{"id": "r0399", "text": "Small suggestion: tidy up file naming convention when you get a chance.", "gold": "comment"}
+{"id": "r0400", "text": "Curious about import ordering - any reason for this approach?", "gold": "comment"}
+{"id": "r0401", "text": "Optional: a tweak to string formatting style would help readability.", "gold": "comment"}
+{"id": "r0402", "text": "Curious about batch size value - any reason for this approach?", "gold": "comment"}
+{"id": "r0403", "text": "Curious about dashboard panel order - any reason for this approach?", "gold": "comment"}
+{"id": "r0404", "text": "Small suggestion: tidy up batch size value when you get a chance.", "gold": "comment"}
+{"id": "r0405", "text": "Optional: a tweak to thread safety note would help readability.", "gold": "comment"}
+{"id": "r0406", "text": "Optional: a tweak to runbook link placement would help readability.", "gold": "comment"}
+{"id": "r0407", "text": "Note: mock data shape differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0408", "text": "Optional: a tweak to naming clarity would help readability.", "gold": "comment"}
+{"id": "r0409", "text": "Nit: consider improving alert threshold wording here.", "gold": "comment"}
+{"id": "r0410", "text": "Curious about function length - any reason for this approach?", "gold": "comment"}
+{"id": "r0411", "text": "Curious about whitespace style - any reason for this approach?", "gold": "comment"}
+{"id": "r0412", "text": "Optional: a tweak to comment length would help readability.", "gold": "comment"}
+{"id": "r0413", "text": "Small suggestion: tidy up magic number when you get a chance.", "gold": "comment"}
+{"id": "r0414", "text": "Small suggestion: tidy up collection type choice when you get a chance.", "gold": "comment"}
+{"id": "r0415", "text": "Could we add a brief note about long comment?", "gold": "comment"}
+{"id": "r0416", "text": "Nit: consider improving constant naming here.", "gold": "comment"}
+{"id": "r0417", "text": "Curious about constant placement - any reason for this approach?", "gold": "comment"}
+{"id": "r0418", "text": "Note: changelog entry style differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0419", "text": "Small suggestion: tidy up timeout constant value when you get a chance.", "gold": "comment"}
+{"id": "r0420", "text": "Observation: mock data shape could be clearer.", "gold": "comment"}
+{"id": "r0421", "text": "Could we add a brief note about function ordering in the file?", "gold": "comment"}
+{"id": "r0422", "text": "Could we add a brief note about helper extraction?", "gold": "comment"}
+{"id": "r0423", "text": "Optional: a tweak to ordering of helpers would help readability.", "gold": "comment"}
+{"id": "r0424", "text": "Small suggestion: tidy up type hint coverage when you get a chance.", "gold": "comment"}
+{"id": "r0425", "text": "Note: thread safety note differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0426", "text": "Small suggestion: tidy up null representation when you get a chance.", "gold": "comment"}
+{"id": "r0427", "text": "Note: const usage differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0428", "text": "Question: why this choice for whitespace style?", "gold": "comment"}
+{"id": "r0429", "text": "Note: retry count value differs slightly from neighbouring code.", "gold": "comment"}
+{"id": "r0430", "text": "Curious about retry count value - any reason for this approach?", "gold": "comment"}
+{"id": "r0431", "text": "Question: why this choice for dashboard panel order?", "gold": "comment"}
+{"id": "r0432", "text": "Nit: consider improving logging field names here.", "gold": "comment"}

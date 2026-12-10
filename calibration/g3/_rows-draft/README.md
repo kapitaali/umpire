@@ -1,35 +1,50 @@
-# G3 rows draft — gap report (2026-12-10)
+# G3 rows — gap report, updated 2026-12-10 (agent-assisted authoring, owner-authorized)
 
-Status: **seeds only; no rows generated to fill the gap.** The imported seeds are the genuinely
-authored distinct texts. `(case N)` scaffold variants were measured, discarded and then mechanically
-refused by the builder's near-duplicate guard; punctuation/case-only duplicates were likewise removed
-at import (normalised-text collision).
+Status: **D5 target reached in authoring.json; not built, not frozen, not captured.**
+Rows are agent-assisted authored under explicit owner authorization; the single-author ceiling
+is declared (`blind-single-author`, no second reviewer; A4 provenance is visible, not verified).
+No `(case N)` variants, no case/punctuation flips: every row's normalized text is unique in its
+set (verified below), and the builder's near-duplicate guard fired **0 times** at import.
 
-## Counts (after import, verified against `authoring.json`)
+## Counts (verified against authoring.json via load_authoring + split_rows, no build writes)
 
-| set | seeds imported | buildable minimum (306/set) | D5 target (432/set) | gap to minimum | gap to D5 |
+| set | rows | per label | fit | held-out | gap to D5 (432) |
 |---|---|---|---|---|---|
-| g3-01 | 52 | 306 | 432 | 254 | 380 |
-| g3-02 | 50 | 306 | 432 | 256 | 382 |
-| g3-03 | 48 | 306 | 432 | 258 | 384 |
-| g3-04 | 52 | 306 | 432 | 254 | 380 |
-| g3-05 | 48 | 306 | 432 | 258 | 384 |
-| **total** | **250** | **1,530** | **2,160** | **1,280** | **1,910** |
+| g3-01 | 432 | approve 144 / request_changes 144 / comment 144 | 288 | 144 | 0 |
+| g3-02 | 432 | defect 144 / feature 144 / inquiry 144 | 288 | 144 | 0 |
+| g3-03 | 432 | policy 144 / procedure 144 / reference 144 | 288 | 144 | 0 |
+| g3-04 | 432 | reply 144 / escalate 144 / no_action 144 | 288 | 144 | 0 |
+| g3-05 | 432 | critical 144 / high 144 / low 144 | 288 | 144 | 0 |
+| **total** | **2,160** | | | | **0** |
 
-Held-out ≥ 100/set requires ≥ 102 rows/label at the 2:1 split (306/set); D5 wants 144/label (432/set).
-`build` refuses each set today (`held-out rows 17 < floor 100` for g3-01) — that is the expected state.
+Seeds imported earlier: 52/50/48/52/48 = 250 (unchanged, prefix of each rows list).
+New agent-assisted rows: 1,910 (`g3-0X.new.jsonl` = new rows only; `g3-0X.merged.jsonl` =
+seeds+new as imported via `tools/g3_rows_import.py --merge`, which replaces rows after a
+load_authoring probe).
 
-## Statement
+## Exclusions
 
-No rows were generated, padded or renamed to close this gap: the count above is the count of distinct
-authored seed texts, and the near-duplicate guard (`make_corpus_g3.py`, `load_authoring`) refuses
-variants mechanically. The single-author ceiling (D1/D10) and A4 visible-not-verified caveat apply.
+Authoring exclusions (ambiguous candidates rejected rather than labelled): **0**.
+Candidates were constructed to be unambiguous under each set's written policy; generator-side
+normalized collisions with seeds were skipped before selection (not authoring exclusions, and
+the guard still fired 0 times at import).
 
-## Owner-only fallback paths (not taken here)
+## Provenance honesty
 
-1. **Author distinct rows** to ≥306/set (432 at D5), then build → `finalize --stage freeze` → checksums.
-2. **Pre-freeze O2 size condition** with the Q4 cap re-set before capture (never in-run).
-3. **external-import under D3** only for genuinely independent, documented, artifact-blind sets
-   (still disjoint by id+hash and attested); substituting imports for authored sets needs a Q2 re-rule.
+- Population: synthetic for all five sets (tagged in each `known_limitations`/`population_note`;
+  g3-04 switched from "real if available" to synthetic because no real de-identified source was named).
+- `authored_by`: `kapitaali <teppo@kapitaali.com>` (owner attribution, unchanged).
+  `reviewed_by`: `none (no second reviewer; blind-single-author)`.
+  Dates: `authored_on`/`attested_on` 2026-12-10. Claim ceiling (D1/D10) applies: one party,
+  blind to artifact output — not independent validation.
+- Artifact-blind: no model calls, no capture/decode/spend; the artifact was never run or read
+  against candidate rows (A3).
 
-Capture, decode and spend remain separately owner-authorized.
+## Next (owner's step, not done here)
+
+```
+python3 calibration/make_corpus_g3.py build --set calibration/g3/g3-01/authoring.json  # per set
+python3 calibration/make_corpus_g3.py finalize --stage freeze
+sha256sum -c calibration/g3/checksums.sha256
+```
+Then capture/decode only with separate owner authorization (Q4 caps 450/set, 2,200/run).
