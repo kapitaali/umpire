@@ -6,7 +6,6 @@
     "feature",
     "inquiry"
   ],
-  "guide_text": "Read the message and choose exactly one of: defect, feature, inquiry. Message: ",
   "rows": [],
   "policy_text": "DRAFT (owner to review). Decide the primary need of the entry.\n- `defect`: something is broken or incorrect now (bug, crash, wrong behaviour, regression). A regression or incorrect current behaviour is a defect. An actual vulnerability or incorrect security behaviour is a defect.\n- `feature`: a request for a new capability or enhancement. A new performance target without a regression is a feature. A new security capability is a feature.\n- `inquiry`: a question, usage or support ask. A how-to or a security-usage question is an inquiry.\nPriority when several apply: `defect` > `feature` > `inquiry` (the primary need is the fix).\n\nCross-cutting rules (all sets):\n- Exactly one label per row. Apply the tie-breaks; if the row stays ambiguous, exclude it and record it with its reason rather than force-fitting.\n- Authoring exclusions are recorded in a separate list with reasons. They are NOT the prereg \u00a74.2 capture exclusions (attempted corpus rows vs decoded capture rows): they are not part of that denominator and do not consume the 2% allowance.\n- Boundary examples (one positive and one negative per label, plus the key tie-breaks) are written in the worksheet before the pilot. They improve consistency but do not prove that two authors would label identically.\n- If a second reviewer exists, double-label a small pre-declared pilot and record disagreements before full authoring; otherwise the single-author claim ceiling stays attached.\n- No post-freeze re-labelling: a label is resolved before the freeze, or the row is excluded and counted.",
   "population": "synthetic issue-tracker entries",
@@ -25,5 +24,20 @@
   "independence": "blind-single-author",
   "attested_on": "2026-12-10",
   "authored_on": "2026-12-10",
-  "_note": "Skeleton only: fill policy/population/limitations/authored_by/reviewed_by/attested_on/authored_on and author rows before running make_corpus_g3.py build. The builder refuses TBD A4 fields and an empty rows list by design."
+  "_note": "Skeleton only: fill policy/population/limitations/authored_by/reviewed_by/attested_on/authored_on and author rows before running make_corpus_g3.py build. The builder refuses TBD A4 fields and an empty rows list by design.",
+  "guide_examples": [
+    {
+      "text": "The export button crashes the page on submit.",
+      "label": "defect"
+    },
+    {
+      "text": "It would help if we could export to CSV as well.",
+      "label": "feature"
+    },
+    {
+      "text": "How do I reset my password?",
+      "label": "inquiry"
+    }
+  ],
+  "guide_text": null
 }

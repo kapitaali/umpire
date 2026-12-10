@@ -6,7 +6,6 @@
     "escalate",
     "no_action"
   ],
-  "guide_text": "Read the message and choose exactly one of: reply, escalate, no_action. Message: ",
   "rows": [],
   "policy_text": "DRAFT (owner to review). Decide the front-line action the review requires.\n- `reply`: a direct answer or acknowledgement from the front line is enough.\n- `escalate`: the issue needs a higher authority (legal, safety, refund beyond limit, repeated failure, an explicit escalation).\n- `no_action`: no response is needed.\nPriority when several apply: `escalate` > `reply` > `no_action`.\nUnsolicited or irrelevant spam is `no_action`. Targeted abuse, threats or safety issues are `escalate`. Anger alone does not imply `reply`: if the review needs an acknowledgement or resolution, `reply`; if no response is required and no safety/authority issue exists, `no_action`.\n\nCross-cutting rules (all sets):\n- Exactly one label per row. Apply the tie-breaks; if the row stays ambiguous, exclude it and record it with its reason rather than force-fitting.\n- Authoring exclusions are recorded in a separate list with reasons. They are NOT the prereg \u00a74.2 capture exclusions (attempted corpus rows vs decoded capture rows): they are not part of that denominator and do not consume the 2% allowance.\n- Boundary examples (one positive and one negative per label, plus the key tie-breaks) are written in the worksheet before the pilot. They improve consistency but do not prove that two authors would label identically.\n- If a second reviewer exists, double-label a small pre-declared pilot and record disagreements before full authoring; otherwise the single-author claim ceiling stays attached.\n- No post-freeze re-labelling: a label is resolved before the freeze, or the row is excluded and counted.",
   "population": "real de-identified product reviews if available, else synthetic+tagged",
@@ -24,5 +23,20 @@
   "independence": "blind-single-author",
   "attested_on": "2026-12-10",
   "authored_on": "2026-12-10",
-  "_note": "Skeleton only: fill policy/population/limitations/authored_by/reviewed_by/attested_on/authored_on and author rows before running make_corpus_g3.py build. The builder refuses TBD A4 fields and an empty rows list by design."
+  "_note": "Skeleton only: fill policy/population/limitations/authored_by/reviewed_by/attested_on/authored_on and author rows before running make_corpus_g3.py build. The builder refuses TBD A4 fields and an empty rows list by design.",
+  "guide_examples": [
+    {
+      "text": "Great product, thank you for the quick reply.",
+      "label": "reply"
+    },
+    {
+      "text": "I will report your store to the regulator unless I get a refund.",
+      "label": "escalate"
+    },
+    {
+      "text": "Nice shop, your prices are fine.",
+      "label": "no_action"
+    }
+  ],
+  "guide_text": null
 }

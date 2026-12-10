@@ -6,7 +6,6 @@
     "high",
     "low"
   ],
-  "guide_text": "Read the message and choose exactly one of: critical, high, low. Message: ",
   "rows": [],
   "policy_text": "DRAFT (owner to review). Decide the action urgency of the alert.\n- `critical`: user-facing outage, data loss, or security/safety impact - immediate action. Security/safety impact is explicitly `critical`.\n- `high`: degraded service or a real non-outage problem - prompt action.\n- `low`: informational, warning or noise with no current impact - no immediate action.\nObserved impact beats the alert's severity wording. Unknown impact: resolve it before authoring where possible and assign the settled label; if an unknown-impact case is deliberately included, it is a declared test of the triage default, labelled `high` as that default and recorded as NOT observed impact - never silently re-labelled later.\n\nCross-cutting rules (all sets):\n- Exactly one label per row. Apply the tie-breaks; if the row stays ambiguous, exclude it and record it with its reason rather than force-fitting.\n- Authoring exclusions are recorded in a separate list with reasons. They are NOT the prereg \u00a74.2 capture exclusions (attempted corpus rows vs decoded capture rows): they are not part of that denominator and do not consume the 2% allowance.\n- Boundary examples (one positive and one negative per label, plus the key tie-breaks) are written in the worksheet before the pilot. They improve consistency but do not prove that two authors would label identically.\n- If a second reviewer exists, double-label a small pre-declared pilot and record disagreements before full authoring; otherwise the single-author claim ceiling stays attached.\n- No post-freeze re-labelling: a label is resolved before the freeze, or the row is excluded and counted.",
   "population": "synthetic operations alerts",
@@ -25,5 +24,20 @@
   "independence": "blind-single-author",
   "attested_on": "2026-12-10",
   "authored_on": "2026-12-10",
-  "_note": "Skeleton only: fill policy/population/limitations/authored_by/reviewed_by/attested_on/authored_on and author rows before running make_corpus_g3.py build. The builder refuses TBD A4 fields and an empty rows list by design."
+  "_note": "Skeleton only: fill policy/population/limitations/authored_by/reviewed_by/attested_on/authored_on and author rows before running make_corpus_g3.py build. The builder refuses TBD A4 fields and an empty rows list by design.",
+  "guide_examples": [
+    {
+      "text": "Database down: all customer traffic failing.",
+      "label": "critical"
+    },
+    {
+      "text": "Latency p99 up 400ms on the search API.",
+      "label": "high"
+    },
+    {
+      "text": "Nightly backup completed successfully.",
+      "label": "low"
+    }
+  ],
+  "guide_text": null
 }

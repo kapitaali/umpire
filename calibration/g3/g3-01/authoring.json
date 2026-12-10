@@ -6,7 +6,6 @@
     "request_changes",
     "comment"
   ],
-  "guide_text": "Read the message and choose exactly one of: approve, request_changes, comment. Message: ",
   "rows": [],
   "policy_text": "DRAFT (owner to review). Decide the primary action the reviewer is taking on the change.\n- `approve`: explicitly accepts the change (e.g. LGTM, approved, ship it).\n- `request_changes`: asks for a fix, blocker or rework before merge.\n- `comment`: a question, observation or non-blocking suggestion that neither approves nor blocks.\nPriority when several apply: `request_changes` > `approve` > `comment`.\nA blocking ask is explicit (must, fix, required, before merge); a non-blocking nit is `comment`. Empty or semantically unclear comments are excluded. If emoji-only rows are included, their meaning is defined here before authoring (e.g. thumbs-up = approve; a request-changes emoji = request_changes).\n\nCross-cutting rules (all sets):\n- Exactly one label per row. Apply the tie-breaks; if the row stays ambiguous, exclude it and record it with its reason rather than force-fitting.\n- Authoring exclusions are recorded in a separate list with reasons. They are NOT the prereg \u00a74.2 capture exclusions (attempted corpus rows vs decoded capture rows): they are not part of that denominator and do not consume the 2% allowance.\n- Boundary examples (one positive and one negative per label, plus the key tie-breaks) are written in the worksheet before the pilot. They improve consistency but do not prove that two authors would label identically.\n- If a second reviewer exists, double-label a small pre-declared pilot and record disagreements before full authoring; otherwise the single-author claim ceiling stays attached.\n- No post-freeze re-labelling: a label is resolved before the freeze, or the row is excluded and counted.",
   "population": "synthetic code-review comments",
@@ -25,5 +24,20 @@
   "independence": "blind-single-author",
   "attested_on": "2026-12-10",
   "authored_on": "2026-12-10",
-  "_note": "Skeleton only: fill policy/population/limitations/authored_by/reviewed_by/attested_on/authored_on and author rows before running make_corpus_g3.py build. The builder refuses TBD A4 fields and an empty rows list by design."
+  "_note": "Skeleton only: fill policy/population/limitations/authored_by/reviewed_by/attested_on/authored_on and author rows before running make_corpus_g3.py build. The builder refuses TBD A4 fields and an empty rows list by design.",
+  "guide_examples": [
+    {
+      "text": "LGTM, ship it.",
+      "label": "approve"
+    },
+    {
+      "text": "Please fix the null check before merge.",
+      "label": "request_changes"
+    },
+    {
+      "text": "Nit: rename this variable for clarity when you get a chance.",
+      "label": "comment"
+    }
+  ],
+  "guide_text": null
 }
