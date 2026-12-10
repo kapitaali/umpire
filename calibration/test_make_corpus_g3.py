@@ -95,7 +95,7 @@ if __name__ == "__main__":
 class BuildRefusalTests(unittest.TestCase):
     """The builder's build-time refusals (load_authoring)."""
 
-    def _build_in_temp_root(self, authoring_overrides, expect_refusal=False):
+    def _build_in_temp_root(self, authoring_overrides, expect_refusal=False, drop_keys=()):
         with tempfile.TemporaryDirectory() as tmp:
             root = pathlib.Path(tmp)
             set_dir = root / "calibration" / "g3" / "g3-t"
@@ -118,6 +118,8 @@ class BuildRefusalTests(unittest.TestCase):
                 "authored_on": "2026-12-08",
             }
             spec.update(authoring_overrides)
+            for key in drop_keys:
+                spec.pop(key, None)
             path = set_dir / "authoring.json"
             path.write_text(json.dumps(spec), encoding="utf-8")
             patched = {"ROOT": root, "G3": root / "calibration" / "g3", "TEMPLATE": root / "missing.md"}
@@ -152,6 +154,14 @@ class BuildRefusalTests(unittest.TestCase):
         policy = self._build_in_temp_root({"guide_text": None,
                                            "guide_examples": [{"text": "ship it", "label": "approve"},
                                                               {"text": "needs work", "label": "reject"}]})
+        self.assertIn("Independence tag", policy)
+
+    def test_guide_examples_compose_without_a_guide_text_key(self):
+        # A spec with guide_examples and NO guide_text key must compose (the key-presence
+        # check previously ran before the compose branch and refused it).
+        overrides = {"guide_examples": [{"text": "ship it", "label": "approve"},
+                                        {"text": "needs work", "label": "reject"}]}
+        policy = self._build_in_temp_root(overrides, drop_keys=("guide_text",))
         self.assertIn("Independence tag", policy)
 
     def test_policy_renders_the_blind_flag(self):

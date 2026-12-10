@@ -108,7 +108,7 @@ def compose_guide(labels: list, examples: list, path: pathlib.Path) -> str:
 
 def load_authoring(path: pathlib.Path) -> dict:
     spec = json.loads(path.read_text(encoding="utf-8"))
-    for key in ("set_id", "labels", "rows", "guide_text"):
+    for key in ("set_id", "labels", "rows"):
         if key not in spec:
             die(f"{path}: missing required key {key!r}")
     labels = spec["labels"]
