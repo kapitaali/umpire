@@ -6,7 +6,248 @@
     "procedure",
     "reference"
   ],
-  "rows": [],
+  "rows": [
+    {
+      "id": "r0001",
+      "text": "Data retention rules: personal data must be deleted after 30 days.",
+      "gold": "policy"
+    },
+    {
+      "id": "r0002",
+      "text": "All contractors must sign the NDA before starting work.",
+      "gold": "policy"
+    },
+    {
+      "id": "r0003",
+      "text": "Security policy: passwords must be rotated every 90 days.",
+      "gold": "policy"
+    },
+    {
+      "id": "r0004",
+      "text": "Travel bookings above 500 require manager approval.",
+      "gold": "policy"
+    },
+    {
+      "id": "r0005",
+      "text": "Employees must complete compliance training annually.",
+      "gold": "policy"
+    },
+    {
+      "id": "r0006",
+      "text": "Source code may only be stored in approved repositories.",
+      "gold": "policy"
+    },
+    {
+      "id": "r0007",
+      "text": "Customer data must never be emailed outside the company.",
+      "gold": "policy"
+    },
+    {
+      "id": "r0008",
+      "text": "All laptops must have disk encryption enabled.",
+      "gold": "policy"
+    },
+    {
+      "id": "r0009",
+      "text": "Hiring decisions require two interviewers minimum.",
+      "gold": "policy"
+    },
+    {
+      "id": "r0010",
+      "text": "Media inquiries must go through the communications team.",
+      "gold": "policy"
+    },
+    {
+      "id": "r0011",
+      "text": "Expenses over 1000 need finance sign-off.",
+      "gold": "policy"
+    },
+    {
+      "id": "r0012",
+      "text": "Code reviews are required for production changes.",
+      "gold": "policy"
+    },
+    {
+      "id": "r0013",
+      "text": "Personal devices may not access internal systems.",
+      "gold": "policy"
+    },
+    {
+      "id": "r0014",
+      "text": "Vendors must pass the annual security assessment.",
+      "gold": "policy"
+    },
+    {
+      "id": "r0015",
+      "text": "Meeting recordings require participant consent.",
+      "gold": "policy"
+    },
+    {
+      "id": "r0016",
+      "text": "Backups must be tested quarterly.",
+      "gold": "policy"
+    },
+    {
+      "id": "r0017",
+      "text": "To deploy: build the image, then push it to the registry.",
+      "gold": "procedure"
+    },
+    {
+      "id": "r0018",
+      "text": "To reset a password: open settings, choose reset, follow the email link.",
+      "gold": "procedure"
+    },
+    {
+      "id": "r0019",
+      "text": "Onboarding: create accounts, assign a buddy, schedule day-one meetings.",
+      "gold": "procedure"
+    },
+    {
+      "id": "r0020",
+      "text": "To file an expense: attach the receipt, add the cost centre, submit.",
+      "gold": "procedure"
+    },
+    {
+      "id": "r0021",
+      "text": "Incident response: page the on-call, open a ticket, post in the channel.",
+      "gold": "procedure"
+    },
+    {
+      "id": "r0022",
+      "text": "To request access: submit the form, get manager approval, wait one day.",
+      "gold": "procedure"
+    },
+    {
+      "id": "r0023",
+      "text": "Backup restore: stop the service, restore the snapshot, verify checksums.",
+      "gold": "procedure"
+    },
+    {
+      "id": "r0024",
+      "text": "To onboard a vendor: security review, contract, then provisioning.",
+      "gold": "procedure"
+    },
+    {
+      "id": "r0025",
+      "text": "Monthly close: reconcile accounts, post journals, lock the period.",
+      "gold": "procedure"
+    },
+    {
+      "id": "r0026",
+      "text": "To rotate keys: generate new keys, update services, revoke the old ones.",
+      "gold": "procedure"
+    },
+    {
+      "id": "r0027",
+      "text": "Support escalation: gather logs, attach the ticket, page tier two.",
+      "gold": "procedure"
+    },
+    {
+      "id": "r0028",
+      "text": "Release process: branch, freeze, test, tag, deploy, announce.",
+      "gold": "procedure"
+    },
+    {
+      "id": "r0029",
+      "text": "To add a user: invite by email, assign the role, confirm access.",
+      "gold": "procedure"
+    },
+    {
+      "id": "r0030",
+      "text": "Quarterly review of access rights: export list, confirm owners, revoke stale.",
+      "gold": "procedure"
+    },
+    {
+      "id": "r0031",
+      "text": "To archive a project: notify stakeholders, export data, close tickets.",
+      "gold": "procedure"
+    },
+    {
+      "id": "r0032",
+      "text": "On-call handover: summarise open issues, transfer the pager, update notes.",
+      "gold": "procedure"
+    },
+    {
+      "id": "r0033",
+      "text": "Glossary: latency means the time between request and response.",
+      "gold": "reference"
+    },
+    {
+      "id": "r0034",
+      "text": "Server locations: primary eu-west, secondary us-east.",
+      "gold": "reference"
+    },
+    {
+      "id": "r0035",
+      "text": "Team directory: the platform team owns the deployment pipeline.",
+      "gold": "reference"
+    },
+    {
+      "id": "r0036",
+      "text": "Version history: v2.1 added bulk export in March.",
+      "gold": "reference"
+    },
+    {
+      "id": "r0037",
+      "text": "Error codes: 401 means unauthenticated, 403 means forbidden.",
+      "gold": "reference"
+    },
+    {
+      "id": "r0038",
+      "text": "Naming conventions: tables are plural snake_case.",
+      "gold": "reference"
+    },
+    {
+      "id": "r0039",
+      "text": "Office hours: support desk is staffed 8:00 to 18:00.",
+      "gold": "reference"
+    },
+    {
+      "id": "r0040",
+      "text": "Holiday calendar: company holidays for the current year.",
+      "gold": "reference"
+    },
+    {
+      "id": "r0041",
+      "text": "SLA definitions: response time targets by priority level.",
+      "gold": "reference"
+    },
+    {
+      "id": "r0042",
+      "text": "Internal tools list: dashboards, log search, feature flags.",
+      "gold": "reference"
+    },
+    {
+      "id": "r0043",
+      "text": "Abbreviations: SLO means service-level objective.",
+      "gold": "reference"
+    },
+    {
+      "id": "r0044",
+      "text": "Contact list: security team alias and escalation numbers.",
+      "gold": "reference"
+    },
+    {
+      "id": "r0045",
+      "text": "Data dictionary: field definitions for the billing table.",
+      "gold": "reference"
+    },
+    {
+      "id": "r0046",
+      "text": "Release notes: changes shipped in the last quarter.",
+      "gold": "reference"
+    },
+    {
+      "id": "r0047",
+      "text": "Meeting cadence: architecture review every second Tuesday.",
+      "gold": "reference"
+    },
+    {
+      "id": "r0048",
+      "text": "Budget cycles: planning happens in October each year.",
+      "gold": "reference"
+    }
+  ],
   "policy_text": "DRAFT (owner to review). Decide the document's primary function.\n- `policy`: primarily normative rules - what must, may or must not be done (standards, decision authority).\n- `procedure`: primarily task instructions - steps to perform (runbooks, checklists).\n- `reference`: primarily lookup material - definitions, tables, background, glossaries.\nThere is no universal priority chain: the primary function decides. Worked examples: a runbook that contains rules stays `procedure` when task execution is primary; a policy document with an example checklist stays `policy` when the rules are primary; a glossary with a sample procedure stays `reference` when lookup is primary.\n\nCross-cutting rules (all sets):\n- Exactly one label per row. Apply the tie-breaks; if the row stays ambiguous, exclude it and record it with its reason rather than force-fitting.\n- Authoring exclusions are recorded in a separate list with reasons. They are NOT the prereg \u00a74.2 capture exclusions (attempted corpus rows vs decoded capture rows): they are not part of that denominator and do not consume the 2% allowance.\n- Boundary examples (one positive and one negative per label, plus the key tie-breaks) are written in the worksheet before the pilot. They improve consistency but do not prove that two authors would label identically.\n- If a second reviewer exists, double-label a small pre-declared pilot and record disagreements before full authoring; otherwise the single-author claim ceiling stays attached.\n- No post-freeze re-labelling: a label is resolved before the freeze, or the row is excluded and counted.",
   "population": "synthetic internal documents",
   "population_note": "synthetic internal documents, authored by the owner (tagged synthetic)",

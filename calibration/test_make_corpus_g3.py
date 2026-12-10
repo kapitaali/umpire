@@ -168,6 +168,55 @@ class BuildRefusalTests(unittest.TestCase):
         policy = self._build_in_temp_root({})
         self.assertIn("Blind to the artifact's calibrated output", policy)
 
+    def test_variant_pair_dies(self):
+        rows = [{"id": "r1", "text": "ship it.", "gold": "approve"},
+                {"id": "r2", "text": "looks good", "gold": "approve"},
+                {"id": "r3", "text": "lgtm", "gold": "approve"},
+                {"id": "r4", "text": "needs work", "gold": "reject"},
+                {"id": "r5", "text": "Ship it!", "gold": "reject"},
+                {"id": "r6", "text": "no", "gold": "reject"}]
+        message = self._build_in_temp_root({"rows": rows}, expect_refusal=True)
+        self.assertIn("near-duplicate", message)
+
+    def test_scaffold_suffix_dies(self):
+        rows = [{"id": "r1", "text": "ship it (case 2).", "gold": "approve"},
+                {"id": "r2", "text": "looks good", "gold": "approve"},
+                {"id": "r3", "text": "lgtm", "gold": "approve"},
+                {"id": "r4", "text": "needs work", "gold": "reject"},
+                {"id": "r5", "text": "reject this", "gold": "reject"},
+                {"id": "r6", "text": "no", "gold": "reject"}]
+        message = self._build_in_temp_root({"rows": rows}, expect_refusal=True)
+        self.assertIn("scaffold variant suffix", message)
+
+    def test_genuine_distinct_rows_pass(self):
+        policy = self._build_in_temp_root({})
+        self.assertIn("Independence tag", policy)
+
+    def test_below_floor_dies(self):
+        # The default fixture (3 rows/label, min_heldout=1) builds; with the real floor of 100 it dies.
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            set_dir = root / "calibration" / "g3" / "g3-t"
+            set_dir.mkdir(parents=True)
+            spec = {
+                "set_id": "g3-t", "labels": ["approve", "reject"],
+                "rows": [{"id": "r1", "text": "ship it", "gold": "approve"},
+                         {"id": "r2", "text": "looks good", "gold": "approve"},
+                         {"id": "r3", "text": "lgtm", "gold": "approve"},
+                         {"id": "r4", "text": "needs work", "gold": "reject"},
+                         {"id": "r5", "text": "reject this", "gold": "reject"},
+                         {"id": "r6", "text": "no", "gold": "reject"}],
+                "guide_text": "Choose one of: approve, reject. Message: ",
+                "independence": "blind-single-author", "blind_to_artifact_output": True,
+                "authored_by": "author", "reviewed_by": "reviewer",
+                "attested_on": "2026-12-08", "authored_on": "2026-12-08",
+            }
+            path = set_dir / "authoring.json"
+            path.write_text(json.dumps(spec), encoding="utf-8")
+            with self.assertRaises(SystemExit) as ctx:
+                g3build.build(path, 2.0, 100)
+            self.assertIn("held-out", str(ctx.exception))
+
 
 if __name__ == "__main__":
     unittest.main()

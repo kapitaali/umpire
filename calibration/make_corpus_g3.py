@@ -33,6 +33,7 @@ import hashlib
 import json
 import pathlib
 import random
+import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -158,7 +159,15 @@ def load_authoring(path: pathlib.Path) -> dict:
         ids.add(r["id"])
         if r["text"] in texts:
             die(f"{path}: duplicate row text (row {r['id']!r})")
+        if "(case " in r["text"] or "(Case " in r["text"]:
+            die(f"{path}: scaffold variant suffix in row {r['id']!r}; author a distinct text")
+        _norm = re.sub(r"[^a-z0-9 ]+", " ", r["text"].lower())
+        _norm = re.sub(r"\s+", " ", _norm).strip()
+        _norm = re.sub(r"\s*case \d+\s*$", "", _norm).strip()
+        if _norm in texts:
+            die(f"{path}: near-duplicate row text (normalised collision) at row {r['id']!r}")
         texts.add(r["text"])
+        texts.add(_norm)
         if r["gold"] not in labels:
             die(f"{path}: row {r['id']!r} has gold {r['gold']!r}, not in labels")
         t = r["text"]

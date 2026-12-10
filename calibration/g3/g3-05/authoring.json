@@ -6,7 +6,248 @@
     "high",
     "low"
   ],
-  "rows": [],
+  "rows": [
+    {
+      "id": "r0001",
+      "text": "Database down: all customer traffic failing.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0002",
+      "text": "Payment service outage: checkout returns errors.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0003",
+      "text": "Region-wide network failure detected.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0004",
+      "text": "Primary database replication broken; writes failing.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0005",
+      "text": "Authentication service down; users cannot log in.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0006",
+      "text": "Data loss suspected on the orders table.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0007",
+      "text": "Security incident: active compromise detected.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0008",
+      "text": "All API endpoints returning 503.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0009",
+      "text": "Storage cluster failure; volumes detached.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0010",
+      "text": "DNS resolution failing for all production hosts.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0011",
+      "text": "Cache cluster down; origin overload imminent.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0012",
+      "text": "Message queue backlog with data loss.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0013",
+      "text": "Core switch failure in the primary datacentre.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0014",
+      "text": "Certificate expiry taking production offline.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0015",
+      "text": "Ransomware indicators on production servers.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0016",
+      "text": "Backup corruption discovered during outage.",
+      "gold": "critical"
+    },
+    {
+      "id": "r0017",
+      "text": "Latency p99 up 400ms on the search API.",
+      "gold": "high"
+    },
+    {
+      "id": "r0018",
+      "text": "Error rate above threshold on the checkout service.",
+      "gold": "high"
+    },
+    {
+      "id": "r0019",
+      "text": "CPU saturation on worker nodes.",
+      "gold": "high"
+    },
+    {
+      "id": "r0020",
+      "text": "Disk usage above 85 percent on shard 3.",
+      "gold": "high"
+    },
+    {
+      "id": "r0021",
+      "text": "Replication lag growing on the secondary.",
+      "gold": "high"
+    },
+    {
+      "id": "r0022",
+      "text": "Queue depth rising steadily for 30 minutes.",
+      "gold": "high"
+    },
+    {
+      "id": "r0023",
+      "text": "Elevated 5xx errors from the gateway.",
+      "gold": "high"
+    },
+    {
+      "id": "r0024",
+      "text": "Memory pressure causing GC thrash.",
+      "gold": "high"
+    },
+    {
+      "id": "r0025",
+      "text": "Intermittent timeouts to the payment provider.",
+      "gold": "high"
+    },
+    {
+      "id": "r0026",
+      "text": "Connection pool exhaustion warnings.",
+      "gold": "high"
+    },
+    {
+      "id": "r0027",
+      "text": "Cache hit ratio dropped sharply.",
+      "gold": "high"
+    },
+    {
+      "id": "r0028",
+      "text": "One availability zone degraded.",
+      "gold": "high"
+    },
+    {
+      "id": "r0029",
+      "text": "Deploy caused regression in error rates.",
+      "gold": "high"
+    },
+    {
+      "id": "r0030",
+      "text": "Thread pool saturation on the API tier.",
+      "gold": "high"
+    },
+    {
+      "id": "r0031",
+      "text": "Slow queries detected on the orders table.",
+      "gold": "high"
+    },
+    {
+      "id": "r0032",
+      "text": "Warning: certificate expires in seven days.",
+      "gold": "high"
+    },
+    {
+      "id": "r0033",
+      "text": "Nightly backup completed successfully.",
+      "gold": "low"
+    },
+    {
+      "id": "r0034",
+      "text": "Weekly report generated without errors.",
+      "gold": "low"
+    },
+    {
+      "id": "r0035",
+      "text": "Informational: maintenance window scheduled.",
+      "gold": "low"
+    },
+    {
+      "id": "r0036",
+      "text": "Debug log volume within normal range.",
+      "gold": "low"
+    },
+    {
+      "id": "r0037",
+      "text": "Non-critical warning from the staging environment.",
+      "gold": "low"
+    },
+    {
+      "id": "r0038",
+      "text": "Certificate for the internal wiki renewed.",
+      "gold": "low"
+    },
+    {
+      "id": "r0039",
+      "text": "Low disk warning on a decommissioned host.",
+      "gold": "low"
+    },
+    {
+      "id": "r0040",
+      "text": "Info: new version available for the agent.",
+      "gold": "low"
+    },
+    {
+      "id": "r0041",
+      "text": "Routine health check passed for all hosts.",
+      "gold": "low"
+    },
+    {
+      "id": "r0042",
+      "text": "Minor config drift detected on a dev server.",
+      "gold": "low"
+    },
+    {
+      "id": "r0043",
+      "text": "The test suite passed with expected skips.",
+      "gold": "low"
+    },
+    {
+      "id": "r0044",
+      "text": "Informational heartbeat from all regions.",
+      "gold": "low"
+    },
+    {
+      "id": "r0045",
+      "text": "Notice: scheduled restart next Sunday.",
+      "gold": "low"
+    },
+    {
+      "id": "r0046",
+      "text": "Please ignore: synthetic monitoring alert.",
+      "gold": "low"
+    },
+    {
+      "id": "r0047",
+      "text": "Weekly capacity report is ready.",
+      "gold": "low"
+    },
+    {
+      "id": "r0048",
+      "text": "A single retry succeeded read-only query.",
+      "gold": "low"
+    }
+  ],
   "policy_text": "DRAFT (owner to review). Decide the action urgency of the alert.\n- `critical`: user-facing outage, data loss, or security/safety impact - immediate action. Security/safety impact is explicitly `critical`.\n- `high`: degraded service or a real non-outage problem - prompt action.\n- `low`: informational, warning or noise with no current impact - no immediate action.\nObserved impact beats the alert's severity wording. Unknown impact: resolve it before authoring where possible and assign the settled label; if an unknown-impact case is deliberately included, it is a declared test of the triage default, labelled `high` as that default and recorded as NOT observed impact - never silently re-labelled later.\n\nCross-cutting rules (all sets):\n- Exactly one label per row. Apply the tie-breaks; if the row stays ambiguous, exclude it and record it with its reason rather than force-fitting.\n- Authoring exclusions are recorded in a separate list with reasons. They are NOT the prereg \u00a74.2 capture exclusions (attempted corpus rows vs decoded capture rows): they are not part of that denominator and do not consume the 2% allowance.\n- Boundary examples (one positive and one negative per label, plus the key tie-breaks) are written in the worksheet before the pilot. They improve consistency but do not prove that two authors would label identically.\n- If a second reviewer exists, double-label a small pre-declared pilot and record disagreements before full authoring; otherwise the single-author claim ceiling stays attached.\n- No post-freeze re-labelling: a label is resolved before the freeze, or the row is excluded and counted.",
   "population": "synthetic operations alerts",
   "population_note": "synthetic operations alerts, authored by the owner (tagged synthetic)",
