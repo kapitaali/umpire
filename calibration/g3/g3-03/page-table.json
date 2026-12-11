@@ -1,0 +1,4337 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#00249048)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a590435",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#002b1c80)",
+      "slots": [
+        {
+          "contentHash": "sha256:580bb573",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#029a5f2a)",
+      "slots": [
+        {
+          "contentHash": "sha256:76c36ea2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#03e94567)",
+      "slots": [
+        {
+          "contentHash": "sha256:16d20305",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#043a85ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0cee659",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#04490f6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:1eb15f02",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#04ca6f33)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5f01bdc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#05a96c53)",
+      "slots": [
+        {
+          "contentHash": "sha256:411b86d1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#05ab9e2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:375a55cf",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#05efab83)",
+      "slots": [
+        {
+          "contentHash": "sha256:eadd430c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#06641236)",
+      "slots": [
+        {
+          "contentHash": "sha256:30435890",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#0668814c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8321f427",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#066a00c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c47118e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#06ab5f5f)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef49c51a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#06b5e62e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f65fdde4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#071d471e)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3b3616c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#073cb7a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ce8f772",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#07a07d5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f44e968",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#0835a0b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:545c7d06",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#0854b781)",
+      "slots": [
+        {
+          "contentHash": "sha256:74d29401",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#09b894dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:b187cf5f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#0b8c6bc9)",
+      "slots": [
+        {
+          "contentHash": "sha256:f6c80e2d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#0cb103f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:bfff4f94",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#0ccfead1)",
+      "slots": [
+        {
+          "contentHash": "sha256:02d22feb",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#0cf50009)",
+      "slots": [
+        {
+          "contentHash": "sha256:511f48f9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#0d368cf4)",
+      "slots": [
+        {
+          "contentHash": "sha256:c57d026e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#0e621a16)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a56fef7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1029ddd8)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6b855a0",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1038fb2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e044668",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#10eaa2a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5ec2766",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#117480d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:98c4a97e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1180a9b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:255f1f7a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#12a8db0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:5156c7b5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#130d7fc7)",
+      "slots": [
+        {
+          "contentHash": "sha256:49cba110",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#131437a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:56f2cfc0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#13b52c71)",
+      "slots": [
+        {
+          "contentHash": "sha256:be7e72d5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#13eb4213)",
+      "slots": [
+        {
+          "contentHash": "sha256:864394d0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1491da3a)",
+      "slots": [
+        {
+          "contentHash": "sha256:80ee33dd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#14e418ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ff67e1c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#15648f6d)",
+      "slots": [
+        {
+          "contentHash": "sha256:92fd7b63",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#158f7eae)",
+      "slots": [
+        {
+          "contentHash": "sha256:3de0f747",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#15fb13ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e16095c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#160a5507)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ca8fa42",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#161ea0f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f7fc49c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1676ee7d)",
+      "slots": [
+        {
+          "contentHash": "sha256:2bce39b3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#16b58b48)",
+      "slots": [
+        {
+          "contentHash": "sha256:755e5bf2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#16bd36e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:41c6e0c8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#17630c8f)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a1aa71d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#17ee4a18)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e48e825",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#180a89de)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5ac7463",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1912dbb0)",
+      "slots": [
+        {
+          "contentHash": "sha256:83d3c03b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1a5a9f1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:6be9740d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1ae53b70)",
+      "slots": [
+        {
+          "contentHash": "sha256:f03bdb6f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1b38412b)",
+      "slots": [
+        {
+          "contentHash": "sha256:335325a3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1bf885d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:d298b678",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1c5defd6)",
+      "slots": [
+        {
+          "contentHash": "sha256:32e89297",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1c7845d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:92285544",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1c9d7042)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa68bbf1",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1ca9b56e)",
+      "slots": [
+        {
+          "contentHash": "sha256:7292fc9a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1ccdae24)",
+      "slots": [
+        {
+          "contentHash": "sha256:dde1bcea",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1d1b60ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:a90d1622",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1d61df0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:225506ca",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1db694b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:cda671d8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1dd69e66)",
+      "slots": [
+        {
+          "contentHash": "sha256:811d3d83",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#1f8717e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:61faceef",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#2021fb2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0a6dea2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#205139ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:f6aedeb7",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#205230c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:a73f36fd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#2058f64f)",
+      "slots": [
+        {
+          "contentHash": "sha256:24357b84",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#205c008c)",
+      "slots": [
+        {
+          "contentHash": "sha256:733dc64e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#207e32f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:91caf94d",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#2149a03e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f22e49b0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#21a09186)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb6575ce",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#22a74536)",
+      "slots": [
+        {
+          "contentHash": "sha256:799f8622",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#22ba377f)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2c9970b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#2325d5bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c2a8540",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#23534d29)",
+      "slots": [
+        {
+          "contentHash": "sha256:4766a68c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#25374058)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc9d6d80",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#25909ef0)",
+      "slots": [
+        {
+          "contentHash": "sha256:20bc7f25",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#25a875a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:7644a8cb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#25f6529b)",
+      "slots": [
+        {
+          "contentHash": "sha256:61fb95a1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#2775b6da)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c9dfefb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#27a12127)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d44b1e1",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#286bd3f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:0d7947c8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#28b4068e)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd3f0a74",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#2930b734)",
+      "slots": [
+        {
+          "contentHash": "sha256:66284716",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#294e8340)",
+      "slots": [
+        {
+          "contentHash": "sha256:04d896ae",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#2a231a03)",
+      "slots": [
+        {
+          "contentHash": "sha256:52c7a4e5",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#2a2f8bfa)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7a3c22b",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#2aca7595)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca163be6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#2b297079)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ff259c6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#2b7b27ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:bbcdd91d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#2f9a5f39)",
+      "slots": [
+        {
+          "contentHash": "sha256:82b6b520",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#3003addf)",
+      "slots": [
+        {
+          "contentHash": "sha256:5323edf0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#30e68357)",
+      "slots": [
+        {
+          "contentHash": "sha256:43a60456",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#310d5ba4)",
+      "slots": [
+        {
+          "contentHash": "sha256:1021a0d0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#31321b2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:13f32ab0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#31654562)",
+      "slots": [
+        {
+          "contentHash": "sha256:910024de",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#32899f0b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3c7f539e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#332424b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d3c879b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#3329ac46)",
+      "slots": [
+        {
+          "contentHash": "sha256:8aad09ba",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#33b1aa3b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac77d0fc",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#33bdfa65)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b178f93",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#343fe712)",
+      "slots": [
+        {
+          "contentHash": "sha256:af39c808",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#349308e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:fcb4d1a9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#35b31ef4)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab9d1277",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#35e0b967)",
+      "slots": [
+        {
+          "contentHash": "sha256:57ff31ec",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#368b4f7a)",
+      "slots": [
+        {
+          "contentHash": "sha256:4be6ee50",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#36f07148)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b030021",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#3963328d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2bff4f3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#39c9b9f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:34ebb26e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#3a104a80)",
+      "slots": [
+        {
+          "contentHash": "sha256:92441802",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#3cbc1041)",
+      "slots": [
+        {
+          "contentHash": "sha256:494b3e6f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#3cdf3483)",
+      "slots": [
+        {
+          "contentHash": "sha256:63e436e7",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#3d0e5985)",
+      "slots": [
+        {
+          "contentHash": "sha256:98501812",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#3d2d4e75)",
+      "slots": [
+        {
+          "contentHash": "sha256:32d8efed",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#3d536a29)",
+      "slots": [
+        {
+          "contentHash": "sha256:43eed6b6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#3d5e50a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:4126032b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#3ed21e30)",
+      "slots": [
+        {
+          "contentHash": "sha256:a49c01c6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#3f95c35c)",
+      "slots": [
+        {
+          "contentHash": "sha256:eab1e426",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#3fd4a0c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:8db8fe36",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#40d63f67)",
+      "slots": [
+        {
+          "contentHash": "sha256:181207b3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#42593fde)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3eddb22",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#42926c51)",
+      "slots": [
+        {
+          "contentHash": "sha256:501be5bf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#43ba2577)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30d552",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#43c11c55)",
+      "slots": [
+        {
+          "contentHash": "sha256:3360bb4a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#455b208a)",
+      "slots": [
+        {
+          "contentHash": "sha256:ffd777b1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#455e8cd0)",
+      "slots": [
+        {
+          "contentHash": "sha256:532172e5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#458ec169)",
+      "slots": [
+        {
+          "contentHash": "sha256:a29cbb38",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#476b434f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e451b248",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#485e3934)",
+      "slots": [
+        {
+          "contentHash": "sha256:a65a1044",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#48af947c)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e385232",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#48f8a899)",
+      "slots": [
+        {
+          "contentHash": "sha256:16c721bc",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#48fe7a50)",
+      "slots": [
+        {
+          "contentHash": "sha256:a22e05ec",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#494421fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:11c09355",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#49df4fa4)",
+      "slots": [
+        {
+          "contentHash": "sha256:2107102d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#4b25b852)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8fb942b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#4b58ef4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:2bb14da3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#4c15e6f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:26eb8789",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#4c29ab16)",
+      "slots": [
+        {
+          "contentHash": "sha256:44ff44ba",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#4c5cdccf)",
+      "slots": [
+        {
+          "contentHash": "sha256:566fc922",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#4c5f0fad)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a2632fe",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#4ebb33ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:102ec591",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#4ed3d959)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a02a6f5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#4f8d5538)",
+      "slots": [
+        {
+          "contentHash": "sha256:a82142f0",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#501ac4ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2ef6eb1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#50f5b595)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4ff76ba",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#51c292d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:16d215ae",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#521416e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:c25ca992",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#52efa55a)",
+      "slots": [
+        {
+          "contentHash": "sha256:c45d9d13",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#53dec407)",
+      "slots": [
+        {
+          "contentHash": "sha256:0d5318d4",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#54a93668)",
+      "slots": [
+        {
+          "contentHash": "sha256:405a5d3f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#56a438e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:4fa0cc23",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#56b9b3b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:95f84bad",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#56d45720)",
+      "slots": [
+        {
+          "contentHash": "sha256:a481f160",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#58c4e622)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb8dfe00",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#58fb4a28)",
+      "slots": [
+        {
+          "contentHash": "sha256:458b981c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#59b0b84e)",
+      "slots": [
+        {
+          "contentHash": "sha256:55174bc1",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#5a24dfb7)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c6354ca",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#5a626607)",
+      "slots": [
+        {
+          "contentHash": "sha256:de0fff7d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#5aaccd3b)",
+      "slots": [
+        {
+          "contentHash": "sha256:13025963",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#5c42fea8)",
+      "slots": [
+        {
+          "contentHash": "sha256:167b6cd7",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#5c684a50)",
+      "slots": [
+        {
+          "contentHash": "sha256:2bbc4e9b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#5cd0dd12)",
+      "slots": [
+        {
+          "contentHash": "sha256:153c2e97",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#5d4e9de1)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ff98816",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#5db62e4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:5135a94c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#5dcb8763)",
+      "slots": [
+        {
+          "contentHash": "sha256:39e38e1e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#5eb44661)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4cb834d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#5f25bdb3)",
+      "slots": [
+        {
+          "contentHash": "sha256:51913087",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#60ce9808)",
+      "slots": [
+        {
+          "contentHash": "sha256:06ced5fe",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#616fb497)",
+      "slots": [
+        {
+          "contentHash": "sha256:c299136e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#62479348)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c00ab3e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#62e22aef)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc494862",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#64774658)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf30a41a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#65104ec0)",
+      "slots": [
+        {
+          "contentHash": "sha256:84551961",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#6597741b)",
+      "slots": [
+        {
+          "contentHash": "sha256:92ee43db",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#65bad69c)",
+      "slots": [
+        {
+          "contentHash": "sha256:051d56ea",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#661c86d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:accf8489",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#66f026e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7c51705",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#685abca3)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e2e5958",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#692a293f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4254176",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#6a18a0f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:7bfb272d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#6b141779)",
+      "slots": [
+        {
+          "contentHash": "sha256:a618e095",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#6be1d711)",
+      "slots": [
+        {
+          "contentHash": "sha256:843837b0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#6bf741e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b31059e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#6bf89af8)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6917460",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#6c2d79dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:fbcb5d8c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#6d2f417c)",
+      "slots": [
+        {
+          "contentHash": "sha256:547b1ca4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#6d5582ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:974f1205",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#6d8c7290)",
+      "slots": [
+        {
+          "contentHash": "sha256:030ba469",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#6da82a91)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb8c23c0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#6e351cae)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b8fb597",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#6e675346)",
+      "slots": [
+        {
+          "contentHash": "sha256:2dd21ecd",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#6f22d2ea)",
+      "slots": [
+        {
+          "contentHash": "sha256:7fd4dab0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#6faa5396)",
+      "slots": [
+        {
+          "contentHash": "sha256:149ea771",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#6fb2dfcf)",
+      "slots": [
+        {
+          "contentHash": "sha256:206476cc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#703e9b35)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c53ae5c",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#70f801b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:7783263a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#712942ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ea7434b",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#728415bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9b377a8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#73b82358)",
+      "slots": [
+        {
+          "contentHash": "sha256:340edd1a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#7462011e)",
+      "slots": [
+        {
+          "contentHash": "sha256:25ed3b9b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#74d70c67)",
+      "slots": [
+        {
+          "contentHash": "sha256:034a3025",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#7725a731)",
+      "slots": [
+        {
+          "contentHash": "sha256:23e1ffb2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#775111e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f107958",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#775c430e)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf23329a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#77975aba)",
+      "slots": [
+        {
+          "contentHash": "sha256:d57b2168",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#77f82ffd)",
+      "slots": [
+        {
+          "contentHash": "sha256:18a5a643",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#7aca05f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:a565cf82",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#7b22cc4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:5840bd64",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#7c08a01e)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd673ead",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#7c7a6659)",
+      "slots": [
+        {
+          "contentHash": "sha256:418299de",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#7c88900b)",
+      "slots": [
+        {
+          "contentHash": "sha256:40cb5afd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#7c90eed7)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3a2f55e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#7d0b3fac)",
+      "slots": [
+        {
+          "contentHash": "sha256:4449e239",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#7d0d1734)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3d9a658",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#7e7e65da)",
+      "slots": [
+        {
+          "contentHash": "sha256:314b1cda",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#7f62861b)",
+      "slots": [
+        {
+          "contentHash": "sha256:c37bb166",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#7fccf546)",
+      "slots": [
+        {
+          "contentHash": "sha256:9cf27705",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#8048881d)",
+      "slots": [
+        {
+          "contentHash": "sha256:4fef8d69",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#8085e52b)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8bb24dc",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#80f682f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:1fca369a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#819ce03c)",
+      "slots": [
+        {
+          "contentHash": "sha256:9bb7a334",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#81a39f47)",
+      "slots": [
+        {
+          "contentHash": "sha256:fdcf0553",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#821b4586)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0cdbae8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#827b2b0c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9240a63",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#82910cb5)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b0f0453",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#8292afc9)",
+      "slots": [
+        {
+          "contentHash": "sha256:264ba2c3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#834eaa7e)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4c0522b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#83793bb8)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d392fe7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#83a16ac4)",
+      "slots": [
+        {
+          "contentHash": "sha256:5bf287ee",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#83cd6c45)",
+      "slots": [
+        {
+          "contentHash": "sha256:e505022c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#83e7db02)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ac911a5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#8427a9de)",
+      "slots": [
+        {
+          "contentHash": "sha256:cfdb6722",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#8550538c)",
+      "slots": [
+        {
+          "contentHash": "sha256:16a715d7",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#85865e43)",
+      "slots": [
+        {
+          "contentHash": "sha256:3775544b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#8596b5fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff5d601b",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#85c7bd55)",
+      "slots": [
+        {
+          "contentHash": "sha256:16401d31",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#8636c6a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:f26dd00c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#8649ab55)",
+      "slots": [
+        {
+          "contentHash": "sha256:84179e22",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#8668233f)",
+      "slots": [
+        {
+          "contentHash": "sha256:356611af",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#866e1585)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c6cdffd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#879aa15f)",
+      "slots": [
+        {
+          "contentHash": "sha256:c65ad570",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#87b69063)",
+      "slots": [
+        {
+          "contentHash": "sha256:a7c4395d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#87f1d6f6)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ec6ce80",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#88862d3e)",
+      "slots": [
+        {
+          "contentHash": "sha256:20dbb690",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#88d5cce7)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0c9a1f4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#8b470268)",
+      "slots": [
+        {
+          "contentHash": "sha256:38665f47",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#8c411dc6)",
+      "slots": [
+        {
+          "contentHash": "sha256:6741e610",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#8e7c4081)",
+      "slots": [
+        {
+          "contentHash": "sha256:59cdc9da",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#900e7dec)",
+      "slots": [
+        {
+          "contentHash": "sha256:b2d96835",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#918ff0ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f1905e5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#919638a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:84793cdf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#91c734b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:a94fd7f6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#91d47c2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:62197c8e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9221c49b)",
+      "slots": [
+        {
+          "contentHash": "sha256:504f4721",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9423c4e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4c2bf6f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9491afef)",
+      "slots": [
+        {
+          "contentHash": "sha256:16198405",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#958de70b)",
+      "slots": [
+        {
+          "contentHash": "sha256:0eba6b7c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#95b0f66f)",
+      "slots": [
+        {
+          "contentHash": "sha256:042b36ca",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#96580234)",
+      "slots": [
+        {
+          "contentHash": "sha256:71a4861b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#96ba745e)",
+      "slots": [
+        {
+          "contentHash": "sha256:42a5106e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#96dae6a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:680debc2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9788194c)",
+      "slots": [
+        {
+          "contentHash": "sha256:aaed88da",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#979983a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:f095e6ed",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9857a7a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ac938ce",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#990c9d02)",
+      "slots": [
+        {
+          "contentHash": "sha256:443485b0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#994fe6e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:99479b2a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9a366089)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1ee7d09",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9a84e37b)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7b4b9a5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9a99672a)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d194739",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9ab616af)",
+      "slots": [
+        {
+          "contentHash": "sha256:414a634d",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9b12998f)",
+      "slots": [
+        {
+          "contentHash": "sha256:be092849",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9b95d67e)",
+      "slots": [
+        {
+          "contentHash": "sha256:11ea8417",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9bb8ca40)",
+      "slots": [
+        {
+          "contentHash": "sha256:e317e6d3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9c858852)",
+      "slots": [
+        {
+          "contentHash": "sha256:716765f3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9cc9eb4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0c5fc65",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9d480916)",
+      "slots": [
+        {
+          "contentHash": "sha256:61b46987",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9d98e1d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:1382d23f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9ee67c88)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef67fa1d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#9f4a2cb5)",
+      "slots": [
+        {
+          "contentHash": "sha256:5006bf1c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a0735448)",
+      "slots": [
+        {
+          "contentHash": "sha256:34482a6f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a1264f26)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac1fc784",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a1c75930)",
+      "slots": [
+        {
+          "contentHash": "sha256:1cbc2ad1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a1e75995)",
+      "slots": [
+        {
+          "contentHash": "sha256:8bcf82b0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a27bfea6)",
+      "slots": [
+        {
+          "contentHash": "sha256:d769fd3f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a315cee6)",
+      "slots": [
+        {
+          "contentHash": "sha256:33e3eb90",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a3560f0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7419730",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a3690a5b)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3470541",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a369dd1b)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f759a38",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a3f767e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:181f75d3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a421710b)",
+      "slots": [
+        {
+          "contentHash": "sha256:a86c7b6d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a4812b69)",
+      "slots": [
+        {
+          "contentHash": "sha256:c23a84db",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a4878fa7)",
+      "slots": [
+        {
+          "contentHash": "sha256:902d8f2e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a508c265)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe403d2e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a5d01fc1)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf093d4a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a63bd04a)",
+      "slots": [
+        {
+          "contentHash": "sha256:52b39081",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a651bbde)",
+      "slots": [
+        {
+          "contentHash": "sha256:17e058ad",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a8c10c9e)",
+      "slots": [
+        {
+          "contentHash": "sha256:496fe066",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a8c79200)",
+      "slots": [
+        {
+          "contentHash": "sha256:612c4fe0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#a9cf17e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:e39309c0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#aab6fa05)",
+      "slots": [
+        {
+          "contentHash": "sha256:10db9a4d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#ab662e6c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f28c207e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#aba7aef8)",
+      "slots": [
+        {
+          "contentHash": "sha256:99572a5b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#abd8d7f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:cbc1761d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#acee83da)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec51ad0c",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#ad36930b)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa7d33a0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#aeeb4cc3)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0072f28",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#af38108a)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b8e9e29",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#afde05d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f772c32",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#b1c230e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:62c10dfe",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#b2705abb)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c2c0818",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#b2c7b1ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:f02ae5bc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#b3fd9ff8)",
+      "slots": [
+        {
+          "contentHash": "sha256:19ef454f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#b5b23a99)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0b0fd51",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#b7f79c0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:096f59a5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#b8316ce3)",
+      "slots": [
+        {
+          "contentHash": "sha256:df570477",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#b84f0561)",
+      "slots": [
+        {
+          "contentHash": "sha256:410e22e3",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#b8f9f165)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c6607f6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#b92a28c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:09ff7398",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#b9690af7)",
+      "slots": [
+        {
+          "contentHash": "sha256:b35606f6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#b98ac130)",
+      "slots": [
+        {
+          "contentHash": "sha256:116ea936",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#b9a97bc5)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d2be4c4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#bc40926e)",
+      "slots": [
+        {
+          "contentHash": "sha256:27635d94",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#bd21e556)",
+      "slots": [
+        {
+          "contentHash": "sha256:b83e128f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#bd621314)",
+      "slots": [
+        {
+          "contentHash": "sha256:539f373a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#bdb200ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd1541f3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#be307eff)",
+      "slots": [
+        {
+          "contentHash": "sha256:d04d5053",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#bf3ab7f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:80cc82b4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#bfc93141)",
+      "slots": [
+        {
+          "contentHash": "sha256:28282e5a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#c114769d)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2ab6523",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#c3002b05)",
+      "slots": [
+        {
+          "contentHash": "sha256:90717d3f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#c415bdea)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6ddd996",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#c42caea2)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b8dbf0e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#c47af083)",
+      "slots": [
+        {
+          "contentHash": "sha256:502a725f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#c502e33d)",
+      "slots": [
+        {
+          "contentHash": "sha256:36159ad0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#c5478205)",
+      "slots": [
+        {
+          "contentHash": "sha256:31b94cdc",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#c62e0a3b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9328d6c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#c6d41fc7)",
+      "slots": [
+        {
+          "contentHash": "sha256:02b3fffa",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#c7eca439)",
+      "slots": [
+        {
+          "contentHash": "sha256:68abdf3e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#c807644b)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ee7032b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#c8520816)",
+      "slots": [
+        {
+          "contentHash": "sha256:68301fcf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#c8cd479e)",
+      "slots": [
+        {
+          "contentHash": "sha256:a1e32554",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#c96d81a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab7d733c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#ca84ed93)",
+      "slots": [
+        {
+          "contentHash": "sha256:30898e02",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#cc934b4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4b1c0ab",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#ccc19006)",
+      "slots": [
+        {
+          "contentHash": "sha256:4519b709",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#ccd6a093)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ea0ab29",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#cd39323d)",
+      "slots": [
+        {
+          "contentHash": "sha256:174d1505",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#cef4da12)",
+      "slots": [
+        {
+          "contentHash": "sha256:79825f72",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#cf125901)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ba469e5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#cf68964f)",
+      "slots": [
+        {
+          "contentHash": "sha256:3744585b",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#cf8ae40f)",
+      "slots": [
+        {
+          "contentHash": "sha256:681a1ab3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#cfa6ea77)",
+      "slots": [
+        {
+          "contentHash": "sha256:be496e6a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#cfe1c516)",
+      "slots": [
+        {
+          "contentHash": "sha256:828b1247",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#d0345600)",
+      "slots": [
+        {
+          "contentHash": "sha256:709157a0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#d048a975)",
+      "slots": [
+        {
+          "contentHash": "sha256:b5119029",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#d0a51851)",
+      "slots": [
+        {
+          "contentHash": "sha256:332b066f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#d0b30da7)",
+      "slots": [
+        {
+          "contentHash": "sha256:393b6b8f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#d177bf10)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ef7ae9e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#d24e39d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:bdabd1c8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#d280acab)",
+      "slots": [
+        {
+          "contentHash": "sha256:598de6ca",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#d3926864)",
+      "slots": [
+        {
+          "contentHash": "sha256:88116e57",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#d4414b53)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed685c00",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#d59412a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:b427ce67",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#d59f2fef)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2ac2f5d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#d63aa0d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:59146117",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#d679d8dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:9646d7f7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#d78e666e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1d4c39b",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#d8ed799a)",
+      "slots": [
+        {
+          "contentHash": "sha256:78248210",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#d99c3f5e)",
+      "slots": [
+        {
+          "contentHash": "sha256:e1d15f23",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#daf2be63)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c263a17",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#dc1c365b)",
+      "slots": [
+        {
+          "contentHash": "sha256:7899241a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#dd82127f)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f5e7d1e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#dee8a201)",
+      "slots": [
+        {
+          "contentHash": "sha256:66e1fcdb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#dffad795)",
+      "slots": [
+        {
+          "contentHash": "sha256:a897a38c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e04c7cd9)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3994217",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e0875590)",
+      "slots": [
+        {
+          "contentHash": "sha256:7242bc08",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e1837416)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa161ac7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e2b53c13)",
+      "slots": [
+        {
+          "contentHash": "sha256:dda2aeb2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e2e9bf5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:994cc866",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e33c937a)",
+      "slots": [
+        {
+          "contentHash": "sha256:c33b8909",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e37589f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:9da54fdc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e455d20b)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e1260f5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e489b46c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f14e19b6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e5840b5f)",
+      "slots": [
+        {
+          "contentHash": "sha256:c6ca65dd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e5c3e567)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b38998c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e6427e28)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae43d920",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e6978cd9)",
+      "slots": [
+        {
+          "contentHash": "sha256:34d9de79",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e76645d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef3d65bf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e80011ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ad44776",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e8069b0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e2fad77",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e8d08f8b)",
+      "slots": [
+        {
+          "contentHash": "sha256:875aec13",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#e9d389b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:70a3d341",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#ea2a3792)",
+      "slots": [
+        {
+          "contentHash": "sha256:9db9de30",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#ea3de4b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:8588e860",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#eaf1eb48)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d6e0d7f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#eb09e5ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f3d07d0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#eb69bcc6)",
+      "slots": [
+        {
+          "contentHash": "sha256:715254d1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#eb9c8f32)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0256d9c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#ebe85a43)",
+      "slots": [
+        {
+          "contentHash": "sha256:292837cf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#ed9640cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:2dae8ff2",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#ef6934b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:532d445a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#efc746d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:75a13ba1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f00fb75c)",
+      "slots": [
+        {
+          "contentHash": "sha256:0aa8f305",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f020c9c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:13f23699",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f0449df6)",
+      "slots": [
+        {
+          "contentHash": "sha256:856f3e6c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f134f8b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:f50d0aae",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f13898ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:85058e91",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f16fb9bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:c874ea68",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f1ebac3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:642a1a7e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f2209be5)",
+      "slots": [
+        {
+          "contentHash": "sha256:39b44f73",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f221ccc9)",
+      "slots": [
+        {
+          "contentHash": "sha256:27f9bc19",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f23369ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:a205aa2a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f33f8f8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8eca7ed5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f396ce74)",
+      "slots": [
+        {
+          "contentHash": "sha256:59c4d5e2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f598c17b)",
+      "slots": [
+        {
+          "contentHash": "sha256:109c0a78",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f5d8cb83)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ed53e19",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f5fd9815)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b3287b2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f6adde18)",
+      "slots": [
+        {
+          "contentHash": "sha256:60db0393",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f6b7e2e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:d57c94fe",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#f719794a)",
+      "slots": [
+        {
+          "contentHash": "sha256:0632d29c",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#fae87e84)",
+      "slots": [
+        {
+          "contentHash": "sha256:9dc3c0e8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#fc02dbdc)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c761d82",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#fc96fe32)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9e22149",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#fcbd3edd)",
+      "slots": [
+        {
+          "contentHash": "sha256:e48ba9b3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#fcc3feb1)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e81a426",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#fce0cc07)",
+      "slots": [
+        {
+          "contentHash": "sha256:4841f1e0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#fd6182d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0e8f7b4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#fece8fa9)",
+      "slots": [
+        {
+          "contentHash": "sha256:909d3f49",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#ff3648a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:b601d125",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"policy\",\"procedure\",\"reference\"],\"state\":{\"text\":\"Read the message and choose exactly one of: policy, proced#ff462525)",
+      "slots": [
+        {
+          "contentHash": "sha256:b50ab254",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 432,
+    "declared_slots": 432,
+    "re_decides": 0
+  }
+}
