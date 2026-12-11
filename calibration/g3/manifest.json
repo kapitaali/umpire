@@ -18,7 +18,7 @@
     "per_set_cap_decisions": 450,
     "run_cap_decisions": 2200
   },
-  "created": "2026-12-10",
+  "created": "2026-12-11",
   "evaluator": {
     "path": "spec/g3_eval.py",
     "sha256": "4eaff62cda1dff3770e3500a2cd5796e08aa2fdced2cb541033f2dd87d9e29df"
@@ -33,6 +33,10 @@
       "authored_by": "kapitaali <teppo@kapitaali.com>",
       "authored_on": "2026-12-10",
       "blind_to_artifact_output": true,
+      "capture": {
+        "path": "calibration/g3/g3-01/capture.meta.json",
+        "sha256": "0529ee9c5ac9acdb1a9ba55584ed14e70262bd187754510af94134fb86e05e03"
+      },
       "corpus": {
         "path": "calibration/g3/g3-01/corpus.jsonl",
         "sha256": "8899f4c487c7e97fb3f4f61487a5e039218e14dcd5ed1550de0accd7268e881d"
@@ -49,6 +53,10 @@
         "sha256": "2ba71b4ea37f5d55884daed13c069daca575d81ff95fb6dcaa0bcea35ff681e0"
       },
       "population": "synthetic code-review comments",
+      "raw": {
+        "path": "calibration/g3/g3-01/raw.jsonl",
+        "sha256": "380afef13d31c17ebbe2f55114a1c8cf172398f24c3615ea9ecef6cc22d3339a"
+      },
       "reviewed_by": "none (no second reviewer; blind-single-author)",
       "split": {
         "path": "calibration/g3/g3-01/split.json",
@@ -60,6 +68,10 @@
       "authored_by": "kapitaali <teppo@kapitaali.com>",
       "authored_on": "2026-12-10",
       "blind_to_artifact_output": true,
+      "capture": {
+        "path": "calibration/g3/g3-02/capture.meta.json",
+        "sha256": "29a76e111f11f74d58356bae81838fed31c1f875936877e9769bb815eca468f5"
+      },
       "corpus": {
         "path": "calibration/g3/g3-02/corpus.jsonl",
         "sha256": "db0acec8f1cf29a9c1fa944de983dea92d2776b8b889d45a322180769b1b7c7b"
@@ -76,6 +88,10 @@
         "sha256": "784ccaebe09e9ecaf8338a66072ff461612abcbd6a070f84ee739aacf19b4137"
       },
       "population": "synthetic issue-tracker entries",
+      "raw": {
+        "path": "calibration/g3/g3-02/raw.jsonl",
+        "sha256": "770169cd389afd948f4a998af0f69b0f7e6923e672e66dc861932a5f4d1d8c6a"
+      },
       "reviewed_by": "none (no second reviewer; blind-single-author)",
       "split": {
         "path": "calibration/g3/g3-02/split.json",
@@ -87,6 +103,10 @@
       "authored_by": "kapitaali <teppo@kapitaali.com>",
       "authored_on": "2026-12-10",
       "blind_to_artifact_output": true,
+      "capture": {
+        "path": "calibration/g3/g3-03/capture.meta.json",
+        "sha256": "66a53631510bcbdb0ac5ea8a73ea60e2dc40b26e2d83150a27179bb197a4715a"
+      },
       "corpus": {
         "path": "calibration/g3/g3-03/corpus.jsonl",
         "sha256": "9a4d7d3f429c94a1481df92a19385645d59bb01210398f33d3ef68bfcb7276f6"
@@ -103,6 +123,10 @@
         "sha256": "9546d1b826ebd1357ff288a33e099df5628a00fa1537c11d72cca84150a7b099"
       },
       "population": "synthetic internal documents",
+      "raw": {
+        "path": "calibration/g3/g3-03/raw.jsonl",
+        "sha256": "acfcf3f223551e90efbc2bf5df07719b566b121b7fd46279f3b09fe64d4de40c"
+      },
       "reviewed_by": "none (no second reviewer; blind-single-author)",
       "split": {
         "path": "calibration/g3/g3-03/split.json",
@@ -114,6 +138,10 @@
       "authored_by": "kapitaali <teppo@kapitaali.com>",
       "authored_on": "2026-12-10",
       "blind_to_artifact_output": true,
+      "capture": {
+        "path": "calibration/g3/g3-04/capture.meta.json",
+        "sha256": "583b66f8f96fcb3e7eb46c8a207498f9e3aa3d1461d4e54f78ca240fda6c63ef"
+      },
       "corpus": {
         "path": "calibration/g3/g3-04/corpus.jsonl",
         "sha256": "9d24b18264a82f50f3dd7c6e9da44466be43f5ccf918f83243c73821b8cfecc3"
@@ -130,6 +158,10 @@
         "sha256": "5758423d92e37d5148bd3c6c97c21e5c15498b5f23e320201bf9d7975bbfd516"
       },
       "population": "real de-identified product reviews if available, else synthetic+tagged",
+      "raw": {
+        "path": "calibration/g3/g3-04/raw.jsonl",
+        "sha256": "292729e614ec33de07ac429dbda27df29a4aa27086a852f723a5c697b2ba0ce5"
+      },
       "reviewed_by": "none (no second reviewer; blind-single-author)",
       "split": {
         "path": "calibration/g3/g3-04/split.json",
@@ -141,6 +173,10 @@
       "authored_by": "kapitaali <teppo@kapitaali.com>",
       "authored_on": "2026-12-10",
       "blind_to_artifact_output": true,
+      "capture": {
+        "path": "calibration/g3/g3-05/capture.meta.json",
+        "sha256": "9a793908f372ab17412c0914f89b45614ae20a805f486ce399fba80120a08fa4"
+      },
       "corpus": {
         "path": "calibration/g3/g3-05/corpus.jsonl",
         "sha256": "68d4ce8f55dac90fe1bb1de017d23b612fd1ee60d07b38198d1b711ca1831ea8"
@@ -157,6 +193,10 @@
         "sha256": "66bef15719fffaa60facf11be5e6d062acc7c7707259dacf762cbbeb547a6a5e"
       },
       "population": "synthetic operations alerts",
+      "raw": {
+        "path": "calibration/g3/g3-05/raw.jsonl",
+        "sha256": "b5199345bfa11de878554c4a4a9b9a7a331b4914511e1ab05906e3c733279b6b"
+      },
       "reviewed_by": "none (no second reviewer; blind-single-author)",
       "split": {
         "path": "calibration/g3/g3-05/split.json",
@@ -164,5 +204,5 @@
       }
     }
   ],
-  "stage": "freeze"
+  "stage": "capture"
 }

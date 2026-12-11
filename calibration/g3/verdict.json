@@ -1,0 +1,485 @@
+{
+  "aggregate": {
+    "brier": {
+      "ci95": [
+        0.019962,
+        0.28036
+      ],
+      "delta": 0.112001,
+      "n_sets": 5
+    },
+    "ece": {
+      "ci95": [
+        0.037866,
+        0.343403
+      ],
+      "delta": 0.165722,
+      "n_sets": 5
+    },
+    "logloss": {
+      "ci95": [
+        0.089952,
+        0.651854
+      ],
+      "delta": 0.298913,
+      "n_sets": 5
+    }
+  },
+  "apply_path": "spec/calibration_tools.py",
+  "artifact": "cal-v1:057a5a35a9d4ec71",
+  "bootstrap": {
+    "across_sets": "percentile, clusters (sets)",
+    "n": 2000,
+    "seed": 42,
+    "within_set": "percentile, rows"
+  },
+  "claim_ceiling": "the card's section 6.4 sentence for this outcome only; nothing wider",
+  "co_primary": "logloss",
+  "co_primary_disagrees": false,
+  "constants": {
+    "cross_fit_folds": 5,
+    "ece_bins": 10,
+    "excluded_fraction_limit": 0.02,
+    "log_loss_clip": 1e-06,
+    "margin": 0.02,
+    "margin_units": "absolute, in each metric's own units (E1)",
+    "min_sets": 5,
+    "per_set_guard": 0.04,
+    "per_set_guard_note": "anti-masking guard, not a multiplicity correction"
+  },
+  "corpus_manifest_sha256": "70a699085c0ac2772edab21d1aa52210994b01861e5a32a20b758853d7e48508",
+  "design": "design/W9-G3-PREREG.md (2026-12-02, ratified 2026-12-04) + erratum E1-E4",
+  "k_declared": 5,
+  "k_evaluated": 5,
+  "primary": "brier",
+  "schema": "umpire-g3-verdict/0.1",
+  "secondary": "ece",
+  "sets": [
+    {
+      "artifact": {
+        "accuracy": 0.868056,
+        "brier": 0.09867,
+        "ece": 0.076324,
+        "logloss": 0.299149
+      },
+      "attempted": 432,
+      "decoded": 432,
+      "delta_vs_raw": {
+        "brier": {
+          "ci95": [
+            -0.049965,
+            -0.013961
+          ],
+          "delta": -0.029743
+        },
+        "ece": {
+          "ci95": [
+            -0.067214,
+            -0.030587
+          ],
+          "delta": -0.053562
+        },
+        "logloss": {
+          "ci95": [
+            -1.786135,
+            -0.709058
+          ],
+          "delta": -1.218445
+        }
+      },
+      "delta_vs_t_i": {
+        "brier": {
+          "ci95": [
+            0.011844,
+            0.063573
+          ],
+          "delta": 0.036194
+        },
+        "ece": {
+          "ci95": [
+            -0.02198,
+            0.051018
+          ],
+          "delta": 0.025882
+        },
+        "logloss": {
+          "ci95": [
+            0.054274,
+            0.198692
+          ],
+          "delta": 0.123141
+        }
+      },
+      "excluded": 0,
+      "excluded_fraction": 0.0,
+      "id": "g3-01",
+      "independence": "blind-single-author",
+      "labels": [
+        "approve",
+        "request_changes",
+        "comment"
+      ],
+      "n_corpus_rows": 432,
+      "n_fit_rows": 288,
+      "n_heldout_rows": 144,
+      "per_set_seed": 20261023,
+      "population": "synthetic code-review comments",
+      "raw_top_probability": {
+        "accuracy": 0.868056,
+        "brier": 0.128413,
+        "ece": 0.129886,
+        "logloss": 1.517593
+      },
+      "status": "evaluated",
+      "t_i_cross_fitted": {
+        "accuracy": 0.868056,
+        "brier": 0.062476,
+        "ece": 0.050442,
+        "logloss": 0.176008
+      },
+      "unexpected_rows": 0
+    },
+    {
+      "artifact": {
+        "accuracy": 0.881944,
+        "brier": 0.088883,
+        "ece": 0.076899,
+        "logloss": 0.274492
+      },
+      "attempted": 432,
+      "decoded": 432,
+      "delta_vs_raw": {
+        "brier": {
+          "ci95": [
+            -0.055245,
+            0.002547
+          ],
+          "delta": -0.025874
+        },
+        "ece": {
+          "ci95": [
+            -0.081332,
+            0.016401
+          ],
+          "delta": -0.033745
+        },
+        "logloss": {
+          "ci95": [
+            -1.038542,
+            -0.297853
+          ],
+          "delta": -0.633008
+        }
+      },
+      "delta_vs_t_i": {
+        "brier": {
+          "ci95": [
+            0.002926,
+            0.023831
+          ],
+          "delta": 0.012834
+        },
+        "ece": {
+          "ci95": [
+            0.002271,
+            0.07649
+          ],
+          "delta": 0.047992
+        },
+        "logloss": {
+          "ci95": [
+            0.013692,
+            0.069368
+          ],
+          "delta": 0.040169
+        }
+      },
+      "excluded": 0,
+      "excluded_fraction": 0.0,
+      "id": "g3-02",
+      "independence": "blind-single-author",
+      "labels": [
+        "defect",
+        "feature",
+        "inquiry"
+      ],
+      "n_corpus_rows": 432,
+      "n_fit_rows": 288,
+      "n_heldout_rows": 144,
+      "per_set_seed": 20261024,
+      "population": "synthetic issue-tracker entries",
+      "raw_top_probability": {
+        "accuracy": 0.881944,
+        "brier": 0.114757,
+        "ece": 0.110644,
+        "logloss": 0.9075
+      },
+      "status": "evaluated",
+      "t_i_cross_fitted": {
+        "accuracy": 0.881944,
+        "brier": 0.076049,
+        "ece": 0.028907,
+        "logloss": 0.234322
+      },
+      "unexpected_rows": 0
+    },
+    {
+      "artifact": {
+        "accuracy": 0.930556,
+        "brier": 0.476453,
+        "ece": 0.578305,
+        "logloss": 1.249652
+      },
+      "attempted": 432,
+      "decoded": 432,
+      "delta_vs_raw": {
+        "brier": {
+          "ci95": [
+            0.256715,
+            0.328131
+          ],
+          "delta": 0.293131
+        },
+        "ece": {
+          "ci95": [
+            0.241704,
+            0.291544
+          ],
+          "delta": 0.273411
+        },
+        "logloss": {
+          "ci95": [
+            0.651409,
+            0.823035
+          ],
+          "delta": 0.739318
+        }
+      },
+      "delta_vs_t_i": {
+        "brier": {
+          "ci95": [
+            0.390448,
+            0.506222
+          ],
+          "delta": 0.448482
+        },
+        "ece": {
+          "ci95": [
+            0.466493,
+            0.603502
+          ],
+          "delta": 0.540343
+        },
+        "logloss": {
+          "ci95": [
+            0.657069,
+            1.259512
+          ],
+          "delta": 0.994018
+        }
+      },
+      "excluded": 0,
+      "excluded_fraction": 0.0,
+      "id": "g3-03",
+      "independence": "blind-single-author",
+      "labels": [
+        "policy",
+        "procedure",
+        "reference"
+      ],
+      "n_corpus_rows": 432,
+      "n_fit_rows": 288,
+      "n_heldout_rows": 144,
+      "per_set_seed": 20261025,
+      "population": "synthetic internal documents",
+      "raw_top_probability": {
+        "accuracy": 0.930556,
+        "brier": 0.183322,
+        "ece": 0.304894,
+        "logloss": 0.510334
+      },
+      "status": "evaluated",
+      "t_i_cross_fitted": {
+        "accuracy": 0.930556,
+        "brier": 0.027971,
+        "ece": 0.037962,
+        "logloss": 0.255634
+      },
+      "unexpected_rows": 0
+    },
+    {
+      "artifact": {
+        "accuracy": 0.743056,
+        "brier": 0.174889,
+        "ece": 0.14099,
+        "logloss": 0.796531
+      },
+      "attempted": 432,
+      "decoded": 432,
+      "delta_vs_raw": {
+        "brier": {
+          "ci95": [
+            -0.100677,
+            -0.028985
+          ],
+          "delta": -0.063926
+        },
+        "ece": {
+          "ci95": [
+            -0.145974,
+            -0.053828
+          ],
+          "delta": -0.100462
+        },
+        "logloss": {
+          "ci95": [
+            -1.84187,
+            -0.821717
+          ],
+          "delta": -1.330622
+        }
+      },
+      "delta_vs_t_i": {
+        "brier": {
+          "ci95": [
+            -0.021419,
+            0.057884
+          ],
+          "delta": 0.018973
+        },
+        "ece": {
+          "ci95": [
+            -0.053555,
+            0.111844
+          ],
+          "delta": 0.044786
+        },
+        "logloss": {
+          "ci95": [
+            0.004377,
+            0.404432
+          ],
+          "delta": 0.183161
+        }
+      },
+      "excluded": 0,
+      "excluded_fraction": 0.0,
+      "id": "g3-04",
+      "independence": "blind-single-author",
+      "labels": [
+        "reply",
+        "escalate",
+        "no_action"
+      ],
+      "n_corpus_rows": 432,
+      "n_fit_rows": 288,
+      "n_heldout_rows": 144,
+      "per_set_seed": 20261026,
+      "population": "real de-identified product reviews if available, else synthetic+tagged",
+      "raw_top_probability": {
+        "accuracy": 0.743056,
+        "brier": 0.238815,
+        "ece": 0.241452,
+        "logloss": 2.127153
+      },
+      "status": "evaluated",
+      "t_i_cross_fitted": {
+        "accuracy": 0.743056,
+        "brier": 0.155916,
+        "ece": 0.096205,
+        "logloss": 0.61337
+      },
+      "unexpected_rows": 0
+    },
+    {
+      "artifact": {
+        "accuracy": 0.9375,
+        "brier": 0.098429,
+        "ece": 0.19113,
+        "logloss": 0.329779
+      },
+      "attempted": 432,
+      "decoded": 432,
+      "delta_vs_raw": {
+        "brier": {
+          "ci95": [
+            0.008341,
+            0.067537
+          ],
+          "delta": 0.040155
+        },
+        "ece": {
+          "ci95": [
+            0.055129,
+            0.191808
+          ],
+          "delta": 0.136541
+        },
+        "logloss": {
+          "ci95": [
+            -0.040871,
+            0.216851
+          ],
+          "delta": 0.100317
+        }
+      },
+      "delta_vs_t_i": {
+        "brier": {
+          "ci95": [
+            0.022758,
+            0.062435
+          ],
+          "delta": 0.04352
+        },
+        "ece": {
+          "ci95": [
+            0.093848,
+            0.185502
+          ],
+          "delta": 0.169608
+        },
+        "logloss": {
+          "ci95": [
+            0.094586,
+            0.20475
+          ],
+          "delta": 0.154076
+        }
+      },
+      "excluded": 0,
+      "excluded_fraction": 0.0,
+      "id": "g3-05",
+      "independence": "blind-single-author",
+      "labels": [
+        "critical",
+        "high",
+        "low"
+      ],
+      "n_corpus_rows": 432,
+      "n_fit_rows": 288,
+      "n_heldout_rows": 144,
+      "per_set_seed": 20261027,
+      "population": "synthetic operations alerts",
+      "raw_top_probability": {
+        "accuracy": 0.9375,
+        "brier": 0.058274,
+        "ece": 0.054589,
+        "logloss": 0.229462
+      },
+      "status": "evaluated",
+      "t_i_cross_fitted": {
+        "accuracy": 0.9375,
+        "brier": 0.054909,
+        "ece": 0.021522,
+        "logloss": 0.175704
+      },
+      "unexpected_rows": 0
+    }
+  ],
+  "verdict": "FAIL",
+  "verdicts": {
+    "brier": "FAIL",
+    "ece": "FAIL",
+    "logloss": "FAIL"
+  }
+}
