@@ -1,0 +1,4337 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #002d71be)",
+      "slots": [
+        {
+          "contentHash": "sha256:aaf02ae6",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #011d66d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:0925a415",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #01964c90)",
+      "slots": [
+        {
+          "contentHash": "sha256:7dc2b378",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #01e65bfb)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd61cebb",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #02a4eeb7)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb1c6f15",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #02f5e01f)",
+      "slots": [
+        {
+          "contentHash": "sha256:05f055a4",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #03304501)",
+      "slots": [
+        {
+          "contentHash": "sha256:04defcc5",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #043d7407)",
+      "slots": [
+        {
+          "contentHash": "sha256:eff28e06",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #045333b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:6886d8a8",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #055636b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:05c2c5b1",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #05dbef95)",
+      "slots": [
+        {
+          "contentHash": "sha256:542c84f7",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #05fd4b0a)",
+      "slots": [
+        {
+          "contentHash": "sha256:72ac677a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #06228283)",
+      "slots": [
+        {
+          "contentHash": "sha256:23639b51",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #070ce46c)",
+      "slots": [
+        {
+          "contentHash": "sha256:bafe19d6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #07b5de26)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd68cdba",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #08659d5e)",
+      "slots": [
+        {
+          "contentHash": "sha256:784857a5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #088360a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:878c0ca9",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #0945e5d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:b17d2431",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #0a18a96f)",
+      "slots": [
+        {
+          "contentHash": "sha256:6dbecfbc",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #0adc72ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f661102",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #0b39d915)",
+      "slots": [
+        {
+          "contentHash": "sha256:78f8652b",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #0bc4896b)",
+      "slots": [
+        {
+          "contentHash": "sha256:634f957b",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #0bea7658)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1de96dc",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #0c75c7c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:0afdccea",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #0cc3a2c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb3781c0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #0d4b4b34)",
+      "slots": [
+        {
+          "contentHash": "sha256:40a9c0be",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #0d57311c)",
+      "slots": [
+        {
+          "contentHash": "sha256:2483eb75",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #0d8c2256)",
+      "slots": [
+        {
+          "contentHash": "sha256:72c75508",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #0de97ace)",
+      "slots": [
+        {
+          "contentHash": "sha256:f41c2f29",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #0ef3651f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b90da984",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #0f7557ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae1d0e7c",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #0f85269d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b0fdfad",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #0fa713cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:b5221b0c",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #0ff9053a)",
+      "slots": [
+        {
+          "contentHash": "sha256:20e91b7d",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #100145d2)",
+      "slots": [
+        {
+          "contentHash": "sha256:e48da54d",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #10760f72)",
+      "slots": [
+        {
+          "contentHash": "sha256:8039e386",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #1096c3f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:44a54660",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #10e16c60)",
+      "slots": [
+        {
+          "contentHash": "sha256:59c3b992",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #11a27509)",
+      "slots": [
+        {
+          "contentHash": "sha256:b383304b",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #1484ab43)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc526316",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #14cdfd33)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9dee432",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #150db156)",
+      "slots": [
+        {
+          "contentHash": "sha256:55bfedc0",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #15d09aa3)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7b19f3f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #1617c524)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef4116c5",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #16785ef3)",
+      "slots": [
+        {
+          "contentHash": "sha256:14f0a291",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #16c6962b)",
+      "slots": [
+        {
+          "contentHash": "sha256:664405d8",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #170f4dfc)",
+      "slots": [
+        {
+          "contentHash": "sha256:08a86222",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #17fb3e24)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5508154",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #190954b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:746c412f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #191cec41)",
+      "slots": [
+        {
+          "contentHash": "sha256:cdacd35f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #1aae1131)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe5bdea6",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #1ab16bdb)",
+      "slots": [
+        {
+          "contentHash": "sha256:a9738491",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #1b13b789)",
+      "slots": [
+        {
+          "contentHash": "sha256:3eaff164",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #1bb05196)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3c2e01e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #1c59f122)",
+      "slots": [
+        {
+          "contentHash": "sha256:91f09d1e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #1c72d747)",
+      "slots": [
+        {
+          "contentHash": "sha256:f81ee750",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #1d851927)",
+      "slots": [
+        {
+          "contentHash": "sha256:27fc01ed",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #1f819768)",
+      "slots": [
+        {
+          "contentHash": "sha256:c85f8a09",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #20d3d3ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac4df4e0",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #21088c40)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3efa9e3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #21382fd2)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd2294cb",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #216a07fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c0540fe",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2234b3e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:46f53357",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #230af083)",
+      "slots": [
+        {
+          "contentHash": "sha256:2cbab9b1",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #23898531)",
+      "slots": [
+        {
+          "contentHash": "sha256:3dfebf6f",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #23d4b54f)",
+      "slots": [
+        {
+          "contentHash": "sha256:26f72914",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #257b6528)",
+      "slots": [
+        {
+          "contentHash": "sha256:f91363d5",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #25ff2521)",
+      "slots": [
+        {
+          "contentHash": "sha256:826515a2",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #26677500)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2a4bbbf",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #266d4d2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0d39e37",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #267a9331)",
+      "slots": [
+        {
+          "contentHash": "sha256:821ae261",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2785790e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b90da984",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #27b7945e)",
+      "slots": [
+        {
+          "contentHash": "sha256:685434ce",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #29491baf)",
+      "slots": [
+        {
+          "contentHash": "sha256:b90da984",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2955cdb9)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b0eb93b",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #29d9e46e)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c7e7540",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #29e82701)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6986952",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2a8b5705)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e9ef8f4",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2ae153ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:4905d167",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2b25f5d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e72db86",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2b6a9a0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d35bc90",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2b87dbf1)",
+      "slots": [
+        {
+          "contentHash": "sha256:36d1a45b",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2cb0039a)",
+      "slots": [
+        {
+          "contentHash": "sha256:4d5a139d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2cbc7bc1)",
+      "slots": [
+        {
+          "contentHash": "sha256:96114a72",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2d1a3216)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf344101",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2e6a16e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca260d00",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2e7d2083)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5025bf3",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2edcc3a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:701aa554",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2ef342b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:8be7d741",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2f126d22)",
+      "slots": [
+        {
+          "contentHash": "sha256:b435127e",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2f563f4b)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0e59e91",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2f987370)",
+      "slots": [
+        {
+          "contentHash": "sha256:91a97cc2",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #2fe47ce4)",
+      "slots": [
+        {
+          "contentHash": "sha256:940bb26f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #30b032a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:dadde271",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #3194099e)",
+      "slots": [
+        {
+          "contentHash": "sha256:9be6b83c",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #31e51f25)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1ed7ea1",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #353a83c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:51d1ff8c",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #35988e2f)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7617a29",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #3710596c)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b96c257",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #375b721f)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a0ac3fc",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #38712253)",
+      "slots": [
+        {
+          "contentHash": "sha256:e433faf6",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #387919e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:83084952",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #39f6bafe)",
+      "slots": [
+        {
+          "contentHash": "sha256:160ed686",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #3bf70d18)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad0f8c4f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #3c0d2ede)",
+      "slots": [
+        {
+          "contentHash": "sha256:d304932c",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #3cc3cbbb)",
+      "slots": [
+        {
+          "contentHash": "sha256:16d1e546",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #3d4161d2)",
+      "slots": [
+        {
+          "contentHash": "sha256:172ec72f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #3d6a9366)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b492ddd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #3dd09ad8)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ed406f7",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #3df349fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce3dee51",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #3ef20154)",
+      "slots": [
+        {
+          "contentHash": "sha256:9013d4ad",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #40a9b61d)",
+      "slots": [
+        {
+          "contentHash": "sha256:987eafcf",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #417b1b1e)",
+      "slots": [
+        {
+          "contentHash": "sha256:af0e05f2",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #41ec13e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:e477f0d8",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #424d28e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:28fcdaff",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #42ce93d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c59c02e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #43befd43)",
+      "slots": [
+        {
+          "contentHash": "sha256:58899f07",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #4487e9d2)",
+      "slots": [
+        {
+          "contentHash": "sha256:08b37a8c",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #46f5a50c)",
+      "slots": [
+        {
+          "contentHash": "sha256:b06d0a23",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #49a1c013)",
+      "slots": [
+        {
+          "contentHash": "sha256:b90da984",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #4ab1cd94)",
+      "slots": [
+        {
+          "contentHash": "sha256:132ede32",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #4b4196c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:467254e3",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #4b5107de)",
+      "slots": [
+        {
+          "contentHash": "sha256:45342d59",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #4bcd9e02)",
+      "slots": [
+        {
+          "contentHash": "sha256:bdf5a5a7",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #4c0c058c)",
+      "slots": [
+        {
+          "contentHash": "sha256:07311c1f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #4cdd4c62)",
+      "slots": [
+        {
+          "contentHash": "sha256:370ceed7",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #4d8b5045)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5a6245c",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #4e012a73)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e67afc8",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #4e5214f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:b90da984",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #4e9bb7ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:d146717d",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #4ed85eaa)",
+      "slots": [
+        {
+          "contentHash": "sha256:84012cd5",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #4f4090d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:b90da984",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #4f6c965c)",
+      "slots": [
+        {
+          "contentHash": "sha256:0262c589",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #4f927bf4)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd8ea069",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #4fcef647)",
+      "slots": [
+        {
+          "contentHash": "sha256:b90da984",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #502e29e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:e22474d6",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #510177ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a7e9a41",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #51804fc5)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea77df19",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #518f245f)",
+      "slots": [
+        {
+          "contentHash": "sha256:583302ca",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #51c0a3fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:1320e9dc",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #524b3d9e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3b97e13",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #536c5738)",
+      "slots": [
+        {
+          "contentHash": "sha256:000edb91",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #548495de)",
+      "slots": [
+        {
+          "contentHash": "sha256:6d29353c",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #54d485ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:86dd9388",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #559fe411)",
+      "slots": [
+        {
+          "contentHash": "sha256:c38435db",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #55fbf1c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:29ce3d9b",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #57490c61)",
+      "slots": [
+        {
+          "contentHash": "sha256:13c72f12",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #577e47b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:a146c26a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #57b7b053)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ea10446",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #57c0af0b)",
+      "slots": [
+        {
+          "contentHash": "sha256:7666bfe0",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #588b90ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:600aa08d",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #5acd3b20)",
+      "slots": [
+        {
+          "contentHash": "sha256:d101fb99",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #5be9785e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f677d134",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #5bff0f1a)",
+      "slots": [
+        {
+          "contentHash": "sha256:0bcfd785",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #5d318b4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a75ca0e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #5d879a05)",
+      "slots": [
+        {
+          "contentHash": "sha256:7436f9ff",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #5df10511)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d6380ee",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #5e40e66e)",
+      "slots": [
+        {
+          "contentHash": "sha256:665640c8",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #5e421c6e)",
+      "slots": [
+        {
+          "contentHash": "sha256:95524a5b",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #5ec96154)",
+      "slots": [
+        {
+          "contentHash": "sha256:e820cdc0",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #5ed17aaf)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3d76560",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #5f6b2586)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e7d12f0",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #5fcfaa93)",
+      "slots": [
+        {
+          "contentHash": "sha256:577e4982",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #605396f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c81e697",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6138a4cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ad57c9f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #618d8a5d)",
+      "slots": [
+        {
+          "contentHash": "sha256:6615ee3c",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6261ef3a)",
+      "slots": [
+        {
+          "contentHash": "sha256:b34a7b49",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #62e2e519)",
+      "slots": [
+        {
+          "contentHash": "sha256:5db72775",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #63396b8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:7d8bdd58",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6394627d)",
+      "slots": [
+        {
+          "contentHash": "sha256:18d74441",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #63d1ea2f)",
+      "slots": [
+        {
+          "contentHash": "sha256:76ca6c69",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #641db46c)",
+      "slots": [
+        {
+          "contentHash": "sha256:24aced69",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6497e95c)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7d4f589",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #65fcd3a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:b90da984",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6643f587)",
+      "slots": [
+        {
+          "contentHash": "sha256:877695ad",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6719b095)",
+      "slots": [
+        {
+          "contentHash": "sha256:b90da984",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #67e0963c)",
+      "slots": [
+        {
+          "contentHash": "sha256:b848d53d",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6844021d)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5a2a7f6",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #696bad92)",
+      "slots": [
+        {
+          "contentHash": "sha256:b90da984",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #696e0d5a)",
+      "slots": [
+        {
+          "contentHash": "sha256:b894d3a4",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #69aa01e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:b90da984",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6a14286b)",
+      "slots": [
+        {
+          "contentHash": "sha256:870a5a65",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6c126713)",
+      "slots": [
+        {
+          "contentHash": "sha256:0df4e92c",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6c6b7a4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2f8d945",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6c7d06cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4fba811",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6c7d30d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:2866e195",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6cffa8e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:d585df59",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6d7921a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:598e386d",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6dbb4708)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b87546e",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6f096b51)",
+      "slots": [
+        {
+          "contentHash": "sha256:e027a19d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6f2a2344)",
+      "slots": [
+        {
+          "contentHash": "sha256:573b3d32",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6f85c91c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d2a86ee2",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #6fc30682)",
+      "slots": [
+        {
+          "contentHash": "sha256:fce772fd",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #70a15130)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb6eaf38",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #70d57278)",
+      "slots": [
+        {
+          "contentHash": "sha256:d174a962",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #7244b40c)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d6f9473",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #724bfdf2)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1249d62",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #7267a6df)",
+      "slots": [
+        {
+          "contentHash": "sha256:51d0779c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #72af60fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0a6cecc",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #7301e336)",
+      "slots": [
+        {
+          "contentHash": "sha256:881a7e5f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #73839a70)",
+      "slots": [
+        {
+          "contentHash": "sha256:56a6f081",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #739720f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3798272",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #740f1fc6)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0e76f57",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #752835ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:89ca5da7",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #75ba99c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:61bed969",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #765c6cb0)",
+      "slots": [
+        {
+          "contentHash": "sha256:0856359c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #766e3bff)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7e312f2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #771598f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f7ad024",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #77dcf6e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2111020",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #7845eeac)",
+      "slots": [
+        {
+          "contentHash": "sha256:7abc854d",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #79c97a01)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc3806f3",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #79dbaeff)",
+      "slots": [
+        {
+          "contentHash": "sha256:bbe93b79",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #7a083837)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9ffccd7",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #7a20d442)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ce26f19",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #7aa50ae1)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c8e202c",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #7ab9b6ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:77aa7e3d",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #7bffa650)",
+      "slots": [
+        {
+          "contentHash": "sha256:dfe6b28e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #7ca8defd)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e8d96b2",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #7d476872)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d512271",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #7dd62eaa)",
+      "slots": [
+        {
+          "contentHash": "sha256:30695e95",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #7e92e4ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce31f963",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #7ef11ade)",
+      "slots": [
+        {
+          "contentHash": "sha256:5fc452b3",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #7fb62ffd)",
+      "slots": [
+        {
+          "contentHash": "sha256:88c9d9b5",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #7fcbba02)",
+      "slots": [
+        {
+          "contentHash": "sha256:b089047e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #7fef03f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:3c554d43",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #800ac4c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd6810cb",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #806a244c)",
+      "slots": [
+        {
+          "contentHash": "sha256:1aaec08e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #80d9ec8e)",
+      "slots": [
+        {
+          "contentHash": "sha256:fff281c5",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #81736fef)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd4963af",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #838fc9d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1d189d7",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #839e4ebf)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a1aef75",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #842996d2)",
+      "slots": [
+        {
+          "contentHash": "sha256:8516f32d",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #843ba26c)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b1f5eb6",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #8448371a)",
+      "slots": [
+        {
+          "contentHash": "sha256:84a0f7a4",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #8458aace)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0c9db96",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #84e1b3cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0bb35a8",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #85344e42)",
+      "slots": [
+        {
+          "contentHash": "sha256:048b1960",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #8534b408)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7541b55",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #853659ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea7586fb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #85611fa2)",
+      "slots": [
+        {
+          "contentHash": "sha256:50f3257a",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #8607dc47)",
+      "slots": [
+        {
+          "contentHash": "sha256:594901b6",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #86798a93)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3de4dcf",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #86873e2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:45234a17",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #86956d4c)",
+      "slots": [
+        {
+          "contentHash": "sha256:78ad6bf2",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #86aeea6e)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f36e5f2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #870d5395)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c370f6a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #87a4fb29)",
+      "slots": [
+        {
+          "contentHash": "sha256:99f422b3",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #87bc77e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:736d9faf",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #87e05d70)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c314afd",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #8889a619)",
+      "slots": [
+        {
+          "contentHash": "sha256:21d47a6b",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #8938c811)",
+      "slots": [
+        {
+          "contentHash": "sha256:80c608d4",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #89d38dd8)",
+      "slots": [
+        {
+          "contentHash": "sha256:174c67a7",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #8a3f5a02)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7cbd5ab",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #8b51bdfd)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae78b72e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #8bc0913c)",
+      "slots": [
+        {
+          "contentHash": "sha256:b352f356",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #8ccfa234)",
+      "slots": [
+        {
+          "contentHash": "sha256:440a8985",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #8cfdb641)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b74a7b8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #8dec5e28)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef683377",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #8e9ab460)",
+      "slots": [
+        {
+          "contentHash": "sha256:0d1eccdb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #8ea7bded)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c547b3d",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #90e76683)",
+      "slots": [
+        {
+          "contentHash": "sha256:b5abadc3",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #91b2cce8)",
+      "slots": [
+        {
+          "contentHash": "sha256:33390306",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #93a257be)",
+      "slots": [
+        {
+          "contentHash": "sha256:be88fd8c",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #9490096a)",
+      "slots": [
+        {
+          "contentHash": "sha256:74ba179e",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #965d82ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:535d9c45",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #96a8b8e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:44708fe2",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #96ec0c5d)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe19be12",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #97c4bc68)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0aedc38",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #995560b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:b90da984",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #9a293dea)",
+      "slots": [
+        {
+          "contentHash": "sha256:38670786",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #9ad840ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:b90da984",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #9b7799fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2f85519",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #9c1c8cea)",
+      "slots": [
+        {
+          "contentHash": "sha256:131162e4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #9c34f2fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:0d9b906b",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #9d4e7b43)",
+      "slots": [
+        {
+          "contentHash": "sha256:8aa6f48d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #9e027ada)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1ace339",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #9ee500b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c8327b2",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #9f7e738f)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb9e5838",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #9f8bcfab)",
+      "slots": [
+        {
+          "contentHash": "sha256:9cd90b0f",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #9fa407fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e58d8c9",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #a0b38182)",
+      "slots": [
+        {
+          "contentHash": "sha256:a67e1c6e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #a142a6c1)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd7a8c46",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #a145e12d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea2c456a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #a22e396b)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7becf92",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #a2e7debe)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb09ad29",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #a36935e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe70daa6",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #a385030d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3dec3772",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #a3a943a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:d35792cc",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #a3b23f69)",
+      "slots": [
+        {
+          "contentHash": "sha256:141532b5",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #a3ec0a50)",
+      "slots": [
+        {
+          "contentHash": "sha256:4244320a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #a41d6d51)",
+      "slots": [
+        {
+          "contentHash": "sha256:c2fec5a1",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #a505e3fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c374a34",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #a5a67d59)",
+      "slots": [
+        {
+          "contentHash": "sha256:1640522b",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #a68ebed1)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f48ad22",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #a73c45fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:42f86d6f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #a88c7dc4)",
+      "slots": [
+        {
+          "contentHash": "sha256:50b08caa",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #ac482543)",
+      "slots": [
+        {
+          "contentHash": "sha256:615aa756",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #ad96b01d)",
+      "slots": [
+        {
+          "contentHash": "sha256:b90da984",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #adb4d5d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:f79478af",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #aef002d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:f87cd98b",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #af0aba1e)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ecd9012",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #af1c5751)",
+      "slots": [
+        {
+          "contentHash": "sha256:41148c15",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #af852dfb)",
+      "slots": [
+        {
+          "contentHash": "sha256:386b4202",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #afdfb414)",
+      "slots": [
+        {
+          "contentHash": "sha256:2cbdc392",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #afe4252b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b214535",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #b0077590)",
+      "slots": [
+        {
+          "contentHash": "sha256:e609cb9e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #b0a7ebcf)",
+      "slots": [
+        {
+          "contentHash": "sha256:05ac2083",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #b0e67287)",
+      "slots": [
+        {
+          "contentHash": "sha256:8eae7ef3",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #b20fe8d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:6742681a",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #b6c76307)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ffdd5fc",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #b7088310)",
+      "slots": [
+        {
+          "contentHash": "sha256:67c438ac",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #b812507d)",
+      "slots": [
+        {
+          "contentHash": "sha256:fce8c3cf",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #b82ee5ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:69b5e17b",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #b838b7eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:e585dc72",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #b97017cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:631711b7",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #b97c48f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:662d75dc",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #b998127d)",
+      "slots": [
+        {
+          "contentHash": "sha256:053a3123",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #b99ca75a)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7a487c7",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #ba54ea38)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc1e2537",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #ba809668)",
+      "slots": [
+        {
+          "contentHash": "sha256:a359fa47",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #ba993ed5)",
+      "slots": [
+        {
+          "contentHash": "sha256:e188e3b5",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #bb66dd07)",
+      "slots": [
+        {
+          "contentHash": "sha256:98b41756",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #bc46a26b)",
+      "slots": [
+        {
+          "contentHash": "sha256:7fe114b4",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #bc9e7867)",
+      "slots": [
+        {
+          "contentHash": "sha256:322b19fc",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #be52b2b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b721239",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #be731c40)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9aa2571",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #bed461cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2bfe2ca",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #bfb3d25b)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f01844a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #c199d42b)",
+      "slots": [
+        {
+          "contentHash": "sha256:965b63bf",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #c22dacec)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ea1e4ce",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #c407eb7e)",
+      "slots": [
+        {
+          "contentHash": "sha256:68bc0a69",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #c40e55df)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a4cfb2e",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #c41c1d3f)",
+      "slots": [
+        {
+          "contentHash": "sha256:f935046b",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #c4b08507)",
+      "slots": [
+        {
+          "contentHash": "sha256:b90da984",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #c65124c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:0af6fee5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #c7388751)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5521aa1",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #c7ba0dd5)",
+      "slots": [
+        {
+          "contentHash": "sha256:bfdf516e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #c7faef0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:80ecfe32",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #cbc9c6da)",
+      "slots": [
+        {
+          "contentHash": "sha256:04f3b7d1",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #cbfedfb7)",
+      "slots": [
+        {
+          "contentHash": "sha256:60815178",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #cc3cb719)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f86e008",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #cc8c14f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:50873ce4",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #cd3ccedf)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0cd2adc",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #cd9e21d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:1349fc8e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #ce05e9bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:629f6371",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #cebb4f57)",
+      "slots": [
+        {
+          "contentHash": "sha256:1354ee86",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #cec7c1b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:53732fbb",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #ced2556a)",
+      "slots": [
+        {
+          "contentHash": "sha256:19131642",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #cee63749)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a038cdc",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #d0380dfc)",
+      "slots": [
+        {
+          "contentHash": "sha256:7fa3cc96",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #d1437da6)",
+      "slots": [
+        {
+          "contentHash": "sha256:66998205",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #d1d0ca6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c1df77b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #d2a37755)",
+      "slots": [
+        {
+          "contentHash": "sha256:e19c853f",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #d32a7390)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7f44108",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #d32ff5f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:eaabe46d",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #d3f72978)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf72e963",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #d501bc60)",
+      "slots": [
+        {
+          "contentHash": "sha256:078ca845",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #d54830e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:af480015",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #d5f378f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:40b3152c",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #d69abac7)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5957c94",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #d6aa5af0)",
+      "slots": [
+        {
+          "contentHash": "sha256:b251e9fa",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #d767c8ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:d2f223f7",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #d7e74b0a)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a9f793c",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #d820a461)",
+      "slots": [
+        {
+          "contentHash": "sha256:eea7d138",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #d83dbb76)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f0a7ac2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #d9ad16a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:89573d45",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #da46973a)",
+      "slots": [
+        {
+          "contentHash": "sha256:efdcfab6",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #db869116)",
+      "slots": [
+        {
+          "contentHash": "sha256:efb37bb7",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #dc0e01bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:6d30a634",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #dc164af8)",
+      "slots": [
+        {
+          "contentHash": "sha256:50e19250",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #dc39c3dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:0fa76d0f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #dcdeec7a)",
+      "slots": [
+        {
+          "contentHash": "sha256:7245d674",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #dd99fd56)",
+      "slots": [
+        {
+          "contentHash": "sha256:3cc31cd6",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #de93b0b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c11e922",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #defa7279)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7f17beb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #df9a95a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:48b662a1",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #dfd94c8e)",
+      "slots": [
+        {
+          "contentHash": "sha256:71cf8686",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e05fdbc2)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a2d6fbd",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e095412f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b99f51bd",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e0cce042)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0c21f38",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e112ded6)",
+      "slots": [
+        {
+          "contentHash": "sha256:96bea9b0",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e112e06a)",
+      "slots": [
+        {
+          "contentHash": "sha256:a7297a50",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e1cca978)",
+      "slots": [
+        {
+          "contentHash": "sha256:9873b0a9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e1d33eae)",
+      "slots": [
+        {
+          "contentHash": "sha256:44493402",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e1ec9917)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa7428f1",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e24370c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:b21b668b",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e244a4a3)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d0dc327",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e2933630)",
+      "slots": [
+        {
+          "contentHash": "sha256:c334ffde",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e2a85b43)",
+      "slots": [
+        {
+          "contentHash": "sha256:f705b5cf",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e2c855d2)",
+      "slots": [
+        {
+          "contentHash": "sha256:2746e7da",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e3691a13)",
+      "slots": [
+        {
+          "contentHash": "sha256:3074e1db",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e48f97a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:e481570f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e69dc2fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:628f117c",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e6b54568)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea7c79b2",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e714fac7)",
+      "slots": [
+        {
+          "contentHash": "sha256:d60dd8f1",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e85fe10e)",
+      "slots": [
+        {
+          "contentHash": "sha256:7cfade8c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #e9cf52cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:072b3a90",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #eab861ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:0739a4d0",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #eac06cd9)",
+      "slots": [
+        {
+          "contentHash": "sha256:3765fcb8",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #eb65ce7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:e41f0a84",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #eb870378)",
+      "slots": [
+        {
+          "contentHash": "sha256:d99a914a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #ec42291b)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa7d77b5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #ecfa8365)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e10e9db",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #edff25ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:c838614a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #ee6e8027)",
+      "slots": [
+        {
+          "contentHash": "sha256:31bb6814",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #ee9f098b)",
+      "slots": [
+        {
+          "contentHash": "sha256:28c93ab7",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #eececa03)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5648322",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #ef914c4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b90da984",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #efb16e0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d2739c12",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #efc52d4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3cccdd1",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #efd174a3)",
+      "slots": [
+        {
+          "contentHash": "sha256:68efa504",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #f1e22ae6)",
+      "slots": [
+        {
+          "contentHash": "sha256:00233774",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #f2f9d047)",
+      "slots": [
+        {
+          "contentHash": "sha256:cadacb54",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #f30ad525)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c65f35d",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #f34885e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:626d8e1a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #f5112612)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2c6e88a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #f587c1f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7cfa99c",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #f639fa0e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7aeaa44",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #f663c40c)",
+      "slots": [
+        {
+          "contentHash": "sha256:12c8fbaf",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #f6a217aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:81a45500",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #f7bed624)",
+      "slots": [
+        {
+          "contentHash": "sha256:4d987c78",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #f7db5be5)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2f4b1e6",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #f8563492)",
+      "slots": [
+        {
+          "contentHash": "sha256:83c517f8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #f9bbdbd6)",
+      "slots": [
+        {
+          "contentHash": "sha256:da4bc7c0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #faaf92e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:df8ed581",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #fab35b2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:4cea9b84",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #fb95b3f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:77a49a72",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #fc23e2f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3a88507",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #fe479240)",
+      "slots": [
+        {
+          "contentHash": "sha256:4fd92a26",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #fe938a83)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b12f19f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #ff8a81ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f1741f2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve\",\"comment\",\"request_changes\"],\"state\":{\"text\":\"Read the message and choose exactly one of: approve, #ffdcef0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:30ae99a0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 432,
+    "declared_slots": 432,
+    "re_decides": 0
+  }
+}
