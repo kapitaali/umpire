@@ -1,0 +1,4337 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#000c641c)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f2298b7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#01309ebd)",
+      "slots": [
+        {
+          "contentHash": "sha256:a33f348a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#01bd820e)",
+      "slots": [
+        {
+          "contentHash": "sha256:38b4c4e4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#01f30cca)",
+      "slots": [
+        {
+          "contentHash": "sha256:2aa82770",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#024d269a)",
+      "slots": [
+        {
+          "contentHash": "sha256:64c5368f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#0334ed6c)",
+      "slots": [
+        {
+          "contentHash": "sha256:10dcf6af",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#03a7090f)",
+      "slots": [
+        {
+          "contentHash": "sha256:3199d8da",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#03d2ba8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ae369b5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#03eb5fb1)",
+      "slots": [
+        {
+          "contentHash": "sha256:9846d875",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#045e75f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:54384eb0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#0506120c)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad3df560",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#052ee06b)",
+      "slots": [
+        {
+          "contentHash": "sha256:04337d4d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#0561f6b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:af74e32c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#05773199)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb574795",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#067f90e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb86d6d4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#07669bdb)",
+      "slots": [
+        {
+          "contentHash": "sha256:6bc18524",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#07784f60)",
+      "slots": [
+        {
+          "contentHash": "sha256:79164820",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#07b80606)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee84311e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#07d98e8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:c91e6c86",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#07e786ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:99073955",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#0864fb7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:63421311",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#08a7a466)",
+      "slots": [
+        {
+          "contentHash": "sha256:1723a0e2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#08ed0a1b)",
+      "slots": [
+        {
+          "contentHash": "sha256:37265341",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#0aa25478)",
+      "slots": [
+        {
+          "contentHash": "sha256:92010976",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#0b1d2f67)",
+      "slots": [
+        {
+          "contentHash": "sha256:6bf67953",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#0b6a07a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:29ed00f0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#0d72629d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8e64694",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#0d83863e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f825f9a2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#0ecfe13c)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0ba8b6f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#0fcfeafe)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f0bb93e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#101b180b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6494fe9a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#110072c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:65f0b5d1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#11336234)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d288e28",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#116db52e)",
+      "slots": [
+        {
+          "contentHash": "sha256:5c861a36",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#126e6fed)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e19e042",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#131535dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:65aa20eb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#136bd91f)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0f78b94",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#1419de4c)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a51a4de",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#141fbd8f)",
+      "slots": [
+        {
+          "contentHash": "sha256:77760adb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#142a3fac)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc365cd2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#14774bf5)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa564c76",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#1589cf1f)",
+      "slots": [
+        {
+          "contentHash": "sha256:292f4899",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#15ab9691)",
+      "slots": [
+        {
+          "contentHash": "sha256:20e99659",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#1634affe)",
+      "slots": [
+        {
+          "contentHash": "sha256:a27657c8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#1729ed4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe465936",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#17ac817f)",
+      "slots": [
+        {
+          "contentHash": "sha256:631ab15d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#18456c35)",
+      "slots": [
+        {
+          "contentHash": "sha256:a78b5f70",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#18a81c06)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c750b96",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#1aee109d)",
+      "slots": [
+        {
+          "contentHash": "sha256:f88ccc4e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#1b9f1461)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c685665",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#1bf78818)",
+      "slots": [
+        {
+          "contentHash": "sha256:9dbbd606",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#1c3f79ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d09a9c0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#1d261434)",
+      "slots": [
+        {
+          "contentHash": "sha256:77b9c189",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#1dddb308)",
+      "slots": [
+        {
+          "contentHash": "sha256:35a9a182",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#1ddee9ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:8bedc735",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#1e55fd9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:4684bac1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#1e7f2914)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3d695e2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#1fc90973)",
+      "slots": [
+        {
+          "contentHash": "sha256:90902660",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#20d4ebd1)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b1e4254",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#20ffadce)",
+      "slots": [
+        {
+          "contentHash": "sha256:b73ab854",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#217ecf09)",
+      "slots": [
+        {
+          "contentHash": "sha256:78d1c805",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#22cf3959)",
+      "slots": [
+        {
+          "contentHash": "sha256:033bd927",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#23168314)",
+      "slots": [
+        {
+          "contentHash": "sha256:b04e6377",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#24f9211d)",
+      "slots": [
+        {
+          "contentHash": "sha256:72a2318f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2605cd84)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b2041a7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#265b6d81)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e0075b6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#273cd568)",
+      "slots": [
+        {
+          "contentHash": "sha256:68d1f488",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2768762b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3764dfc8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#278adc25)",
+      "slots": [
+        {
+          "contentHash": "sha256:85f0e9f7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2820a224)",
+      "slots": [
+        {
+          "contentHash": "sha256:324f1560",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#287668a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b94f7e2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2965776a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ca2f9d0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#29dd8e2c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d17aba48",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#29e89823)",
+      "slots": [
+        {
+          "contentHash": "sha256:41361e9c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#29f5909e)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f6e758b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2a0ff940)",
+      "slots": [
+        {
+          "contentHash": "sha256:96eaed6d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2b7f210c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e9919ff",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2b8b8c78)",
+      "slots": [
+        {
+          "contentHash": "sha256:525c0b65",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2ba982fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa869061",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2c15bf6d)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f3958cc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2c172fdd)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0608aa5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2c245d18)",
+      "slots": [
+        {
+          "contentHash": "sha256:f99cce0a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2cc00c2a)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8915f94",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2d4bef24)",
+      "slots": [
+        {
+          "contentHash": "sha256:516dd85b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2dd643a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:755e7033",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2dde6e60)",
+      "slots": [
+        {
+          "contentHash": "sha256:612c85b9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2de431dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2d128a4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2e1e60f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae34a4d7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2e3aa046)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa4ca59f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2e62b29a)",
+      "slots": [
+        {
+          "contentHash": "sha256:80fba549",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2e69ee70)",
+      "slots": [
+        {
+          "contentHash": "sha256:e51551c5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2f0138c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:7004f5c2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2f278c71)",
+      "slots": [
+        {
+          "contentHash": "sha256:709a5bc9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2f310936)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b6ec1e3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#2fab579b)",
+      "slots": [
+        {
+          "contentHash": "sha256:94c028d6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#30207315)",
+      "slots": [
+        {
+          "contentHash": "sha256:0107ade8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#312413e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:26a19fbf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3128a0f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:013a1003",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#314ec7cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c2c418a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#331d291a)",
+      "slots": [
+        {
+          "contentHash": "sha256:1014c826",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3325cf6d)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e7377d4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3358ccdf)",
+      "slots": [
+        {
+          "contentHash": "sha256:f52638a6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3517708b)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1e38da5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#379546d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e4ed6b8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3811c3eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:08165a6c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#38e52bae)",
+      "slots": [
+        {
+          "contentHash": "sha256:15246541",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#39ce1553)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8a653d6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#39d1303a)",
+      "slots": [
+        {
+          "contentHash": "sha256:98c1a2aa",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3a8b294a)",
+      "slots": [
+        {
+          "contentHash": "sha256:e62c2774",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3ab25d2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1f44317",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3b32cc2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:03058fe7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3bcaf472)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff80553a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3c080c02)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ca05b4b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3c8cb654)",
+      "slots": [
+        {
+          "contentHash": "sha256:58ada841",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3cb9b867)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd8d374e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3cee4319)",
+      "slots": [
+        {
+          "contentHash": "sha256:71c47f6f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3d4fb43f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4e273e2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3d81419c)",
+      "slots": [
+        {
+          "contentHash": "sha256:47caed47",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3ded5a8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa21d9a9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3ec3816e)",
+      "slots": [
+        {
+          "contentHash": "sha256:d15bc378",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3edabfce)",
+      "slots": [
+        {
+          "contentHash": "sha256:39183d4c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#3ff78f94)",
+      "slots": [
+        {
+          "contentHash": "sha256:6de15552",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#404f39ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:89fdf604",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#411dbe35)",
+      "slots": [
+        {
+          "contentHash": "sha256:485667fe",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#41560812)",
+      "slots": [
+        {
+          "contentHash": "sha256:7bbb64b2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#418d6483)",
+      "slots": [
+        {
+          "contentHash": "sha256:79acb535",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#41a99499)",
+      "slots": [
+        {
+          "contentHash": "sha256:aff86f8c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#44dd3f56)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8778778",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#44e27bb1)",
+      "slots": [
+        {
+          "contentHash": "sha256:30211c88",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#47583be3)",
+      "slots": [
+        {
+          "contentHash": "sha256:47a60cdf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#476a6e71)",
+      "slots": [
+        {
+          "contentHash": "sha256:79e398fe",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#488c20fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f9115c2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#48bb739c)",
+      "slots": [
+        {
+          "contentHash": "sha256:c2147414",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#48f5a1a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd2f4f20",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#49f747d2)",
+      "slots": [
+        {
+          "contentHash": "sha256:bcae642c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#4aeaac4c)",
+      "slots": [
+        {
+          "contentHash": "sha256:a10f037d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#4bbe0ec8)",
+      "slots": [
+        {
+          "contentHash": "sha256:8fc00aff",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#4c0c39f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a673256",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#4c3d610f)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2f3c1e1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#4d9eda1a)",
+      "slots": [
+        {
+          "contentHash": "sha256:063766ad",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#4e1e6bf9)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4667319",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#4eaa1e6f)",
+      "slots": [
+        {
+          "contentHash": "sha256:105d0b1c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#4eac829f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b452ffcb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#4f066c38)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec2bc58a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#5148118d)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b9386ad",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#51631b4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f07ee79",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#516465af)",
+      "slots": [
+        {
+          "contentHash": "sha256:94ea5b69",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#52bf8d9f)",
+      "slots": [
+        {
+          "contentHash": "sha256:599fef19",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#53a7a332)",
+      "slots": [
+        {
+          "contentHash": "sha256:cff94751",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#5466bb40)",
+      "slots": [
+        {
+          "contentHash": "sha256:ba63184f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#54773aee)",
+      "slots": [
+        {
+          "contentHash": "sha256:ffd7da6c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#55381672)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ee386ac",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#56586dff)",
+      "slots": [
+        {
+          "contentHash": "sha256:26bbfb66",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#57953bb1)",
+      "slots": [
+        {
+          "contentHash": "sha256:815e3429",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#57a5c031)",
+      "slots": [
+        {
+          "contentHash": "sha256:4440c2aa",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#5807e1a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:601fd254",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#584d7fda)",
+      "slots": [
+        {
+          "contentHash": "sha256:9976853c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#589d4574)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ee4e4a6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#5a7b7524)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ccee786",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#5a95cbaf)",
+      "slots": [
+        {
+          "contentHash": "sha256:3750c8aa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#5ab33e89)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c49a54a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#5b94ad45)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b2e314e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#5ba0e2eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:276d710b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#5bd01945)",
+      "slots": [
+        {
+          "contentHash": "sha256:48f91a39",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#5ccdc619)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa1694c7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#5cfc4472)",
+      "slots": [
+        {
+          "contentHash": "sha256:45187744",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#5d7629ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e7a0906",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#5dd80195)",
+      "slots": [
+        {
+          "contentHash": "sha256:1352bd3b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#5e5f156d)",
+      "slots": [
+        {
+          "contentHash": "sha256:03abb090",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#5e9e7f1f)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec752a61",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#5f9d2d96)",
+      "slots": [
+        {
+          "contentHash": "sha256:1bfb0837",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#5fd48c44)",
+      "slots": [
+        {
+          "contentHash": "sha256:b494ef34",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#60f9c0b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:9526dcad",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#61b994ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:e850582e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#62ea6582)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd692efe",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#63151d00)",
+      "slots": [
+        {
+          "contentHash": "sha256:48e09e0b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#636750b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d3c9477",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#642311f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:1fd675ad",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#64263b04)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9e7861b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#65d228ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9b6047a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#65f8e444)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f45877e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#660d72c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:62ad617d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#660ec563)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e7fa365",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#66d4e2dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7371c72",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#66ecd8ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:d2fc418b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#676648a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:e13286c4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#677408b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:d896e32e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#6887f9b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:08b11f46",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#68fabed6)",
+      "slots": [
+        {
+          "contentHash": "sha256:b088f01e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#6a039ca2)",
+      "slots": [
+        {
+          "contentHash": "sha256:748737b4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#6a4d3d54)",
+      "slots": [
+        {
+          "contentHash": "sha256:73e8f91f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#6a8fe172)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a189662",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#6be68160)",
+      "slots": [
+        {
+          "contentHash": "sha256:34bc610a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#6c38bfd6)",
+      "slots": [
+        {
+          "contentHash": "sha256:e621c974",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#6c3c2bc5)",
+      "slots": [
+        {
+          "contentHash": "sha256:a123a439",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#6c5ada37)",
+      "slots": [
+        {
+          "contentHash": "sha256:057b67a3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#70bafc91)",
+      "slots": [
+        {
+          "contentHash": "sha256:0611c92b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#711b377c)",
+      "slots": [
+        {
+          "contentHash": "sha256:ba4be11d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#71f0076d)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e07fd87",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#724157ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa8914dc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#72c3684b)",
+      "slots": [
+        {
+          "contentHash": "sha256:791e6d65",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#732ba0b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f2c923e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#7445b80c)",
+      "slots": [
+        {
+          "contentHash": "sha256:97612b65",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#750c31b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:768bfab3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#760ab1ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:617d8ee1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#7646aa2f)",
+      "slots": [
+        {
+          "contentHash": "sha256:84eab87f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#78536c55)",
+      "slots": [
+        {
+          "contentHash": "sha256:83aab334",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#795cdea8)",
+      "slots": [
+        {
+          "contentHash": "sha256:f057f993",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#7ae31f67)",
+      "slots": [
+        {
+          "contentHash": "sha256:85434401",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#7b36e8a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:583f27af",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#7b4e25ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:aecb87f2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#7b915c65)",
+      "slots": [
+        {
+          "contentHash": "sha256:8241a6e8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#7ba7e8ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:24be6bb3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#7bbe17f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:8576892b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#7ce54c68)",
+      "slots": [
+        {
+          "contentHash": "sha256:68f83b48",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#7e87108e)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ed8ab69",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#7f52b1e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a2b141d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#7f84dfcc)",
+      "slots": [
+        {
+          "contentHash": "sha256:acd10437",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#7fb35e61)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7df28d4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#805db65d)",
+      "slots": [
+        {
+          "contentHash": "sha256:f6cb8b2c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#813eed0e)",
+      "slots": [
+        {
+          "contentHash": "sha256:31004125",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#81efc8f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:45c41083",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#82a3bf66)",
+      "slots": [
+        {
+          "contentHash": "sha256:355dbe3d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#82ea2cc4)",
+      "slots": [
+        {
+          "contentHash": "sha256:d2b5951b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#84c88880)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5d634b7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#84ebce61)",
+      "slots": [
+        {
+          "contentHash": "sha256:c593f04f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#85e5915d)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc8cec97",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#8693dbb3)",
+      "slots": [
+        {
+          "contentHash": "sha256:2708028f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#86c39f43)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce6ae0fa",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#8737b67f)",
+      "slots": [
+        {
+          "contentHash": "sha256:905d25d5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#87419a70)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f73f0b7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#88d1d824)",
+      "slots": [
+        {
+          "contentHash": "sha256:98fcfbe5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#8946bb76)",
+      "slots": [
+        {
+          "contentHash": "sha256:40208759",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#8ab62699)",
+      "slots": [
+        {
+          "contentHash": "sha256:e700caf8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#8b9b87c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:78b86de7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#8dea535d)",
+      "slots": [
+        {
+          "contentHash": "sha256:59435aa9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#8e4e474d)",
+      "slots": [
+        {
+          "contentHash": "sha256:0fbd2966",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#8f6195b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:9fa1e4ae",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#90bf1ccc)",
+      "slots": [
+        {
+          "contentHash": "sha256:9cb55f49",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#91260f5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:72089221",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#92491979)",
+      "slots": [
+        {
+          "contentHash": "sha256:10bb244e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#927794d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:4da23260",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#92e4753c)",
+      "slots": [
+        {
+          "contentHash": "sha256:54bd579e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#932fd257)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d9f3abb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#933391ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:e80be207",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#9333c7fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7dcab50",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#93694aec)",
+      "slots": [
+        {
+          "contentHash": "sha256:d98d19b2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#93b8a5d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:826acf87",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#960ee76c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e001b3c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#988439ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:8328d4e3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#99175226)",
+      "slots": [
+        {
+          "contentHash": "sha256:39355cfe",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#9987beb7)",
+      "slots": [
+        {
+          "contentHash": "sha256:5bcaa57b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#99d05ad6)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d7c9be8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#99d80de3)",
+      "slots": [
+        {
+          "contentHash": "sha256:2409eff8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#9a0bd99d)",
+      "slots": [
+        {
+          "contentHash": "sha256:e333cb6a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#9a4a0c01)",
+      "slots": [
+        {
+          "contentHash": "sha256:583dcf6c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#9c1b06ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f9cb2c6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#9ca3ca23)",
+      "slots": [
+        {
+          "contentHash": "sha256:082d87c9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#9d1aad2f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9e75e8c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#9ebae672)",
+      "slots": [
+        {
+          "contentHash": "sha256:3c6b7ebb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#9ec56c02)",
+      "slots": [
+        {
+          "contentHash": "sha256:992590a0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#9f00710c)",
+      "slots": [
+        {
+          "contentHash": "sha256:30799602",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#9f00ebe8)",
+      "slots": [
+        {
+          "contentHash": "sha256:24ee3461",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#9f6816fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:c2c48b00",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#9fc03321)",
+      "slots": [
+        {
+          "contentHash": "sha256:f59f877a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#a124a92d)",
+      "slots": [
+        {
+          "contentHash": "sha256:00a5b26b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#a1b11bcc)",
+      "slots": [
+        {
+          "contentHash": "sha256:2831b283",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#a1c3c22d)",
+      "slots": [
+        {
+          "contentHash": "sha256:965675ca",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#a21df3a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ca3ac62",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#a2c3df2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:82c049ea",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#a351695a)",
+      "slots": [
+        {
+          "contentHash": "sha256:2019171d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#a35313c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:778752c9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#a4b176e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:05377c5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#a4cb7e3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ea294ab",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#a4f0244b)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e521cc4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#a575541c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e5072c1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#a58f5d51)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc489f4d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#a8b491c0)",
+      "slots": [
+        {
+          "contentHash": "sha256:efe14585",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#a9e6a112)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a79babf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#aa2428ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:6717ebc7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#aa9c8b2f)",
+      "slots": [
+        {
+          "contentHash": "sha256:12491b8c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ab16d697)",
+      "slots": [
+        {
+          "contentHash": "sha256:3dcf1661",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#aba99b9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a79c7db3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#abc0df71)",
+      "slots": [
+        {
+          "contentHash": "sha256:9dc4b685",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ac4f1e59)",
+      "slots": [
+        {
+          "contentHash": "sha256:a7f533fd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ae42e5ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:83cdfe53",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#af2b9a1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea3614b8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#af354340)",
+      "slots": [
+        {
+          "contentHash": "sha256:59d78dad",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#b020f271)",
+      "slots": [
+        {
+          "contentHash": "sha256:771f32e4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#b0579598)",
+      "slots": [
+        {
+          "contentHash": "sha256:1af5b160",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#b10f7b0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:96061fbe",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#b4117028)",
+      "slots": [
+        {
+          "contentHash": "sha256:fdeb89e8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#b45a5e08)",
+      "slots": [
+        {
+          "contentHash": "sha256:c2295d2f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#b51bca28)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a44a862",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#b548a98e)",
+      "slots": [
+        {
+          "contentHash": "sha256:572b39b5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#b756ea25)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b1c0976",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#b890120e)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ae1a028",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#b8944f78)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e22e0f0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#b91d6b0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:72a8d82d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#b925c01f)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c3cd93d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#bb5a062e)",
+      "slots": [
+        {
+          "contentHash": "sha256:df2e236b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#bb5ea79c)",
+      "slots": [
+        {
+          "contentHash": "sha256:a85ad6ba",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#bbc0ce8e)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb93a2c6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#bc9b00ea)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5569acc",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#bcc5e007)",
+      "slots": [
+        {
+          "contentHash": "sha256:9829d3a4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#bcf8426f)",
+      "slots": [
+        {
+          "contentHash": "sha256:bff83a67",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#bd7524b1)",
+      "slots": [
+        {
+          "contentHash": "sha256:efe64cb5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#bdd4a2b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a8efac4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#be0463da)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f78b102",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#bf5d96c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:4cf7ac96",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c01fe2a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:10d1dd76",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c24ed730)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f9fc31f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c326a0d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:8355e330",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c3c09c15)",
+      "slots": [
+        {
+          "contentHash": "sha256:bccba936",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c4028383)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4859b81",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c4115688)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f8c1b49",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c43232d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ec54fd6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c4f15e07)",
+      "slots": [
+        {
+          "contentHash": "sha256:f677e019",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c56c6ae0)",
+      "slots": [
+        {
+          "contentHash": "sha256:87453be3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c5d4cb20)",
+      "slots": [
+        {
+          "contentHash": "sha256:19d489dc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c63f1017)",
+      "slots": [
+        {
+          "contentHash": "sha256:aeb9c1b2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c6780754)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3538947",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c7a07155)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb0b9073",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c7c3bae6)",
+      "slots": [
+        {
+          "contentHash": "sha256:44b87fb7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c81df4e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:b231e7e3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c896128f)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e03848a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c8fa778c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2ba0b50",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c97fcf59)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f5252f7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c9c07486)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e168b5e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#c9d7d2fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:2470eb01",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ca126a18)",
+      "slots": [
+        {
+          "contentHash": "sha256:e27c3272",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#cafcec1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:f606ee95",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#cafe6eb2)",
+      "slots": [
+        {
+          "contentHash": "sha256:427dfe02",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#cbf00fc0)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f0920a8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#cda68274)",
+      "slots": [
+        {
+          "contentHash": "sha256:06226101",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ce62dc09)",
+      "slots": [
+        {
+          "contentHash": "sha256:07455229",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ce809ca9)",
+      "slots": [
+        {
+          "contentHash": "sha256:99f8dc74",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d00db7c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:bae9ab70",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d03447e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:10d7d5f3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d09d4a67)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c8b0bb3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d137083b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac2361f6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d1743dd9)",
+      "slots": [
+        {
+          "contentHash": "sha256:dfbf8294",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d19942f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:4746fd71",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d1c46b16)",
+      "slots": [
+        {
+          "contentHash": "sha256:305c6398",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d3190b37)",
+      "slots": [
+        {
+          "contentHash": "sha256:49fafe23",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d35117d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:04733d47",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d3b8ea55)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd227420",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d3d669d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:f74ab6bb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d3de7f61)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce3c37cc",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d41382a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0583b58",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d41f1147)",
+      "slots": [
+        {
+          "contentHash": "sha256:07bf8a87",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d481ac7f)",
+      "slots": [
+        {
+          "contentHash": "sha256:651cde82",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d499fa81)",
+      "slots": [
+        {
+          "contentHash": "sha256:97042a11",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d49ef874)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff6042fd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d4aa0177)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0c3709d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d5446899)",
+      "slots": [
+        {
+          "contentHash": "sha256:8006b246",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d69f4144)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef95e87d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d7259b57)",
+      "slots": [
+        {
+          "contentHash": "sha256:41947014",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d7ace5a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4ebab8c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d86e90fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:b307b224",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d889b495)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e08907e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d89adb60)",
+      "slots": [
+        {
+          "contentHash": "sha256:989e6588",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d8d54d12)",
+      "slots": [
+        {
+          "contentHash": "sha256:a28449d8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d952de13)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0bd6ad1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#d9e4dfaa)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee2444b3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#da8415db)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0b11eed",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#daf1ba46)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6d333cd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#db3670ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3483469",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#db616c5d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed71f485",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#dbb59418)",
+      "slots": [
+        {
+          "contentHash": "sha256:b5ebde98",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#dd287e5f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e41ea081",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#dd754fd2)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ef1797b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ddc2614c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d6adf836",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#de208e92)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd85d4cb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ded30d19)",
+      "slots": [
+        {
+          "contentHash": "sha256:290ce384",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#df1ca412)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca1c3839",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#df5926f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:68eea206",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#dfdebde6)",
+      "slots": [
+        {
+          "contentHash": "sha256:755dc8d0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#e009f4e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:e04d33df",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#e05a1d76)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb4c917c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#e183820b)",
+      "slots": [
+        {
+          "contentHash": "sha256:db7ad669",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#e1b1f3c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:67600f75",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#e3754390)",
+      "slots": [
+        {
+          "contentHash": "sha256:9130840f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#e4e0c241)",
+      "slots": [
+        {
+          "contentHash": "sha256:a78348de",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#e52bb742)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3e5eb9a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#e539dcdc)",
+      "slots": [
+        {
+          "contentHash": "sha256:1eb6f525",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#e5d9e2c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4e33425",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#e5f73a08)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5137a96",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#e6a1ad2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:16b4ac5e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#e6d22edf)",
+      "slots": [
+        {
+          "contentHash": "sha256:990aa0f6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#e74bf163)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a45af32",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#e8f767a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac582afa",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#e9161b87)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf5b406a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#e984deeb)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd2fa80c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ea1f2332)",
+      "slots": [
+        {
+          "contentHash": "sha256:21a0911e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ea92e168)",
+      "slots": [
+        {
+          "contentHash": "sha256:de6ca5d5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#eaa0720b)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe6d4fa1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ebd21201)",
+      "slots": [
+        {
+          "contentHash": "sha256:cff518da",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ec43ad99)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0da5f17",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ec63265b)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2ff2cd3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ed25cb07)",
+      "slots": [
+        {
+          "contentHash": "sha256:c6bdf2aa",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ee973856)",
+      "slots": [
+        {
+          "contentHash": "sha256:0120d874",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#efda6028)",
+      "slots": [
+        {
+          "contentHash": "sha256:faf63170",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#f134661c)",
+      "slots": [
+        {
+          "contentHash": "sha256:952cb254",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#f1feaf1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3c5f055",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#f2e8ef31)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf674a0e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#f3053bf4)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4ad0566",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#f338af2c)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ce98a76",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#f3dd801e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8c13187",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#f48a671d)",
+      "slots": [
+        {
+          "contentHash": "sha256:eff3f0bd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#f4c2d3ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:1903fb38",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#f4e83de1)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb9de51d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#f69c9b91)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a369a5c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#f6a71fe4)",
+      "slots": [
+        {
+          "contentHash": "sha256:e28f3314",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#f6f345f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b4d8351",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#f8089989)",
+      "slots": [
+        {
+          "contentHash": "sha256:e782ae77",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#f92cd3fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd7a3ea4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#fa08db82)",
+      "slots": [
+        {
+          "contentHash": "sha256:70e493cc",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#fa35367c)",
+      "slots": [
+        {
+          "contentHash": "sha256:53952dbf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#fab93d60)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9a79d88",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#fb55cc7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f80cf054",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#fbcb4b8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:62b66b94",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#fbce9652)",
+      "slots": [
+        {
+          "contentHash": "sha256:3eb1dfbc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#fc3c2c43)",
+      "slots": [
+        {
+          "contentHash": "sha256:be75adfb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#fc9f1ff9)",
+      "slots": [
+        {
+          "contentHash": "sha256:263a493f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#fcedf42b)",
+      "slots": [
+        {
+          "contentHash": "sha256:8daa6903",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#fd4f1d35)",
+      "slots": [
+        {
+          "contentHash": "sha256:367322ad",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#fe3cf56b)",
+      "slots": [
+        {
+          "contentHash": "sha256:4865cccc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#fe4f40dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:989f4c13",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ff2f4447)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c579ee4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ff479af9)",
+      "slots": [
+        {
+          "contentHash": "sha256:be119470",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"escalate\",\"no_action\",\"reply\"],\"state\":{\"text\":\"Read the message and choose exactly one of: reply, escalate,#ff9d450d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad1ce06a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 432,
+    "declared_slots": 432,
+    "re_decides": 0
+  }
+}
