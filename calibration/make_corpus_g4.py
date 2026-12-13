@@ -64,8 +64,15 @@ def rel(path: pathlib.Path) -> str:
     return str(path.resolve().relative_to(ROOT.resolve()))
 
 
+def _norm_text(text: str) -> str:
+    """Normalized row text for cross-corpus disjointness (same rule as the near-dup guard)."""
+    n = re.sub(r"[^a-z0-9 ]+", " ", text.lower())
+    n = re.sub(r"\s+", " ", n).strip()
+    return re.sub(r"\s*case \d+\s*$", "", n).strip()
+
+
 def die(msg: str) -> None:
-    raise SystemExit(f"make_corpus_g3: {msg}")
+    raise SystemExit(f"make_corpus_g4: {msg}")
 
 
 # ---- authoring-file validation ---------------------------------------------------------
@@ -298,7 +305,7 @@ def render_policy(spec: dict, counts: dict, per_label: dict, per_set_seed: int,
 
 
 # ---- finalize ---------------------------------------------------------------------------
-def _collect_entries(subroot_name: str, stage: str):
+def _collect_entries(subroot_name: str, stage: str, label_seen: dict, row_seen: dict):
     base = G4 / subroot_name
     entries = []
     dirs = []
@@ -335,6 +342,20 @@ def _collect_entries(subroot_name: str, stage: str):
             print(f"NOTE: {rel(d / 'authoring.json')}: independence {entry.get('independence')!r} "
                   "contradicts blind_to_artifact_output=false — the build step refuses this; a set "
                   "assembled by hand is warned about here, not blocked.")
+        # cross-section disjointness (prereg §3.3): vocabularies and rows are disjoint
+        # across fit / validation / test — a test label in a fit corpus leaks D's fit.
+        for lab in entry["labels"]:
+            if lab in label_seen:
+                die(f"label disjointness: {lab!r} appears in both {label_seen[lab]} and "
+                    f"{entry['id']} ({subroot_name}) — test/fit/validation vocabularies must be disjoint")
+            label_seen[lab] = f"{entry['id']} ({subroot_name})"
+        for row in spec.get("rows", []):
+            n = _norm_text(row.get("text", ""))
+            if n and n in row_seen:
+                die(f"row disjointness: normalized text collides between {row_seen[n]} and "
+                    f"{entry['id']} ({subroot_name}) row {row.get('id')!r} — corpora must be row-disjoint")
+            if n:
+                row_seen[n] = f"{entry['id']} ({subroot_name})"
         for key, name in (("corpus", "corpus.jsonl"), ("split", "split.json"), ("policy", "policy.md")):
             pp = d / name
             if not pp.exists():
@@ -363,8 +384,10 @@ def finalize(stage: str, cap: int, per_set_cap: int) -> int:
 
     sections = {}
     all_dirs = []
+    label_seen: dict = {}
+    row_seen: dict = {}
     for sub in SUBROOTS:
-        entries, dirs = _collect_entries(sub, stage)
+        entries, dirs = _collect_entries(sub, stage, label_seen, row_seen)
         sections[sub] = entries
         all_dirs += dirs
     if not sections["fit"]:

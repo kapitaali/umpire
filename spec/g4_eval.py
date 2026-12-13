@@ -230,7 +230,36 @@ def load_manifest(root: pathlib.Path = ROOT) -> dict:
         raise SystemExit(f"g4-eval: expected exactly one validation domain, found {len(manifest['validation'])}")
     if not manifest["test"]:
         raise SystemExit("g4-eval: the test roster is empty")
+    check_disjointness(root, manifest)
     return manifest
+
+
+def _norm_text(text: str) -> str:
+    """Normalized row text for cross-corpus disjointness (same rule as the builder)."""
+    import re as _re
+    n = _re.sub(r"[^a-z0-9 ]+", " ", text.lower())
+    n = _re.sub(r"\s+", " ", n).strip()
+    return _re.sub(r"\s*case \d+\s*$", "", n).strip()
+
+
+def check_disjointness(root: pathlib.Path, manifest: dict) -> None:
+    """Re-refuse at load: vocabularies and corpus rows disjoint across fit/validation/test."""
+    label_seen: dict = {}
+    row_seen: dict = {}
+    for section in ("fit", "validation", "test"):
+        for entry in manifest[section]:
+            for lab in entry["labels"]:
+                if lab in label_seen:
+                    raise SystemExit(f"g4-eval: DISJOINTNESS label {lab!r} in both {label_seen[lab]} and "
+                                     f"{entry['id']} ({section}) — test/fit/validation vocabularies must be disjoint")
+                label_seen[lab] = f"{entry['id']} ({section})"
+            for row in load_jsonl(root / entry["corpus"]["path"]):
+                n = _norm_text(row.get("message", ""))
+                if n and n in row_seen:
+                    raise SystemExit(f"g4-eval: DISJOINTNESS row text collides between {row_seen[n]} and "
+                                     f"{entry['id']} ({section}) row {row.get('id')!r}")
+                if n:
+                    row_seen[n] = f"{entry['id']} ({section})"
 
 
 def fit_diverse_map(root: pathlib.Path, manifest: dict) -> list:

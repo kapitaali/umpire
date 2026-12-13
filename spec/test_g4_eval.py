@@ -45,7 +45,7 @@ def _entry(root, section, sid, labels, n_train, n_test, rng):
             rid = f"{sid}-r{idx:04d}"
             gold = labels[idx % 2]
             corpus_rows.append({"id": rid, "state": {"text": "Message: hello"},
-                                "message": "hello", "labels": labels, "gold": gold, "split": split})
+                                "message": f"msg {rid}", "labels": labels, "gold": gold, "split": split})
             probs = {lab: 0.2 for lab in labels}
             probs[gold] = 0.8
             raw_rows.append({"id": rid, "split": split, "gold": gold,
@@ -87,7 +87,7 @@ def _synthetic_tree(root: pathlib.Path) -> pathlib.Path:
     fit = [_entry(root, "fit", "fit-01", ["alpha", "beta"], 20, 10, rng),
            _entry(root, "fit", "fit-02", ["gamma", "delta"], 20, 10, rng)]
     validation = [_entry(root, "validation", "val-01", ["epsilon", "zeta"], 20, 10, rng)]
-    test = [_entry(root, "test", f"test-{s + 1:02d}", ["alpha", "beta"], 20, 10, rng) for s in range(5)]
+    test = [_entry(root, "test", f"test-{s + 1:02d}", [f"test{s}a", f"test{s}b"], 20, 10, rng) for s in range(5)]
 
     manifest = {
         "schema": "umpire-g4-corpus/0.1", "stage": "capture",
@@ -196,6 +196,30 @@ class TestModesAndDrift(unittest.TestCase):
         r = self._run("report")
         self.assertNotEqual(r.returncode, 0)
         self.assertIn("DRIFT", r.stderr)
+
+    def test_refuses_label_overlap_across_sections(self):
+        manifest_path = self.tree / "calibration" / "g4" / "manifest.json"
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        manifest["test"][0]["labels"] = manifest["fit"][0]["labels"]
+        manifest_path.write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        r = self._run("report")
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("DISJOINTNESS label", r.stderr)
+
+    def test_refuses_row_collision_across_sections(self):
+        fit_corpus = self.tree / "calibration" / "g4" / "fit" / "fit-01" / "corpus.jsonl"
+        fit_first = json.loads(fit_corpus.read_text().splitlines()[0])
+        test_corpus = self.tree / "calibration" / "g4" / "test" / "test-01" / "corpus.jsonl"
+        rows = [json.loads(l) for l in test_corpus.read_text().splitlines()]
+        rows[0]["message"] = fit_first["message"]
+        test_corpus.write_text("".join(json.dumps(r, sort_keys=True) + "\n" for r in rows), encoding="utf-8")
+        manifest_path = self.tree / "calibration" / "g4" / "manifest.json"
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        manifest["test"][0]["corpus"]["sha256"] = g4_eval.sha256_file(test_corpus)
+        manifest_path.write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        r = self._run("report")
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("DISJOINTNESS row", r.stderr)
 
     def test_refuses_a_manifest_without_the_capture_stage(self):
         manifest_path = self.tree / "calibration" / "g4" / "manifest.json"
