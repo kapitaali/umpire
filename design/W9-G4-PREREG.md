@@ -104,7 +104,8 @@ ECE 10 equal-width bins; log-loss clip 1e-6 (all carried from G3 §2).
 - **Near-domain stratum (descriptive only, never the headline):** a test set is labelled
   `near-domain` iff, computed from its captured raw rows by this frozen formula,
   |mean top-probability of the set − mean top-probability of the support test split| ≤ 0.05,
-  where the support reference is `calibration/corpus-v3.records.jsonl` test-split rows.
+  where the support reference is the test-split rows of `calibration/raw-v3.jsonl`
+  (the records file carries no split ids; corrected 2026-12-13, reference source only).
   The stratum is reported separately and never pooled into a separate PASS claim in this card;
   a near-only PASS, if reported in prose, is a narrow claim and must be labelled as such.
 
