@@ -1,0 +1,4337 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#00596d93)",
+      "slots": [
+        {
+          "contentHash": "sha256:31b93bb5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#0258b407)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c696805",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#033f4f7b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9a55055",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#04e6c18e)",
+      "slots": [
+        {
+          "contentHash": "sha256:a38bdc76",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#05df8f92)",
+      "slots": [
+        {
+          "contentHash": "sha256:90737cdf",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#06020630)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f201d02",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#0603ba9e)",
+      "slots": [
+        {
+          "contentHash": "sha256:45dbf0fa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#06191718)",
+      "slots": [
+        {
+          "contentHash": "sha256:af5a43a9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#06407d2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:10524b15",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#0683850c)",
+      "slots": [
+        {
+          "contentHash": "sha256:e883ea8b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#068a1f30)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9df7fda",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#07db2d25)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce5cf1fb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#0852509a)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a0a3031",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#087b91ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:90165ada",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#08f0c349)",
+      "slots": [
+        {
+          "contentHash": "sha256:34a31d01",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#097cbcb3)",
+      "slots": [
+        {
+          "contentHash": "sha256:937ca0d8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#0a985b4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:27b7faf5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#0aae73d2)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7e2946b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#0d12921c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3c7a016d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#0e37e27d)",
+      "slots": [
+        {
+          "contentHash": "sha256:5485f983",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#0e938c29)",
+      "slots": [
+        {
+          "contentHash": "sha256:54a1747c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#0e995653)",
+      "slots": [
+        {
+          "contentHash": "sha256:238d71a7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#0ea79287)",
+      "slots": [
+        {
+          "contentHash": "sha256:f6ea92e2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#0f490b72)",
+      "slots": [
+        {
+          "contentHash": "sha256:caeb0d41",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#0f742ace)",
+      "slots": [
+        {
+          "contentHash": "sha256:26015f50",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#0fa049e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:14b39d7f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#1046c436)",
+      "slots": [
+        {
+          "contentHash": "sha256:32444583",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#10dbafcb)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa64b740",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#111245c7)",
+      "slots": [
+        {
+          "contentHash": "sha256:0277671c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#115ff866)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc4cc1ff",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#125575f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:fac1cd5f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#1268c7f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:83a8795b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#134a51cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3a2139b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#13a12478)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4afd152",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#13c623b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:5271762c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#148dc234)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1986401",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#157f8375)",
+      "slots": [
+        {
+          "contentHash": "sha256:286bb410",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#15886b00)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e91f87e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#15f48d51)",
+      "slots": [
+        {
+          "contentHash": "sha256:02170141",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#16072f01)",
+      "slots": [
+        {
+          "contentHash": "sha256:579722a5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#16118bb4)",
+      "slots": [
+        {
+          "contentHash": "sha256:63070d01",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#16336639)",
+      "slots": [
+        {
+          "contentHash": "sha256:b142a833",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#16c299ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:6d154033",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#16dc0c75)",
+      "slots": [
+        {
+          "contentHash": "sha256:e60ccc71",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#1858f19a)",
+      "slots": [
+        {
+          "contentHash": "sha256:e1a688ed",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#188f9cf8)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5641571",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#1904e660)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b83ee9a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#19d30dc1)",
+      "slots": [
+        {
+          "contentHash": "sha256:024a9aec",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#1abfcab9)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b1e617e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#1af9cd53)",
+      "slots": [
+        {
+          "contentHash": "sha256:b804ebbf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#1b10909e)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5f894fa",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#1b4af25a)",
+      "slots": [
+        {
+          "contentHash": "sha256:67f0c51b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#1b584858)",
+      "slots": [
+        {
+          "contentHash": "sha256:beb7dd72",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#1d055653)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7aaf7bd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#1d50167e)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf1901e8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#1d615956)",
+      "slots": [
+        {
+          "contentHash": "sha256:af102911",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#1df4fa1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c87f59a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2190dfd0)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8261f29",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#21bec521)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e53b21c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#21fb5155)",
+      "slots": [
+        {
+          "contentHash": "sha256:72d4d3af",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#226ff792)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c980ef2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2322870d)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb3ff8aa",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#234a0d9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:a9585161",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#235a612d)",
+      "slots": [
+        {
+          "contentHash": "sha256:fcc65253",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2373e302)",
+      "slots": [
+        {
+          "contentHash": "sha256:5cba3f73",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#237d499e)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b840290",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2455da2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:d611e101",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#24ddef6c)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b992caa",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#25141e13)",
+      "slots": [
+        {
+          "contentHash": "sha256:f178d1dd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#252f4d91)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1af2f73",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2558e3fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2f3c079",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#262c03fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d8369d0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#26d78187)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5a76a7f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#276a5dc0)",
+      "slots": [
+        {
+          "contentHash": "sha256:23f50751",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2772cfe1)",
+      "slots": [
+        {
+          "contentHash": "sha256:30a73e84",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2781d582)",
+      "slots": [
+        {
+          "contentHash": "sha256:0245a43e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#27d134eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:7da0fc8d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#28753885)",
+      "slots": [
+        {
+          "contentHash": "sha256:8953b125",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#28caf516)",
+      "slots": [
+        {
+          "contentHash": "sha256:e46f3e54",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2adf0f74)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a7963ad",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2c0aeaaf)",
+      "slots": [
+        {
+          "contentHash": "sha256:945a7e6f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2c89e3c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c14f2f4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2cc2fd2a)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9ea71a0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2ced7ca9)",
+      "slots": [
+        {
+          "contentHash": "sha256:36992a57",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2d61bffe)",
+      "slots": [
+        {
+          "contentHash": "sha256:51bdec3f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2dcb8b71)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ef5f866",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2dea55a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc294624",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2ed51121)",
+      "slots": [
+        {
+          "contentHash": "sha256:a1476e59",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2f0a1ae5)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc8ff4af",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2f403ea8)",
+      "slots": [
+        {
+          "contentHash": "sha256:a661681d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2f9b6ef6)",
+      "slots": [
+        {
+          "contentHash": "sha256:da46f13d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#2fdebb3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0cc3058",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#30860271)",
+      "slots": [
+        {
+          "contentHash": "sha256:7de4b682",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#30abf852)",
+      "slots": [
+        {
+          "contentHash": "sha256:19b9788a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#327513d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1e83c71",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#32dddd82)",
+      "slots": [
+        {
+          "contentHash": "sha256:d332ff24",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#33ab5407)",
+      "slots": [
+        {
+          "contentHash": "sha256:4190fa28",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#3585504e)",
+      "slots": [
+        {
+          "contentHash": "sha256:90a3755b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#35c7a98d)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ed01589",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#36df96c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd52358a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#3756aa49)",
+      "slots": [
+        {
+          "contentHash": "sha256:47d64e84",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#37700314)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a238d9c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#3770c00f)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5e12f13",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#37c1df77)",
+      "slots": [
+        {
+          "contentHash": "sha256:755021cd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#385203f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:1edf33cc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#386e9fd2)",
+      "slots": [
+        {
+          "contentHash": "sha256:1962d839",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#38827454)",
+      "slots": [
+        {
+          "contentHash": "sha256:79d82e15",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#38ee2d32)",
+      "slots": [
+        {
+          "contentHash": "sha256:50f2bd2a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#3a1ed086)",
+      "slots": [
+        {
+          "contentHash": "sha256:37129f21",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#3b6fd9fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:61092b05",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#3b9edf5d)",
+      "slots": [
+        {
+          "contentHash": "sha256:168e9ed2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#3ce5902d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3eb837af",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#3ced601a)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f81a615",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#3d73837b)",
+      "slots": [
+        {
+          "contentHash": "sha256:32eabb19",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#3d973f9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:6aa47a02",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#3deb13ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:b883255d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#3df68a5b)",
+      "slots": [
+        {
+          "contentHash": "sha256:7550f1df",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#3ee876b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:5275c1c3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#3faf284d)",
+      "slots": [
+        {
+          "contentHash": "sha256:7474d2b9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#41204702)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe2c0570",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4276445c)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3288506",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#42a158d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:4333ac5d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#431f8a32)",
+      "slots": [
+        {
+          "contentHash": "sha256:749010c9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4337d6d2)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a36258e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4394f119)",
+      "slots": [
+        {
+          "contentHash": "sha256:bdd54b9c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#443474d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:14f41689",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4444ac8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad62bc27",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#45c96079)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c76bb55",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#46dc0387)",
+      "slots": [
+        {
+          "contentHash": "sha256:740ac84e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4829c0fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:772f1996",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#48948738)",
+      "slots": [
+        {
+          "contentHash": "sha256:03eddc88",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#48a35638)",
+      "slots": [
+        {
+          "contentHash": "sha256:38316aeb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#48b6bdfc)",
+      "slots": [
+        {
+          "contentHash": "sha256:e56f8d78",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#49b337fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:23c64bc7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4a4aea19)",
+      "slots": [
+        {
+          "contentHash": "sha256:d32cba99",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4ac09b9f)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a8529ac",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4b046b3f)",
+      "slots": [
+        {
+          "contentHash": "sha256:28d97862",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4bace22c)",
+      "slots": [
+        {
+          "contentHash": "sha256:796cd844",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4bbe4980)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c5a27bc",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4be597a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:77a2961f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4bf9501d)",
+      "slots": [
+        {
+          "contentHash": "sha256:dfb72d7d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4cdedb3f)",
+      "slots": [
+        {
+          "contentHash": "sha256:bfbc7497",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4d74a06f)",
+      "slots": [
+        {
+          "contentHash": "sha256:8737f86e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4e170e34)",
+      "slots": [
+        {
+          "contentHash": "sha256:26c88d5c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4edb2cba)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d87bee7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4eebd6f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:e25a4f6a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4f29e180)",
+      "slots": [
+        {
+          "contentHash": "sha256:bee51806",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#4f9001ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:9492dc59",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#5085f880)",
+      "slots": [
+        {
+          "contentHash": "sha256:e39ce81e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#50cb0f07)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b888d24",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#516d7189)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ee37bc4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#51d2786b)",
+      "slots": [
+        {
+          "contentHash": "sha256:2af33009",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#524f2543)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae9aec46",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#527d0fae)",
+      "slots": [
+        {
+          "contentHash": "sha256:973abfd0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#52f738f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7e49c0a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#532e0c12)",
+      "slots": [
+        {
+          "contentHash": "sha256:77faf2df",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#53a6d073)",
+      "slots": [
+        {
+          "contentHash": "sha256:4bf6a70f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#53e1ee82)",
+      "slots": [
+        {
+          "contentHash": "sha256:c37e6d69",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#541dcd31)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b0166ab",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#54895a1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:572db97a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#549939cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ac0d5f5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#54a16f62)",
+      "slots": [
+        {
+          "contentHash": "sha256:54adaec6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#54e2e6af)",
+      "slots": [
+        {
+          "contentHash": "sha256:650bfd95",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#54f9ab62)",
+      "slots": [
+        {
+          "contentHash": "sha256:42065eff",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#551073d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:37b7648f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#56dd29ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:05bfcc27",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#56fefb44)",
+      "slots": [
+        {
+          "contentHash": "sha256:b10ec12d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#5701559b)",
+      "slots": [
+        {
+          "contentHash": "sha256:a11e2df3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#57320970)",
+      "slots": [
+        {
+          "contentHash": "sha256:86fc371d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#57b61c4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5d18918",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#57eb3ed5)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f48a9ba",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#587355cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:03998c15",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#59b33989)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3dbf839",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#5b7fd980)",
+      "slots": [
+        {
+          "contentHash": "sha256:8748cd0a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#5bca920c)",
+      "slots": [
+        {
+          "contentHash": "sha256:03ebffbd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#5c12f184)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ffff47a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#5c98724a)",
+      "slots": [
+        {
+          "contentHash": "sha256:a476df7a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#5cf43651)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c28469f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#5d7a50ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:47deb305",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#5d86acf9)",
+      "slots": [
+        {
+          "contentHash": "sha256:66696bd8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#5e9d7a4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3be31407",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#5e9e47bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:6d76b4a9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#5f623a5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3fff7167",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#625f12e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:cba57f30",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#62d0d3e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf9d910c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#634ad0b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:2fe99269",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#63c344be)",
+      "slots": [
+        {
+          "contentHash": "sha256:37005d5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#64aa76cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:754dec32",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#64af0057)",
+      "slots": [
+        {
+          "contentHash": "sha256:28e3180a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#65bca3b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5f8589d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#66088e7f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2b12daa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#66597772)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e017c4d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#66654717)",
+      "slots": [
+        {
+          "contentHash": "sha256:91e130f0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#66bf2323)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e8f2b4d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#6902a787)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4d30f38",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#694268ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:861a00f6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#6aec5872)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4c69381",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#6b3d67ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:ddc8449d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#6cc46856)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b1dc1bb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#6d03ecaa)",
+      "slots": [
+        {
+          "contentHash": "sha256:7d9cdd4f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#6d556aa8)",
+      "slots": [
+        {
+          "contentHash": "sha256:dbfebf29",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#6db6045d)",
+      "slots": [
+        {
+          "contentHash": "sha256:19419782",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#6dcd83ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b141c22",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#6f719f4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:54b53cd3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#707d6c55)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e5484e0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#713293d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f35f258",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#71c45764)",
+      "slots": [
+        {
+          "contentHash": "sha256:be31fc22",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#72e6211e)",
+      "slots": [
+        {
+          "contentHash": "sha256:590e9e52",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#731966c1)",
+      "slots": [
+        {
+          "contentHash": "sha256:21489452",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#74b59822)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a28da76",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#763392f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:df265c46",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#76adfc23)",
+      "slots": [
+        {
+          "contentHash": "sha256:137226ae",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#78115d47)",
+      "slots": [
+        {
+          "contentHash": "sha256:36af2ea9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#786a98ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:56ea98e7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#7915c5f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:af416a34",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#79c1ebb6)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3729378",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#79c78b21)",
+      "slots": [
+        {
+          "contentHash": "sha256:5cd0f152",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#7a5bee22)",
+      "slots": [
+        {
+          "contentHash": "sha256:eecae105",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#7a635ffc)",
+      "slots": [
+        {
+          "contentHash": "sha256:d6d5264b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#7a8314ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0b1ded7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#7d1ede14)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b042cba",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#7db5f83a)",
+      "slots": [
+        {
+          "contentHash": "sha256:29b8ec0c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#7e72dd06)",
+      "slots": [
+        {
+          "contentHash": "sha256:7dfb13a3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8025c2e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b27993a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8084294a)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce195c7d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#812da14d)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b1809c6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8162bdde)",
+      "slots": [
+        {
+          "contentHash": "sha256:c163ec98",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#81abba07)",
+      "slots": [
+        {
+          "contentHash": "sha256:e37972e6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#82374758)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0b55729",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#823cdc51)",
+      "slots": [
+        {
+          "contentHash": "sha256:c990d28a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#83957e1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5af49e0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8475aeba)",
+      "slots": [
+        {
+          "contentHash": "sha256:dfec6a5c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#85d578d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ff2adaf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#86049199)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3e46ca9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#868c8590)",
+      "slots": [
+        {
+          "contentHash": "sha256:435efbfd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#879b06eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:eeb86e20",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#88abaf2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0cded3d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#88e7dee0)",
+      "slots": [
+        {
+          "contentHash": "sha256:d46b3c97",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#896db135)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b589ac1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#89db6da1)",
+      "slots": [
+        {
+          "contentHash": "sha256:b00fbaf0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8a68bdf1)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9c6772a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8aa2a9da)",
+      "slots": [
+        {
+          "contentHash": "sha256:1bb78725",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8b1dc71b)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ed403be",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8bf121d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:e006cc0e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8bf9a949)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a609564",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8bfb537f)",
+      "slots": [
+        {
+          "contentHash": "sha256:a21b9936",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8c8efd07)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b7cce22",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8c958f92)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2469418",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8ca40f1e)",
+      "slots": [
+        {
+          "contentHash": "sha256:34cb7fe8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8ce374e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:11d3bb4e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8d20a98e)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c92e4e1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8d53da30)",
+      "slots": [
+        {
+          "contentHash": "sha256:64e2e62e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8e70663d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3063dabb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8e983279)",
+      "slots": [
+        {
+          "contentHash": "sha256:4984a723",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8eb97c57)",
+      "slots": [
+        {
+          "contentHash": "sha256:8eef135d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#8efa5f65)",
+      "slots": [
+        {
+          "contentHash": "sha256:c03ae8aa",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#916b8083)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0d717dc",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#918cab23)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b09655a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#91fb0a65)",
+      "slots": [
+        {
+          "contentHash": "sha256:fff110c2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#9277a6ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:95eb9eba",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#93304082)",
+      "slots": [
+        {
+          "contentHash": "sha256:f6f21c98",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#9438c7af)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8a122f9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#9469372e)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a8f29c9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#95ae3874)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd8f7d2d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#9641225c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f98a013d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#96ac63f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:2bc2a97f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#96e7fa22)",
+      "slots": [
+        {
+          "contentHash": "sha256:76286a4c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#97755e6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f45ba3d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#9899f060)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4183ad7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#98bf649d)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5f779d9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#9909b94f)",
+      "slots": [
+        {
+          "contentHash": "sha256:748072c5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#9b1116fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:426cadf9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#9b8630d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:f385e3ae",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#9c56f6f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f63a802",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#9c75a5a3)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0dafbd6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#9d4f2199)",
+      "slots": [
+        {
+          "contentHash": "sha256:b083b9cf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#9dde87ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4d4df36",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#9dfdc39a)",
+      "slots": [
+        {
+          "contentHash": "sha256:e58f9616",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#9e452de6)",
+      "slots": [
+        {
+          "contentHash": "sha256:909523f3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#9ebce795)",
+      "slots": [
+        {
+          "contentHash": "sha256:90c1c86a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#a0efff0c)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb9db8f7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#a1cf19c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e2499a6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#a2a51ea2)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad604d98",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#a2af99bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:5fe98bce",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#a335cf6f)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a38f682",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#a3815f25)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7cfb5c8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#a3d13b45)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab9a67c8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#a3e0540d)",
+      "slots": [
+        {
+          "contentHash": "sha256:23972395",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#a421a2a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:a16eef34",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#a4e313ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:e677a224",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#a50fdd1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea45a4cd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#a581450c)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0809089",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#a6262cb1)",
+      "slots": [
+        {
+          "contentHash": "sha256:51732557",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#a645504a)",
+      "slots": [
+        {
+          "contentHash": "sha256:55431422",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#a7eb1c84)",
+      "slots": [
+        {
+          "contentHash": "sha256:99b09500",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#a97dc807)",
+      "slots": [
+        {
+          "contentHash": "sha256:15d95906",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#aa8cbe8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:dac93ff0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#aad93ab8)",
+      "slots": [
+        {
+          "contentHash": "sha256:997dc00a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#aadfe405)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e4e1574",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#adb35a88)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9b0d07f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#adea1819)",
+      "slots": [
+        {
+          "contentHash": "sha256:abc2c2fc",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#ae86c722)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3cd5b1b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#af3a7568)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ba68910",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#afb5cc34)",
+      "slots": [
+        {
+          "contentHash": "sha256:d10be8b3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b08b3f1c)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3564976",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b1cd1c3a)",
+      "slots": [
+        {
+          "contentHash": "sha256:828a8b31",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b383360f)",
+      "slots": [
+        {
+          "contentHash": "sha256:cef3b999",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b3eb0835)",
+      "slots": [
+        {
+          "contentHash": "sha256:809892c8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b43e4ebe)",
+      "slots": [
+        {
+          "contentHash": "sha256:52b3e013",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b46b7b9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:4d786ee9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b4c0d424)",
+      "slots": [
+        {
+          "contentHash": "sha256:84788f38",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b531edde)",
+      "slots": [
+        {
+          "contentHash": "sha256:8576b40b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b5614efb)",
+      "slots": [
+        {
+          "contentHash": "sha256:b41d81b9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b561655a)",
+      "slots": [
+        {
+          "contentHash": "sha256:c2606d35",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b5b71c52)",
+      "slots": [
+        {
+          "contentHash": "sha256:5c7eba99",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b6cd271a)",
+      "slots": [
+        {
+          "contentHash": "sha256:853e7f86",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b7525baa)",
+      "slots": [
+        {
+          "contentHash": "sha256:74c90dc8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b7a977ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:d8c3bb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b7f13a2c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2994ba0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b8b3db3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f9e112a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b997e3ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc72c586",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#b9e6d4d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd9fb8fd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#bcd49ad8)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ecf6492",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#bd38aa2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:7cf7e357",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#bf1591f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:712c69be",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#bf32f68a)",
+      "slots": [
+        {
+          "contentHash": "sha256:834a16ef",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#bf6a3250)",
+      "slots": [
+        {
+          "contentHash": "sha256:92e1a0d0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#c0b88478)",
+      "slots": [
+        {
+          "contentHash": "sha256:646e2abb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#c0ce3423)",
+      "slots": [
+        {
+          "contentHash": "sha256:e560be2a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#c234c212)",
+      "slots": [
+        {
+          "contentHash": "sha256:89c1d9ed",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#c2bceb9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f7ec244",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#c36b1c17)",
+      "slots": [
+        {
+          "contentHash": "sha256:9fc86eb6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#c372f125)",
+      "slots": [
+        {
+          "contentHash": "sha256:095c6c4c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#c4913032)",
+      "slots": [
+        {
+          "contentHash": "sha256:01480460",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#c6e8107f)",
+      "slots": [
+        {
+          "contentHash": "sha256:92169b17",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#c71a1c91)",
+      "slots": [
+        {
+          "contentHash": "sha256:f31b81a3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#c73ba4d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:11954c00",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#c7bdbb05)",
+      "slots": [
+        {
+          "contentHash": "sha256:b740eccd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#c7c15872)",
+      "slots": [
+        {
+          "contentHash": "sha256:85da7e99",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#c930e590)",
+      "slots": [
+        {
+          "contentHash": "sha256:dbd9d230",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#c9315dbd)",
+      "slots": [
+        {
+          "contentHash": "sha256:0303569e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#c96b0d72)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a1aa728",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#c9a9449f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5dfd637",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#ca5c042a)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5729df2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#cc4d8194)",
+      "slots": [
+        {
+          "contentHash": "sha256:1cae1e6f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#cdc0aecb)",
+      "slots": [
+        {
+          "contentHash": "sha256:63d954c2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#ce1cea72)",
+      "slots": [
+        {
+          "contentHash": "sha256:07d7e114",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#ce1feec7)",
+      "slots": [
+        {
+          "contentHash": "sha256:66baa5d1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#cf1b0ec7)",
+      "slots": [
+        {
+          "contentHash": "sha256:81531c3c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#cf7430c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:d636e8aa",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#cfea2102)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ad9657f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d0385680)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb987503",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d0c20ef7)",
+      "slots": [
+        {
+          "contentHash": "sha256:208d42df",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d1126edc)",
+      "slots": [
+        {
+          "contentHash": "sha256:da011674",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d145960c)",
+      "slots": [
+        {
+          "contentHash": "sha256:b41839d0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d1538002)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f63d55b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d1bf53ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:738b752d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d2310a67)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e685290",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d2afca98)",
+      "slots": [
+        {
+          "contentHash": "sha256:4eede805",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d2c916a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:c6dd8152",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d2d06083)",
+      "slots": [
+        {
+          "contentHash": "sha256:f78998d6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d3e0e010)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ffb90e5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d4faea64)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e671fa7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d5d4990a)",
+      "slots": [
+        {
+          "contentHash": "sha256:7636fcdb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d5df80b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7f7f1fc",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d61f6e0e)",
+      "slots": [
+        {
+          "contentHash": "sha256:e746cda2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d69976c1)",
+      "slots": [
+        {
+          "contentHash": "sha256:7cd0595b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d69f03ea)",
+      "slots": [
+        {
+          "contentHash": "sha256:96da58c4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d74b2d48)",
+      "slots": [
+        {
+          "contentHash": "sha256:48a15d12",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d79eb639)",
+      "slots": [
+        {
+          "contentHash": "sha256:101acb03",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d813cb34)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ed188ba",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d859fc81)",
+      "slots": [
+        {
+          "contentHash": "sha256:4552ac1b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d8acc461)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3937d07",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#d8c3ff0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:c28f0c64",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#db183c40)",
+      "slots": [
+        {
+          "contentHash": "sha256:3caba5a5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#dc693984)",
+      "slots": [
+        {
+          "contentHash": "sha256:2340176d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#dccff795)",
+      "slots": [
+        {
+          "contentHash": "sha256:459ed578",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#dd8277ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:de05a278",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#ddf620b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:4cf11ab6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#de0894b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a1f34cf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#df9725f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:11859008",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#df9cb4db)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6733e9e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#e00e8458)",
+      "slots": [
+        {
+          "contentHash": "sha256:3908fdf0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#e02cff18)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f1aa074",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#e04e9170)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1eb085e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#e0537df3)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d008d29",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#e10cf498)",
+      "slots": [
+        {
+          "contentHash": "sha256:d2e123ad",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#e17c21f6)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff0644ec",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#e20a2480)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2cedfcd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#e29bf065)",
+      "slots": [
+        {
+          "contentHash": "sha256:5055a335",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#e3539440)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4b370e4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#e36c701b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3730a0f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#e41959aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:feef9b29",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#e472da89)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5ccb93f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#e4c5a00c)",
+      "slots": [
+        {
+          "contentHash": "sha256:266e6d29",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#e7bec144)",
+      "slots": [
+        {
+          "contentHash": "sha256:508bd877",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#e82f2830)",
+      "slots": [
+        {
+          "contentHash": "sha256:e649288d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#e883a233)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f94bd60",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#ea459836)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2df7523",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#ea85a1aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:f10b29bb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#eafffd83)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e90ae63",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#eb526f09)",
+      "slots": [
+        {
+          "contentHash": "sha256:2419b30a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#eb573095)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ddeecca",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#ec19b010)",
+      "slots": [
+        {
+          "contentHash": "sha256:a43419f2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#ed0eb5c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:bbb06329",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#eddff8f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:59d549be",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#ee31ce5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b98af2d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#ee373f76)",
+      "slots": [
+        {
+          "contentHash": "sha256:55367c18",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#ee90f72e)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca3d6a10",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#ef645714)",
+      "slots": [
+        {
+          "contentHash": "sha256:15fbdbae",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#f0bcfcd5)",
+      "slots": [
+        {
+          "contentHash": "sha256:d03dd637",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#f0e6bf39)",
+      "slots": [
+        {
+          "contentHash": "sha256:96f89d2b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#f0fe7d11)",
+      "slots": [
+        {
+          "contentHash": "sha256:f8a3f592",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#f1330776)",
+      "slots": [
+        {
+          "contentHash": "sha256:e1dc6e5e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#f293035e)",
+      "slots": [
+        {
+          "contentHash": "sha256:4fd9fa49",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#f31d69bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:72b5861e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#f3291f1b)",
+      "slots": [
+        {
+          "contentHash": "sha256:12f7d63c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#f3ecd29c)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ff42345",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#f5492cbb)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b8378b0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#f5f51197)",
+      "slots": [
+        {
+          "contentHash": "sha256:c13ee76e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#f794bc1c)",
+      "slots": [
+        {
+          "contentHash": "sha256:df29e97d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#f7e69e9f)",
+      "slots": [
+        {
+          "contentHash": "sha256:5388e6b4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#f860ad8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:34a12d69",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#f8628872)",
+      "slots": [
+        {
+          "contentHash": "sha256:80936895",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#f9af89a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ce314e2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#faaabc6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:53bfa43d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#fb0b9ff0)",
+      "slots": [
+        {
+          "contentHash": "sha256:aaf3f69b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#fd3c9d70)",
+      "slots": [
+        {
+          "contentHash": "sha256:d6e2c5f1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#fd5a009a)",
+      "slots": [
+        {
+          "contentHash": "sha256:fce2180e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#fdb6690b)",
+      "slots": [
+        {
+          "contentHash": "sha256:9116faa0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#fe2496ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a43c5ba",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"failure\",\"guidance\",\"slowness\"],\"state\":{\"text\":\"Read the message and choose exactly one of: failure, slowne#ff0c2beb)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c7e01a5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 432,
+    "declared_slots": 432,
+    "re_decides": 0
+  }
+}
