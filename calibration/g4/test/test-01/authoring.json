@@ -1,0 +1,2203 @@
+{
+  "set_id": "test-01",
+  "set_index": 5,
+  "labels": [
+    "accept",
+    "revise",
+    "discuss"
+  ],
+  "rows": [
+    {
+      "id": "r0001",
+      "text": "+1 on the config parser work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0002",
+      "text": "+1 on the session cache work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0003",
+      "text": "LGTM on rate limiter, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0004",
+      "text": "This upload chunker diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0005",
+      "text": "Approved - the feature toggle change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0006",
+      "text": "LGTM on request cache, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0007",
+      "text": "Happy to approve the job scheduler patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0008",
+      "text": "Approved - the queue consumer change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0009",
+      "text": "Approved - the upload chunker change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0010",
+      "text": "This search tokenizer diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0011",
+      "text": "LGTM on job scheduler, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0012",
+      "text": "LGTM on token refresh flow, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0013",
+      "text": "LGTM on schema validator, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0014",
+      "text": "Happy to approve the log shipper patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0015",
+      "text": "LGTM on health checker, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0016",
+      "text": "This token bucket diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0017",
+      "text": "LGTM on image pipeline, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0018",
+      "text": "Happy to approve the rate limiter patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0019",
+      "text": "This retry policy diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0020",
+      "text": "This session cache diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0021",
+      "text": "Ship it: pricing rules handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0022",
+      "text": "+1 on the queue consumer work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0023",
+      "text": "+1 on the pricing rules work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0024",
+      "text": "This permission guard diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0025",
+      "text": "Happy to approve the pricing rules patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0026",
+      "text": "Happy to approve the gateway router patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0027",
+      "text": "Ship it: metrics sink handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0028",
+      "text": "Approved - the rate limiter change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0029",
+      "text": "+1 on the schema validator work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0030",
+      "text": "LGTM on token bucket, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0031",
+      "text": "Approved - the metrics sink change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0032",
+      "text": "+1 on the request cache work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0033",
+      "text": "Ship it: backup verifier handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0034",
+      "text": "Happy to approve the schema validator patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0035",
+      "text": "LGTM on queue consumer, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0036",
+      "text": "Approved - the image pipeline change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0037",
+      "text": "LGTM on backup verifier, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0038",
+      "text": "Ship it: index builder handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0039",
+      "text": "Happy to approve the retry policy patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0040",
+      "text": "This webhook queue diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0041",
+      "text": "Ship it: queue consumer handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0042",
+      "text": "Happy to approve the search tokenizer patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0043",
+      "text": "Approved - the sync client change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0044",
+      "text": "This metrics sink diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0045",
+      "text": "+1 on the log shipper work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0046",
+      "text": "Approved - the backup verifier change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0047",
+      "text": "LGTM on gateway router, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0048",
+      "text": "Approved - the log shipper change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0049",
+      "text": "LGTM on audit trail, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0050",
+      "text": "+1 on the gateway router work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0051",
+      "text": "Approved - the retry policy change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0052",
+      "text": "+1 on the search tokenizer work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0053",
+      "text": "Approved - the permission guard change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0054",
+      "text": "+1 on the job scheduler work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0055",
+      "text": "Ship it: upload chunker handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0056",
+      "text": "Ship it: sync client handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0057",
+      "text": "Happy to approve the request cache patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0058",
+      "text": "Ship it: webhook queue handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0059",
+      "text": "Happy to approve the metrics sink patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0060",
+      "text": "+1 on the webhook queue work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0061",
+      "text": "Ship it: image pipeline handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0062",
+      "text": "Ship it: feature toggle handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0063",
+      "text": "This config parser diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0064",
+      "text": "Happy to approve the report renderer patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0065",
+      "text": "+1 on the index builder work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0066",
+      "text": "This sync client diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0067",
+      "text": "Ship it: session cache handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0068",
+      "text": "Happy to approve the feature toggle patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0069",
+      "text": "This schema validator diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0070",
+      "text": "LGTM on session cache, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0071",
+      "text": "LGTM on search tokenizer, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0072",
+      "text": "Happy to approve the session cache patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0073",
+      "text": "Ship it: gateway router handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0074",
+      "text": "LGTM on upload chunker, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0075",
+      "text": "Happy to approve the config parser patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0076",
+      "text": "+1 on the retry policy work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0077",
+      "text": "Ship it: config parser handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0078",
+      "text": "+1 on the health checker work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0079",
+      "text": "+1 on the audit trail work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0080",
+      "text": "Approved - the token bucket change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0081",
+      "text": "Ship it: schema validator handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0082",
+      "text": "Approved - the webhook queue change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0083",
+      "text": "Happy to approve the webhook queue patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0084",
+      "text": "This audit trail diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0085",
+      "text": "LGTM on config parser, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0086",
+      "text": "Happy to approve the queue consumer patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0087",
+      "text": "This request cache diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0088",
+      "text": "Approved - the index builder change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0089",
+      "text": "This image pipeline diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0090",
+      "text": "Approved - the health checker change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0091",
+      "text": "This gateway router diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0092",
+      "text": "Ship it: report renderer handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0093",
+      "text": "Ship it: token refresh flow handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0094",
+      "text": "+1 on the image pipeline work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0095",
+      "text": "This health checker diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0096",
+      "text": "Ship it: job scheduler handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0097",
+      "text": "Happy to approve the sync client patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0098",
+      "text": "This log shipper diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0099",
+      "text": "+1 on the metrics sink work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0100",
+      "text": "Happy to approve the audit trail patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0101",
+      "text": "Approved - the report renderer change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0102",
+      "text": "This rate limiter diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0103",
+      "text": "Approved - the request cache change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0104",
+      "text": "+1 on the report renderer work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0105",
+      "text": "Approved - the token refresh flow change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0106",
+      "text": "Ship it: request cache handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0107",
+      "text": "This report renderer diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0108",
+      "text": "Approved - the search tokenizer change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0109",
+      "text": "LGTM on permission guard, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0110",
+      "text": "Approved - the config parser change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0111",
+      "text": "LGTM on sync client, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0112",
+      "text": "This queue consumer diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0113",
+      "text": "Approved - the pricing rules change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0114",
+      "text": "+1 on the permission guard work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0115",
+      "text": "LGTM on feature toggle, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0116",
+      "text": "+1 on the sync client work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0117",
+      "text": "LGTM on index builder, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0118",
+      "text": "This feature toggle diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0119",
+      "text": "This token refresh flow diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0120",
+      "text": "Ship it: health checker handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0121",
+      "text": "+1 on the upload chunker work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0122",
+      "text": "Happy to approve the backup verifier patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0123",
+      "text": "Ship it: audit trail handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0124",
+      "text": "Ship it: log shipper handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0125",
+      "text": "Approved - the session cache change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0126",
+      "text": "Ship it: token bucket handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0127",
+      "text": "LGTM on log shipper, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0128",
+      "text": "LGTM on webhook queue, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0129",
+      "text": "Happy to approve the token bucket patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0130",
+      "text": "This job scheduler diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0131",
+      "text": "+1 on the feature toggle work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0132",
+      "text": "Happy to approve the token refresh flow patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0133",
+      "text": "This pricing rules diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0134",
+      "text": "Ship it: rate limiter handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0135",
+      "text": "LGTM on report renderer, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0136",
+      "text": "Happy to approve the image pipeline patch.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0137",
+      "text": "Ship it: permission guard handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0138",
+      "text": "LGTM on retry policy, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0139",
+      "text": "Approved - the audit trail change looks correct.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0140",
+      "text": "Ship it: retry policy handling looks right.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0141",
+      "text": "LGTM on pricing rules, thanks for the tests.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0142",
+      "text": "+1 on the token bucket work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0143",
+      "text": "+1 on the backup verifier work, merge away.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0144",
+      "text": "This index builder diff is clean; approving.",
+      "gold": "accept"
+    },
+    {
+      "id": "r0145",
+      "text": "This must be reworked: unclosed stream on exception.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0146",
+      "text": "Blocking: secret default in the sample config must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0147",
+      "text": "Changes required before landing: retry storm without backoff.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0148",
+      "text": "Changes required before landing: unbounded result set from the list endpoint.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0149",
+      "text": "Request changes - cache stampede after expiry needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0150",
+      "text": "Changes required before landing: unclosed stream on exception.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0151",
+      "text": "Blocking: blocking call on the request thread must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0152",
+      "text": "This must be reworked: deadlock between the two locks.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0153",
+      "text": "Request changes - blocking call on the request thread needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0154",
+      "text": "Changes required before landing: memory leak in the event listener.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0155",
+      "text": "Blocking: missing permission check on delete must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0156",
+      "text": "Changes required before landing: sql injection through the search param.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0157",
+      "text": "This must be reworked: path traversal in the download handler.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0158",
+      "text": "Changes required before landing: missing csrf token check.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0159",
+      "text": "Changes required before landing: incorrect timezone conversion.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0160",
+      "text": "Blocking: unsafe deserialisation of input must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0161",
+      "text": "Request changes - timeout missing on the external call needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0162",
+      "text": "Request changes - missing rate limit on login needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0163",
+      "text": "Changes required before landing: secret default in the sample config.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0164",
+      "text": "Please fix the integer overflow in the counter before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0165",
+      "text": "Please fix the unbounded result set from the list endpoint before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0166",
+      "text": "Changes required before landing: stale read after write.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0167",
+      "text": "Changes required before landing: n-plus-one query in the listing.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0168",
+      "text": "Changes required before landing: unclosed file stream on error.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0169",
+      "text": "Changes required before landing: unvalidated redirect target.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0170",
+      "text": "Blocking: unhandled rejection crashing the worker must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0171",
+      "text": "Request changes - unsafe deserialisation of input needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0172",
+      "text": "Please fix the connection leak when the rollback fails before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0173",
+      "text": "Request changes - unvalidated redirect target needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0174",
+      "text": "Changes required before landing: blocking call on the request thread.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0175",
+      "text": "Please fix the debug endpoint left exposed before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0176",
+      "text": "Request changes - deadlock between the two locks needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0177",
+      "text": "Changes required before landing: debug endpoint left exposed.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0178",
+      "text": "Please fix the blocking call on the request thread before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0179",
+      "text": "This must be reworked: stale read after write.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0180",
+      "text": "Please fix the n-plus-one query in the listing before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0181",
+      "text": "This must be reworked: unbounded file upload size.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0182",
+      "text": "Blocking: missing transaction boundary must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0183",
+      "text": "This must be reworked: broken rollback for the migration.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0184",
+      "text": "Please fix the unhandled rejection crashing the worker before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0185",
+      "text": "This must be reworked: missing index on the hot query.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0186",
+      "text": "Please fix the unvalidated redirect target before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0187",
+      "text": "Changes required before landing: rounding error in totals.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0188",
+      "text": "Blocking: incorrect timezone conversion must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0189",
+      "text": "Blocking: broken rollback path must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0190",
+      "text": "Blocking: retry without backoff on the queue must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0191",
+      "text": "This must be reworked: cache stampede after expiry.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0192",
+      "text": "Changes required before landing: missing index on the hot query.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0193",
+      "text": "Changes required before landing: cache stampede after expiry.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0194",
+      "text": "Blocking: stale read after write must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0195",
+      "text": "Changes required before landing: missing auth check on the endpoint.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0196",
+      "text": "Blocking: unvalidated redirect target must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0197",
+      "text": "Changes required before landing: unsafe deserialisation of input.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0198",
+      "text": "Please fix the secret default in the sample config before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0199",
+      "text": "Request changes - unbounded result set from the list endpoint needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0200",
+      "text": "Request changes - integer overflow in the counter needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0201",
+      "text": "Please fix the unsafe deserialisation of input before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0202",
+      "text": "Blocking: unbounded file upload size must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0203",
+      "text": "Request changes - race between concurrent writers needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0204",
+      "text": "Please fix the rounding error in totals before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0205",
+      "text": "This must be reworked: cache stampede on expiry.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0206",
+      "text": "Request changes - debug endpoint left exposed needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0207",
+      "text": "Please fix the missing permission check on delete before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0208",
+      "text": "Please fix the timeout missing on the external call before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0209",
+      "text": "Request changes - missing csrf token check needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0210",
+      "text": "Please fix the unbounded file upload size before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0211",
+      "text": "Blocking: unbounded result set from the list endpoint must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0212",
+      "text": "This must be reworked: retry storm without backoff.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0213",
+      "text": "Blocking: integer overflow in the counter must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0214",
+      "text": "Changes required before landing: broken rollback path.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0215",
+      "text": "Request changes - sql injection through the search param needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0216",
+      "text": "Please fix the broken rollback for the migration before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0217",
+      "text": "This must be reworked: unsafe deserialisation of input.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0218",
+      "text": "Please fix the retry storm without backoff before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0219",
+      "text": "Request changes - retry without backoff on the queue needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0220",
+      "text": "Request changes - broken rollback path needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0221",
+      "text": "Blocking: unclosed file stream on error must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0222",
+      "text": "Changes required before landing: integer overflow in the counter.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0223",
+      "text": "Please fix the duplicate submission without an idempotency key before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0224",
+      "text": "Blocking: broken rollback for the migration must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0225",
+      "text": "Request changes - broken rollback for the migration needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0226",
+      "text": "Please fix the missing index on the hot query before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0227",
+      "text": "Please fix the path traversal in the download handler before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0228",
+      "text": "Blocking: deadlock between the two locks must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0229",
+      "text": "Blocking: connection leak when the rollback fails must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0230",
+      "text": "This must be reworked: race between concurrent writers.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0231",
+      "text": "This must be reworked: debug endpoint left exposed.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0232",
+      "text": "This must be reworked: incorrect timezone conversion.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0233",
+      "text": "Please fix the deadlock between the two locks before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0234",
+      "text": "Request changes - missing transaction boundary needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0235",
+      "text": "Blocking: memory leak in the event listener must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0236",
+      "text": "Request changes - n-plus-one query in the listing needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0237",
+      "text": "This must be reworked: cpu spin in the polling loop.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0238",
+      "text": "Request changes - plaintext token logging needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0239",
+      "text": "Request changes - memory leak in the event listener needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0240",
+      "text": "Request changes - unbounded file upload size needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0241",
+      "text": "Please fix the missing csrf token check before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0242",
+      "text": "Please fix the missing rate limit on login before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0243",
+      "text": "This must be reworked: plaintext token logging.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0244",
+      "text": "Request changes - cache stampede on expiry needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0245",
+      "text": "Changes required before landing: cache stampede on expiry.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0246",
+      "text": "Blocking: n-plus-one query in the listing must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0247",
+      "text": "Blocking: sql injection through the search param must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0248",
+      "text": "Changes required before landing: missing transaction boundary.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0249",
+      "text": "Blocking: missing auth check on the endpoint must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0250",
+      "text": "This must be reworked: integer overflow in the counter.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0251",
+      "text": "Changes required before landing: cpu spin in the polling loop.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0252",
+      "text": "Please fix the race between concurrent writers before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0253",
+      "text": "This must be reworked: retry without backoff on the queue.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0254",
+      "text": "Blocking: unclosed stream on exception must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0255",
+      "text": "Request changes - unclosed stream on exception needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0256",
+      "text": "Changes required before landing: missing permission check on delete.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0257",
+      "text": "Blocking: missing index on the hot query must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0258",
+      "text": "Changes required before landing: retry without backoff on the queue.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0259",
+      "text": "Please fix the unclosed stream on exception before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0260",
+      "text": "Please fix the stale read after write before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0261",
+      "text": "Blocking: debug endpoint left exposed must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0262",
+      "text": "This must be reworked: missing permission check on delete.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0263",
+      "text": "Request changes - cpu spin in the polling loop needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0264",
+      "text": "Blocking: missing rate limit on login must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0265",
+      "text": "Blocking: retry storm without backoff must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0266",
+      "text": "Blocking: plaintext token logging must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0267",
+      "text": "Please fix the sql injection through the search param before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0268",
+      "text": "Request changes - duplicate submission without an idempotency key needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0269",
+      "text": "This must be reworked: missing auth check on the endpoint.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0270",
+      "text": "Request changes - secret default in the sample config needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0271",
+      "text": "This must be reworked: n-plus-one query in the listing.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0272",
+      "text": "Blocking: cpu spin in the polling loop must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0273",
+      "text": "Blocking: rounding error in totals must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0274",
+      "text": "Request changes - path traversal in the download handler needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0275",
+      "text": "Please fix the broken rollback path before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0276",
+      "text": "This must be reworked: unvalidated redirect target.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0277",
+      "text": "Blocking: cache stampede after expiry must be fixed first.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0278",
+      "text": "Request changes - retry storm without backoff needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0279",
+      "text": "Please fix the cpu spin in the polling loop before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0280",
+      "text": "This must be reworked: secret default in the sample config.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0281",
+      "text": "Request changes - connection leak when the rollback fails needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0282",
+      "text": "This must be reworked: blocking call on the request thread.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0283",
+      "text": "Please fix the plaintext token logging before merge.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0284",
+      "text": "Request changes - missing permission check on delete needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0285",
+      "text": "Changes required before landing: duplicate submission without an idempotency key.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0286",
+      "text": "This must be reworked: unhandled rejection crashing the worker.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0287",
+      "text": "Request changes - missing auth check on the endpoint needs attention.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0288",
+      "text": "Changes required before landing: path traversal in the download handler.",
+      "gold": "revise"
+    },
+    {
+      "id": "r0289",
+      "text": "Question: why this approach for null representation?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0290",
+      "text": "Question: why this approach for import ordering?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0291",
+      "text": "Nit: consider tidying type hint coverage here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0292",
+      "text": "Nit: consider tidying parameter naming here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0293",
+      "text": "Question: why this approach for function ordering?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0294",
+      "text": "Nit: consider tidying fixture reuse here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0295",
+      "text": "Question: why this approach for error type choice?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0296",
+      "text": "Nit: consider tidying assertion message clarity here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0297",
+      "text": "Question: why this approach for boolean naming?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0298",
+      "text": "Observation: fixture reuse could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0299",
+      "text": "Small suggestion on fixture reuse when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0300",
+      "text": "Optional tweak to parameter naming for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0301",
+      "text": "Observation: error type choice could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0302",
+      "text": "Small suggestion on parameter naming when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0303",
+      "text": "Observation: batch size value could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0304",
+      "text": "Observation: retry count value could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0305",
+      "text": "Observation: boolean naming could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0306",
+      "text": "Question: why this approach for type hint coverage?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0307",
+      "text": "Optional tweak to constant naming for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0308",
+      "text": "Question: why this approach for metric naming?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0309",
+      "text": "Observation: import ordering could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0310",
+      "text": "Nit: consider tidying metric naming here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0311",
+      "text": "Observation: timeout constant could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0312",
+      "text": "Observation: blank line spacing could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0313",
+      "text": "Observation: parameter naming could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0314",
+      "text": "Small suggestion on commit subject length when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0315",
+      "text": "Observation: assertion message clarity could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0316",
+      "text": "Optional tweak to string formatting style for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0317",
+      "text": "Question: why this approach for timeout constant value?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0318",
+      "text": "Optional tweak to blank line spacing for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0319",
+      "text": "Question: why this approach for setup helper naming?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0320",
+      "text": "Optional tweak to boolean naming for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0321",
+      "text": "Optional tweak to null representation for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0322",
+      "text": "Small suggestion on type hint coverage when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0323",
+      "text": "Nit: consider tidying dashboard panel order here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0324",
+      "text": "Nit: consider tidying batch size value here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0325",
+      "text": "Optional tweak to type hint coverage for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0326",
+      "text": "Small suggestion on collection type choice when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0327",
+      "text": "Observation: sample payload shape could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0328",
+      "text": "Small suggestion on dashboard panel order when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0329",
+      "text": "Nit: consider tidying sample payload shape here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0330",
+      "text": "Optional tweak to fixture reuse for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0331",
+      "text": "Nit: consider tidying retry count value here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0332",
+      "text": "Optional tweak to setup helper naming for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0333",
+      "text": "Small suggestion on import ordering when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0334",
+      "text": "Question: why this approach for sample payload shape?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0335",
+      "text": "Small suggestion on function ordering when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0336",
+      "text": "Observation: test naming could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0337",
+      "text": "Question: why this approach for constant naming?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0338",
+      "text": "Small suggestion on constant naming when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0339",
+      "text": "Nit: consider tidying boolean naming here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0340",
+      "text": "Nit: consider tidying error type choice here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0341",
+      "text": "Optional tweak to timeout constant for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0342",
+      "text": "Nit: consider tidying file naming here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0343",
+      "text": "Observation: setup helper naming could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0344",
+      "text": "Nit: consider tidying blank line spacing here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0345",
+      "text": "Small suggestion on setup helper naming when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0346",
+      "text": "Question: why this approach for logging field names?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0347",
+      "text": "Observation: file naming could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0348",
+      "text": "Optional tweak to dashboard panel order for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0349",
+      "text": "Question: why this approach for optional handling style?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0350",
+      "text": "Observation: timeout constant value could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0351",
+      "text": "Question: why this approach for sort order?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0352",
+      "text": "Optional tweak to timeout constant value for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0353",
+      "text": "Nit: consider tidying logging field names here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0354",
+      "text": "Small suggestion on sample payload shape when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0355",
+      "text": "Question: why this approach for string formatting style?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0356",
+      "text": "Small suggestion on test naming when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0357",
+      "text": "Optional tweak to deduplication approach for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0358",
+      "text": "Question: why this approach for comment length?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0359",
+      "text": "Small suggestion on comment length when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0360",
+      "text": "Question: why this approach for assertion message clarity?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0361",
+      "text": "Optional tweak to logging field names for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0362",
+      "text": "Question: why this approach for test naming?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0363",
+      "text": "Small suggestion on null representation when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0364",
+      "text": "Optional tweak to error type choice for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0365",
+      "text": "Question: why this approach for branch naming?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0366",
+      "text": "Optional tweak to file naming for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0367",
+      "text": "Optional tweak to sample payload shape for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0368",
+      "text": "Nit: consider tidying string formatting here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0369",
+      "text": "Nit: consider tidying sort order here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0370",
+      "text": "Small suggestion on timeout constant when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0371",
+      "text": "Observation: collection type choice could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0372",
+      "text": "Question: why this approach for batch size value?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0373",
+      "text": "Small suggestion on boolean naming when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0374",
+      "text": "Small suggestion on batch size value when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0375",
+      "text": "Optional tweak to assertion message clarity for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0376",
+      "text": "Small suggestion on file naming when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0377",
+      "text": "Small suggestion on error type choice when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0378",
+      "text": "Question: why this approach for timeout constant?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0379",
+      "text": "Optional tweak to batch size value for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0380",
+      "text": "Question: why this approach for file naming?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0381",
+      "text": "Optional tweak to function ordering for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0382",
+      "text": "Observation: type hint coverage could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0383",
+      "text": "Nit: consider tidying null representation here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0384",
+      "text": "Nit: consider tidying function ordering here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0385",
+      "text": "Optional tweak to comment length for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0386",
+      "text": "Nit: consider tidying setup helper naming here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0387",
+      "text": "Small suggestion on timeout constant value when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0388",
+      "text": "Optional tweak to metric naming for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0389",
+      "text": "Optional tweak to import ordering for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0390",
+      "text": "Optional tweak to branch naming for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0391",
+      "text": "Small suggestion on blank line spacing when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0392",
+      "text": "Observation: constant naming could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0393",
+      "text": "Observation: function ordering could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0394",
+      "text": "Question: why this approach for fixture reuse?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0395",
+      "text": "Nit: consider tidying string formatting style here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0396",
+      "text": "Optional tweak to optional handling style for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0397",
+      "text": "Nit: consider tidying test naming here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0398",
+      "text": "Nit: consider tidying comment length here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0399",
+      "text": "Nit: consider tidying commit subject length here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0400",
+      "text": "Optional tweak to sort order for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0401",
+      "text": "Observation: comment length could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0402",
+      "text": "Small suggestion on assertion message clarity when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0403",
+      "text": "Nit: consider tidying constant naming here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0404",
+      "text": "Observation: commit subject length could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0405",
+      "text": "Optional tweak to test naming for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0406",
+      "text": "Small suggestion on optional handling style when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0407",
+      "text": "Nit: consider tidying deduplication approach here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0408",
+      "text": "Question: why this approach for retry count value?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0409",
+      "text": "Question: why this approach for string formatting?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0410",
+      "text": "Small suggestion on string formatting style when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0411",
+      "text": "Observation: metric naming could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0412",
+      "text": "Question: why this approach for parameter naming?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0413",
+      "text": "Observation: logging field names could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0414",
+      "text": "Observation: deduplication approach could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0415",
+      "text": "Optional tweak to string formatting for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0416",
+      "text": "Nit: consider tidying timeout constant value here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0417",
+      "text": "Small suggestion on deduplication approach when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0418",
+      "text": "Small suggestion on string formatting when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0419",
+      "text": "Nit: consider tidying timeout constant here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0420",
+      "text": "Small suggestion on sort order when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0421",
+      "text": "Observation: null representation could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0422",
+      "text": "Observation: optional handling style could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0423",
+      "text": "Question: why this approach for commit subject length?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0424",
+      "text": "Small suggestion on retry count value when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0425",
+      "text": "Small suggestion on metric naming when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0426",
+      "text": "Optional tweak to collection type choice for readability.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0427",
+      "text": "Question: why this approach for deduplication approach?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0428",
+      "text": "Small suggestion on logging field names when you get a chance.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0429",
+      "text": "Nit: consider tidying optional handling style here.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0430",
+      "text": "Question: why this approach for collection type choice?",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0431",
+      "text": "Observation: string formatting style could be clearer.",
+      "gold": "discuss"
+    },
+    {
+      "id": "r0432",
+      "text": "Observation: string formatting could be clearer.",
+      "gold": "discuss"
+    }
+  ],
+  "policy_text": "accept = explicitly approves/merges. revise = asks for a fix/blocker before merge. discuss = question/observation/nit, neither approves nor blocks. Priority: revise > accept > discuss. Blocking = must/fix/required/before merge.",
+  "population": "synthetic code-review comments (G4 roster)",
+  "population_note": "synthetic code-review comments (G4 roster), agent-assisted authored under owner authorization (tagged synthetic; single-author ceiling)",
+  "known_limitations": [
+    "synthetic population (tagged)",
+    "single domain/register per set",
+    "3-label vocabulary (uniform arity; the arity effect is untested)",
+    "no power claim: power is unmeasurable until the corpus exists",
+    "single-author claim ceiling unless a second reviewer is recorded (A4 provenance is visible, not verified)",
+    "agent-assisted authored rows under owner authorization (declared in README)"
+  ],
+  "authored_by": "kapitaali <teppo@kapitaali.com>",
+  "reviewed_by": "none (no second reviewer; blind-single-author)",
+  "blind_to_artifact_output": true,
+  "independence": "blind-single-author",
+  "attested_on": "2026-12-13",
+  "authored_on": "2026-12-13",
+  "guide_examples": [
+    {
+      "text": "Approved - the gateway router change looks correct.",
+      "label": "accept"
+    },
+    {
+      "text": "Please fix the missing auth check on the endpoint before merge.",
+      "label": "revise"
+    },
+    {
+      "text": "Nit: consider tidying import ordering here.",
+      "label": "discuss"
+    }
+  ],
+  "_note": "Agent-assisted authored rows under owner authorization; synthetic single-author ceiling declared. See README.md in this directory."
+}

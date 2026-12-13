@@ -1,0 +1,2203 @@
+{
+  "set_id": "test-02",
+  "set_index": 6,
+  "labels": [
+    "failure",
+    "slowness",
+    "guidance"
+  ],
+  "rows": [
+    {
+      "id": "r0001",
+      "text": "The the customer portal stops responding during checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0002",
+      "text": "The the search index shows wrong totals at checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0003",
+      "text": "Urgent fault: the the notification hub loses the entered data on refresh.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0004",
+      "text": "The the notification hub drops uploaded files silently.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0005",
+      "text": "Urgent fault: the the payment API stops responding during checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0006",
+      "text": "Urgent fault: the the mobile app returns server errors on every request.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0007",
+      "text": "The the file storage rejects valid login attempts.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0008",
+      "text": "The the customer portal returns server errors on every request.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0009",
+      "text": "The the checkout page drops uploaded files silently.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0010",
+      "text": "Urgent fault: the the inventory service drops uploaded files silently.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0011",
+      "text": "The the reporting dashboard shows a blank screen after loading.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0012",
+      "text": "Urgent fault: the the inventory service duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0013",
+      "text": "The the payment API times out during sign-in.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0014",
+      "text": "Urgent fault: the the billing system stops responding during checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0015",
+      "text": "Urgent fault: the the customer portal crashes when the page is opened.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0016",
+      "text": "Urgent fault: the the billing system rejects valid login attempts.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0017",
+      "text": "Urgent fault: the the media transcoder returns server errors on every request.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0018",
+      "text": "The the inventory service loses the entered data on refresh.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0019",
+      "text": "Urgent fault: the the email gateway returns server errors on every request.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0020",
+      "text": "Urgent fault: the the customer portal duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0021",
+      "text": "The the payment API duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0022",
+      "text": "Urgent fault: the the reporting dashboard shows wrong totals at checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0023",
+      "text": "Urgent fault: the the billing system crashes when the page is opened.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0024",
+      "text": "Urgent fault: the the media transcoder loses the entered data on refresh.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0025",
+      "text": "The the file storage loses the entered data on refresh.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0026",
+      "text": "The the session store stops responding during checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0027",
+      "text": "Urgent fault: the the pricing service shows wrong totals at checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0028",
+      "text": "The the mobile app duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0029",
+      "text": "The the notification hub returns server errors on every request.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0030",
+      "text": "The the notification hub stops responding during checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0031",
+      "text": "The the session store times out during sign-in.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0032",
+      "text": "Urgent fault: the the login service loses the entered data on refresh.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0033",
+      "text": "Urgent fault: the the login service drops uploaded files silently.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0034",
+      "text": "Urgent fault: the the mobile app shows a blank screen after loading.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0035",
+      "text": "Urgent fault: the the login service returns server errors on every request.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0036",
+      "text": "The the media transcoder duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0037",
+      "text": "The the payment API shows a blank screen after loading.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0038",
+      "text": "The the login service drops uploaded files silently.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0039",
+      "text": "The the pricing service shows wrong totals at checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0040",
+      "text": "The the login service returns server errors on every request.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0041",
+      "text": "Urgent fault: the the login service rejects valid login attempts.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0042",
+      "text": "Urgent fault: the the mobile app duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0043",
+      "text": "The the email gateway times out during sign-in.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0044",
+      "text": "The the session store shows wrong totals at checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0045",
+      "text": "Urgent fault: the the checkout page shows a blank screen after loading.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0046",
+      "text": "The the customer portal drops uploaded files silently.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0047",
+      "text": "The the notification hub rejects valid login attempts.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0048",
+      "text": "Urgent fault: the the file storage shows wrong totals at checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0049",
+      "text": "Urgent fault: the the reporting dashboard duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0050",
+      "text": "The the pricing service returns server errors on every request.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0051",
+      "text": "The the billing system rejects valid login attempts.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0052",
+      "text": "The the checkout page loses the entered data on refresh.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0053",
+      "text": "The the payment API shows wrong totals at checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0054",
+      "text": "Urgent fault: the the customer portal loses the entered data on refresh.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0055",
+      "text": "The the pricing service duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0056",
+      "text": "Urgent fault: the the notification hub rejects valid login attempts.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0057",
+      "text": "The the customer portal shows wrong totals at checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0058",
+      "text": "Urgent fault: the the email gateway stops responding during checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0059",
+      "text": "Urgent fault: the the payment API rejects valid login attempts.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0060",
+      "text": "The the search index returns server errors on every request.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0061",
+      "text": "Urgent fault: the the payment API crashes when the page is opened.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0062",
+      "text": "The the media transcoder rejects valid login attempts.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0063",
+      "text": "Urgent fault: the the inventory service shows a blank screen after loading.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0064",
+      "text": "The the recommendation engine shows a blank screen after loading.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0065",
+      "text": "Urgent fault: the the checkout page drops uploaded files silently.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0066",
+      "text": "Urgent fault: the the notification hub duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0067",
+      "text": "Urgent fault: the the login service times out during sign-in.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0068",
+      "text": "The the search index crashes when the page is opened.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0069",
+      "text": "Urgent fault: the the pricing service duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0070",
+      "text": "Urgent fault: the the recommendation engine rejects valid login attempts.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0071",
+      "text": "The the recommendation engine shows wrong totals at checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0072",
+      "text": "The the reporting dashboard returns server errors on every request.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0073",
+      "text": "The the search index shows a blank screen after loading.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0074",
+      "text": "Urgent fault: the the billing system loses the entered data on refresh.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0075",
+      "text": "The the login service rejects valid login attempts.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0076",
+      "text": "Urgent fault: the the file storage duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0077",
+      "text": "Urgent fault: the the billing system duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0078",
+      "text": "The the notification hub times out during sign-in.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0079",
+      "text": "Urgent fault: the the customer portal returns server errors on every request.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0080",
+      "text": "The the media transcoder stops responding during checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0081",
+      "text": "The the billing system shows wrong totals at checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0082",
+      "text": "The the notification hub duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0083",
+      "text": "The the customer portal duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0084",
+      "text": "The the mobile app times out during sign-in.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0085",
+      "text": "The the file storage shows a blank screen after loading.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0086",
+      "text": "The the inventory service shows a blank screen after loading.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0087",
+      "text": "The the pricing service times out during sign-in.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0088",
+      "text": "Urgent fault: the the reporting dashboard crashes when the page is opened.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0089",
+      "text": "Urgent fault: the the checkout page duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0090",
+      "text": "Urgent fault: the the mobile app loses the entered data on refresh.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0091",
+      "text": "The the email gateway crashes when the page is opened.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0092",
+      "text": "Urgent fault: the the pricing service loses the entered data on refresh.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0093",
+      "text": "The the recommendation engine drops uploaded files silently.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0094",
+      "text": "Urgent fault: the the login service stops responding during checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0095",
+      "text": "The the inventory service shows wrong totals at checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0096",
+      "text": "The the inventory service duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0097",
+      "text": "The the checkout page returns server errors on every request.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0098",
+      "text": "The the recommendation engine rejects valid login attempts.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0099",
+      "text": "Urgent fault: the the login service shows a blank screen after loading.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0100",
+      "text": "The the recommendation engine returns server errors on every request.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0101",
+      "text": "The the search index stops responding during checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0102",
+      "text": "The the customer portal loses the entered data on refresh.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0103",
+      "text": "The the customer portal crashes when the page is opened.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0104",
+      "text": "The the pricing service stops responding during checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0105",
+      "text": "Urgent fault: the the session store drops uploaded files silently.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0106",
+      "text": "The the recommendation engine loses the entered data on refresh.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0107",
+      "text": "The the pricing service loses the entered data on refresh.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0108",
+      "text": "Urgent fault: the the session store shows a blank screen after loading.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0109",
+      "text": "Urgent fault: the the recommendation engine times out during sign-in.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0110",
+      "text": "Urgent fault: the the session store loses the entered data on refresh.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0111",
+      "text": "The the mobile app drops uploaded files silently.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0112",
+      "text": "The the recommendation engine stops responding during checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0113",
+      "text": "Urgent fault: the the inventory service crashes when the page is opened.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0114",
+      "text": "Urgent fault: the the email gateway loses the entered data on refresh.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0115",
+      "text": "Urgent fault: the the login service shows wrong totals at checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0116",
+      "text": "Urgent fault: the the search index shows wrong totals at checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0117",
+      "text": "The the recommendation engine times out during sign-in.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0118",
+      "text": "The the checkout page shows a blank screen after loading.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0119",
+      "text": "Urgent fault: the the search index drops uploaded files silently.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0120",
+      "text": "The the payment API stops responding during checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0121",
+      "text": "The the checkout page times out during sign-in.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0122",
+      "text": "Urgent fault: the the media transcoder times out during sign-in.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0123",
+      "text": "Urgent fault: the the customer portal stops responding during checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0124",
+      "text": "Urgent fault: the the recommendation engine drops uploaded files silently.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0125",
+      "text": "The the billing system drops uploaded files silently.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0126",
+      "text": "Urgent fault: the the payment API shows wrong totals at checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0127",
+      "text": "The the reporting dashboard stops responding during checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0128",
+      "text": "The the file storage stops responding during checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0129",
+      "text": "Urgent fault: the the search index stops responding during checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0130",
+      "text": "The the inventory service returns server errors on every request.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0131",
+      "text": "The the notification hub shows a blank screen after loading.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0132",
+      "text": "Urgent fault: the the mobile app times out during sign-in.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0133",
+      "text": "Urgent fault: the the notification hub times out during sign-in.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0134",
+      "text": "Urgent fault: the the media transcoder shows a blank screen after loading.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0135",
+      "text": "The the reporting dashboard duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0136",
+      "text": "The the search index duplicates submitted orders.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0137",
+      "text": "The the reporting dashboard times out during sign-in.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0138",
+      "text": "Urgent fault: the the customer portal shows wrong totals at checkout.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0139",
+      "text": "The the file storage drops uploaded files silently.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0140",
+      "text": "The the reporting dashboard drops uploaded files silently.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0141",
+      "text": "The the pricing service shows a blank screen after loading.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0142",
+      "text": "Urgent fault: the the mobile app crashes when the page is opened.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0143",
+      "text": "The the session store loses the entered data on refresh.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0144",
+      "text": "Urgent fault: the the file storage crashes when the page is opened.",
+      "gold": "failure"
+    },
+    {
+      "id": "r0145",
+      "text": "The the customer portal is sluggish whenever month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0146",
+      "text": "The the mobile app has been very slow since the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0147",
+      "text": "Pages on the the login service take ages to load during the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0148",
+      "text": "Pages on the the reporting dashboard take ages to load during large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0149",
+      "text": "Pages on the the reporting dashboard take ages to load during the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0150",
+      "text": "The the search index is sluggish whenever the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0151",
+      "text": "The the media transcoder has been very slow since busy periods.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0152",
+      "text": "The the notification hub has been very slow since month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0153",
+      "text": "The the email gateway is sluggish whenever month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0154",
+      "text": "Pages on the the reporting dashboard take ages to load during the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0155",
+      "text": "The the payment API has been very slow since month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0156",
+      "text": "Pages on the the mobile app take ages to load during the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0157",
+      "text": "Pages on the the checkout page take ages to load during busy periods.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0158",
+      "text": "Pages on the the checkout page take ages to load during the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0159",
+      "text": "Pages on the the inventory service take ages to load during the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0160",
+      "text": "Pages on the the session store take ages to load during the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0161",
+      "text": "Pages on the the reporting dashboard take ages to load during month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0162",
+      "text": "Pages on the the notification hub take ages to load during month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0163",
+      "text": "The the recommendation engine is sluggish whenever busy periods.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0164",
+      "text": "The the session store is sluggish whenever the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0165",
+      "text": "The the pricing service has been very slow since the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0166",
+      "text": "The the customer portal is sluggish whenever large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0167",
+      "text": "Pages on the the inventory service take ages to load during month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0168",
+      "text": "Pages on the the email gateway take ages to load during month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0169",
+      "text": "Pages on the the payment API take ages to load during the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0170",
+      "text": "The the recommendation engine has been very slow since month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0171",
+      "text": "Pages on the the media transcoder take ages to load during the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0172",
+      "text": "The the notification hub is sluggish whenever the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0173",
+      "text": "Pages on the the notification hub take ages to load during the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0174",
+      "text": "The the notification hub has been very slow since the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0175",
+      "text": "Pages on the the search index take ages to load during month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0176",
+      "text": "The the billing system has been very slow since month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0177",
+      "text": "Pages on the the inventory service take ages to load during the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0178",
+      "text": "Pages on the the file storage take ages to load during the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0179",
+      "text": "The the inventory service is sluggish whenever the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0180",
+      "text": "The the pricing service has been very slow since busy periods.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0181",
+      "text": "The the login service is sluggish whenever large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0182",
+      "text": "The the customer portal is sluggish whenever busy periods.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0183",
+      "text": "Pages on the the billing system take ages to load during the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0184",
+      "text": "The the inventory service is sluggish whenever large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0185",
+      "text": "The the payment API is sluggish whenever the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0186",
+      "text": "The the reporting dashboard has been very slow since the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0187",
+      "text": "The the reporting dashboard has been very slow since busy periods.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0188",
+      "text": "Pages on the the inventory service take ages to load during the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0189",
+      "text": "The the inventory service has been very slow since large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0190",
+      "text": "The the payment API has been very slow since the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0191",
+      "text": "Pages on the the billing system take ages to load during the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0192",
+      "text": "The the checkout page has been very slow since large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0193",
+      "text": "Pages on the the customer portal take ages to load during the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0194",
+      "text": "The the notification hub has been very slow since the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0195",
+      "text": "The the recommendation engine has been very slow since large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0196",
+      "text": "Pages on the the notification hub take ages to load during the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0197",
+      "text": "Pages on the the session store take ages to load during month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0198",
+      "text": "The the payment API is sluggish whenever the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0199",
+      "text": "The the reporting dashboard has been very slow since month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0200",
+      "text": "The the file storage has been very slow since the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0201",
+      "text": "The the media transcoder is sluggish whenever the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0202",
+      "text": "The the checkout page is sluggish whenever busy periods.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0203",
+      "text": "The the session store has been very slow since the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0204",
+      "text": "The the login service is sluggish whenever month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0205",
+      "text": "The the notification hub is sluggish whenever busy periods.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0206",
+      "text": "Pages on the the login service take ages to load during the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0207",
+      "text": "Pages on the the payment API take ages to load during month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0208",
+      "text": "The the checkout page has been very slow since the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0209",
+      "text": "Pages on the the file storage take ages to load during the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0210",
+      "text": "Pages on the the session store take ages to load during busy periods.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0211",
+      "text": "The the file storage has been very slow since month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0212",
+      "text": "The the reporting dashboard is sluggish whenever the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0213",
+      "text": "Pages on the the payment API take ages to load during the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0214",
+      "text": "Pages on the the media transcoder take ages to load during month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0215",
+      "text": "The the media transcoder is sluggish whenever large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0216",
+      "text": "The the login service has been very slow since large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0217",
+      "text": "The the mobile app is sluggish whenever busy periods.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0218",
+      "text": "Pages on the the inventory service take ages to load during busy periods.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0219",
+      "text": "The the billing system is sluggish whenever month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0220",
+      "text": "Pages on the the billing system take ages to load during busy periods.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0221",
+      "text": "The the session store has been very slow since the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0222",
+      "text": "Pages on the the notification hub take ages to load during the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0223",
+      "text": "Pages on the the checkout page take ages to load during large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0224",
+      "text": "The the checkout page is sluggish whenever large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0225",
+      "text": "The the login service is sluggish whenever the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0226",
+      "text": "The the checkout page has been very slow since month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0227",
+      "text": "The the mobile app is sluggish whenever the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0228",
+      "text": "The the email gateway has been very slow since the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0229",
+      "text": "The the media transcoder has been very slow since the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0230",
+      "text": "The the search index is sluggish whenever month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0231",
+      "text": "The the login service has been very slow since the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0232",
+      "text": "Pages on the the recommendation engine take ages to load during the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0233",
+      "text": "The the inventory service has been very slow since the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0234",
+      "text": "The the session store is sluggish whenever large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0235",
+      "text": "Pages on the the payment API take ages to load during large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0236",
+      "text": "Pages on the the mobile app take ages to load during large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0237",
+      "text": "The the session store has been very slow since month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0238",
+      "text": "The the search index is sluggish whenever large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0239",
+      "text": "The the billing system has been very slow since the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0240",
+      "text": "Pages on the the media transcoder take ages to load during large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0241",
+      "text": "Pages on the the search index take ages to load during the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0242",
+      "text": "The the inventory service has been very slow since the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0243",
+      "text": "The the media transcoder is sluggish whenever the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0244",
+      "text": "The the file storage has been very slow since the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0245",
+      "text": "Pages on the the checkout page take ages to load during month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0246",
+      "text": "The the session store is sluggish whenever month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0247",
+      "text": "The the email gateway has been very slow since the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0248",
+      "text": "The the reporting dashboard has been very slow since the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0249",
+      "text": "Pages on the the billing system take ages to load during the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0250",
+      "text": "The the pricing service is sluggish whenever the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0251",
+      "text": "The the mobile app is sluggish whenever month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0252",
+      "text": "Pages on the the reporting dashboard take ages to load during busy periods.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0253",
+      "text": "Pages on the the media transcoder take ages to load during the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0254",
+      "text": "The the email gateway has been very slow since month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0255",
+      "text": "The the file storage is sluggish whenever the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0256",
+      "text": "The the media transcoder has been very slow since month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0257",
+      "text": "The the reporting dashboard is sluggish whenever large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0258",
+      "text": "The the session store has been very slow since busy periods.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0259",
+      "text": "The the recommendation engine has been very slow since busy periods.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0260",
+      "text": "Pages on the the inventory service take ages to load during large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0261",
+      "text": "The the search index has been very slow since month end processing.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0262",
+      "text": "The the media transcoder has been very slow since the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0263",
+      "text": "Pages on the the login service take ages to load during the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0264",
+      "text": "The the customer portal has been very slow since the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0265",
+      "text": "The the email gateway is sluggish whenever the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0266",
+      "text": "The the notification hub is sluggish whenever large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0267",
+      "text": "The the login service has been very slow since busy periods.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0268",
+      "text": "Pages on the the email gateway take ages to load during the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0269",
+      "text": "The the email gateway has been very slow since the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0270",
+      "text": "The the search index has been very slow since large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0271",
+      "text": "The the recommendation engine has been very slow since the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0272",
+      "text": "The the customer portal has been very slow since the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0273",
+      "text": "Pages on the the search index take ages to load during large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0274",
+      "text": "The the notification hub has been very slow since large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0275",
+      "text": "The the billing system has been very slow since busy periods.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0276",
+      "text": "Pages on the the session store take ages to load during large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0277",
+      "text": "The the pricing service has been very slow since large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0278",
+      "text": "The the customer portal is sluggish whenever the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0279",
+      "text": "The the email gateway has been very slow since large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0280",
+      "text": "The the pricing service is sluggish whenever the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0281",
+      "text": "The the reporting dashboard has been very slow since the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0282",
+      "text": "The the customer portal has been very slow since the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0283",
+      "text": "Pages on the the pricing service take ages to load during the morning peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0284",
+      "text": "Pages on the the recommendation engine take ages to load during large imports.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0285",
+      "text": "The the billing system is sluggish whenever the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0286",
+      "text": "The the search index has been very slow since the lunch rush.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0287",
+      "text": "The the session store has been very slow since the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0288",
+      "text": "The the media transcoder has been very slow since the evening peak.",
+      "gold": "slowness"
+    },
+    {
+      "id": "r0289",
+      "text": "Can you explain how to recover a deleted file?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0290",
+      "text": "Can you explain how to request a data export?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0291",
+      "text": "Can you explain how to change my delivery address?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0292",
+      "text": "Can you explain how to see my usage history?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0293",
+      "text": "Can you explain how to delete my account?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0294",
+      "text": "I need help to enable dark mode - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0295",
+      "text": "Please explain how to create a shared folder.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0296",
+      "text": "Support question: how to invite a guest viewer?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0297",
+      "text": "Can you explain how to update my profile photo?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0298",
+      "text": "Quick question: how do I turn on email alerts?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0299",
+      "text": "Support question: how to set a holiday reply?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0300",
+      "text": "Can you explain how to connect my calendar?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0301",
+      "text": "Support question: how to view my audit log?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0302",
+      "text": "Quick question: how do I reset my password?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0303",
+      "text": "Support question: how to download my receipts?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0304",
+      "text": "Support question: how to change my notification settings?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0305",
+      "text": "Can you explain how to set a spending limit?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0306",
+      "text": "Quick question: how do I create a shared folder?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0307",
+      "text": "How do I create a shared folder?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0308",
+      "text": "Quick question: how do I archive an old project?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0309",
+      "text": "Quick question: how do I connect my calendar?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0310",
+      "text": "Support question: how to rename a workspace?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0311",
+      "text": "How do I change the language?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0312",
+      "text": "I need help to restore an archived project - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0313",
+      "text": "Can you explain how to share a dashboard with my team?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0314",
+      "text": "How do I download my receipts?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0315",
+      "text": "Quick question: how do I download the mobile app?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0316",
+      "text": "Quick question: how do I restore an archived project?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0317",
+      "text": "Can you explain how to change my timezone?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0318",
+      "text": "Quick question: how do I switch to the annual plan?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0319",
+      "text": "How do I download the mobile app?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0320",
+      "text": "Can you explain how to reactivate my account?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0321",
+      "text": "Please explain how to reset my password.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0322",
+      "text": "Support question: how to restore an archived project?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0323",
+      "text": "Support question: how to create a shared folder?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0324",
+      "text": "I need help to change the language - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0325",
+      "text": "Can you explain how to rename a workspace?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0326",
+      "text": "Quick question: how do I change my notification settings?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0327",
+      "text": "Please explain how to update my notification settings.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0328",
+      "text": "How do I enable dark mode?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0329",
+      "text": "Support question: how to see my usage history?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0330",
+      "text": "How do I change my notification settings?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0331",
+      "text": "Please explain how to update my profile photo.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0332",
+      "text": "Please explain how to recover a deleted file.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0333",
+      "text": "Please explain how to set a holiday reply.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0334",
+      "text": "Quick question: how do I enable dark mode?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0335",
+      "text": "How do I share a report with my team?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0336",
+      "text": "Please explain how to link a bank account.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0337",
+      "text": "I need help to download the mobile app - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0338",
+      "text": "Support question: how to update my notification settings?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0339",
+      "text": "Support question: how to share a dashboard with my team?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0340",
+      "text": "Support question: how to reset my password?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0341",
+      "text": "How do I recover a deleted file?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0342",
+      "text": "Support question: how to export my invoices?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0343",
+      "text": "How do I invite a guest viewer?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0344",
+      "text": "Support question: how to add a backup payment method?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0345",
+      "text": "Please explain how to download the mobile app.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0346",
+      "text": "Can you explain how to update my notification settings?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0347",
+      "text": "Please explain how to connect my calendar.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0348",
+      "text": "Support question: how to add a payment card?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0349",
+      "text": "Quick question: how do I update my profile photo?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0350",
+      "text": "Please explain how to rename a workspace.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0351",
+      "text": "Quick question: how do I set a spending limit?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0352",
+      "text": "Quick question: how do I share a dashboard with my team?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0353",
+      "text": "Quick question: how do I see my usage history?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0354",
+      "text": "How do I update my profile photo?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0355",
+      "text": "I need help to see my usage history - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0356",
+      "text": "Please explain how to reactivate my account.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0357",
+      "text": "Please explain how to merge two accounts.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0358",
+      "text": "Can you explain how to switch to the annual plan?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0359",
+      "text": "Please explain how to switch to the annual plan.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0360",
+      "text": "I need help to set a holiday reply - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0361",
+      "text": "Support question: how to connect my calendar?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0362",
+      "text": "Quick question: how do I change the language?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0363",
+      "text": "Please explain how to change my notification settings.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0364",
+      "text": "Support question: how to change my timezone?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0365",
+      "text": "I need help to request a data export - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0366",
+      "text": "Can you explain how to share a report with my team?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0367",
+      "text": "Support question: how to merge two accounts?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0368",
+      "text": "How do I restore an archived project?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0369",
+      "text": "Support question: how to enable two-factor login?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0370",
+      "text": "Please explain how to delete my account.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0371",
+      "text": "How do I reactivate my account?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0372",
+      "text": "Please explain how to print my invoices.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0373",
+      "text": "Quick question: how do I add a backup payment method?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0374",
+      "text": "Can you explain how to archive an old project?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0375",
+      "text": "I need help to create a shared folder - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0376",
+      "text": "Please explain how to change the language.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0377",
+      "text": "Can you explain how to print my invoices?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0378",
+      "text": "Please explain how to enable dark mode.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0379",
+      "text": "Support question: how to print my invoices?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0380",
+      "text": "Quick question: how do I pause my subscription?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0381",
+      "text": "Please explain how to download my receipts.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0382",
+      "text": "Quick question: how do I delete my account?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0383",
+      "text": "I need help to change my timezone - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0384",
+      "text": "Quick question: how do I link a bank account?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0385",
+      "text": "Quick question: how do I change my timezone?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0386",
+      "text": "Can you explain how to enable two-factor login?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0387",
+      "text": "How do I archive an old project?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0388",
+      "text": "Can you explain how to merge two accounts?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0389",
+      "text": "Can you explain how to export my invoices?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0390",
+      "text": "Quick question: how do I enable two-factor login?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0391",
+      "text": "How do I merge two accounts?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0392",
+      "text": "Can you explain how to invite a guest viewer?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0393",
+      "text": "I need help to pause my subscription - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0394",
+      "text": "Support question: how to set a spending limit?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0395",
+      "text": "Quick question: how do I share a report with my team?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0396",
+      "text": "How do I set a holiday reply?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0397",
+      "text": "Please explain how to request a data export.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0398",
+      "text": "I need help to add a backup payment method - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0399",
+      "text": "I need help to update my notification settings - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0400",
+      "text": "How do I add a backup payment method?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0401",
+      "text": "Please explain how to change my delivery address.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0402",
+      "text": "Quick question: how do I print my invoices?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0403",
+      "text": "Please explain how to share a report with my team.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0404",
+      "text": "Support question: how to switch to the annual plan?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0405",
+      "text": "Can you explain how to reset my password?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0406",
+      "text": "Support question: how to link a bank account?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0407",
+      "text": "Please explain how to add a backup payment method.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0408",
+      "text": "How do I rename a workspace?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0409",
+      "text": "Please explain how to change my timezone.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0410",
+      "text": "Can you explain how to change my notification settings?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0411",
+      "text": "Quick question: how do I update my notification settings?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0412",
+      "text": "How do I change my timezone?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0413",
+      "text": "Quick question: how do I change my delivery address?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0414",
+      "text": "How do I request a data export?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0415",
+      "text": "How do I print my invoices?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0416",
+      "text": "I need help to recover a deleted file - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0417",
+      "text": "I need help to print my invoices - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0418",
+      "text": "Can you explain how to add a backup payment method?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0419",
+      "text": "I need help to reset my password - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0420",
+      "text": "Please explain how to export my invoices.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0421",
+      "text": "Support question: how to recover a deleted file?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0422",
+      "text": "I need help to connect my calendar - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0423",
+      "text": "Can you explain how to turn on email alerts?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0424",
+      "text": "I need help to download my receipts - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0425",
+      "text": "Quick question: how do I rename a workspace?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0426",
+      "text": "How do I export my invoices?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0427",
+      "text": "How do I change my delivery address?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0428",
+      "text": "How do I see my usage history?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0429",
+      "text": "I need help to add a payment card - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0430",
+      "text": "Please explain how to share a dashboard with my team.",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0431",
+      "text": "I need help to update my profile photo - where do I start?",
+      "gold": "guidance"
+    },
+    {
+      "id": "r0432",
+      "text": "How do I connect my calendar?",
+      "gold": "guidance"
+    }
+  ],
+  "policy_text": "failure = something broken/not working now. slowness = degraded performance/latency without outright failure. guidance = how-to/usage question. Priority: failure > slowness > guidance when breakage is reported.",
+  "population": "synthetic support tickets (G4 roster)",
+  "population_note": "synthetic support tickets (G4 roster), agent-assisted authored under owner authorization (tagged synthetic; single-author ceiling)",
+  "known_limitations": [
+    "synthetic population (tagged)",
+    "single domain/register per set",
+    "3-label vocabulary (uniform arity; the arity effect is untested)",
+    "no power claim: power is unmeasurable until the corpus exists",
+    "single-author claim ceiling unless a second reviewer is recorded (A4 provenance is visible, not verified)",
+    "agent-assisted authored rows under owner authorization (declared in README)"
+  ],
+  "authored_by": "kapitaali <teppo@kapitaali.com>",
+  "reviewed_by": "none (no second reviewer; blind-single-author)",
+  "blind_to_artifact_output": true,
+  "independence": "blind-single-author",
+  "attested_on": "2026-12-13",
+  "authored_on": "2026-12-13",
+  "guide_examples": [
+    {
+      "text": "The payment API returns server errors on every request.",
+      "label": "failure"
+    },
+    {
+      "text": "The search index has been very slow since the morning peak.",
+      "label": "slowness"
+    },
+    {
+      "text": "How do I reset my password?",
+      "label": "guidance"
+    }
+  ],
+  "_note": "Agent-assisted authored rows under owner authorization; synthetic single-author ceiling declared. See README.md in this directory."
+}

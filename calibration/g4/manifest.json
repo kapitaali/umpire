@@ -1,0 +1,403 @@
+{
+  "apply_path": {
+    "path": "spec/calibration_tools.py",
+    "sha256": "b56fd492609edf51186142e5844e9386c4281ed5b135e5cdd4fa45f30e1ef19d"
+  },
+  "apply_path_deps": [
+    {
+      "path": "spec/ledger_tools.py",
+      "sha256": "832b70777c1dae78653f688947fb56969cee8ac126430982e8840b96066c6625"
+    }
+  ],
+  "artifact": {
+    "path": "calibration/umpire-cal-v3.json",
+    "sha256": "b94ce06f349b7afae4566555abf9b976de225d61cb6eebd6e6a9e4499cd56c6d"
+  },
+  "budget": {
+    "note": "G4 capture gate: caps in decisions, owner-authorized before first decode",
+    "per_set_cap_decisions": 450,
+    "run_cap_decisions": 6000
+  },
+  "created": "2026-12-13",
+  "evaluator": {
+    "path": "spec/g4_eval.py",
+    "sha256": "dd9fa5fe866f05549b482fa20b1f6f5cb3f58aa4ec77123898e697b5a4229e9f"
+  },
+  "fit": [
+    {
+      "attested_on": "2026-12-13",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-13",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g4/fit/fit-01/corpus.jsonl",
+        "sha256": "4076ca41ed892022fd408f5659217c6e7b1f1654d3155733b068835e2955128c"
+      },
+      "id": "fit-01",
+      "independence": "blind-single-author",
+      "labels": [
+        "track",
+        "reschedule",
+        "claim"
+      ],
+      "policy": {
+        "path": "calibration/g4/fit/fit-01/policy.md",
+        "sha256": "98e2038fe4398451e9b840419085001ab8417ca925923595babb4c4e74810f5b"
+      },
+      "population": "synthetic shipping enquiries",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "fit",
+      "split": {
+        "path": "calibration/g4/fit/fit-01/split.json",
+        "sha256": "d8b8f6daab2790a299679a022e04f01f6ba4eb08dd6ac8aaee429eb6a1f1b33c"
+      }
+    },
+    {
+      "attested_on": "2026-12-13",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-13",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g4/fit/fit-02/corpus.jsonl",
+        "sha256": "283c85470d9e9ed7f434d9c7bfa3df8d2d580b025a2e3d040fb2b58ce3e7d778"
+      },
+      "id": "fit-02",
+      "independence": "blind-single-author",
+      "labels": [
+        "leave",
+        "payroll",
+        "equipment"
+      ],
+      "policy": {
+        "path": "calibration/g4/fit/fit-02/policy.md",
+        "sha256": "ebfbbb2070dbe053df03fb1035739f553aa5c93c2536b113977436e264ef3bd5"
+      },
+      "population": "synthetic HR requests",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "fit",
+      "split": {
+        "path": "calibration/g4/fit/fit-02/split.json",
+        "sha256": "860cbdfa73fc7d048068391d71f9db789cb64f1a8247ad651a8176b3042ed335"
+      }
+    },
+    {
+      "attested_on": "2026-12-13",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-13",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g4/fit/fit-03/corpus.jsonl",
+        "sha256": "3da3c51bf1c9132e53376071811f0a096b9aee266a9de7301dedfc5f4f398cfd"
+      },
+      "id": "fit-03",
+      "independence": "blind-single-author",
+      "labels": [
+        "biology",
+        "physics",
+        "economics"
+      ],
+      "policy": {
+        "path": "calibration/g4/fit/fit-03/policy.md",
+        "sha256": "6ae0c1c35952bf0a319a590278596395862c98f38eec489f2564fa43d99282ec"
+      },
+      "population": "synthetic research abstracts",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "fit",
+      "split": {
+        "path": "calibration/g4/fit/fit-03/split.json",
+        "sha256": "2b7559707d23e968aec15881ae3eac8cfe85e75caaa5b07ae9f4c9b0d85b3b2a"
+      }
+    },
+    {
+      "attested_on": "2026-12-13",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-13",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g4/fit/fit-04/corpus.jsonl",
+        "sha256": "fbbabd68d0962dbc3ae540fd1ef8c07f17148f319489da08e6450a31bf8a8dc3"
+      },
+      "id": "fit-04",
+      "independence": "blind-single-author",
+      "labels": [
+        "liability",
+        "termination",
+        "confidentiality"
+      ],
+      "policy": {
+        "path": "calibration/g4/fit/fit-04/policy.md",
+        "sha256": "6ab53f075cd6edb31782cc91bce7ac912bf705355eac85ec144e895793987a64"
+      },
+      "population": "synthetic legal clauses",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "fit",
+      "split": {
+        "path": "calibration/g4/fit/fit-04/split.json",
+        "sha256": "9dcdd7609847eaa6bb18649cd980d81254162562a1af7028c72382130593969c"
+      }
+    }
+  ],
+  "fit_ratio": 2.0,
+  "k": 8,
+  "k_fit": 4,
+  "k_validation": 1,
+  "root_seed": 20261023,
+  "schema": "umpire-g4-corpus/0.1",
+  "stage": "freeze",
+  "test": [
+    {
+      "attested_on": "2026-12-13",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-13",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g4/test/test-01/corpus.jsonl",
+        "sha256": "7f8e4d69bb1937cf4dd6689b4fe85ec72590bc77ee253035a3217aa7d87af1a2"
+      },
+      "id": "test-01",
+      "independence": "blind-single-author",
+      "labels": [
+        "accept",
+        "revise",
+        "discuss"
+      ],
+      "policy": {
+        "path": "calibration/g4/test/test-01/policy.md",
+        "sha256": "05985643163b9a807ab438f26e1aa0f2d0de50e278608e7734640c56b7d1fc39"
+      },
+      "population": "synthetic code-review comments (G4 roster)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "test",
+      "split": {
+        "path": "calibration/g4/test/test-01/split.json",
+        "sha256": "aadd2ae2a994872a36dc2eeb025367aec72d7acf3eec904a8c249ff6b666e665"
+      }
+    },
+    {
+      "attested_on": "2026-12-13",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-13",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g4/test/test-02/corpus.jsonl",
+        "sha256": "392bdd5cf912ef1ba99486a6666d71048caeb46075a7b9052c2c3061693320ce"
+      },
+      "id": "test-02",
+      "independence": "blind-single-author",
+      "labels": [
+        "failure",
+        "slowness",
+        "guidance"
+      ],
+      "policy": {
+        "path": "calibration/g4/test/test-02/policy.md",
+        "sha256": "a89ccf2216c11b16d8ad87678d570cbd8704b7ddcd93f546b635617cc38c95ec"
+      },
+      "population": "synthetic support tickets (G4 roster)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "test",
+      "split": {
+        "path": "calibration/g4/test/test-02/split.json",
+        "sha256": "c75e39f4c2a8106c98b028704e758eadd89b616d54ed261038f996e2681097e0"
+      }
+    },
+    {
+      "attested_on": "2026-12-13",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-13",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g4/test/test-03/corpus.jsonl",
+        "sha256": "304fae2b88e433fe5117eafab59ed67dffaf969b10ad01a01341f437873f52fa"
+      },
+      "id": "test-03",
+      "independence": "blind-single-author",
+      "labels": [
+        "decision",
+        "action_item",
+        "information"
+      ],
+      "policy": {
+        "path": "calibration/g4/test/test-03/policy.md",
+        "sha256": "683db99b12fe2527c25de5b48dbbd1abb166fe9022c1bc31179d82f299f098cf"
+      },
+      "population": "synthetic meeting notes (G4 roster)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "test",
+      "split": {
+        "path": "calibration/g4/test/test-03/split.json",
+        "sha256": "4500e1d7705f69b5b0fbd70006b2bcfaf37805a333299155db378b9c08d9fecd"
+      }
+    },
+    {
+      "attested_on": "2026-12-13",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-13",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g4/test/test-04/corpus.jsonl",
+        "sha256": "047ba37cee5bc556896d0315eb0d924c83a4181d905b01bd5dc9ef89a7d2ca96"
+      },
+      "id": "test-04",
+      "independence": "blind-single-author",
+      "labels": [
+        "respond_today",
+        "respond_later",
+        "no_reply_needed"
+      ],
+      "policy": {
+        "path": "calibration/g4/test/test-04/policy.md",
+        "sha256": "480aa15ee3170e3718e096c3bf4ac30acb539f918e7790be6d04ea9ff58a7fa4"
+      },
+      "population": "synthetic email triage (G4 roster)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "test",
+      "split": {
+        "path": "calibration/g4/test/test-04/split.json",
+        "sha256": "78fd146074c0bfea8d15e682636452219c70cbd687b9e63fc1845e43325f81f0"
+      }
+    },
+    {
+      "attested_on": "2026-12-13",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-13",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g4/test/test-05/corpus.jsonl",
+        "sha256": "e14aebeb39eb4c6322b8e067a191a839724edcec3d9ce11e42a48dfc74dbbf01"
+      },
+      "id": "test-05",
+      "independence": "blind-single-author",
+      "labels": [
+        "contract",
+        "invoice_doc",
+        "memo_doc"
+      ],
+      "policy": {
+        "path": "calibration/g4/test/test-05/policy.md",
+        "sha256": "959606a136d393e4269a89eaedb2ff5099bcc1a8f248fabe099b68c622e05829"
+      },
+      "population": "synthetic internal documents (G4 roster)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "test",
+      "split": {
+        "path": "calibration/g4/test/test-05/split.json",
+        "sha256": "e04731be8ce5f2af7b3d693f6bdcffb89636eddb0c3f1f5068ae959531996c93"
+      }
+    },
+    {
+      "attested_on": "2026-12-13",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-13",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g4/test/test-06/corpus.jsonl",
+        "sha256": "42f3abd4fda8f1ac89c07c275e2edb001e528377c3c88b854d99df2cfeeaebc0"
+      },
+      "id": "test-06",
+      "independence": "blind-single-author",
+      "labels": [
+        "acknowledge",
+        "investigate",
+        "dismiss"
+      ],
+      "policy": {
+        "path": "calibration/g4/test/test-06/policy.md",
+        "sha256": "991487fa70e1ea6645903ce49ebc3222d189cb7632e7acf3102c4b3de5a20685"
+      },
+      "population": "synthetic product reviews (G4 roster)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "test",
+      "split": {
+        "path": "calibration/g4/test/test-06/split.json",
+        "sha256": "bad43d9de92b699cd72378ebb28e9c73e67c12b15742cb40a3b53f54953f61ce"
+      }
+    },
+    {
+      "attested_on": "2026-12-13",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-13",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g4/test/test-07/corpus.jsonl",
+        "sha256": "3727d0a7ad51c482a2305f8e06096444e0e4b7622b4f3f3b33845681c4860483"
+      },
+      "id": "test-07",
+      "independence": "blind-single-author",
+      "labels": [
+        "breach",
+        "vulnerability",
+        "info_notice"
+      ],
+      "policy": {
+        "path": "calibration/g4/test/test-07/policy.md",
+        "sha256": "916b9be6152e0719a9823bcbf23ec0c6c8c1ac98bee5eb2da0b543c0cb6bf96f"
+      },
+      "population": "synthetic security alerts (G4 roster)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "test",
+      "split": {
+        "path": "calibration/g4/test/test-07/split.json",
+        "sha256": "08311c3f84502679337a23df20bfccd9a0b7ff1b22072f1147fa3a4a728c8cbd"
+      }
+    },
+    {
+      "attested_on": "2026-12-13",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-13",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g4/test/test-08/corpus.jsonl",
+        "sha256": "dd77372f6a590c35d5d2d2bc2e0e87751b604e941ea3a22acc4b6810a6d92336"
+      },
+      "id": "test-08",
+      "independence": "blind-single-author",
+      "labels": [
+        "book_flight",
+        "book_hotel",
+        "travel_question"
+      ],
+      "policy": {
+        "path": "calibration/g4/test/test-08/policy.md",
+        "sha256": "ba9d4d1a023fadc6c591b002c6f74130f25827f2cfd07115a06583469757ac87"
+      },
+      "population": "synthetic travel requests (G4 roster)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "test",
+      "split": {
+        "path": "calibration/g4/test/test-08/split.json",
+        "sha256": "bc736af508bc6ba25e797cd4ec4bde39a000cf8de29cd149886223b9879d74ea"
+      }
+    }
+  ],
+  "validation": [
+    {
+      "attested_on": "2026-12-13",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-13",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g4/validation/val-01/corpus.jsonl",
+        "sha256": "9714bd4f23b330dd752068cfa23b702a0f60ca9e523e1a7bb4b23773c5f7c1c8"
+      },
+      "id": "val-01",
+      "independence": "blind-single-author",
+      "labels": [
+        "praise",
+        "complaint",
+        "question"
+      ],
+      "policy": {
+        "path": "calibration/g4/validation/val-01/policy.md",
+        "sha256": "47eef6ae1402dc6a0fbd37b2c207342dcef0271e228e34bd58d88a20ab5cd7b8"
+      },
+      "population": "synthetic retail feedback",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "validation",
+      "split": {
+        "path": "calibration/g4/validation/val-01/split.json",
+        "sha256": "f37efd97dad1d9088f389643f69ffd7029ab6770b986f1c174a897479f5c2c3c"
+      }
+    }
+  ]
+}
