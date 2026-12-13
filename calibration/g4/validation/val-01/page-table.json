@@ -1,0 +1,4337 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#00fa2b8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:e82786d9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#01085e5b)",
+      "slots": [
+        {
+          "contentHash": "sha256:21a76a33",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#0227d002)",
+      "slots": [
+        {
+          "contentHash": "sha256:323a7eee",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#02c40446)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a15d0b1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#0419c16f)",
+      "slots": [
+        {
+          "contentHash": "sha256:08b97717",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#048e3d69)",
+      "slots": [
+        {
+          "contentHash": "sha256:cbb5f047",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#059a5137)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea1a1bec",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#071900cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:29b41e89",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#073ad608)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ffa717a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#07ba4a90)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ab688fb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#0a9b5969)",
+      "slots": [
+        {
+          "contentHash": "sha256:76f18192",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#0bae6893)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2418d99",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#0c6a0037)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6713ee8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#0d0ed43e)",
+      "slots": [
+        {
+          "contentHash": "sha256:309699b8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#0d94fc67)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4d505a0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#0e0d6335)",
+      "slots": [
+        {
+          "contentHash": "sha256:159d20e2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#0e13fd15)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d5d4346",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#0f1680db)",
+      "slots": [
+        {
+          "contentHash": "sha256:c42ac7af",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#0f36bb41)",
+      "slots": [
+        {
+          "contentHash": "sha256:70b46d70",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#0fd1a4e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:1277109e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#102b3592)",
+      "slots": [
+        {
+          "contentHash": "sha256:75fad388",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#104588fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2fe4ac4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#114876fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:a09ea1cb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#1176ccd2)",
+      "slots": [
+        {
+          "contentHash": "sha256:c31a4389",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#11b292ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:9add6389",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#12e9aeaa)",
+      "slots": [
+        {
+          "contentHash": "sha256:925baa42",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#1343b33b)",
+      "slots": [
+        {
+          "contentHash": "sha256:efcb4d5a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#137bd5b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:2239936b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#140bc250)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3d38978",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#1444afcb)",
+      "slots": [
+        {
+          "contentHash": "sha256:f81b78f4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#14d43f0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd3eb6f7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#15127d41)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c530612",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#157e7119)",
+      "slots": [
+        {
+          "contentHash": "sha256:2fb939c5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#15d270bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:40e2e6c9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#16fd413a)",
+      "slots": [
+        {
+          "contentHash": "sha256:fadd1f2c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#1794a665)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4e2d98f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#17fdc444)",
+      "slots": [
+        {
+          "contentHash": "sha256:13059067",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#18a6ec8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f489313d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#1aa73aa2)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0dd8e1f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#1c752313)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e2813bb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#1d4d3854)",
+      "slots": [
+        {
+          "contentHash": "sha256:b073d249",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#1d864ff4)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7b0b715",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#1e59b21f)",
+      "slots": [
+        {
+          "contentHash": "sha256:238f04f2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#1f752592)",
+      "slots": [
+        {
+          "contentHash": "sha256:ebf80be9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#216a6ee0)",
+      "slots": [
+        {
+          "contentHash": "sha256:00ab64ca",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#216f0aee)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c47f978",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#21cf5ecd)",
+      "slots": [
+        {
+          "contentHash": "sha256:83b47402",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#22084365)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a87e04d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#2286500c)",
+      "slots": [
+        {
+          "contentHash": "sha256:20c181b3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#22a0aa89)",
+      "slots": [
+        {
+          "contentHash": "sha256:f85537e9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#22d4e08a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8eb825c0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#23767232)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a49eab9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#25cd7ae4)",
+      "slots": [
+        {
+          "contentHash": "sha256:805a8f79",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#25ecd6b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac287583",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#25fa3ecf)",
+      "slots": [
+        {
+          "contentHash": "sha256:2bb770e6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#26001858)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ea28bf0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#263d5ce5)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f8a096f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#26a8ffe3)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1167cc5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#284e6cd0)",
+      "slots": [
+        {
+          "contentHash": "sha256:8fe9eb2f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#29126dfa)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2ecaf5d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#292a45d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7afa759",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#296a15cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:3176c0d4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#2a8766ea)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c57d571",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#2af2c10c)",
+      "slots": [
+        {
+          "contentHash": "sha256:341e1b25",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#2c147c3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:0970f850",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#2c9371f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:d59d3ed9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#2cb7a524)",
+      "slots": [
+        {
+          "contentHash": "sha256:5584fe3d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#2cfa6528)",
+      "slots": [
+        {
+          "contentHash": "sha256:585f18a1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#2d0ebb29)",
+      "slots": [
+        {
+          "contentHash": "sha256:da1e1b71",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#2d2a33a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:3fe48719",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#2d9ae4ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:20d0b244",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#30482323)",
+      "slots": [
+        {
+          "contentHash": "sha256:b85acacd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#30834767)",
+      "slots": [
+        {
+          "contentHash": "sha256:ccbccc44",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#30a9c5ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4ba2123",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#3101f482)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ff42b8e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#31ac9a19)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b4709c7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#323b6e16)",
+      "slots": [
+        {
+          "contentHash": "sha256:98aa3eff",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#32ada514)",
+      "slots": [
+        {
+          "contentHash": "sha256:30eada4b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#349ebec7)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0f8fdfc",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#34d1782d)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc2d9802",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#366781f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa1429eb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#36aa1467)",
+      "slots": [
+        {
+          "contentHash": "sha256:cef2c421",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#36dea6a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:375f963b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#37315619)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a20c8c4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#37eaab6c)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f8840fd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#3883ceb2)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1cdbd0f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#3890c3ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:58d22397",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#39dfb964)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a82a2f9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#3a035556)",
+      "slots": [
+        {
+          "contentHash": "sha256:512afa01",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#3a0d68f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c2870",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#3aabbb01)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4aad1c9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#3ba204ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:c8a29239",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#3be8ba2c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d480fd13",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#3c044602)",
+      "slots": [
+        {
+          "contentHash": "sha256:d34d20be",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#3c4f866d)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ae95ea2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#3d8db821)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5bf127f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#3deea9de)",
+      "slots": [
+        {
+          "contentHash": "sha256:8523d39a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#3ede8d20)",
+      "slots": [
+        {
+          "contentHash": "sha256:b2d8b769",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#3f2913f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ff10b2a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#3f52ea18)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb68bbfe",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#40edff7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:11ce1dc9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#426f317e)",
+      "slots": [
+        {
+          "contentHash": "sha256:a47229c1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#435ca25c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c06a203",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#436cab9f)",
+      "slots": [
+        {
+          "contentHash": "sha256:74445721",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#45c5a216)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1c7f4ed",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#46927a9e)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc44e510",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#46eb7bc0)",
+      "slots": [
+        {
+          "contentHash": "sha256:d2bb44a3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#46ff2d51)",
+      "slots": [
+        {
+          "contentHash": "sha256:f85c5915",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4704cc36)",
+      "slots": [
+        {
+          "contentHash": "sha256:d35208fe",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4714bec4)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f77ee6f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#478e6d96)",
+      "slots": [
+        {
+          "contentHash": "sha256:59de460c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#483175a3)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c43db05",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4903d870)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd02421b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#492a77f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f2c809e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#498bbb6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec1999ca",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#49e7a93c)",
+      "slots": [
+        {
+          "contentHash": "sha256:132113c0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4a1cde02)",
+      "slots": [
+        {
+          "contentHash": "sha256:da830c7c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4ac2f3f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:3636efd4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4ad0bf98)",
+      "slots": [
+        {
+          "contentHash": "sha256:0700576a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4b3e4077)",
+      "slots": [
+        {
+          "contentHash": "sha256:9cc5a85f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4bc97349)",
+      "slots": [
+        {
+          "contentHash": "sha256:51592d20",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4bdaeafa)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9ffdfb0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4c18488d)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a343ba0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4d2f794f)",
+      "slots": [
+        {
+          "contentHash": "sha256:46179366",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4d48c5cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0f09601",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4db14088)",
+      "slots": [
+        {
+          "contentHash": "sha256:176171bd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4dc3303d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6b82c5c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4e14fa68)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f0dfab0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4e95646c)",
+      "slots": [
+        {
+          "contentHash": "sha256:e82d6527",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4ec6dadc)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f662d04",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4eecd5f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f098ed4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4ff3eca7)",
+      "slots": [
+        {
+          "contentHash": "sha256:d95a49b6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#4ff74d00)",
+      "slots": [
+        {
+          "contentHash": "sha256:98ae026d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#5091f162)",
+      "slots": [
+        {
+          "contentHash": "sha256:8136f133",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#50ba02b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7f094fe",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#5163a5e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:8624a0ad",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#518aa449)",
+      "slots": [
+        {
+          "contentHash": "sha256:72ac7d36",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#51aa67b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:28ba9ea0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#51ce0870)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf015ad0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#52adc5b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:c8a37fed",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#5438efbe)",
+      "slots": [
+        {
+          "contentHash": "sha256:2af8f83c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#54b84eac)",
+      "slots": [
+        {
+          "contentHash": "sha256:a78876fa",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#55efa131)",
+      "slots": [
+        {
+          "contentHash": "sha256:c793a286",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#5602a77e)",
+      "slots": [
+        {
+          "contentHash": "sha256:fdb87b7a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#56ac1b2f)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3d618c0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#5a52f5fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1fdb40b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#5a98cba3)",
+      "slots": [
+        {
+          "contentHash": "sha256:4fae89a9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#5af6135d)",
+      "slots": [
+        {
+          "contentHash": "sha256:e41e2c6c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#5b06dda1)",
+      "slots": [
+        {
+          "contentHash": "sha256:912e3b44",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#5c9b9575)",
+      "slots": [
+        {
+          "contentHash": "sha256:934dbc3e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#5cce1b0b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4b4fd96",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#5f61e7fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:24a5d4cd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#5f6c7e25)",
+      "slots": [
+        {
+          "contentHash": "sha256:5829abeb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#5f8e18e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:29f28a97",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#5f999cd9)",
+      "slots": [
+        {
+          "contentHash": "sha256:37cbec30",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#5fb0746a)",
+      "slots": [
+        {
+          "contentHash": "sha256:58090ed4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#60c95640)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a2331ce",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#60cab766)",
+      "slots": [
+        {
+          "contentHash": "sha256:9db30e75",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#62090b9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad09c1cc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#6270997a)",
+      "slots": [
+        {
+          "contentHash": "sha256:93a171e7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#62d6f0b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:acaf0769",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#62fcc6c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b80a14d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#63bd1780)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2b29eb9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#63d267d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:5bcb9e50",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#642bc603)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef2eac0d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#64468a83)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c20bcdd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#66fd5643)",
+      "slots": [
+        {
+          "contentHash": "sha256:281b4e67",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#67021abb)",
+      "slots": [
+        {
+          "contentHash": "sha256:0505991e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#6721dad9)",
+      "slots": [
+        {
+          "contentHash": "sha256:36c853b1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#673db692)",
+      "slots": [
+        {
+          "contentHash": "sha256:47578b1a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#6afdaf71)",
+      "slots": [
+        {
+          "contentHash": "sha256:741aae78",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#6aff8f27)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3ed483f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#6b2e5916)",
+      "slots": [
+        {
+          "contentHash": "sha256:e472e127",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#6b49869a)",
+      "slots": [
+        {
+          "contentHash": "sha256:e78d0d60",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#6b8c1b77)",
+      "slots": [
+        {
+          "contentHash": "sha256:a1f66f51",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#6c659f04)",
+      "slots": [
+        {
+          "contentHash": "sha256:5361ad4d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#6c90ca0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:496f56e0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#6d84f3e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b1e8e5a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#6e2a1cf3)",
+      "slots": [
+        {
+          "contentHash": "sha256:f14cf4d5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#6e42e67b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e92f40a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#6f611612)",
+      "slots": [
+        {
+          "contentHash": "sha256:c922881b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#6f65a9c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:611ac59e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#6f6a71e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:6bc9b86f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#6f6b1cbb)",
+      "slots": [
+        {
+          "contentHash": "sha256:76147d1c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#70364ad8)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c6d62b3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#70ec42fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c2de2f0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#7143a6f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:203e6c54",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#72060bcc)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4d79aa7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#723f78c3)",
+      "slots": [
+        {
+          "contentHash": "sha256:03953c12",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#73229114)",
+      "slots": [
+        {
+          "contentHash": "sha256:769e282c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#73a70844)",
+      "slots": [
+        {
+          "contentHash": "sha256:1022c196",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#73abb5ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:3dd5f46b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#745e4e05)",
+      "slots": [
+        {
+          "contentHash": "sha256:ded72ee0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#74dde92a)",
+      "slots": [
+        {
+          "contentHash": "sha256:21f6938e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#75820a83)",
+      "slots": [
+        {
+          "contentHash": "sha256:02dc3bfd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#759c625d)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf7dd791",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#75a50c12)",
+      "slots": [
+        {
+          "contentHash": "sha256:b443a55b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#75ce01ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:04bdad6d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#76294a09)",
+      "slots": [
+        {
+          "contentHash": "sha256:01afe3c6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#765f8b90)",
+      "slots": [
+        {
+          "contentHash": "sha256:da04dcb0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#76fc8d46)",
+      "slots": [
+        {
+          "contentHash": "sha256:c842702b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#77192bac)",
+      "slots": [
+        {
+          "contentHash": "sha256:921742dd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#7765cf4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:ba153c56",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#77d1b454)",
+      "slots": [
+        {
+          "contentHash": "sha256:1362e040",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#78140df0)",
+      "slots": [
+        {
+          "contentHash": "sha256:08e6d102",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#7a2e83c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:d322babd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#7b535060)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ccbdc1c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#7b83e41f)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e64c83e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#7c678b3a)",
+      "slots": [
+        {
+          "contentHash": "sha256:630b0711",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#7c9a7312)",
+      "slots": [
+        {
+          "contentHash": "sha256:20a2a8da",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#7d5392ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc849dc2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#7e3d8e7e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3fbd2044",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#7e547d2a)",
+      "slots": [
+        {
+          "contentHash": "sha256:31b63e4d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#7e597d57)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb3354d0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#8031a132)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc6e4276",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#80325f0e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1d70214",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#809c0887)",
+      "slots": [
+        {
+          "contentHash": "sha256:41e5c613",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#80bf9db2)",
+      "slots": [
+        {
+          "contentHash": "sha256:984679a2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#8172a2e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:d145299f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#81aada03)",
+      "slots": [
+        {
+          "contentHash": "sha256:d836d6b8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#834c884a)",
+      "slots": [
+        {
+          "contentHash": "sha256:6d613773",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#838c4299)",
+      "slots": [
+        {
+          "contentHash": "sha256:e154eda0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#8432c8d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:fbad4697",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#8464254d)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd9159eb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#84aad3ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:4259d173",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#84ba062f)",
+      "slots": [
+        {
+          "contentHash": "sha256:05211f65",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#85a822cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:df0a4612",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#85bdfe1a)",
+      "slots": [
+        {
+          "contentHash": "sha256:328dcd6e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#8612183a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ceb49bf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#878a7bfd)",
+      "slots": [
+        {
+          "contentHash": "sha256:d163f8d0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#87fee0e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:acf60288",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#88583f39)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e66b1e8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#889cb52d)",
+      "slots": [
+        {
+          "contentHash": "sha256:4d4ae0a6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#88a7916d)",
+      "slots": [
+        {
+          "contentHash": "sha256:acac996f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#8a5173a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:97de078f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#8b9e90c1)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab16f32d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#8be00738)",
+      "slots": [
+        {
+          "contentHash": "sha256:23bbbb08",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#8c9a835a)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a8a895f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#8cd0de16)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1558f4b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#8dd4999a)",
+      "slots": [
+        {
+          "contentHash": "sha256:739806fd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#8de947fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:70c1a073",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#8eb628c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:4487c784",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#8ed44e89)",
+      "slots": [
+        {
+          "contentHash": "sha256:55220f5f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#8fa4abe1)",
+      "slots": [
+        {
+          "contentHash": "sha256:30b2b345",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#9056673d)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ae298b5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#91278739)",
+      "slots": [
+        {
+          "contentHash": "sha256:b43fe290",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#923877aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:c01109ef",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#926c7e7a)",
+      "slots": [
+        {
+          "contentHash": "sha256:22124fe3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#92de83d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:365d819e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#930af7f6)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8e94ec1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#93daf983)",
+      "slots": [
+        {
+          "contentHash": "sha256:dbd9f572",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#94183a92)",
+      "slots": [
+        {
+          "contentHash": "sha256:8094362c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#94a2b2f6)",
+      "slots": [
+        {
+          "contentHash": "sha256:14592471",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#9587ea39)",
+      "slots": [
+        {
+          "contentHash": "sha256:57b04a00",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#962ba37e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a74894f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#9676e3d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7f266b1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#96ccff83)",
+      "slots": [
+        {
+          "contentHash": "sha256:f687d9b7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#972dcf30)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f9c6bed",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#973ca344)",
+      "slots": [
+        {
+          "contentHash": "sha256:224ece8f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#975b7e9c)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe408b85",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#97a3f008)",
+      "slots": [
+        {
+          "contentHash": "sha256:308cb0f5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#9821ec1b)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f8f4033",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#98441dfa)",
+      "slots": [
+        {
+          "contentHash": "sha256:3178475e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#98e9f827)",
+      "slots": [
+        {
+          "contentHash": "sha256:72e192b7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#99f6a134)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6064e40",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#9aa4e1bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a2e14ba",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#9b011ee2)",
+      "slots": [
+        {
+          "contentHash": "sha256:146a9e7e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#9b5f60a3)",
+      "slots": [
+        {
+          "contentHash": "sha256:51f4a7c5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#9c50030e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b492ede7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#9c5a65b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:7037662b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#9d7ecd28)",
+      "slots": [
+        {
+          "contentHash": "sha256:267e87fc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#9dc13ae9)",
+      "slots": [
+        {
+          "contentHash": "sha256:0db0486e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#9e3be7b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:40906c5a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#9f19cd59)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d50a502",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#9f3b5a5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ef1cf5f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#9fe3e30a)",
+      "slots": [
+        {
+          "contentHash": "sha256:5257e4b8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#a00f06f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:95fa2387",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#a01a1eab)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2562ed5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#a1ebcbce)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8b40a52",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#a3fbfb97)",
+      "slots": [
+        {
+          "contentHash": "sha256:0991cb6b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#a498784e)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd1bf28c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#a499f26e)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c4b5f0e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#a4b0eb65)",
+      "slots": [
+        {
+          "contentHash": "sha256:931924c4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#a5d85952)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c4564b5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#a64803a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9924b32",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#a848be71)",
+      "slots": [
+        {
+          "contentHash": "sha256:45b5ee3a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#abe1c485)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa37f604",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ac1a3f78)",
+      "slots": [
+        {
+          "contentHash": "sha256:6998ea6d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ac63e674)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9051d3a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ac8faf1b)",
+      "slots": [
+        {
+          "contentHash": "sha256:965477a3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ad055159)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b1a930b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ad062218)",
+      "slots": [
+        {
+          "contentHash": "sha256:fdc121a8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#adaed44f)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c324d5f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#adb40b63)",
+      "slots": [
+        {
+          "contentHash": "sha256:4491cc49",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ae167539)",
+      "slots": [
+        {
+          "contentHash": "sha256:73c41dc0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#aecfdf3e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e6d7e24",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#aee15d7b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3352d1ff",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#af659c8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:72cedfdd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b09b4e99)",
+      "slots": [
+        {
+          "contentHash": "sha256:782e24f1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b0d7cb69)",
+      "slots": [
+        {
+          "contentHash": "sha256:627b4b0a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b17f7627)",
+      "slots": [
+        {
+          "contentHash": "sha256:7068126f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b1e045e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0bcd776",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b258f441)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b201230",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b2df7d01)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d0fe03b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b2eedb57)",
+      "slots": [
+        {
+          "contentHash": "sha256:9def961f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b3abb969)",
+      "slots": [
+        {
+          "contentHash": "sha256:fde4bde2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b42a6d6f)",
+      "slots": [
+        {
+          "contentHash": "sha256:177baef4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b6199dfa)",
+      "slots": [
+        {
+          "contentHash": "sha256:cfc2bdf6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b6393b65)",
+      "slots": [
+        {
+          "contentHash": "sha256:24f1ea33",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b648cbe9)",
+      "slots": [
+        {
+          "contentHash": "sha256:92a4b492",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b6fbaf4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ce65692",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b74eca76)",
+      "slots": [
+        {
+          "contentHash": "sha256:4aec55ab",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b7ba0356)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a364038",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b81db68d)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb21e2f1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b82cac6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:755b97b7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b854fdfe)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6e3fe45",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b92e3d2c)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ba1fcce",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#b945b5bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f497701",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#bac7f19d)",
+      "slots": [
+        {
+          "contentHash": "sha256:0cdf52ba",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#bb5bb7bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ff16b0b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#bbcb07a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:00159e9c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#bc494740)",
+      "slots": [
+        {
+          "contentHash": "sha256:27bdb44c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#bc4b075b)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c8c792a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#bdbced91)",
+      "slots": [
+        {
+          "contentHash": "sha256:481ffeb1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#bec228c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d6d7722",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#bec35dd2)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f2b6499",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#bf8979ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:38112aac",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#c04e7fa9)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa6dfcd8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#c0bf8a05)",
+      "slots": [
+        {
+          "contentHash": "sha256:beace84f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#c1300654)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c0d144a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#c2cebab0)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb02dc87",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#c2fbd8d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:411236e8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#c39322ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:09c479c2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#c3d99ccc)",
+      "slots": [
+        {
+          "contentHash": "sha256:f6d5be7d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#c3dbe967)",
+      "slots": [
+        {
+          "contentHash": "sha256:86a899ab",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#c3f1efd4)",
+      "slots": [
+        {
+          "contentHash": "sha256:01f8f05b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#c4b4820e)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef301433",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#c5f077dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab174a55",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#c67bca95)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b9c39b2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#c689bd85)",
+      "slots": [
+        {
+          "contentHash": "sha256:96c928d1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#c77f7a54)",
+      "slots": [
+        {
+          "contentHash": "sha256:dcbb82d3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#c7d76995)",
+      "slots": [
+        {
+          "contentHash": "sha256:a504f2c9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#c823a4f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6edcc28",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#c9271f91)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4ee418a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ca332897)",
+      "slots": [
+        {
+          "contentHash": "sha256:83d9fcef",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ca5ba09b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ca696a6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#cb744bc2)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f3f6998",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#cbb18b64)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd822b9b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#cc092ed3)",
+      "slots": [
+        {
+          "contentHash": "sha256:cbf389c3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#cc1f1cf3)",
+      "slots": [
+        {
+          "contentHash": "sha256:63abdcec",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#cce12727)",
+      "slots": [
+        {
+          "contentHash": "sha256:e627e87b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#cdcfdf5a)",
+      "slots": [
+        {
+          "contentHash": "sha256:da1ebcab",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#cfe5b1f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:42c8d58d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d109659d)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d239429",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d1431968)",
+      "slots": [
+        {
+          "contentHash": "sha256:add68937",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d281ec99)",
+      "slots": [
+        {
+          "contentHash": "sha256:fba0eb7f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d306420a)",
+      "slots": [
+        {
+          "contentHash": "sha256:83e88422",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d3df3fd8)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4583a7d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d40ddb65)",
+      "slots": [
+        {
+          "contentHash": "sha256:47013017",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d4bc35dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f1f023a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d4e9d263)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a2d95e7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d4f80134)",
+      "slots": [
+        {
+          "contentHash": "sha256:24d9f6a1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d534b757)",
+      "slots": [
+        {
+          "contentHash": "sha256:6bd1cf9b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d55dda3f)",
+      "slots": [
+        {
+          "contentHash": "sha256:76c8bf53",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d62212a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:fad2f2d2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d648a9d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:6914a852",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d75181e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:55888f43",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d84abf9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f1de00e5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d84b059e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f099fcb9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d855ee44)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e48c263",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#d95c9a70)",
+      "slots": [
+        {
+          "contentHash": "sha256:eeed81d1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#daf6270b)",
+      "slots": [
+        {
+          "contentHash": "sha256:88bfd56e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#dbb21f3d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed135532",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#dc002a8b)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b232d93",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#dd07ff0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:6eccc2e9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#dd463c90)",
+      "slots": [
+        {
+          "contentHash": "sha256:6eb35e0d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ddcaa1db)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f79adeb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#de2bfea4)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b33ae8b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#de9014bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:cfa6b0f2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#e0e2e7cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:90ab46ce",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#e10c0200)",
+      "slots": [
+        {
+          "contentHash": "sha256:85923ab3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#e186dccd)",
+      "slots": [
+        {
+          "contentHash": "sha256:e520d9cf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#e1aadc8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a83b466",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#e2db5d7a)",
+      "slots": [
+        {
+          "contentHash": "sha256:40e54783",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#e2f8628e)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b091c3b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#e3316d15)",
+      "slots": [
+        {
+          "contentHash": "sha256:8eb295e8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#e3c2c8ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:747f29af",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#e3e0f213)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ec76a6a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#e4706966)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa62f01d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#e5f06343)",
+      "slots": [
+        {
+          "contentHash": "sha256:96f35d32",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#e6727f79)",
+      "slots": [
+        {
+          "contentHash": "sha256:747850a1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#e785fe4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:7d361976",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#e965e67b)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e8cbc09",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ea4eb0d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ab477f7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ea63e7bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:38ace68f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#eaf590e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd0aa480",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#eb58581a)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8840c43",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#eb73ee20)",
+      "slots": [
+        {
+          "contentHash": "sha256:f631eb28",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ebb907f6)",
+      "slots": [
+        {
+          "contentHash": "sha256:39d9c35f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ec630706)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd1a72e6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ec7d06c0)",
+      "slots": [
+        {
+          "contentHash": "sha256:3961a4fa",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ee86783e)",
+      "slots": [
+        {
+          "contentHash": "sha256:7014f959",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#eee94857)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb58e76e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ef0b8ae9)",
+      "slots": [
+        {
+          "contentHash": "sha256:4424e8fa",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ef3dfbfb)",
+      "slots": [
+        {
+          "contentHash": "sha256:a10f8201",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#efc0e5dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:271732bd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f185030e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b402c70f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f1d5db47)",
+      "slots": [
+        {
+          "contentHash": "sha256:5fc75f6d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f20ea573)",
+      "slots": [
+        {
+          "contentHash": "sha256:307ab7b2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f2ec1154)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2b8e8da",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f31ad438)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f13fb0e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f430e502)",
+      "slots": [
+        {
+          "contentHash": "sha256:963c8b0f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f4cb8070)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c5aec69",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f53c46e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:f683d38a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f55eaf85)",
+      "slots": [
+        {
+          "contentHash": "sha256:13137940",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f62cd0da)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf151a62",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f630874b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ef59eec",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f64af777)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a0a8c04",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f6d1f4e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:82e9ae68",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f71794c1)",
+      "slots": [
+        {
+          "contentHash": "sha256:60b6373b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f791c2fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ec5da0a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f8e7904e)",
+      "slots": [
+        {
+          "contentHash": "sha256:c6e81f17",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f8e90431)",
+      "slots": [
+        {
+          "contentHash": "sha256:b38089be",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#f94e0f76)",
+      "slots": [
+        {
+          "contentHash": "sha256:bda620fb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#fb8f7ebe)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f80b0a3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#fb8fb6cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:14ba89bf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#fb9e84b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2654700",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#fc998aa7)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c04d18a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#fe64b792)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e069ffc",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ff5e5424)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f23fe16",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#ffc16eb3)",
+      "slots": [
+        {
+          "contentHash": "sha256:03a04640",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"complaint\",\"praise\",\"question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: praise, complai#fffff6f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:903f881f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 432,
+    "declared_slots": 432,
+    "re_decides": 0
+  }
+}
