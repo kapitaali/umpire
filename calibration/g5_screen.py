@@ -21,9 +21,9 @@ USAGE:
         --pilot calibration/g5/pilot/test-01/pilot.jsonl \
         --capture calibration/g5/pilot/test-01/pilot.raw.jsonl \
         --meta calibration/g5/pilot/test-01/pilot.meta.json
-    python3 calibration/g5_screen.py write calibration/g5/test/test-01/screen.json \
+    python3 calibration/g5_screen.py write calibration/g5/pilot/test-01/screen.json \
         --role test --pilot ... --capture ... --meta ...
-    python3 calibration/g5_screen.py check calibration/g5/test/test-01/screen.json
+    python3 calibration/g5_screen.py check calibration/g5/pilot/test-01/screen.json
 
 The screen record is pinned in the G5 manifest (`calibration/g5/manifest.json`) and
 re-checked by `spec/g5_eval.py`; a screened-out candidate is never edited and re-piloted
