@@ -47,6 +47,7 @@ log "gate 2/3: unit suites"
 "$PY" -m unittest calibration/test_make_corpus_g3.py 2>&1 | tail -3
 "$PY" -m unittest calibration/test_make_corpus_g4.py 2>&1 | tail -3
 "$PY" -m unittest calibration/test_g5_screen.py 2>&1 | tail -3
+"$PY" -m unittest calibration/test_g5_roster.py 2>&1 | tail -3
 "$PY" -m unittest calibration/test_g5_authoring.py 2>&1 | tail -3
 "$PY" -m unittest calibration/test_make_corpus_g5.py 2>&1 | tail -3
 "$PY" -m unittest discover -s spec -p 'test_g3_eval.py' 2>&1 | tail -3
@@ -77,6 +78,11 @@ if [ -f calibration/g5/verdict.json ]; then
   "$PY" spec/g5_eval.py check calibration/g5/verdict.json 2>&1 | tail -1
 else
   echo "g5 verdict: not run yet - skipped"
+fi
+if [ -f calibration/g5/roster.json ]; then
+  "$PY" calibration/g5_roster.py check calibration/g5/roster.json 2>&1 | tail -1
+else
+  echo "g5 roster: not selected yet - skipped"
 fi
 
 log "gate 2/3: packaging invariants (stdlib-only offline gates)"
