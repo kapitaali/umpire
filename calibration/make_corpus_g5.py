@@ -472,6 +472,11 @@ def finalize(stage: str, cap: int, per_set_cap: int) -> int:
     if roster.get("schema") != "umpire-g5-roster/0.1":
         die(f"{rel(ROSTER)}: schema must be 'umpire-g5-roster/0.1'")
     selected = {sub: list(roster.get(sub, [])) for sub in SUBROOTS}
+    if not isinstance(roster.get("selection_rule"), str) or not roster["selection_rule"].strip():
+        die(f"{rel(ROSTER)}: 'selection_rule' must be a non-empty frozen rule (card 3.2)")
+    for sub in SUBROOTS:
+        if len(set(selected[sub])) != len(selected[sub]):
+            die(f"{rel(ROSTER)}: duplicate ids in the '{sub}' selection")
     if len(selected["test"]) != EXPECTED_K_TEST:
         die(f"roster has {len(selected['test'])} test set(s); G5 requires K={EXPECTED_K_TEST}")
     if len(selected["fit"]) < MIN_FIT:
@@ -495,10 +500,17 @@ def finalize(stage: str, cap: int, per_set_cap: int) -> int:
         all_dirs += dirs
     dropped_ids = []
     for drop in roster["dropped"]:
-        if isinstance(drop, dict):
-            dropped_ids.append((drop.get("role"), drop.get("id")))
-        else:
-            dropped_ids.append((None, drop))
+        if not isinstance(drop, dict):
+            die(f"{rel(ROSTER)}: each dropped candidate must be an object with id, role, reason, stats")
+        if drop.get("role") not in SUBROOTS:
+            die(f"{rel(ROSTER)}: dropped candidate {drop.get('id')!r} has role {drop.get('role')!r}")
+        if not drop.get("id") or not drop.get("reason"):
+            die(f"{rel(ROSTER)}: dropped candidate needs a non-empty id and reason")
+        stats = drop.get("stats")
+        if not isinstance(stats, dict) or "accuracy" not in stats or "raw_brier" not in stats:
+            die(f"{rel(ROSTER)}: dropped candidate {drop.get('id')!r} must carry "
+                "stats.accuracy and stats.raw_brier (card 3.2: stats and reason recorded)")
+        dropped_ids.append((drop["role"], drop["id"]))
     selected_pairs = {(sub, sid) for sub in SUBROOTS for sid in selected[sub]}
     for role, did in dropped_ids:
         if (role, did) in selected_pairs:

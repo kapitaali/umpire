@@ -652,9 +652,15 @@ def main(argv: list) -> int:
                 or committed.get("verdict") != res["verdict"] \
                 or committed.get("k_evaluated") != res["k_evaluated"]:
             print("g5-eval: DRIFT", file=sys.stderr)
+            old_sets = committed.get("sets")
+            if isinstance(old_sets, dict):
+                old_by_id = old_sets
+            elif isinstance(old_sets, list):
+                old_by_id = {s.get("id"): s for s in old_sets if isinstance(s, dict)}
+            else:
+                old_by_id = {}
             for s in res["sets"]:
-                old = committed.get("sets", {}).get(s["id"])
-                if old != s:
+                if old_by_id.get(s["id"]) != s:
                     print(f"  - set {s['id']} differs", file=sys.stderr)
             if committed.get("aggregate") != res["aggregate"]:
                 print("  - aggregate differs", file=sys.stderr)

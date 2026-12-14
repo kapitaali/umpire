@@ -278,6 +278,19 @@ class TestModesAndDrift(unittest.TestCase):
         c = self._run("check", str(verdict))
         self.assertEqual(c.returncode, 1)
         self.assertIn("DRIFT", c.stderr)
+        self.assertNotIn("Traceback", c.stderr)
+
+    def test_check_reports_set_drift_without_traceback(self):
+        verdict = self.tree / "calibration" / "g5" / "verdict.json"
+        self.assertEqual(self._run("write", str(verdict)).returncode, 0)
+        data = json.loads(verdict.read_text(encoding="utf-8"))
+        data["sets"][0]["n_heldout_rows"] += 1
+        verdict.write_text(json.dumps(data, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        c = self._run("check", str(verdict))
+        self.assertEqual(c.returncode, 1)
+        self.assertIn("DRIFT", c.stderr)
+        self.assertIn("set", c.stderr)
+        self.assertNotIn("Traceback", c.stderr)
 
     def test_refuses_when_an_input_hash_drifted(self):
         raw = self.tree / "calibration" / "g5" / "test" / "test-01" / "raw.jsonl"

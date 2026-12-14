@@ -89,7 +89,9 @@ def _make_tree(root, mutate=None):
         "fit": [f"fit-{i:02d}" for i in range(1, 5)],
         "validation": ["val-01"],
         "test": [f"test-{i:02d}" for i in range(1, 9)],
-        "dropped": [{"id": "test-99", "role": "test", "reason": "pilot ineligible: synthetic"}],
+        "dropped": [{"id": "test-99", "role": "test",
+                      "reason": "pilot ineligible: synthetic",
+                      "stats": {"accuracy": 0.5, "raw_brier": 0.3}}],
     }), encoding="utf-8")
     for i in range(1, 5):
         _write_candidate(root, "fit", f"fit-{i:02d}", [f"fit{i}a", f"fit{i}b"])
@@ -220,7 +222,8 @@ class FinalizeTests(unittest.TestCase):
             roster_path = root / "calibration" / "g5" / "roster.json"
             roster = json.loads(roster_path.read_text())
             roster["test"] = roster["test"][:7]
-            roster["dropped"].append({"id": "test-08", "role": "test", "reason": "dropped"})
+            roster["dropped"].append({"id": "test-08", "role": "test", "reason": "dropped",
+                                      "stats": {"accuracy": 0.9, "raw_brier": 0.1}})
             roster_path.write_text(json.dumps(roster), encoding="utf-8")
         with tempfile.TemporaryDirectory() as tmp:
             root = pathlib.Path(tmp)
