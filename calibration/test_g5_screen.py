@@ -42,7 +42,7 @@ def _make_tree(root: pathlib.Path, acc_rows: int = 9):
     (root / "harness").mkdir(parents=True)
     shutil.copy2(HERE / "g5_screen.py", root / "calibration" / "g5_screen.py")
     (root / "harness" / "pins.json").write_text(json.dumps(PINS, indent=2) + "\n", encoding="utf-8")
-    d = root / "calibration" / "g5" / "test" / "test-01"
+    d = root / "calibration" / "g5" / "pilot" / "test-01"
     d.mkdir(parents=True)
     labels = ["alpha", "beta"]
     pilot, raw = [], []
@@ -62,7 +62,7 @@ def _make_tree(root: pathlib.Path, acc_rows: int = 9):
     _write_jsonl(d / "pilot.raw.jsonl", raw)
     meta = {
         "schema": "umpire-calibration-capture/0.1",
-        "corpus": {"path": "calibration/g5/test/test-01/pilot.jsonl",
+        "corpus": {"path": "calibration/g5/pilot/test-01/pilot.jsonl",
                    "sha256": "sha256:" + _sha(d / "pilot.jsonl"), "examples": 10},
         "pin": {"id": "test-pin", "weights_hash": "sha256:weights",
                 "prompt_template_sha256": "sha256:template",
@@ -113,7 +113,7 @@ class RecordTests(unittest.TestCase):
         self.tmp = pathlib.Path(tempfile.mkdtemp(prefix="g5-screen-test-"))
         self.tree = self.tmp / "repo"
         self.d = _make_tree(self.tree)
-        self.screen = self.tree / "calibration" / "g5" / "test" / "test-01" / "screen.json"
+        self.screen = self.tree / "calibration" / "g5" / "pilot" / "test-01" / "screen.json"
 
     def tearDown(self):
         shutil.rmtree(self.tmp, ignore_errors=True)

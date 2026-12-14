@@ -56,9 +56,11 @@ def _write_candidate(root, section, sid, labels, row_text=None, pilot_text=None,
     (d / "corpus.jsonl").write_text("{}\n", encoding="utf-8")
     (d / "split.json").write_text("{}\n", encoding="utf-8")
     (d / "policy.md").write_text(f"# {sid}\n", encoding="utf-8")
-    (d / "pilot.jsonl").write_text("{}\n", encoding="utf-8")
-    (d / "pilot.raw.jsonl").write_text("{}\n", encoding="utf-8")
-    (d / "pilot.meta.json").write_text("{}\n", encoding="utf-8")
+    pdir = root / "calibration" / "g5" / "pilot" / sid
+    pdir.mkdir(parents=True, exist_ok=True)
+    (pdir / "pilot.jsonl").write_text("{}\n", encoding="utf-8")
+    (pdir / "pilot.raw.jsonl").write_text("{}\n", encoding="utf-8")
+    (pdir / "pilot.meta.json").write_text("{}\n", encoding="utf-8")
     screen = {
         "schema": "umpire-g5-screen/0.1",
         "role": section,
@@ -66,14 +68,14 @@ def _write_candidate(root, section, sid, labels, row_text=None, pilot_text=None,
         "stats": {"n": 60, "decoded": 60, "accuracy": 0.9, "raw_brier": 0.1},
         "eligible": screen_eligible,
         "reason": "eligible: synthetic" if screen_eligible else "ineligible: synthetic",
-        "pilot_corpus": {"path": f"calibration/g5/{section}/{sid}/pilot.jsonl",
-                         "sha256": _sha(d / "pilot.jsonl")},
-        "pilot_capture": {"path": f"calibration/g5/{section}/{sid}/pilot.raw.jsonl",
-                          "sha256": _sha(d / "pilot.raw.jsonl")},
-        "capture_meta": {"path": f"calibration/g5/{section}/{sid}/pilot.meta.json",
-                         "sha256": _sha(d / "pilot.meta.json")},
+        "pilot_corpus": {"path": f"calibration/g5/pilot/{sid}/pilot.jsonl",
+                         "sha256": _sha(pdir / "pilot.jsonl")},
+        "pilot_capture": {"path": f"calibration/g5/pilot/{sid}/pilot.raw.jsonl",
+                          "sha256": _sha(pdir / "pilot.raw.jsonl")},
+        "capture_meta": {"path": f"calibration/g5/pilot/{sid}/pilot.meta.json",
+                         "sha256": _sha(pdir / "pilot.meta.json")},
     }
-    (d / "screen.json").write_text(json.dumps(screen), encoding="utf-8")
+    (pdir / "screen.json").write_text(json.dumps(screen), encoding="utf-8")
 
 
 def _make_tree(root, mutate=None):
@@ -199,7 +201,7 @@ class FinalizeTests(unittest.TestCase):
 
     def test_missing_screen_dies(self):
         def mutate(root):
-            (root / "calibration" / "g5" / "test" / "test-01" / "screen.json").unlink()
+            (root / "calibration" / "g5" / "pilot" / "test-01" / "screen.json").unlink()
         with tempfile.TemporaryDirectory() as tmp:
             root = pathlib.Path(tmp)
             _make_tree(root, mutate)
@@ -298,13 +300,15 @@ class AuthoringAndBuildTests(unittest.TestCase):
                 for k, v in saved.items():
                     setattr(g5build, k, v)
             d = path.parent
-            pilot = [json.loads(l) for l in (d / "pilot.jsonl").read_text().splitlines()]
+            pilot_path = root / "calibration" / "g5" / "pilot" / "test-01" / "pilot.jsonl"
+            pilot = [json.loads(l) for l in pilot_path.read_text().splitlines()]
             self.assertEqual(len(pilot), 60)
             self.assertEqual({r["set_id"] for r in pilot}, {"test-01"})
-            self.assertIn('"split": "test"', (d / "pilot.jsonl").read_text())
+            self.assertIn('"split": "test"', pilot_path.read_text())
+            self.assertFalse((d / "pilot.jsonl").exists())
             checks = (d / "checksums.sha256").read_text()
-            self.assertIn("pilot.jsonl", checks)
-            self.assertEqual(len(checks.strip().splitlines()), 4)
+            self.assertNotIn("pilot.jsonl", checks)
+            self.assertEqual(len(checks.strip().splitlines()), 3)
 
 
 if __name__ == "__main__":

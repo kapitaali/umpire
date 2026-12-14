@@ -18,9 +18,9 @@ Implements the pilot-screen protocol of `design/W9-G5-PREREG.md` section 3.2 (ra
 
 USAGE:
     python3 calibration/g5_screen.py report --role test \
-        --pilot calibration/g5/test/test-01/pilot.jsonl \
-        --capture calibration/g5/test/test-01/pilot.raw.jsonl \
-        --meta calibration/g5/test/test-01/pilot.meta.json
+        --pilot calibration/g5/pilot/test-01/pilot.jsonl \
+        --capture calibration/g5/pilot/test-01/pilot.raw.jsonl \
+        --meta calibration/g5/pilot/test-01/pilot.meta.json
     python3 calibration/g5_screen.py write calibration/g5/test/test-01/screen.json \
         --role test --pilot ... --capture ... --meta ...
     python3 calibration/g5_screen.py check calibration/g5/test/test-01/screen.json

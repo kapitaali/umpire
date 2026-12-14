@@ -17,7 +17,8 @@ deterministically, and writes the mechanical artefacts:
     calibration/g5/<kind>/<set_id>/split.json       root seed, per-set seed, ratio, per-label counts, assignment
     calibration/g5/<kind>/<set_id>/policy.md        the policy + population + known limitations (A2)
     calibration/g5/<kind>/<set_id>/checksums.sha256 per-set manifest, repo-root-relative, sha256sum -c-able
-    calibration/g5/<kind>/<set_id>/pilot.jsonl      dedicated pilot rows (60) for the pre-freeze screen
+    calibration/g5/pilot/<set_id>/pilot.jsonl       dedicated pilot rows (60) for the pre-freeze screen
+    calibration/g5/pilot/<set_id>/screen.json       eligibility record from calibration/g5_screen.py
     calibration/g5/manifest.json             corpus-level manifest (freeze stage, then capture stage)
     calibration/g5/checksums.sha256         corpus-level manifest, sha256sum -c-able from the repo root
 
@@ -304,13 +305,18 @@ def build(set_path: pathlib.Path, fit_ratio: float, min_heldout: int) -> int:
             "split": "test",
             "set_id": spec["set_id"],
         })
-    pilot_path = set_dir / "pilot.jsonl"
+    pilot_dir = G5 / "pilot" / spec["set_id"]
+    pilot_dir.mkdir(parents=True, exist_ok=True)
+    pilot_path = pilot_dir / "pilot.jsonl"
     pilot_path.write_text("".join(json.dumps(r, sort_keys=True) + "\n" for r in pilot_out),
                           encoding="utf-8")
+    stale_pilot = set_dir / "pilot.jsonl"
+    if stale_pilot.exists():
+        stale_pilot.unlink()
 
     sums = set_dir / "checksums.sha256"
     lines = []
-    for p in (corpus, split_path, policy_path, pilot_path):
+    for p in (corpus, split_path, policy_path):
         lines.append(f"{sha256_file(p)}  {rel(p)}")
     sums.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -422,25 +428,28 @@ def _collect_entries(subroot_name: str, stage: str, label_seen: dict, row_seen: 
             if not pp.exists():
                 die(f"{rel(pp)} missing — build the set first")
             entry[key] = {"path": rel(pp), "sha256": sha256_file(pp)}
-        # G5: pilots precede the freeze; their screen record is required and must be eligible
+        # G5: pilots precede the freeze; their screen record is required and must be eligible.
+        # Receipts path (prereg section 9): pilot artifacts live under calibration/g5/pilot/<set_id>/.
+        pilot_dir = G5 / "pilot" / entry["id"]
         for key, name in (("pilot", "pilot.jsonl"), ("pilot_capture", "pilot.raw.jsonl"),
                           ("pilot_meta", "pilot.meta.json"), ("screen", "screen.json")):
-            pp = d / name
+            pp = pilot_dir / name
             if not pp.exists():
                 die(f"{rel(pp)} missing — G5 requires an eligible pilot screen before the freeze "
                     "(card sections 3.2 and 3.4)")
             entry[key] = {"path": rel(pp), "sha256": sha256_file(pp)}
-        screen = json.loads((d / "screen.json").read_text(encoding="utf-8"))
+        screen = json.loads((pilot_dir / "screen.json").read_text(encoding="utf-8"))
         if screen.get("schema") != "umpire-g5-screen/0.1" or screen.get("role") != subroot_name \
                 or screen.get("set_id") != entry["id"]:
-            die(f"{rel(d / 'screen.json')}: screen record does not match {entry['id']} ({subroot_name})")
+            die(f"{rel(pilot_dir / 'screen.json')}: screen record does not match "
+                f"{entry['id']} ({subroot_name})")
         if screen.get("eligible") is not True:
-            die(f"{rel(d / 'screen.json')}: set {entry['id']} is not screen-eligible "
+            die(f"{rel(pilot_dir / 'screen.json')}: set {entry['id']} is not screen-eligible "
                 f"({screen.get('reason')}) — it cannot enter the roster")
         for key, pinned in (("pilot_corpus", "pilot"), ("pilot_capture", "pilot_capture"),
                             ("capture_meta", "pilot_meta")):
             if (screen.get(key) or {}).get("sha256") != entry[pinned]["sha256"]:
-                die(f"{rel(d / 'screen.json')}: screen {key} hash does not match "
+                die(f"{rel(pilot_dir / 'screen.json')}: screen {key} hash does not match "
                     f"{entry[pinned]['path']}")
         if stage == "capture":
             for key, name in (("capture", "capture.meta.json"), ("raw", "raw.jsonl")):
@@ -542,10 +551,15 @@ def finalize(stage: str, cap: int, per_set_cap: int) -> int:
     manifest_path.write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
     lines = []
+    pilot_dirs = [G5 / "pilot" / d.name for d in all_dirs]
     for d in all_dirs:
         for name in ("corpus.jsonl", "split.json", "policy.md", "checksums.sha256",
-                     "pilot.jsonl", "pilot.raw.jsonl", "pilot.meta.json", "screen.json",
                      "capture.meta.json", "raw.jsonl"):
+            pp = d / name
+            if pp.exists():
+                lines.append(f"{sha256_file(pp)}  {rel(pp)}")
+    for d in pilot_dirs:
+        for name in ("pilot.jsonl", "pilot.raw.jsonl", "pilot.meta.json", "screen.json"):
             pp = d / name
             if pp.exists():
                 lines.append(f"{sha256_file(pp)}  {rel(pp)}")
