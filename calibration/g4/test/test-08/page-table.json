@@ -1,0 +1,4337 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#0042a483)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0b96af5",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#00b5b339)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb9d37bd",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#014f54cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:94ff32d3",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#015900ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:598d2d3b",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#027f0547)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e9b3fb5",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#03b594bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:69dfb637",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#04774398)",
+      "slots": [
+        {
+          "contentHash": "sha256:938533e3",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#06edeec3)",
+      "slots": [
+        {
+          "contentHash": "sha256:145ba1bf",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#079dfb24)",
+      "slots": [
+        {
+          "contentHash": "sha256:185e4b8e",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#079e777b)",
+      "slots": [
+        {
+          "contentHash": "sha256:82db6495",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#0a5f3081)",
+      "slots": [
+        {
+          "contentHash": "sha256:bec02e41",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#0a66ec93)",
+      "slots": [
+        {
+          "contentHash": "sha256:f1b95549",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#0aa5dfa3)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a7ac76f",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#0b968023)",
+      "slots": [
+        {
+          "contentHash": "sha256:097dbc87",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#0c4b9850)",
+      "slots": [
+        {
+          "contentHash": "sha256:129ac6de",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#0cf8b87d)",
+      "slots": [
+        {
+          "contentHash": "sha256:445530e8",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#0ddabcdd)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0632f8c",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#0e003065)",
+      "slots": [
+        {
+          "contentHash": "sha256:19ed49e1",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#0f4f37ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca6434f9",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#1047c490)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d54b8c8",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#10766c26)",
+      "slots": [
+        {
+          "contentHash": "sha256:f42bcc14",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#10df472a)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c6002d4",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#1215ff5e)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf43af4b",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#12efee63)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b4e8eb9",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#1349f1e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a51b07c",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#142a42c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:b980eb70",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#147920eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:388680a3",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#14bedb21)",
+      "slots": [
+        {
+          "contentHash": "sha256:34c72d87",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#14c70d37)",
+      "slots": [
+        {
+          "contentHash": "sha256:caa02fe2",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#14ed6133)",
+      "slots": [
+        {
+          "contentHash": "sha256:f8279f9e",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#155436c3)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ddd87ee",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#16c7f209)",
+      "slots": [
+        {
+          "contentHash": "sha256:5502c120",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#1840546e)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b96473d",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#19187ab1)",
+      "slots": [
+        {
+          "contentHash": "sha256:466e15c8",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#192e948a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8910cca7",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#1944b329)",
+      "slots": [
+        {
+          "contentHash": "sha256:57e14327",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#19c55f06)",
+      "slots": [
+        {
+          "contentHash": "sha256:a557b110",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#1a6c12d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:1cc1a16a",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#1ab133e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:ace179a1",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#1ab456ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:32aa3d37",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#1af2276f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8c01a6b",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#1d04709a)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a67ffbd",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#1e6db2b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf0d5efd",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#1eafd6ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:f072c791",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#1ee3be8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c81aa0a",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#1ef57abf)",
+      "slots": [
+        {
+          "contentHash": "sha256:52458565",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#1f8d200f)",
+      "slots": [
+        {
+          "contentHash": "sha256:07d2774e",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#1fc0d297)",
+      "slots": [
+        {
+          "contentHash": "sha256:db5ed2ac",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#2068edae)",
+      "slots": [
+        {
+          "contentHash": "sha256:3c779c5e",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#20b02e84)",
+      "slots": [
+        {
+          "contentHash": "sha256:c29bbb39",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#229f7122)",
+      "slots": [
+        {
+          "contentHash": "sha256:7bf7b0a6",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#233f3aa3)",
+      "slots": [
+        {
+          "contentHash": "sha256:78986106",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#250da5ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e238f6a",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#254cdcb9)",
+      "slots": [
+        {
+          "contentHash": "sha256:39c9df9a",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#25843372)",
+      "slots": [
+        {
+          "contentHash": "sha256:b13a2cd9",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#27967d1e)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e14c613",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#27a61083)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0f4f212",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#280a39f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:a40cbf96",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#286fe8ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:69ab39ea",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#287b1491)",
+      "slots": [
+        {
+          "contentHash": "sha256:5da8791c",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#2909e4b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:50bb68a9",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#2967b8dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:753e43fe",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#2b17c173)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b6f70d8",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#2b7f7832)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c2e8529",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#2d796c82)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e0c4f1c",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#2d857e47)",
+      "slots": [
+        {
+          "contentHash": "sha256:9cce0f35",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#2f73c4dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:47ca9c67",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#2fa0e7e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:cbbfbffe",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#301bfb5f)",
+      "slots": [
+        {
+          "contentHash": "sha256:7906e070",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#3063208b)",
+      "slots": [
+        {
+          "contentHash": "sha256:540c2280",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#311e5891)",
+      "slots": [
+        {
+          "contentHash": "sha256:206c433e",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#31339f66)",
+      "slots": [
+        {
+          "contentHash": "sha256:6eb471da",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#313509ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:77e6fbed",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#31ad8715)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c4283ae",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#32de90de)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f1586d8",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#32f94520)",
+      "slots": [
+        {
+          "contentHash": "sha256:7582a6a3",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#33852ad9)",
+      "slots": [
+        {
+          "contentHash": "sha256:256e24cf",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#338f1073)",
+      "slots": [
+        {
+          "contentHash": "sha256:3c8d3a11",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#34b7bded)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec416570",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#351636b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:7fd5bb63",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#3527d542)",
+      "slots": [
+        {
+          "contentHash": "sha256:3421d7b8",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#35cc4d87)",
+      "slots": [
+        {
+          "contentHash": "sha256:d19198d7",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#35e64b2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:22c681ef",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#36d7ea88)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4989938",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#37612869)",
+      "slots": [
+        {
+          "contentHash": "sha256:c72434f8",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#379ed4b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c3f6912",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#3803d47d)",
+      "slots": [
+        {
+          "contentHash": "sha256:c2c4adf6",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#384c9469)",
+      "slots": [
+        {
+          "contentHash": "sha256:3707c0e3",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#386d449d)",
+      "slots": [
+        {
+          "contentHash": "sha256:60b7f43e",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#386ee700)",
+      "slots": [
+        {
+          "contentHash": "sha256:311e4530",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#398a103c)",
+      "slots": [
+        {
+          "contentHash": "sha256:587f550f",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#398e60df)",
+      "slots": [
+        {
+          "contentHash": "sha256:4959b411",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#3a1b686a)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d410a56",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#3abbaa04)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7fa6c45",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#3b656950)",
+      "slots": [
+        {
+          "contentHash": "sha256:874c1116",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#3c22d854)",
+      "slots": [
+        {
+          "contentHash": "sha256:98d5123d",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#3d1bba69)",
+      "slots": [
+        {
+          "contentHash": "sha256:21c8d226",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#3d5434d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:1abfd5a9",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#3dc07044)",
+      "slots": [
+        {
+          "contentHash": "sha256:59a3cbc1",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#3e28bc59)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c6e4816",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#3e2984ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:51c71608",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#3ea74a53)",
+      "slots": [
+        {
+          "contentHash": "sha256:17921c4c",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#3f01440f)",
+      "slots": [
+        {
+          "contentHash": "sha256:79ca6159",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#3f845bfc)",
+      "slots": [
+        {
+          "contentHash": "sha256:d642551e",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#3fd522ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d415061",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#3ff99e17)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e249e40",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#4111cc8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d382c12",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#41aa5a0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0cb0c72",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#41e0398f)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab0c8dd5",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#4238a109)",
+      "slots": [
+        {
+          "contentHash": "sha256:df6bd47b",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#42cb3f9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3295ec4f",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#435b4792)",
+      "slots": [
+        {
+          "contentHash": "sha256:b93dd90d",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#43b5fb4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d1ba37c",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#43d0c92d)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b229c88",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#43ff66ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:500f134f",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#4412dcd8)",
+      "slots": [
+        {
+          "contentHash": "sha256:1237cd31",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#445e79a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:04f4ad14",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#44888e87)",
+      "slots": [
+        {
+          "contentHash": "sha256:62f1d74e",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#45197772)",
+      "slots": [
+        {
+          "contentHash": "sha256:cafa0e11",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#46acb1be)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b44b019",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#473cf2a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:46c4e27b",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#47597f78)",
+      "slots": [
+        {
+          "contentHash": "sha256:94dae7e1",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#47c0d9a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:5efd777d",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#483e6b5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:37a66f72",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#48f51db3)",
+      "slots": [
+        {
+          "contentHash": "sha256:c64b5e6a",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#49776e0b)",
+      "slots": [
+        {
+          "contentHash": "sha256:794bff28",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#4983c210)",
+      "slots": [
+        {
+          "contentHash": "sha256:03188129",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#49a1b9bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:69f6900c",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#49d272ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:85aa0a53",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#49e71459)",
+      "slots": [
+        {
+          "contentHash": "sha256:43f4e6ad",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#49e7f348)",
+      "slots": [
+        {
+          "contentHash": "sha256:e107f988",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#4a639c83)",
+      "slots": [
+        {
+          "contentHash": "sha256:9075eb77",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#4aedaa79)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0ab2910",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#4c8ba289)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac0f0cda",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#4cd48883)",
+      "slots": [
+        {
+          "contentHash": "sha256:6187b847",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#4ce392a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:f36ce360",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#4d25492c)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc28f120",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#4f2f18ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:bae4a56c",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#4f95c183)",
+      "slots": [
+        {
+          "contentHash": "sha256:be980e44",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#4fb8b613)",
+      "slots": [
+        {
+          "contentHash": "sha256:f1e56f9a",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#51b025bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb714850",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#51d13d30)",
+      "slots": [
+        {
+          "contentHash": "sha256:0589ba0d",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#52dad4dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce1fd9b2",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#52f59cc6)",
+      "slots": [
+        {
+          "contentHash": "sha256:885e810d",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#542db547)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7fd0845",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#543882b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:46e0e681",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#547fd2d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:85c55070",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#5569c805)",
+      "slots": [
+        {
+          "contentHash": "sha256:d058a6f9",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#55d443e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:d05b17a4",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#55f1f69f)",
+      "slots": [
+        {
+          "contentHash": "sha256:3498e6a7",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#568394f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:05f31dc5",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#5826847c)",
+      "slots": [
+        {
+          "contentHash": "sha256:5befab06",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#5964122c)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e30a289",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#5b27c55f)",
+      "slots": [
+        {
+          "contentHash": "sha256:3251e9a3",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#5b70cdf4)",
+      "slots": [
+        {
+          "contentHash": "sha256:4eed2bd4",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#5c8d1e8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:66989cbb",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#5d033fbe)",
+      "slots": [
+        {
+          "contentHash": "sha256:cdf4deca",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#5f6c0890)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd464b08",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#5fbe7ffe)",
+      "slots": [
+        {
+          "contentHash": "sha256:3284eb54",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#6023673c)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c0f68b8",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#606b9166)",
+      "slots": [
+        {
+          "contentHash": "sha256:5fe7ebf7",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#60f651cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:8438dc04",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#616681f6)",
+      "slots": [
+        {
+          "contentHash": "sha256:00688fac",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#618ab4d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:6cc95bb8",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#6239e9a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:beeb3b9f",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#627d38de)",
+      "slots": [
+        {
+          "contentHash": "sha256:eafee42b",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#633f266c)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6a7b5be",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#63b7f4a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:83860132",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#64bf86dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:f034697a",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#65eddeb5)",
+      "slots": [
+        {
+          "contentHash": "sha256:868885e4",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#66a80e23)",
+      "slots": [
+        {
+          "contentHash": "sha256:486b22e5",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#68005d3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4d2c26c",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#691bad1a)",
+      "slots": [
+        {
+          "contentHash": "sha256:08011275",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#6969ad8e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3efb9b85",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#6a4c8f3a)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4f6a15b",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#6e8e09de)",
+      "slots": [
+        {
+          "contentHash": "sha256:0894d4ba",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#6ed61cb6)",
+      "slots": [
+        {
+          "contentHash": "sha256:244ea98b",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#6f26164a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f87c368",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#6f8eb8d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e0a49a6",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#7029c92f)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d4af6d7",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#7048e888)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6181d7c",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#70545267)",
+      "slots": [
+        {
+          "contentHash": "sha256:c394c35d",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#711b68dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:1dc8c9a2",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#7277bd1e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f8c865e4",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#7361fee6)",
+      "slots": [
+        {
+          "contentHash": "sha256:647697dd",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#73ba3bb1)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa0f70df",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#73d6c0fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:a05131db",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#73ddac16)",
+      "slots": [
+        {
+          "contentHash": "sha256:17a04af7",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#748834e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:59f515c6",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#74f55143)",
+      "slots": [
+        {
+          "contentHash": "sha256:0116ab46",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#754347a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:3337ea35",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#77149a42)",
+      "slots": [
+        {
+          "contentHash": "sha256:56344765",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#77d7831d)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4ca7371",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#7879d0dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:23520149",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#7897019e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f601cb88",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#799e1f55)",
+      "slots": [
+        {
+          "contentHash": "sha256:909b0b15",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#7b2a0213)",
+      "slots": [
+        {
+          "contentHash": "sha256:354807f7",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#7d288c83)",
+      "slots": [
+        {
+          "contentHash": "sha256:04ae16e6",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#7d996734)",
+      "slots": [
+        {
+          "contentHash": "sha256:62146c5c",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#7e48ecdd)",
+      "slots": [
+        {
+          "contentHash": "sha256:3eff5dca",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8012412e)",
+      "slots": [
+        {
+          "contentHash": "sha256:ebaa7a2c",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#806b7389)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f892588",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#80701fe4)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1d8ecae",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#80b1c6c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:440a0989",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#81152554)",
+      "slots": [
+        {
+          "contentHash": "sha256:785f590f",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8187095b)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ce1e3b4",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#826e3b47)",
+      "slots": [
+        {
+          "contentHash": "sha256:2bdf2940",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#82853d99)",
+      "slots": [
+        {
+          "contentHash": "sha256:79ed42ae",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#82a477eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:88dd93eb",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#83aa2907)",
+      "slots": [
+        {
+          "contentHash": "sha256:45296eca",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#84386462)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a7ee415",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#843ba1d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:941f5c95",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#84c2592f)",
+      "slots": [
+        {
+          "contentHash": "sha256:f16cd7b8",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#85507363)",
+      "slots": [
+        {
+          "contentHash": "sha256:45c76900",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8592ccb8)",
+      "slots": [
+        {
+          "contentHash": "sha256:40380f43",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8697850d)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b3a37c7",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8697cfe8)",
+      "slots": [
+        {
+          "contentHash": "sha256:5943f1cf",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#87d0f553)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b5ac56a",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#89ef0e40)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f1c60ea",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8a212fb4)",
+      "slots": [
+        {
+          "contentHash": "sha256:37f7bff2",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8a53234b)",
+      "slots": [
+        {
+          "contentHash": "sha256:c6e17ba7",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8a742b86)",
+      "slots": [
+        {
+          "contentHash": "sha256:df071b4c",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8a9abe05)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e82f6fe",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8af2c1f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:72860070",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8c2feb93)",
+      "slots": [
+        {
+          "contentHash": "sha256:60236187",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8c79e502)",
+      "slots": [
+        {
+          "contentHash": "sha256:111dc5c0",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8c7cdd18)",
+      "slots": [
+        {
+          "contentHash": "sha256:0fbd61da",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8e072f60)",
+      "slots": [
+        {
+          "contentHash": "sha256:a59d7426",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8f10f0cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:9af8b01a",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8f6b8173)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee948eca",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8f8ca55a)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca69b9ca",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#8fa628ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:61470934",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#902160ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8e317f4",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#90e4b467)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9f61545",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#90f0f63e)",
+      "slots": [
+        {
+          "contentHash": "sha256:484872be",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#9175c61a)",
+      "slots": [
+        {
+          "contentHash": "sha256:36a417d2",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#9261b956)",
+      "slots": [
+        {
+          "contentHash": "sha256:fff9ab9d",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#95534bd6)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4089a69",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#95fdc9f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:34c4aaad",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#96b6100c)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c1fd224",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#96bfacc2)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3bf47ec",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#97dd791b)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5558d71",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#9830c76c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d40041eb",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#983815bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:2566a72a",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#9955eb2a)",
+      "slots": [
+        {
+          "contentHash": "sha256:6815aac1",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#9abfd029)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0ca3367",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#9afa2ddb)",
+      "slots": [
+        {
+          "contentHash": "sha256:49fe6b00",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#9c201c2a)",
+      "slots": [
+        {
+          "contentHash": "sha256:6bd18735",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#9caad101)",
+      "slots": [
+        {
+          "contentHash": "sha256:6577b9a1",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#9db0b9b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:dee6e8ec",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#9dfa32a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:882da89a",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#9eb1be8b)",
+      "slots": [
+        {
+          "contentHash": "sha256:d47b956e",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#9ec7e350)",
+      "slots": [
+        {
+          "contentHash": "sha256:ddc9a7b1",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#9f2826f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:0dc0f6b0",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#9f6dabab)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f6c7529",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#9f761d6e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ec2f8cc",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#9fb47ba0)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a82f0d8",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#9fb5b70c)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e740ef6",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#a18c6720)",
+      "slots": [
+        {
+          "contentHash": "sha256:398e0bc0",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#a26da055)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee3210c9",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#a4abea54)",
+      "slots": [
+        {
+          "contentHash": "sha256:82bdfe5b",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#a4c87309)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3169289",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#a639d8ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:727e5cec",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#a64f29fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef97853e",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#a6eec325)",
+      "slots": [
+        {
+          "contentHash": "sha256:edf3021f",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#a87b7502)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa56d62a",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#a8a4ade2)",
+      "slots": [
+        {
+          "contentHash": "sha256:3c3b9ce7",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#a8fa93d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e86c9a4",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#a9225319)",
+      "slots": [
+        {
+          "contentHash": "sha256:82bf3847",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#aa7b8f04)",
+      "slots": [
+        {
+          "contentHash": "sha256:d6a9371a",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#aaa85c01)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e97ee34",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#aafc925b)",
+      "slots": [
+        {
+          "contentHash": "sha256:add43ccf",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ab10a968)",
+      "slots": [
+        {
+          "contentHash": "sha256:ade78757",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ab2b1e09)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2006581",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#abddb7f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd9362b3",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#acc50044)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4ad5117",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ad4321fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:1fa76477",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ad6cd560)",
+      "slots": [
+        {
+          "contentHash": "sha256:252ebe91",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ad7855a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ef32407",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#adb138b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:351df1c3",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ae244571)",
+      "slots": [
+        {
+          "contentHash": "sha256:5272bd5a",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ae74f924)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4fbff71",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#aecbbfb8)",
+      "slots": [
+        {
+          "contentHash": "sha256:0bb22198",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#b07162f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:471d259c",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#b09afb70)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4719ae6",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#b25ba0d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a117167",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#b289d8aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:d11a8b18",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#b3c066c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ba235c7",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#b3e88d50)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b195207",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#b40f2e50)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ae66fe9",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#b45fc114)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd571610",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#b5aac5ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e6acf19",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#b6004291)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d49f35b",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#b641169d)",
+      "slots": [
+        {
+          "contentHash": "sha256:662a711b",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#b65514d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:276256d9",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#b71eb710)",
+      "slots": [
+        {
+          "contentHash": "sha256:19b6ec53",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#b8be172b)",
+      "slots": [
+        {
+          "contentHash": "sha256:e215e617",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#b910ade4)",
+      "slots": [
+        {
+          "contentHash": "sha256:487ff500",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#b95a52f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:13992cdd",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#b996016a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3eeea8cc",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ba624069)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc02fdba",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#bc0666b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:647afe6d",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#bc5d66e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:c6b00a99",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#bcc60f33)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec269bd1",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#bddd2913)",
+      "slots": [
+        {
+          "contentHash": "sha256:568765fc",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#be1fdeaa)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9cab55e",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#be230eea)",
+      "slots": [
+        {
+          "contentHash": "sha256:62a67553",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#be675034)",
+      "slots": [
+        {
+          "contentHash": "sha256:a86d94bf",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#bfad114c)",
+      "slots": [
+        {
+          "contentHash": "sha256:340e7f58",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#bfeddc7a)",
+      "slots": [
+        {
+          "contentHash": "sha256:a73d78a4",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#c07792a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f16708d",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#c1196532)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e044acc",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#c139383b)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc9b7cf1",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#c1462452)",
+      "slots": [
+        {
+          "contentHash": "sha256:6521881d",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#c15f4c35)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e3bb2f0",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#c1d70a06)",
+      "slots": [
+        {
+          "contentHash": "sha256:0dce4776",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#c2a575cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad92d332",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#c2c88cfa)",
+      "slots": [
+        {
+          "contentHash": "sha256:afd3c798",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#c4d8e691)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b250340",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#c4f3ec1c)",
+      "slots": [
+        {
+          "contentHash": "sha256:4cead968",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#c54da3be)",
+      "slots": [
+        {
+          "contentHash": "sha256:66e52cea",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#c5578ce1)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef9f5737",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#c596a3e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:22a807d0",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#c5cff55f)",
+      "slots": [
+        {
+          "contentHash": "sha256:81772b12",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#c79ea726)",
+      "slots": [
+        {
+          "contentHash": "sha256:77302aa7",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#c803e96f)",
+      "slots": [
+        {
+          "contentHash": "sha256:5c06e01f",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#c93f4b09)",
+      "slots": [
+        {
+          "contentHash": "sha256:b44c16ed",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ca2666e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb870c6a",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ca84a7ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f06a030",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#cab5edc4)",
+      "slots": [
+        {
+          "contentHash": "sha256:ffd10549",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#cb4d3a06)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a9b2637",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#cb6d534d)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4c75eaf",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#cb8e8798)",
+      "slots": [
+        {
+          "contentHash": "sha256:dbac28eb",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#cba0c08d)",
+      "slots": [
+        {
+          "contentHash": "sha256:89aee3bd",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#cba5d40b)",
+      "slots": [
+        {
+          "contentHash": "sha256:efebcbc6",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#cbe2ef5d)",
+      "slots": [
+        {
+          "contentHash": "sha256:44d3bc4c",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#cc501a5a)",
+      "slots": [
+        {
+          "contentHash": "sha256:87909a02",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#cce2f3f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:1fb9306a",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#cd3cf2c3)",
+      "slots": [
+        {
+          "contentHash": "sha256:a7b2a666",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#cdc19278)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd1d0203",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ce5cb8e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:0674bf84",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ce67f26d)",
+      "slots": [
+        {
+          "contentHash": "sha256:57beb1ab",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#cf40f42d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4a68ebb",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#cff470c1)",
+      "slots": [
+        {
+          "contentHash": "sha256:ebd587db",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#d0673b69)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f7aa56a",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#d14b6a9e)",
+      "slots": [
+        {
+          "contentHash": "sha256:eebcbc1b",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#d154c5c7)",
+      "slots": [
+        {
+          "contentHash": "sha256:a00345e9",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#d199b4fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0f63cf0",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#d46f65ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:b5073bf9",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#d4953805)",
+      "slots": [
+        {
+          "contentHash": "sha256:f608f39d",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#d5b161f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:5bb5893b",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#d668f8f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:f663cf48",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#d66cef36)",
+      "slots": [
+        {
+          "contentHash": "sha256:6fd4f120",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#d7cc2966)",
+      "slots": [
+        {
+          "contentHash": "sha256:25ebacce",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#d8708ff0)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4a8910a",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#d8e4400a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d73004a",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#dad03378)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b2e2b66",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#dada2a90)",
+      "slots": [
+        {
+          "contentHash": "sha256:c50bda7a",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#db62d575)",
+      "slots": [
+        {
+          "contentHash": "sha256:342275b0",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#dc3aca9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a85a782",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#dcdf924a)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e464893",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#dd01b4d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e558bd2",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#dd1261bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:ceedde1d",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#dd167983)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0b96af5",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ddb22428)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb7fa136",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#dde8e46a)",
+      "slots": [
+        {
+          "contentHash": "sha256:711f3313",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e11137e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f6866d4",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e12b2642)",
+      "slots": [
+        {
+          "contentHash": "sha256:78a0f3e6",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e14366b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc2e4ecf",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e1de33d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:c33cea53",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e1e24e8b)",
+      "slots": [
+        {
+          "contentHash": "sha256:69aab668",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e1e97920)",
+      "slots": [
+        {
+          "contentHash": "sha256:a732a9a8",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e2355991)",
+      "slots": [
+        {
+          "contentHash": "sha256:734231bd",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e2c70671)",
+      "slots": [
+        {
+          "contentHash": "sha256:e46cd9a5",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e3b1b118)",
+      "slots": [
+        {
+          "contentHash": "sha256:dce757b3",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e52ed12c)",
+      "slots": [
+        {
+          "contentHash": "sha256:b38fd2ce",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e59ca893)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0b96af5",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e5ec8bb0)",
+      "slots": [
+        {
+          "contentHash": "sha256:3600fa11",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e612b682)",
+      "slots": [
+        {
+          "contentHash": "sha256:d99f9753",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e619e0c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:6944295e",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e62d03e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b6ff43e",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e6c935d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc0ad314",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e8ca707c)",
+      "slots": [
+        {
+          "contentHash": "sha256:993a8151",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e8fc12bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7750c94",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#e97c8e41)",
+      "slots": [
+        {
+          "contentHash": "sha256:452f3ef0",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ea2892b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:5815b1ea",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ea6d7a7f)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9db464d",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ea873806)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b5404c4",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#eae598ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:8dd00d0b",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#eba3800d)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b2a06f2",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ebd7992c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f13ddf68",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ecac7bb3)",
+      "slots": [
+        {
+          "contentHash": "sha256:911f3321",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ecbf8c9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:7159643c",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ecc2ad48)",
+      "slots": [
+        {
+          "contentHash": "sha256:82d2147e",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#edc390ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:d59ee160",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ee09c80d)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3195491",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ee313510)",
+      "slots": [
+        {
+          "contentHash": "sha256:2aa31b22",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#eecf691c)",
+      "slots": [
+        {
+          "contentHash": "sha256:a9a744f9",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ef0e742a)",
+      "slots": [
+        {
+          "contentHash": "sha256:81ad819f",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ef1f1da5)",
+      "slots": [
+        {
+          "contentHash": "sha256:aede7abe",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ef23dd0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:735a1914",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#efdca026)",
+      "slots": [
+        {
+          "contentHash": "sha256:26aa94f0",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f002a34b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b748488",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f08b376d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5d4ee11",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f0936ea3)",
+      "slots": [
+        {
+          "contentHash": "sha256:fca643c4",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f0bc216d)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9eed6ad",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f11e1c87)",
+      "slots": [
+        {
+          "contentHash": "sha256:3103f08a",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f13488c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:44a067cc",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f2008cda)",
+      "slots": [
+        {
+          "contentHash": "sha256:059c3e94",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f2655173)",
+      "slots": [
+        {
+          "contentHash": "sha256:ddc2bad7",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f276ab69)",
+      "slots": [
+        {
+          "contentHash": "sha256:d942bbb8",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f29857b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:e537ab92",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f2efbb23)",
+      "slots": [
+        {
+          "contentHash": "sha256:43324b46",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f43b9ee3)",
+      "slots": [
+        {
+          "contentHash": "sha256:45b4628c",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f52697fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:a11dc0b4",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f73fac6b)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e3b8fc2",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f7e5202e)",
+      "slots": [
+        {
+          "contentHash": "sha256:0fa38ace",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f8005485)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb7e2c4c",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f885179c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9070dbd",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f8930cdc)",
+      "slots": [
+        {
+          "contentHash": "sha256:a59d8f25",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#f8b3165a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8015bbeb",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#fadd4755)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce435764",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#fb3ee039)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f4a07f4",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#fbcba6b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:e427de94",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#fc673cc9)",
+      "slots": [
+        {
+          "contentHash": "sha256:038173c8",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#fcaec4b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:96a4b543",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#fe0b705a)",
+      "slots": [
+        {
+          "contentHash": "sha256:c6614dfa",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#fe44d690)",
+      "slots": [
+        {
+          "contentHash": "sha256:6dc1e86e",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#fec6a4ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:19f6ef6c",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#fec6f9d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:615a79a3",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ff329ef7)",
+      "slots": [
+        {
+          "contentHash": "sha256:b5839a31",
+          "tokens": 41
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book_flight\",\"book_hotel\",\"travel_question\"],\"state\":{\"text\":\"Read the message and choose exactly one of: bo#ff83389a)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f748ad1",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 432,
+    "declared_slots": 432,
+    "re_decides": 0
+  }
+}
