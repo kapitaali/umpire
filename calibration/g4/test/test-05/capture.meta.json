@@ -1,0 +1,80 @@
+{
+  "schema": "umpire-calibration-capture/0.1",
+  "corpus": {
+    "path": "calibration/g4/test/test-05/corpus.jsonl",
+    "sha256": "sha256:e14aebeb39eb4c6322b8e067a191a839724edcec3d9ce11e42a48dfc74dbbf01",
+    "examples": 432
+  },
+  "pin": {
+    "id": "qwen3-1.7b",
+    "model": "qwen3-1.7b",
+    "weights_hash": "sha256:66a17017845b71fcd2ddbcc6ed4e556c194e5bbb31b27c46a82bf25f3e055a7f",
+    "decoding": "json-label-enum-v0@llama.cpp-v0.7.0/sha256:0f60e0483",
+    "prompt_template_sha256": "sha256:548522885e4736c1e9563ce6990a7675ff4ec416dd4cbd2eda0ad16ab8fd1875",
+    "runner_binary_sha256": "sha256:0f60e0483ee8aa394f2fadf487dcdcc7799abdd5941127952f17277ebe4ec61c",
+    "gguf_sha256": "sha256:66a17017845b71fcd2ddbcc6ed4e556c194e5bbb31b27c46a82bf25f3e055a7f",
+    "server_invocation": "./runners/src/build/bin/llama-server -m models/Qwen3-1.7B-Q8_0.gguf -c 2048 --host 127.0.0.1 --port 8081 --threads 4"
+  },
+  "seed": 7,
+  "server": "http://127.0.0.1:8081",
+  "capture": {
+    "started_at": "2026-12-14T10:04:22.077715+00:00",
+    "finished_at": "2026-12-14T11:11:42.749299+00:00",
+    "wall_seconds": 4040.7,
+    "host_sha256": "sha256:1e769fcd99223f5a",
+    "platform": "Linux-6.12.121+deb13-amd64-x86_64-with-glibc2.41",
+    "python": "3.14.7",
+    "command": "python3 calibration/capture.py --server http://127.0.0.1:8081 --pin qwen3-1.7b --seed 7 --corpus calibration/g4/test/test-05/corpus.jsonl --ledger calibration/g4/test/test-05/ledger.jsonl --records calibration/g4/test/test-05/records.jsonl --raw calibration/g4/test/test-05/raw.jsonl --page-table calibration/g4/test/test-05/page-table.json --meta calibration/g4/test/test-05/capture.meta.json",
+    "complete": true,
+    "captured": 432
+  },
+  "counts": {
+    "total": 432,
+    "per_split": {
+      "train": {
+        "n": 288,
+        "correct": 288,
+        "accuracy": 1.0
+      },
+      "validation": {
+        "n": 0,
+        "correct": 0,
+        "accuracy": null
+      },
+      "test": {
+        "n": 144,
+        "correct": 144,
+        "accuracy": 1.0
+      }
+    },
+    "correct": 432,
+    "accuracy": 1.0
+  },
+  "latency_ms": {
+    "n": 432,
+    "min": 8129,
+    "median": 8710,
+    "mean": 9343,
+    "max": 30231
+  },
+  "hashes": {
+    "raw_sha256": "sha256:b2a84cbb3f37e55e2a6d23238a905de8b09bd6110c460275b9d3cf0815d87154",
+    "ledger_sha256": "sha256:95ffaca4ba041972c4bfe5f4c067f625dc18dec173b0daf2b75e51c80f7284c8",
+    "records_sha256": "sha256:12da68735a9a0fcdbe4d4f5ac403d7f88870e036dc8784ed81db80b50b69380e",
+    "page_table_sha256": "sha256:7f91678cd21be0c3be13c258bc1941d572678e45fc7815db8327f1628e222f1f"
+  },
+  "git": {
+    "head": "871ca808113a151abaae216e003345d6581f8397",
+    "dirty": true
+  },
+  "notes": [
+    "raw probabilities are pre-calibration; gold is used only for correct/fit/eval",
+    "records are raw (no calibrated block); fitting is a separate offline step",
+    "contentHash excludes latency_ms and any calibrated view"
+  ],
+  "page_table_stats": {
+    "decisions": 432,
+    "declared_slots": 432,
+    "re_decides": 0
+  }
+}
