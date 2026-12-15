@@ -19,7 +19,6 @@ No arm delta (A/D/S/T_i) is read or computed here.
 """
 
 import argparse
-import datetime
 import json
 import pathlib
 import sys
@@ -93,7 +92,6 @@ def select(records: list) -> dict:
                                       "raw_brier": r["stats"]["raw_brier"]}})
     return {
         "schema": SCHEMA,
-        "created": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"),
         "authorization": {"owner_decision": "2026-12-14", "pilot_decision_cap": 1560,
                           "per_candidate_cap": 60},
         "selection_rule": SELECTION_RULE,

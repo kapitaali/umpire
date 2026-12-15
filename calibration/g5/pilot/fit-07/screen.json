@@ -1,0 +1,46 @@
+{
+  "bands": {
+    "accuracy": {
+      "max": 0.98,
+      "max_inclusive": false,
+      "min": 0.8,
+      "min_inclusive": false
+    }
+  },
+  "capture_meta": {
+    "path": "calibration/g5/pilot/fit-07/pilot.meta.json",
+    "sha256": "149005eec00844bfcc191cb873ff2ccb436989901eed6a8ae28499b9dee240bc"
+  },
+  "eligible": false,
+  "pilot_capture": {
+    "path": "calibration/g5/pilot/fit-07/pilot.raw.jsonl",
+    "sha256": "3d32024a0d11e5c07609a9a0b37f1596a613dad968783e7bc1f7124497765702"
+  },
+  "pilot_corpus": {
+    "path": "calibration/g5/pilot/fit-07/pilot.jsonl",
+    "sha256": "983cad64884da3d492d9738ba30b87ca3ac493c326f8bbfbe2c44d882ae07583"
+  },
+  "pin": {
+    "gguf_sha256": "sha256:66a17017845b71fcd2ddbcc6ed4e556c194e5bbb31b27c46a82bf25f3e055a7f",
+    "host_sha256": "sha256:1e769fcd99223f5a",
+    "id": "qwen3-1.7b",
+    "prompt_template_sha256": "sha256:548522885e4736c1e9563ce6990a7675ff4ec416dd4cbd2eda0ad16ab8fd1875",
+    "runner_binary_sha256": "sha256:0f60e0483ee8aa394f2fadf487dcdcc7799abdd5941127952f17277ebe4ec61c",
+    "weights_hash": "sha256:66a17017845b71fcd2ddbcc6ed4e556c194e5bbb31b27c46a82bf25f3e055a7f"
+  },
+  "pins": {
+    "path": "harness/pins.json",
+    "sha256": "5735dd6c7991c576cfa5a5ff769d885c1d3089a6f0ba75b236bc99b1425b391e"
+  },
+  "reason": "ineligible: accuracy 0.783333 outside (0.8, 0.98)",
+  "role": "fit",
+  "schema": "umpire-g5-screen/0.1",
+  "seed": 7,
+  "set_id": "fit-07",
+  "stats": {
+    "accuracy": 0.783333,
+    "decoded": 60,
+    "n": 60,
+    "raw_brier": 0.203394
+  }
+}

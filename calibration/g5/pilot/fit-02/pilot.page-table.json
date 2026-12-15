@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#027585a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8fcd986",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#05122eef)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0bf6b91",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#056019e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:abf50b49",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#07ab5b21)",
+      "slots": [
+        {
+          "contentHash": "sha256:50799b91",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#091091b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d7d40c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#0af1461e)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d7d40c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#0c282b8e)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a2dc4a1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#0eb88cdc)",
+      "slots": [
+        {
+          "contentHash": "sha256:edd5b67a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#160c3827)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d7d40c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#1b98b2d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:37a71bc6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#2a32a553)",
+      "slots": [
+        {
+          "contentHash": "sha256:edd5b67a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#2b9233b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:abf80d64",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#3013df02)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d7d40c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#331eb118)",
+      "slots": [
+        {
+          "contentHash": "sha256:9963eac7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#33d851d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:edd5b67a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#3759b1f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d7d40c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#3845cba8)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d7d40c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#3fa1960c)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd646e12",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#43c4888f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e801571f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#45a5eda3)",
+      "slots": [
+        {
+          "contentHash": "sha256:edd5b67a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#464657d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:0801d3fa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#545ba6cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:3adf4a60",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#55ad7e14)",
+      "slots": [
+        {
+          "contentHash": "sha256:98afe7f5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#5dba80be)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d7d40c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#66524a32)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d7d40c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#6fd64938)",
+      "slots": [
+        {
+          "contentHash": "sha256:edd5b67a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#6fefc1d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c6b4af1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#79bd0916)",
+      "slots": [
+        {
+          "contentHash": "sha256:edd5b67a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#7abc7066)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d4b1c28",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#7c84c775)",
+      "slots": [
+        {
+          "contentHash": "sha256:81f1ff47",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#842a0753)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb800c68",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#8773ca48)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d7d40c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#88314e33)",
+      "slots": [
+        {
+          "contentHash": "sha256:edd5b67a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#8bec4a21)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d7d40c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#8d52aefc)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d7d40c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#8fa07027)",
+      "slots": [
+        {
+          "contentHash": "sha256:886a6d34",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#939b464a)",
+      "slots": [
+        {
+          "contentHash": "sha256:edd5b67a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#9f31c071)",
+      "slots": [
+        {
+          "contentHash": "sha256:edd5b67a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#9f72fbc6)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d7d40c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#a3a8fcf6)",
+      "slots": [
+        {
+          "contentHash": "sha256:edd5b67a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#a60b1eef)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0bc5c32",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#a9366226)",
+      "slots": [
+        {
+          "contentHash": "sha256:edd5b67a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#ad4dd371)",
+      "slots": [
+        {
+          "contentHash": "sha256:edd5b67a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#b6adab95)",
+      "slots": [
+        {
+          "contentHash": "sha256:edd5b67a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#b7c82bba)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4af7f7e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#be5556b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:edd5b67a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#c61788dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d7e17a1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#c64d9869)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4f6a1aa",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#c7701e93)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4dcc20a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#c77ba51f)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0a63414",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#c885c0be)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d7d40c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#cbb41473)",
+      "slots": [
+        {
+          "contentHash": "sha256:43517f3d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#cc16ce79)",
+      "slots": [
+        {
+          "contentHash": "sha256:6518507b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#d178dff2)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d7d40c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#d9a36a6e)",
+      "slots": [
+        {
+          "contentHash": "sha256:93452d83",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#df27c1ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ac8d9d5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#e07495ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:edd5b67a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#e779cb9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:07dd09b9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#e91b888e)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d7d40c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chargeback\",\"clarify\",\"refund\"],\"state\":{\"text\":\"Read the message and choose exactly one of: refund, chargeb#f4866980)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a41df4e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

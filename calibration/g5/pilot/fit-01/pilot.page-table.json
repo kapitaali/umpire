@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#00b5ca01)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c90e68b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#03c2accd)",
+      "slots": [
+        {
+          "contentHash": "sha256:efc7cdce",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#03ead52e)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6e48696",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#0474ee13)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3b430ab",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#06c67390)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ecd7e2b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#0af231fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd4378aa",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#0c80fb59)",
+      "slots": [
+        {
+          "contentHash": "sha256:283ae081",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#12da1066)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff69cc7a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#2136f8ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:a64f9bfa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#21b5f540)",
+      "slots": [
+        {
+          "contentHash": "sha256:0887293b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#22711772)",
+      "slots": [
+        {
+          "contentHash": "sha256:22a1dfd6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#28efaa34)",
+      "slots": [
+        {
+          "contentHash": "sha256:76c265dc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#2a9c4d4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:18574e11",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#2ab9dad9)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f19de11",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#2f57c7f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:469f6dd6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#32e5db5a)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b67391e",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#345f605e)",
+      "slots": [
+        {
+          "contentHash": "sha256:a373a3e4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#3566f31d)",
+      "slots": [
+        {
+          "contentHash": "sha256:5fb073ed",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#3c883b8b)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5118db1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#3d62627e)",
+      "slots": [
+        {
+          "contentHash": "sha256:d8738202",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#3ddb0012)",
+      "slots": [
+        {
+          "contentHash": "sha256:c82785b4",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#4024dc94)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f7e807b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#45a37ca5)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e6edf67",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#49101b53)",
+      "slots": [
+        {
+          "contentHash": "sha256:38b7ac83",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#4920151b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5f4f54c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#49dbaeb1)",
+      "slots": [
+        {
+          "contentHash": "sha256:2fae644f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#4b5491aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b7eb6a0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#4b9e905c)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2369591",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#4fe7d701)",
+      "slots": [
+        {
+          "contentHash": "sha256:c42a961c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#58b6f1fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:5afa5007",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#629db600)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0db7010",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#669747da)",
+      "slots": [
+        {
+          "contentHash": "sha256:fcc483d1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#66b2be34)",
+      "slots": [
+        {
+          "contentHash": "sha256:e77d4158",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#6c94e258)",
+      "slots": [
+        {
+          "contentHash": "sha256:4df5972b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#788618a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:df0b8e17",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#7a5654c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:31c31ea7",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#7d29d363)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d0856c3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#809f7187)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c542336",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#87391bdc)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ad9eced",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#93a5d758)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf8fcf9f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#96e2eb77)",
+      "slots": [
+        {
+          "contentHash": "sha256:5c58aa5c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#9a2dcee2)",
+      "slots": [
+        {
+          "contentHash": "sha256:b005e257",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#9b0fbbf5)",
+      "slots": [
+        {
+          "contentHash": "sha256:b826e2b0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#9c974c0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:923a0acf",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#a20512bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:da6a8983",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#ab851e72)",
+      "slots": [
+        {
+          "contentHash": "sha256:24c1e41c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#b0c2952c)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9817a97",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#bc82b16e)",
+      "slots": [
+        {
+          "contentHash": "sha256:06e1e3c7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#c20e9445)",
+      "slots": [
+        {
+          "contentHash": "sha256:01c7e72d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#c5de089b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce45b314",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#c9af4b6c)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b9f8606",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#d955f437)",
+      "slots": [
+        {
+          "contentHash": "sha256:5770a79d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#de3f39d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:319d344c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#efc686c3)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a0ea9f1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#f495975c)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea62bcc4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#f4a2da94)",
+      "slots": [
+        {
+          "contentHash": "sha256:97236951",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#f5ffbc58)",
+      "slots": [
+        {
+          "contentHash": "sha256:2606a6e9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#f9446bb6)",
+      "slots": [
+        {
+          "contentHash": "sha256:16c6f738",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#f9bf3d3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:90903f46",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"claim\",\"reroute\",\"track\"],\"state\":{\"text\":\"Read the message and choose exactly one of: track, reroute, claim#ff1a7a70)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b03bfe2",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

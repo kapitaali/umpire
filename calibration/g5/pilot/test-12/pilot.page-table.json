@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #08e37d83)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0b1bfc2",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #0b24563b)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c6258e3",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #174e0173)",
+      "slots": [
+        {
+          "contentHash": "sha256:8380c801",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #18176e9e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3212d0f0",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #21b0c885)",
+      "slots": [
+        {
+          "contentHash": "sha256:5dfb3def",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #2ad0e0a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:ead4662c",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #3a7face9)",
+      "slots": [
+        {
+          "contentHash": "sha256:79e5ecac",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #3ca29f61)",
+      "slots": [
+        {
+          "contentHash": "sha256:1151f841",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #400a048b)",
+      "slots": [
+        {
+          "contentHash": "sha256:336a950e",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #4030708d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff738fd4",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #40b1c32b)",
+      "slots": [
+        {
+          "contentHash": "sha256:01e83186",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #4178f972)",
+      "slots": [
+        {
+          "contentHash": "sha256:2795d948",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #4813a7ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:6fb75503",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #48f8cd32)",
+      "slots": [
+        {
+          "contentHash": "sha256:580e1398",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #4f726cf0)",
+      "slots": [
+        {
+          "contentHash": "sha256:9231863f",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #517e358a)",
+      "slots": [
+        {
+          "contentHash": "sha256:991d5405",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #5387cce4)",
+      "slots": [
+        {
+          "contentHash": "sha256:0482da9a",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #56c089c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:f97b9e8d",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #596b09fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:781fb015",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #5b58080b)",
+      "slots": [
+        {
+          "contentHash": "sha256:487ba199",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #5d54d6a3)",
+      "slots": [
+        {
+          "contentHash": "sha256:c247b67e",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #5d6f9c42)",
+      "slots": [
+        {
+          "contentHash": "sha256:7208953e",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #5d9f2943)",
+      "slots": [
+        {
+          "contentHash": "sha256:90ee39c4",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #601dd153)",
+      "slots": [
+        {
+          "contentHash": "sha256:def58455",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #641e4d6e)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b2d2620",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #6a0b0048)",
+      "slots": [
+        {
+          "contentHash": "sha256:147a53c3",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #6cbff3d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:79ab5fcc",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #6ce52ef3)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4f85120",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #7bc6ab2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:bee294d1",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #7c617b24)",
+      "slots": [
+        {
+          "contentHash": "sha256:d92ee714",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #80701d96)",
+      "slots": [
+        {
+          "contentHash": "sha256:4eb78dd9",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #8a527080)",
+      "slots": [
+        {
+          "contentHash": "sha256:a365a131",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #8b3d3956)",
+      "slots": [
+        {
+          "contentHash": "sha256:0465e97b",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #8c3a9f0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc0f51d8",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #8cd47134)",
+      "slots": [
+        {
+          "contentHash": "sha256:9df18761",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #927247b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef8c501e",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #9871f3e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:259340f3",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #98d38f5d)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c5f0ddd",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #a1d80868)",
+      "slots": [
+        {
+          "contentHash": "sha256:c097f16f",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #a9c4abb6)",
+      "slots": [
+        {
+          "contentHash": "sha256:3cc91e96",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #b0bc3a25)",
+      "slots": [
+        {
+          "contentHash": "sha256:790484d9",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #b2dcd211)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d95459d",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #b2e4aaca)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c221b18",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #b64cb84c)",
+      "slots": [
+        {
+          "contentHash": "sha256:822edc59",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #b93f885c)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b43fa79",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #b943e8c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8114b5d",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #b96684bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:da07cfc6",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #ba409056)",
+      "slots": [
+        {
+          "contentHash": "sha256:2187dde8",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #be95e2ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:cae180e8",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #c472d12c)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ef7b889",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #c9ea7e83)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ba4adee",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #cdc6813b)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c4bf0a9",
+          "tokens": 45
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #d59ad565)",
+      "slots": [
+        {
+          "contentHash": "sha256:b08ede3b",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #d68ece78)",
+      "slots": [
+        {
+          "contentHash": "sha256:85d8e1e9",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #dc42269d)",
+      "slots": [
+        {
+          "contentHash": "sha256:380fae7f",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #dcfe9e07)",
+      "slots": [
+        {
+          "contentHash": "sha256:50fab75e",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #e25ac734)",
+      "slots": [
+        {
+          "contentHash": "sha256:2856804f",
+          "tokens": 42
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #f0917b81)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a1362e4",
+          "tokens": 43
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #fadafb37)",
+      "slots": [
+        {
+          "contentHash": "sha256:473deec6",
+          "tokens": 44
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"approve-expense\",\"query-expense\",\"reject-expense\"],\"state\":{\"text\":\"Read the message and choose exactly one #ff3d8377)",
+      "slots": [
+        {
+          "contentHash": "sha256:529e3c8c",
+          "tokens": 45
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

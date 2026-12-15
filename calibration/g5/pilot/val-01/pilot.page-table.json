@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#09db1503)",
+      "slots": [
+        {
+          "contentHash": "sha256:4639fb93",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#0d4e7e9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#0e8f76ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#0eff29eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ccfb059",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#1a40485d)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ccfb059",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#1b39c712)",
+      "slots": [
+        {
+          "contentHash": "sha256:b05e8efe",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#20d8a079)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#23d8ae21)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ccfb059",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#29ba2bcd)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ccfb059",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#39a9dd95)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#43330ef7)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ccfb059",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#44250e0b)",
+      "slots": [
+        {
+          "contentHash": "sha256:55b37cd4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#4c293b9f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#57bff72f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#5a25804b)",
+      "slots": [
+        {
+          "contentHash": "sha256:b05e8efe",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#5aa751ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ccfb059",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#5ae4a361)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#5d1bdee4)",
+      "slots": [
+        {
+          "contentHash": "sha256:4639fb93",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#5d928ac6)",
+      "slots": [
+        {
+          "contentHash": "sha256:4639fb93",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#5fb9aab5)",
+      "slots": [
+        {
+          "contentHash": "sha256:b05e8efe",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#633a0d23)",
+      "slots": [
+        {
+          "contentHash": "sha256:55b37cd4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#6633a3db)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#66fc5874)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#69dce57b)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ccfb059",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#6aae87c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#6f7e8615)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ccfb059",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#722e788b)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#7497b8eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:55b37cd4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#7ce29fc3)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#7e28b402)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#7fd8af83)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ccfb059",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#81436849)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ccfb059",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#83e4a89f)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ccfb059",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#84cf48e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#86356332)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ccfb059",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#89bb6b4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ccfb059",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#8d804d6d)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#92da6c15)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#93360eef)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#9ec9f42a)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#a0a6162d)",
+      "slots": [
+        {
+          "contentHash": "sha256:b05e8efe",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#a1f3c7b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ccfb059",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#a3917eee)",
+      "slots": [
+        {
+          "contentHash": "sha256:4639fb93",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#acba32f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#ace30aa1)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#ae4e5676)",
+      "slots": [
+        {
+          "contentHash": "sha256:b05e8efe",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#b2b06b78)",
+      "slots": [
+        {
+          "contentHash": "sha256:b05e8efe",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#b5878778)",
+      "slots": [
+        {
+          "contentHash": "sha256:b05e8efe",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#b64777e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:55b37cd4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#b8280791)",
+      "slots": [
+        {
+          "contentHash": "sha256:55b37cd4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#b8c1300d)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#bd6b0105)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#c603528f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b05e8efe",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#c82414d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#c89bda97)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#d490e2dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:55b37cd4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#dcc4236a)",
+      "slots": [
+        {
+          "contentHash": "sha256:55b37cd4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#eb328478)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ccfb059",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#f282c378)",
+      "slots": [
+        {
+          "contentHash": "sha256:b05e8efe",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"reject\",\"repair\",\"replace\"],\"state\":{\"text\":\"Read the message and choose exactly one of: repair, replace, re#ff7ca5c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3cc1447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

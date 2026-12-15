@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#00766a38)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea343b44",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#01e1f591)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b09ce93",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#04058f12)",
+      "slots": [
+        {
+          "contentHash": "sha256:f213ca46",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#0917b091)",
+      "slots": [
+        {
+          "contentHash": "sha256:fbe0d1f9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#0a9ddf46)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa9a6ae6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#112f1474)",
+      "slots": [
+        {
+          "contentHash": "sha256:ccb49628",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#11f7f7c3)",
+      "slots": [
+        {
+          "contentHash": "sha256:5abeedbe",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#14261a52)",
+      "slots": [
+        {
+          "contentHash": "sha256:1356ac5f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#155db48e)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea343b44",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#18e0ebdf)",
+      "slots": [
+        {
+          "contentHash": "sha256:bad7938d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#1cc174c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:ccb49628",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#21259bb9)",
+      "slots": [
+        {
+          "contentHash": "sha256:ccb49628",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#286aaa27)",
+      "slots": [
+        {
+          "contentHash": "sha256:ecd081f5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#2b6765d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ef038e9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#2c3be56f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8ce359f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#3483408d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea343b44",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#3ff88f10)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb1560c6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#455681e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac510d99",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#4edcd709)",
+      "slots": [
+        {
+          "contentHash": "sha256:5535cdf0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#6ceb5499)",
+      "slots": [
+        {
+          "contentHash": "sha256:a9e245c9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#6d6f97ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea343b44",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#708291af)",
+      "slots": [
+        {
+          "contentHash": "sha256:70081086",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#71aaaf5a)",
+      "slots": [
+        {
+          "contentHash": "sha256:112f0aab",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#7293fc27)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d1d2a3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#75ccf11f)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d4ab5dc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#782bc6c3)",
+      "slots": [
+        {
+          "contentHash": "sha256:b64e0e7b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#798b440f)",
+      "slots": [
+        {
+          "contentHash": "sha256:4173c4da",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#82e031fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:26b69b80",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#8d0ada4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:d57d525e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#93332d4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:843b443b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#93bf6688)",
+      "slots": [
+        {
+          "contentHash": "sha256:6966813b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#95f83b9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:17e42f1b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#983cbc61)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea343b44",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#9bfc8113)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b1779c6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#9c74699e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f8aeeba8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#a40c7f0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a1643870",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#a493f7f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b313a0f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#a56aba9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:8230910b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#aa829c63)",
+      "slots": [
+        {
+          "contentHash": "sha256:78d0cdb1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#b977aeb4)",
+      "slots": [
+        {
+          "contentHash": "sha256:9806408e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#baf5b7d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f6616ed",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#bb993de1)",
+      "slots": [
+        {
+          "contentHash": "sha256:7297c4d7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#bfb501ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:a025fc40",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#cc886367)",
+      "slots": [
+        {
+          "contentHash": "sha256:b28bce98",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#d344acbb)",
+      "slots": [
+        {
+          "contentHash": "sha256:3acd514a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#d44a6206)",
+      "slots": [
+        {
+          "contentHash": "sha256:79fb59f1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#dd390859)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae8396e1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#decfbcb0)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea343b44",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#deeffbbb)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f3c0239",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#df28de0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b66f310f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#e309db00)",
+      "slots": [
+        {
+          "contentHash": "sha256:48b78298",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#e4ee5e30)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc707466",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#e58e2fa3)",
+      "slots": [
+        {
+          "contentHash": "sha256:34caf4c9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#eb90b059)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac9fcb57",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#ed8206a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:bbd83ec4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#efdac6fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:c68c870c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#f1d6b03b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea343b44",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#f4967b4b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ccb49628",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#f9c54e14)",
+      "slots": [
+        {
+          "contentHash": "sha256:46b5b555",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"borrow\",\"renew\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: borrow, renew, reser#fbac313e)",
+      "slots": [
+        {
+          "contentHash": "sha256:feeec0d6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
