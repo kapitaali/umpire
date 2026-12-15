@@ -1,0 +1,618 @@
+{
+  "apply_path": {
+    "path": "spec/calibration_tools.py",
+    "sha256": "b56fd492609edf51186142e5844e9386c4281ed5b135e5cdd4fa45f30e1ef19d"
+  },
+  "apply_path_deps": [
+    {
+      "path": "spec/ledger_tools.py",
+      "sha256": "832b70777c1dae78653f688947fb56969cee8ac126430982e8840b96066c6625"
+    }
+  ],
+  "artifact": {
+    "path": "calibration/umpire-cal-v3.json",
+    "sha256": "b94ce06f349b7afae4566555abf9b976de225d61cb6eebd6e6a9e4499cd56c6d"
+  },
+  "budget": {
+    "note": "G5 capture gate: caps in decisions counting pilots + corpora; owner-authorized before first decode",
+    "per_set_cap_decisions": 450,
+    "run_cap_decisions": 7200
+  },
+  "evaluator": {
+    "path": "spec/g5_eval.py",
+    "sha256": "6f08dfe6c4f6b9ef1c6a07f05d8e9e6de3f3111f2f08ff14df4ce7cf3c2e1fab"
+  },
+  "fit": [
+    {
+      "attested_on": "2026-12-14",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-14",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g5/fit/fit-04/corpus.jsonl",
+        "sha256": "fb60578a0c3e418fba1b8f4e79e8135f4c1170a224a9353451897962017ffa6e"
+      },
+      "id": "fit-04",
+      "independence": "blind-single-author",
+      "labels": [
+        "praise",
+        "complaint",
+        "question"
+      ],
+      "pilot": {
+        "path": "calibration/g5/pilot/fit-04/pilot.jsonl",
+        "sha256": "1fcccfaf86336520779743a06bc3dab213fec761b59c800e33d5240b1bba437d"
+      },
+      "pilot_capture": {
+        "path": "calibration/g5/pilot/fit-04/pilot.raw.jsonl",
+        "sha256": "e517861d28bd2c66f5dff766a6377106bcb135958e869a4df80fcfeb139379fd"
+      },
+      "pilot_meta": {
+        "path": "calibration/g5/pilot/fit-04/pilot.meta.json",
+        "sha256": "ddbb4725b7301fb7be70a361864aca780ee293bb61162a07e336e72a734f1a81"
+      },
+      "policy": {
+        "path": "calibration/g5/fit/fit-04/policy.md",
+        "sha256": "5bbed5f0380ba38e0dce15486866e2380e52eb0801f0cb50233cc3ce3d1c0c9f"
+      },
+      "population": "synthetic product-feedback kind text (G5 candidate fit-04)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "fit",
+      "screen": {
+        "path": "calibration/g5/pilot/fit-04/screen.json",
+        "sha256": "14a4cc6ccfb66717c7532e495975760f13616c101d5cef6ef971d2adc648bd29"
+      },
+      "split": {
+        "path": "calibration/g5/fit/fit-04/split.json",
+        "sha256": "c0753953cfedc398e8fc50b9d5fe3e1426f4044efca7f32deb7282fc7540fd6d"
+      }
+    },
+    {
+      "attested_on": "2026-12-14",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-14",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g5/fit/fit-05/corpus.jsonl",
+        "sha256": "481696982ffaaed2ed2cc21f730f4bb3e0111fac443de92d7fa0314eb16aae72"
+      },
+      "id": "fit-05",
+      "independence": "blind-single-author",
+      "labels": [
+        "confirm",
+        "move",
+        "withdraw"
+      ],
+      "pilot": {
+        "path": "calibration/g5/pilot/fit-05/pilot.jsonl",
+        "sha256": "459d615569d2542a581624cd87809aff6105072cfc686fb13ddd2a991ac8d79e"
+      },
+      "pilot_capture": {
+        "path": "calibration/g5/pilot/fit-05/pilot.raw.jsonl",
+        "sha256": "b2e9f3fa2f8ba461de22c06cd01c328640f358d25034e0dcde052d74446d11a8"
+      },
+      "pilot_meta": {
+        "path": "calibration/g5/pilot/fit-05/pilot.meta.json",
+        "sha256": "93e0eacc6897f97e8e7ac9ee6b8640867a4cb11a520eb51da8f6d491424259b0"
+      },
+      "policy": {
+        "path": "calibration/g5/fit/fit-05/policy.md",
+        "sha256": "d8454f0ff89179f61d70892e6ddf55567f77f2ca8cd9d9aedc5fab822e7d17f5"
+      },
+      "population": "synthetic appointment-scheduling action text (G5 candidate fit-05)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "fit",
+      "screen": {
+        "path": "calibration/g5/pilot/fit-05/screen.json",
+        "sha256": "ffc9a274b980e221291dd8608ece1613d6438f5d1140493b2d62991c375fa74f"
+      },
+      "split": {
+        "path": "calibration/g5/fit/fit-05/split.json",
+        "sha256": "2f6374e1e595cdf3b0c62576dcd8c804634fb92283a1246309b19f3d054ce0db"
+      }
+    },
+    {
+      "attested_on": "2026-12-14",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-14",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g5/fit/fit-08/corpus.jsonl",
+        "sha256": "c391c639a19b68d8e9c987edf544dea10cd646868b97793ac247a06ed625ce88"
+      },
+      "id": "fit-08",
+      "independence": "blind-single-author",
+      "labels": [
+        "power-on",
+        "power-off",
+        "reboot"
+      ],
+      "pilot": {
+        "path": "calibration/g5/pilot/fit-08/pilot.jsonl",
+        "sha256": "1a5c3c79dd9950d99df3a0a826a5a8f52f016834a0a2bca64da3f9c6402ca49d"
+      },
+      "pilot_capture": {
+        "path": "calibration/g5/pilot/fit-08/pilot.raw.jsonl",
+        "sha256": "867bc4ac7a12d92a6107ce7abc0a27efea869ca76bc311b02404761432e8bf5a"
+      },
+      "pilot_meta": {
+        "path": "calibration/g5/pilot/fit-08/pilot.meta.json",
+        "sha256": "6f9d925858d232b155c63479e8e0900a6d5c930594d1f99def04e02ef67afe45"
+      },
+      "policy": {
+        "path": "calibration/g5/fit/fit-08/policy.md",
+        "sha256": "776131b1aa2587aee03521695eab76b10ba14284a1e4113abdebeac8efb79a04"
+      },
+      "population": "synthetic device-power action text (G5 candidate fit-08)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "fit",
+      "screen": {
+        "path": "calibration/g5/pilot/fit-08/screen.json",
+        "sha256": "598ae29882ebb40c5a420f2679974ec16a107f34edc55487aa02af4b0d136d56"
+      },
+      "split": {
+        "path": "calibration/g5/fit/fit-08/split.json",
+        "sha256": "e1c2ed45b4c3f14b388e8eed239a586e9426d368e8c9c44ba1aafb40ca8053d5"
+      }
+    },
+    {
+      "attested_on": "2026-12-14",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-14",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g5/fit/fit-09/corpus.jsonl",
+        "sha256": "0e65390b85b777ed9595602d11ab898e9323025220fb14709dfcecf35a42f230"
+      },
+      "id": "fit-09",
+      "independence": "blind-single-author",
+      "labels": [
+        "accept-paper",
+        "revise-paper",
+        "reject-paper"
+      ],
+      "pilot": {
+        "path": "calibration/g5/pilot/fit-09/pilot.jsonl",
+        "sha256": "cc97cd8224924e55b64084c449973dc8ace2245e3c3b8ebe86b8136795af1542"
+      },
+      "pilot_capture": {
+        "path": "calibration/g5/pilot/fit-09/pilot.raw.jsonl",
+        "sha256": "6bfdea546c4777f9487acd60b9c8fa2bb108d0fa78204b861990a657461253d1"
+      },
+      "pilot_meta": {
+        "path": "calibration/g5/pilot/fit-09/pilot.meta.json",
+        "sha256": "b1d4861180c0e5e9aa211f21d2e9bb099410528bc315ae72ee517feeb7d22330"
+      },
+      "policy": {
+        "path": "calibration/g5/fit/fit-09/policy.md",
+        "sha256": "101c1b4bd6eeb552031e784fee625a030e01625d377f9df6ac3c9050e40098b3"
+      },
+      "population": "synthetic manuscript decision text (G5 candidate fit-09)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "fit",
+      "screen": {
+        "path": "calibration/g5/pilot/fit-09/screen.json",
+        "sha256": "602880e4b1a1cad042247666a1eb001b17f1906b82abd2d3da289e7e0bdfe1e9"
+      },
+      "split": {
+        "path": "calibration/g5/fit/fit-09/split.json",
+        "sha256": "0801c2cff73bfb6ea50e2f69153f8c36e07f3a7cce0bb426de45fc375d5d424d"
+      }
+    }
+  ],
+  "fit_ratio": 2.0,
+  "k": 8,
+  "k_fit": 4,
+  "k_validation": 1,
+  "root_seed": 20261023,
+  "roster": {
+    "path": "calibration/g5/roster.json",
+    "sha256": "60c760da2eaa95475d4cc52b321a61200effe474fd7daf58d58aa6690a75d297"
+  },
+  "schema": "umpire-g5-corpus/0.1",
+  "screen_tool": {
+    "path": "calibration/g5_screen.py",
+    "sha256": "d252a2da8ca077b64ab346edb43ad874b21509c9e916de0559901c6fc6b21b0a"
+  },
+  "stage": "freeze",
+  "test": [
+    {
+      "attested_on": "2026-12-14",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-14",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g5/test/test-01/corpus.jsonl",
+        "sha256": "92efcf241801acbb03d9d5ff3c80d86adb514b5333ac93acb7e391a537c378e4"
+      },
+      "id": "test-01",
+      "independence": "blind-single-author",
+      "labels": [
+        "reassure",
+        "diagnose",
+        "close"
+      ],
+      "pilot": {
+        "path": "calibration/g5/pilot/test-01/pilot.jsonl",
+        "sha256": "9ca995c78f534d0fa8e908d013fde00ba01c7d3df7d2ae08537e1152fa4b9900"
+      },
+      "pilot_capture": {
+        "path": "calibration/g5/pilot/test-01/pilot.raw.jsonl",
+        "sha256": "a9a1f4d6e010f31724fcb52050f5ac311aaa205acf70afb4d081aca561501678"
+      },
+      "pilot_meta": {
+        "path": "calibration/g5/pilot/test-01/pilot.meta.json",
+        "sha256": "d912faeae3e8355e4717fe9868f554bc3c7b7d352c3d66e8a3e4c8e1337e18e4"
+      },
+      "policy": {
+        "path": "calibration/g5/test/test-01/policy.md",
+        "sha256": "cb30677cb892946e34d09e0443639798f02f62b50894c05a186f3b603aec8589"
+      },
+      "population": "synthetic customer-support disposition text (G5 candidate test-01)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "test",
+      "screen": {
+        "path": "calibration/g5/pilot/test-01/screen.json",
+        "sha256": "9b150af1e9325668d7860f9016795f810b168ac339a77a726495869248a972f7"
+      },
+      "split": {
+        "path": "calibration/g5/test/test-01/split.json",
+        "sha256": "3e88bb5c273f0feca60c06e643a1694d43db06e619153507bae92a93101f5005"
+      }
+    },
+    {
+      "attested_on": "2026-12-14",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-14",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g5/test/test-02/corpus.jsonl",
+        "sha256": "b214e4acfbaa142ea4cb9b38d12280bb71886b2cd379349d986df6cbf06ea028"
+      },
+      "id": "test-02",
+      "independence": "blind-single-author",
+      "labels": [
+        "approve",
+        "revise",
+        "comment"
+      ],
+      "pilot": {
+        "path": "calibration/g5/pilot/test-02/pilot.jsonl",
+        "sha256": "7395b1e61ad259adf337df5a98ca051dececb49051555e56125a0f9902048b43"
+      },
+      "pilot_capture": {
+        "path": "calibration/g5/pilot/test-02/pilot.raw.jsonl",
+        "sha256": "83e1ccf43f7d73202884a5f3f740e8c07e7a582860a4feee37401b8b82aa6030"
+      },
+      "pilot_meta": {
+        "path": "calibration/g5/pilot/test-02/pilot.meta.json",
+        "sha256": "78c7d81935cedd6aa75e17a87063052c354870a23c20f466769a72934efdb99c"
+      },
+      "policy": {
+        "path": "calibration/g5/test/test-02/policy.md",
+        "sha256": "a348a35ead1704a8d5f9514ba59f1e3c569fcbf3fa9d6d29dc0532a06b403618"
+      },
+      "population": "synthetic code-review disposition text (G5 candidate test-02)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "test",
+      "screen": {
+        "path": "calibration/g5/pilot/test-02/screen.json",
+        "sha256": "90c6013fe234f9f104a8f4c5a6208d406fa5002301b6bed8fbec577f32f05735"
+      },
+      "split": {
+        "path": "calibration/g5/test/test-02/split.json",
+        "sha256": "d7cffd5b572a462de92e527af49cc168eb2bd84ae9dc13891ac30d559eff87ff"
+      }
+    },
+    {
+      "attested_on": "2026-12-14",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-14",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g5/test/test-03/corpus.jsonl",
+        "sha256": "ce94f50a0d98a9b64e8ddcb402c45399af856f27be41c3aa2c8d61c95ad4d1c9"
+      },
+      "id": "test-03",
+      "independence": "blind-single-author",
+      "labels": [
+        "schedule",
+        "reschedule",
+        "cancel"
+      ],
+      "pilot": {
+        "path": "calibration/g5/pilot/test-03/pilot.jsonl",
+        "sha256": "821bf8f7cfb1d9621dc31b5329566cd2a32981bd1d7d41e7183ccc351b5b98ad"
+      },
+      "pilot_capture": {
+        "path": "calibration/g5/pilot/test-03/pilot.raw.jsonl",
+        "sha256": "5de2af40b52b661e2233fa95cbb8ffd7ca17cf075304de271015e805a60d5c58"
+      },
+      "pilot_meta": {
+        "path": "calibration/g5/pilot/test-03/pilot.meta.json",
+        "sha256": "183807949e2b10d0b1ba22ef594692c072d1c75149623e4e17e8eb31096d9030"
+      },
+      "policy": {
+        "path": "calibration/g5/test/test-03/policy.md",
+        "sha256": "f8285791c2e47ac42a2520a30ccd792a13f261ef86ba3937ac56201e5ecdc359"
+      },
+      "population": "synthetic calendar-email intent text (G5 candidate test-03)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "test",
+      "screen": {
+        "path": "calibration/g5/pilot/test-03/screen.json",
+        "sha256": "a9de47ca3f970e6d006d3273f988c4544209f29632e9661de6c0ca0bf67ac4d9"
+      },
+      "split": {
+        "path": "calibration/g5/test/test-03/split.json",
+        "sha256": "bb00ec6d7641275eda832002d43907f8dc1aa2e97ab3d74f4d5fa63f14fd5e6f"
+      }
+    },
+    {
+      "attested_on": "2026-12-14",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-14",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g5/test/test-04/corpus.jsonl",
+        "sha256": "1a79016e5f128e93409d875d1f0c4235dfd69bf6123f0ca1342c4ffa8a7be020"
+      },
+      "id": "test-04",
+      "independence": "blind-single-author",
+      "labels": [
+        "blocker",
+        "major",
+        "minor"
+      ],
+      "pilot": {
+        "path": "calibration/g5/pilot/test-04/pilot.jsonl",
+        "sha256": "187c8df2ade0bc5046ca314e8458f4a4d5100e6e4daa9d684a81a9cf3736d2a0"
+      },
+      "pilot_capture": {
+        "path": "calibration/g5/pilot/test-04/pilot.raw.jsonl",
+        "sha256": "584b35217aa3159ba3b9cf2b06328506234d3658d5fc01807c41cf8e1d03dedb"
+      },
+      "pilot_meta": {
+        "path": "calibration/g5/pilot/test-04/pilot.meta.json",
+        "sha256": "0ff39f5bd2db0e82b3ad7d3a3295ce0e0780359008ccea34c9eea6d723c46740"
+      },
+      "policy": {
+        "path": "calibration/g5/test/test-04/policy.md",
+        "sha256": "805f3e1e9fe4d5777383787c67073bcd3d527114094d6fd20e72cf313f957fcc"
+      },
+      "population": "synthetic incident severity text (G5 candidate test-04)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "test",
+      "screen": {
+        "path": "calibration/g5/pilot/test-04/screen.json",
+        "sha256": "91702f375e2d77f8ac8ecb2de094af1dcbbb1c2a13ce69aea1368b686cc95839"
+      },
+      "split": {
+        "path": "calibration/g5/test/test-04/split.json",
+        "sha256": "2cabdfdfadc79713672dd330a01dc303130254c5cdd30dab2e0e1149aa3a8e7e"
+      }
+    },
+    {
+      "attested_on": "2026-12-14",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-14",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g5/test/test-05/corpus.jsonl",
+        "sha256": "75f21015a0211a9e547dcfade0074d58d89b74f81863f752f19c954b8b08ff47"
+      },
+      "id": "test-05",
+      "independence": "blind-single-author",
+      "labels": [
+        "purchase",
+        "compare",
+        "return"
+      ],
+      "pilot": {
+        "path": "calibration/g5/pilot/test-05/pilot.jsonl",
+        "sha256": "ccdd64ee58e172be70bacb9ce15bf9a61d3d1e0f4bfa3ed3d915354985b99422"
+      },
+      "pilot_capture": {
+        "path": "calibration/g5/pilot/test-05/pilot.raw.jsonl",
+        "sha256": "e84e111a157ee402d62d76741406a1f5e0253c09c6dc188a64c7ad7313e17cc1"
+      },
+      "pilot_meta": {
+        "path": "calibration/g5/pilot/test-05/pilot.meta.json",
+        "sha256": "8f92ae65fc625971fd9dbe3432ba42f28857b860b93bc6ad68b9d24b25a56d53"
+      },
+      "policy": {
+        "path": "calibration/g5/test/test-05/policy.md",
+        "sha256": "dee7a65fb4f6e9c489a7d01f9365384a12863a97174ee8b83022c9a3f4bdf197"
+      },
+      "population": "synthetic shopping intent text (G5 candidate test-05)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "test",
+      "screen": {
+        "path": "calibration/g5/pilot/test-05/screen.json",
+        "sha256": "f4c9b93e092e8eeaff67d4e5876353b201f0744e018bf931c26af5dde357bdcb"
+      },
+      "split": {
+        "path": "calibration/g5/test/test-05/split.json",
+        "sha256": "9ce7909ca76f2d5db03c3d4263b038d203c6a6d34668365e3cc0ce9d2af9c7cd"
+      }
+    },
+    {
+      "attested_on": "2026-12-14",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-14",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g5/test/test-06/corpus.jsonl",
+        "sha256": "350c38b5256132908275933c9c6b020859c9d54a30bf35b042c01da7a9c16a73"
+      },
+      "id": "test-06",
+      "independence": "blind-single-author",
+      "labels": [
+        "book",
+        "change",
+        "compensate"
+      ],
+      "pilot": {
+        "path": "calibration/g5/pilot/test-06/pilot.jsonl",
+        "sha256": "9b9da544dc7888ced4e723599a8b3759441fa5b08923e017192565a081777d8f"
+      },
+      "pilot_capture": {
+        "path": "calibration/g5/pilot/test-06/pilot.raw.jsonl",
+        "sha256": "8bad2a3a94b5d6469dc70ff8d6246baeb5d2d144b41e1f1c32c988ce2ec1ecb5"
+      },
+      "pilot_meta": {
+        "path": "calibration/g5/pilot/test-06/pilot.meta.json",
+        "sha256": "c2beeb2ea84c905c710420dde3234ffb7a11ddb0057b550ecce4739a60c2d075"
+      },
+      "policy": {
+        "path": "calibration/g5/test/test-06/policy.md",
+        "sha256": "ece7f612f1cc12460859c7b747d6a3fd484ed75016923321b10eed347f3b0884"
+      },
+      "population": "synthetic travel-request intent text (G5 candidate test-06)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "test",
+      "screen": {
+        "path": "calibration/g5/pilot/test-06/screen.json",
+        "sha256": "52bc8a6a23606cbf68beee93c67c4dde80c671b350899af369f3f7bdd6f9c9f8"
+      },
+      "split": {
+        "path": "calibration/g5/test/test-06/split.json",
+        "sha256": "ac6da743ed3e6b0ba334bf3c4378079c754d1299746cd0e3eaf647960e7ffbd6"
+      }
+    },
+    {
+      "attested_on": "2026-12-14",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-14",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g5/test/test-07/corpus.jsonl",
+        "sha256": "f8b5c721ac9e353b190d6bdda5bd29670f58e03cc9c36f3d865acaed73730493"
+      },
+      "id": "test-07",
+      "independence": "blind-single-author",
+      "labels": [
+        "archive",
+        "review",
+        "publish"
+      ],
+      "pilot": {
+        "path": "calibration/g5/pilot/test-07/pilot.jsonl",
+        "sha256": "6682f3162641d77e90eb00045550c6ed61af4632670bf6aa20ace1cafab609de"
+      },
+      "pilot_capture": {
+        "path": "calibration/g5/pilot/test-07/pilot.raw.jsonl",
+        "sha256": "ac56af209a6145f371ce00501fbc272fb465d1698f84f682661f892dc1c74023"
+      },
+      "pilot_meta": {
+        "path": "calibration/g5/pilot/test-07/pilot.meta.json",
+        "sha256": "345e8e632caf6a84d2e3f28f58fd95f73a0ceb8bf0c49ed8a3764e5fdcf61c1d"
+      },
+      "policy": {
+        "path": "calibration/g5/test/test-07/policy.md",
+        "sha256": "bbbd5c679fe63927e6573ecf875692d12e6ca900a5b435cb82d4d888e4f60b42"
+      },
+      "population": "synthetic document-workflow routing text (G5 candidate test-07)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "test",
+      "screen": {
+        "path": "calibration/g5/pilot/test-07/screen.json",
+        "sha256": "7ebb1960f458ee919634213bb178a6e687482671ae3805713f187b3a11aa9e03"
+      },
+      "split": {
+        "path": "calibration/g5/test/test-07/split.json",
+        "sha256": "c7e81eff4d1e49d074cc1c900be4ba1d5c89ac4d074bbcd61d1c46f1c900677c"
+      }
+    },
+    {
+      "attested_on": "2026-12-14",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-14",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g5/test/test-08/corpus.jsonl",
+        "sha256": "6269d102aaa21117ea3e910efc838bd658a6182a091840b1b8e8d032bcdb632d"
+      },
+      "id": "test-08",
+      "independence": "blind-single-author",
+      "labels": [
+        "accept",
+        "decline",
+        "tentative"
+      ],
+      "pilot": {
+        "path": "calibration/g5/pilot/test-08/pilot.jsonl",
+        "sha256": "e09e2a918db81f2a738ba6c8e613156d63bb3221b6cf56d209bf4fd2f404a6ad"
+      },
+      "pilot_capture": {
+        "path": "calibration/g5/pilot/test-08/pilot.raw.jsonl",
+        "sha256": "b1b3ff0081d218ba598b183656d4c24560c273220cfb61fd01b66a9d40fc67e3"
+      },
+      "pilot_meta": {
+        "path": "calibration/g5/pilot/test-08/pilot.meta.json",
+        "sha256": "eb5b6ea3b5a5f99fb5b9add5ab66c7286654fdfab3eb77b60b7de5cb6490491d"
+      },
+      "policy": {
+        "path": "calibration/g5/test/test-08/policy.md",
+        "sha256": "5e89fc9797ce04b69ea88c0c13d8ef3644175362d09569bd10415fcf1533326b"
+      },
+      "population": "synthetic meeting-response intent text (G5 candidate test-08)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "test",
+      "screen": {
+        "path": "calibration/g5/pilot/test-08/screen.json",
+        "sha256": "8cd9c0ff10924818c2f8ef18f23c89382a5e358218920ef7c27b88775972d3a3"
+      },
+      "split": {
+        "path": "calibration/g5/test/test-08/split.json",
+        "sha256": "74c25235a362040fc3f04e7675bd045141b45b5b9905f80afdaa144181b31b86"
+      }
+    }
+  ],
+  "validation": [
+    {
+      "attested_on": "2026-12-14",
+      "authored_by": "kapitaali <teppo@kapitaali.com>",
+      "authored_on": "2026-12-14",
+      "blind_to_artifact_output": true,
+      "corpus": {
+        "path": "calibration/g5/validation/val-02/corpus.jsonl",
+        "sha256": "81d303ed1d48e9b4e0bca45c3c7eca2d5e5d83fb5dcc2aa88b218584aef2cd6d"
+      },
+      "id": "val-02",
+      "independence": "blind-single-author",
+      "labels": [
+        "fund",
+        "amend",
+        "refuse"
+      ],
+      "pilot": {
+        "path": "calibration/g5/pilot/val-02/pilot.jsonl",
+        "sha256": "3663954c94d75f6ca8fa17d6300941361e172ff136d00cd71bd2da30c58daf8e"
+      },
+      "pilot_capture": {
+        "path": "calibration/g5/pilot/val-02/pilot.raw.jsonl",
+        "sha256": "932c7b0e0bddad7dbb309cc44f3d17c3aa53af6849e97a9651542070b8367f8b"
+      },
+      "pilot_meta": {
+        "path": "calibration/g5/pilot/val-02/pilot.meta.json",
+        "sha256": "e48b756663b22a7a3500504886a8f6511376752132c5e9a49c5617fed43ebda4"
+      },
+      "policy": {
+        "path": "calibration/g5/validation/val-02/policy.md",
+        "sha256": "9006edfde60c17555ba898211951068808758d3fd4d0f46eaf4a108788768ce1"
+      },
+      "population": "synthetic grant-application disposition text (G5 candidate val-02)",
+      "reviewed_by": "none (no second reviewer; blind-single-author)",
+      "role": "validation",
+      "screen": {
+        "path": "calibration/g5/pilot/val-02/screen.json",
+        "sha256": "68ec4f51e0a3d5eb02b28b11066e87a365d37c3093aacaaf5f9741350652d6c9"
+      },
+      "split": {
+        "path": "calibration/g5/validation/val-02/split.json",
+        "sha256": "96b7bbb3dcbda72c9e6db74cd66ad8ccc373da607dfda899b731b6edc8edeb1a"
+      }
+    }
+  ]
+}

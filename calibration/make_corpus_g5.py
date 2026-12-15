@@ -34,7 +34,6 @@ generates texts or labels.
 """
 
 import argparse
-import datetime
 import hashlib
 import json
 import pathlib
@@ -528,7 +527,6 @@ def finalize(stage: str, cap: int, per_set_cap: int) -> int:
     manifest = {
         "schema": "umpire-g5-corpus/0.1",
         "stage": stage,
-        "created": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"),
         "k": len(sections["test"]),
         "k_fit": len(sections["fit"]),
         "k_validation": len(sections["validation"]),
