@@ -1,0 +1,4337 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#004d0b5d)",
+      "slots": [
+        {
+          "contentHash": "sha256:5878f8d0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#0061c402)",
+      "slots": [
+        {
+          "contentHash": "sha256:f927e500",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#006ede17)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9c6653d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#00f84c64)",
+      "slots": [
+        {
+          "contentHash": "sha256:021a667a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#0300508a)",
+      "slots": [
+        {
+          "contentHash": "sha256:9571fd92",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#03c1f4b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:10abad4b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#059aa9d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:9968e348",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#05b3f637)",
+      "slots": [
+        {
+          "contentHash": "sha256:625f38d1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#05cbf710)",
+      "slots": [
+        {
+          "contentHash": "sha256:408422f0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#06dcd242)",
+      "slots": [
+        {
+          "contentHash": "sha256:62182059",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#06f09a00)",
+      "slots": [
+        {
+          "contentHash": "sha256:0277abde",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#0732f81e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b588439",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#07905612)",
+      "slots": [
+        {
+          "contentHash": "sha256:e1a2ea70",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#0813c1ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:00e32672",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#0a024150)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d92861d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#0aee26ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:667743aa",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#0b0ba357)",
+      "slots": [
+        {
+          "contentHash": "sha256:abcea5bf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#0b2abe44)",
+      "slots": [
+        {
+          "contentHash": "sha256:67a1348c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#0b2ce417)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c67e78c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#0c50e213)",
+      "slots": [
+        {
+          "contentHash": "sha256:59a4f12d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#0c57b773)",
+      "slots": [
+        {
+          "contentHash": "sha256:a091c0ce",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#0df0c20f)",
+      "slots": [
+        {
+          "contentHash": "sha256:73d9698c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#0ec62fdc)",
+      "slots": [
+        {
+          "contentHash": "sha256:eae5195f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#0ff59d1a)",
+      "slots": [
+        {
+          "contentHash": "sha256:508a6960",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#0ffe5ae0)",
+      "slots": [
+        {
+          "contentHash": "sha256:6193aa9b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#10386426)",
+      "slots": [
+        {
+          "contentHash": "sha256:631630f5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#108a82c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:d95bda57",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#10b83d6f)",
+      "slots": [
+        {
+          "contentHash": "sha256:8eea7122",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#10dee648)",
+      "slots": [
+        {
+          "contentHash": "sha256:94c0ec9b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#1154ef37)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae73c773",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#11b6854c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f23712e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#14d94953)",
+      "slots": [
+        {
+          "contentHash": "sha256:25636741",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#1531049b)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3399e3d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#155d5801)",
+      "slots": [
+        {
+          "contentHash": "sha256:2da212b3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#15645b49)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec0e7e5a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#1663bd62)",
+      "slots": [
+        {
+          "contentHash": "sha256:90d816e7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#16d87be2)",
+      "slots": [
+        {
+          "contentHash": "sha256:78eed726",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#17adc23f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b2b23d26",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#17b9bc70)",
+      "slots": [
+        {
+          "contentHash": "sha256:80555d6a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#18371c84)",
+      "slots": [
+        {
+          "contentHash": "sha256:18d4c354",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#18b76219)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b8c5322",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#19417ae2)",
+      "slots": [
+        {
+          "contentHash": "sha256:23d1d653",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#19aa9967)",
+      "slots": [
+        {
+          "contentHash": "sha256:412b9f46",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#1af1aaba)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9447b7e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#1af53cba)",
+      "slots": [
+        {
+          "contentHash": "sha256:39cbaf50",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#1c729bc9)",
+      "slots": [
+        {
+          "contentHash": "sha256:83cec359",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#1ccc7cbd)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b3c07ae",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#1d12c2e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:469e38a1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#1ee55f2f)",
+      "slots": [
+        {
+          "contentHash": "sha256:81a7cc9c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#1f5c729d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef498fa7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#1f798cdd)",
+      "slots": [
+        {
+          "contentHash": "sha256:bfcb4c47",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#1f814db5)",
+      "slots": [
+        {
+          "contentHash": "sha256:50817a0f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#1fdf6f5e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d74e66a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#216a0106)",
+      "slots": [
+        {
+          "contentHash": "sha256:887dfb70",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#229dcf75)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e34c1a1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#23d8f593)",
+      "slots": [
+        {
+          "contentHash": "sha256:a96c430f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#2420c99b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6082d591",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#243816d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:05a8ebbd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#24770368)",
+      "slots": [
+        {
+          "contentHash": "sha256:fec0df48",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#253162c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:67d93409",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#260c1f69)",
+      "slots": [
+        {
+          "contentHash": "sha256:c351a9b6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#26271e88)",
+      "slots": [
+        {
+          "contentHash": "sha256:008ad548",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#2905014b)",
+      "slots": [
+        {
+          "contentHash": "sha256:758fd2e5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#297b9935)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0944c88",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#2a4d7b6f)",
+      "slots": [
+        {
+          "contentHash": "sha256:8bbdf68d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#2b51ede3)",
+      "slots": [
+        {
+          "contentHash": "sha256:81738782",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#2b91927d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5634f73",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#2c4a168f)",
+      "slots": [
+        {
+          "contentHash": "sha256:20601c8e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#2cd3814d)",
+      "slots": [
+        {
+          "contentHash": "sha256:91ed9be8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#2d32f1b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:748c82c3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#2dbd6c4c)",
+      "slots": [
+        {
+          "contentHash": "sha256:2cb45bfb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#2dc94367)",
+      "slots": [
+        {
+          "contentHash": "sha256:05f79255",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#2e1a1d8b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f62efbea",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#2e32289d)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a4ffa4c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#2f330c3b)",
+      "slots": [
+        {
+          "contentHash": "sha256:535c6548",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#2f561ccf)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c9de821",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#2f65b2c3)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0581256",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#30a4fdd4)",
+      "slots": [
+        {
+          "contentHash": "sha256:aabcb5dd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#32a1b6f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:04f30247",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#34da7129)",
+      "slots": [
+        {
+          "contentHash": "sha256:5c285a51",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#34e9c01d)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0395d02",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#3505c5bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:44df0e89",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#3704cc0a)",
+      "slots": [
+        {
+          "contentHash": "sha256:c437dd84",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#37376676)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9c19f04",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#37a5d789)",
+      "slots": [
+        {
+          "contentHash": "sha256:a70936f9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#37eb7951)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7f09f98",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#381fa743)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9c63d53",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#38934eeb)",
+      "slots": [
+        {
+          "contentHash": "sha256:7bcad2b3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#3a55d3da)",
+      "slots": [
+        {
+          "contentHash": "sha256:19ff6cac",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#3b3c029e)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec879aa2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#3b733329)",
+      "slots": [
+        {
+          "contentHash": "sha256:47f55dc9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#3baf309e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b684233b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#3bfb6ef4)",
+      "slots": [
+        {
+          "contentHash": "sha256:f8f9c114",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#3c2c4eeb)",
+      "slots": [
+        {
+          "contentHash": "sha256:24c541fd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#3d9e0341)",
+      "slots": [
+        {
+          "contentHash": "sha256:f42dadfd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#3db7a310)",
+      "slots": [
+        {
+          "contentHash": "sha256:38b01165",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#3e07de60)",
+      "slots": [
+        {
+          "contentHash": "sha256:d597d1ae",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#3e14c0ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:388376a4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#3ea95940)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac4fe2c1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#3ef7cff7)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ec15799",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#3fe55703)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f4cca77",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#402e5bba)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc531ff5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#4035dbe2)",
+      "slots": [
+        {
+          "contentHash": "sha256:63feaab1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#411de5ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ee84dc5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#41a32982)",
+      "slots": [
+        {
+          "contentHash": "sha256:89b350bc",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#41c7eda5)",
+      "slots": [
+        {
+          "contentHash": "sha256:e29e60a6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#41d78e41)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e489831",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#4210c000)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0c436ba",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#422995f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ae0bb58",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#42773d73)",
+      "slots": [
+        {
+          "contentHash": "sha256:1456adb2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#42e2b87c)",
+      "slots": [
+        {
+          "contentHash": "sha256:65ee635b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#4346e221)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f04aa79",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#4420bc51)",
+      "slots": [
+        {
+          "contentHash": "sha256:6be8b9c2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#44279f5b)",
+      "slots": [
+        {
+          "contentHash": "sha256:72064ac7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#462f2819)",
+      "slots": [
+        {
+          "contentHash": "sha256:d130aa41",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#46ea09c0)",
+      "slots": [
+        {
+          "contentHash": "sha256:dacabc2d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#46eb2d09)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c2622e2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#47c40b2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:76b02e5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#47c73c9e)",
+      "slots": [
+        {
+          "contentHash": "sha256:93edbbd8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#48b3945f)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e8c56fa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#48f8c87d)",
+      "slots": [
+        {
+          "contentHash": "sha256:e44368af",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#4abb651d)",
+      "slots": [
+        {
+          "contentHash": "sha256:cdb8860b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#4b927737)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0d01cd6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#4c1624e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:35356987",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#4ce1cb94)",
+      "slots": [
+        {
+          "contentHash": "sha256:a7f90439",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#4d09cd51)",
+      "slots": [
+        {
+          "contentHash": "sha256:41413736",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#4d242be9)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a700d60",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#4d3c6d94)",
+      "slots": [
+        {
+          "contentHash": "sha256:bffb6e15",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#4e2045a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f8d3cd7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#4eef5f00)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0f186d2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#4f6e92d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a66bd7d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#50c8da22)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3ebe528",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#5296ca88)",
+      "slots": [
+        {
+          "contentHash": "sha256:5dafb9f8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#534e2d4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:908978c1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#53fe4273)",
+      "slots": [
+        {
+          "contentHash": "sha256:938d4f0c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#5513169f)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b90beb2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#55a8473e)",
+      "slots": [
+        {
+          "contentHash": "sha256:31e102af",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#561e9e9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:39ee45f6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#5639db30)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ed408dd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#577e6470)",
+      "slots": [
+        {
+          "contentHash": "sha256:40cf62b5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#57f9f7e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:cbd50b71",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#5862bcbb)",
+      "slots": [
+        {
+          "contentHash": "sha256:949afd34",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#58838935)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf1462e2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#599d9a44)",
+      "slots": [
+        {
+          "contentHash": "sha256:042d1aaf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#59a442d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:eddbae74",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#59ae5196)",
+      "slots": [
+        {
+          "contentHash": "sha256:01214f4f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#5abed1c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9c0fb52",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#5b07cd49)",
+      "slots": [
+        {
+          "contentHash": "sha256:46436800",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#5bb37fef)",
+      "slots": [
+        {
+          "contentHash": "sha256:411a04a2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#5bff4a29)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8427460",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#5c1d4802)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c478a75",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#5c7c5ea7)",
+      "slots": [
+        {
+          "contentHash": "sha256:5c8ba645",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#5db875cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a7114a7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#5e8bb0c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0cc293c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#5e95180c)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce34d2e1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#5ef6bf5a)",
+      "slots": [
+        {
+          "contentHash": "sha256:1897d0a5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#6056dd42)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf261f09",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#61ae16e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:547eae3f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#61bbe900)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac49484c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#62cfd173)",
+      "slots": [
+        {
+          "contentHash": "sha256:a1520ac9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#62fabcb7)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b619756",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#6303d434)",
+      "slots": [
+        {
+          "contentHash": "sha256:909d5b27",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#6312374d)",
+      "slots": [
+        {
+          "contentHash": "sha256:2766f380",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#636e2e64)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a8b345b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#642bd8c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9b73f31",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#64482adf)",
+      "slots": [
+        {
+          "contentHash": "sha256:80fbd2f0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#64c963be)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf5b0e8f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#651be5e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf866be1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#65838795)",
+      "slots": [
+        {
+          "contentHash": "sha256:a897836e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#670703dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:30eba00d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#6741126a)",
+      "slots": [
+        {
+          "contentHash": "sha256:10316b3b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#68724814)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f074fe2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#6931f167)",
+      "slots": [
+        {
+          "contentHash": "sha256:c11f13b1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#69893635)",
+      "slots": [
+        {
+          "contentHash": "sha256:81dec6d8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#6a1fb9a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:ebb3d6e5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#6b2d9795)",
+      "slots": [
+        {
+          "contentHash": "sha256:f052a55b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#6d9824a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f17bae4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#6df31c66)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca6dc4f1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#707603e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:89476df8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#708a5430)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3e5f608",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#7250cf52)",
+      "slots": [
+        {
+          "contentHash": "sha256:70fa4b5c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#725e3be5)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f08c377",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#73042ea4)",
+      "slots": [
+        {
+          "contentHash": "sha256:e35ef7af",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#73c9d8b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:92beed5d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#741736fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:71567b14",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#74263624)",
+      "slots": [
+        {
+          "contentHash": "sha256:9fb510d4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#749dee0a)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5f62daf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#74af8a54)",
+      "slots": [
+        {
+          "contentHash": "sha256:32985c7d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#75060b65)",
+      "slots": [
+        {
+          "contentHash": "sha256:af0a0167",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#750b36e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:66e344c9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#75a53524)",
+      "slots": [
+        {
+          "contentHash": "sha256:605a44f4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#75d8f86a)",
+      "slots": [
+        {
+          "contentHash": "sha256:13652804",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#75dcbc8e)",
+      "slots": [
+        {
+          "contentHash": "sha256:cbb208e1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#75f72d87)",
+      "slots": [
+        {
+          "contentHash": "sha256:fed64e87",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#775c04d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:87d7a82d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#78e809a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec6e968e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#7a307da5)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ddc83aa",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#7aad41e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:d6688447",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#7be633a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:89418bf4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#7cb6a8a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:9439e52b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#7cb804de)",
+      "slots": [
+        {
+          "contentHash": "sha256:32152307",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#7d0f38ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:0edac0c3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#7da7ea86)",
+      "slots": [
+        {
+          "contentHash": "sha256:27fc5a87",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#7e5ac58b)",
+      "slots": [
+        {
+          "contentHash": "sha256:97514e3b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#7e7a0ea2)",
+      "slots": [
+        {
+          "contentHash": "sha256:6fc54648",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#7ebb2639)",
+      "slots": [
+        {
+          "contentHash": "sha256:d20069c3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#7f1c1b13)",
+      "slots": [
+        {
+          "contentHash": "sha256:f79f458d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#808b2bd0)",
+      "slots": [
+        {
+          "contentHash": "sha256:f77c84e8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#8133d66b)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0a3dd17",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#8174c8f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:d16ffabe",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#81df23f6)",
+      "slots": [
+        {
+          "contentHash": "sha256:80e7bebc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#8236211e)",
+      "slots": [
+        {
+          "contentHash": "sha256:17100881",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#83174dd4)",
+      "slots": [
+        {
+          "contentHash": "sha256:f479169d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#84da7ca0)",
+      "slots": [
+        {
+          "contentHash": "sha256:0aa36852",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#867f0676)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7cfbf86",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#868787ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7499c6d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#87e00ae2)",
+      "slots": [
+        {
+          "contentHash": "sha256:2bdd5879",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#885fc582)",
+      "slots": [
+        {
+          "contentHash": "sha256:c338986d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#88963870)",
+      "slots": [
+        {
+          "contentHash": "sha256:60fa73fd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#895b6ac3)",
+      "slots": [
+        {
+          "contentHash": "sha256:c478d9ee",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#8978429b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d2a3a50",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#8a8d40d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd0b840c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#8afeff9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a02f0c89",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#8b057e4b)",
+      "slots": [
+        {
+          "contentHash": "sha256:5727afb8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#8b34adcc)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0df7686",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#8bf69bc8)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b47f73c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#8c67ae5e)",
+      "slots": [
+        {
+          "contentHash": "sha256:24205c80",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#8c757923)",
+      "slots": [
+        {
+          "contentHash": "sha256:103a3f0e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#8ce8744b)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d012283",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#8ec1d9f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:41fbf434",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#8efc0d73)",
+      "slots": [
+        {
+          "contentHash": "sha256:298f151d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#8f21ce03)",
+      "slots": [
+        {
+          "contentHash": "sha256:d73d1795",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#8f7661e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4a27ee4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#8fbe7b1b)",
+      "slots": [
+        {
+          "contentHash": "sha256:b2620ce5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#903c392e)",
+      "slots": [
+        {
+          "contentHash": "sha256:dbbb5d2f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9063a8d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:7fff9e30",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#906ad416)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff6b1036",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9100d111)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f1fb1d2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#92524988)",
+      "slots": [
+        {
+          "contentHash": "sha256:f43cb37b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#92637cb7)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a50d4ab",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#92863f7a)",
+      "slots": [
+        {
+          "contentHash": "sha256:55eed876",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#92a5bd50)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c1b637e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9318a1dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:73f17409",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#93428662)",
+      "slots": [
+        {
+          "contentHash": "sha256:094db551",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9406289b)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6501ac0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9418d69f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d218c629",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#943adf9e)",
+      "slots": [
+        {
+          "contentHash": "sha256:c05984b6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#946cae05)",
+      "slots": [
+        {
+          "contentHash": "sha256:52d77946",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#94993294)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3a8a21f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#96060bd5)",
+      "slots": [
+        {
+          "contentHash": "sha256:c97a3903",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#96366036)",
+      "slots": [
+        {
+          "contentHash": "sha256:94531452",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9666b1eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa8830b3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9710cd5d)",
+      "slots": [
+        {
+          "contentHash": "sha256:37a73625",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#97d23b8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:88c7de47",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9855f72a)",
+      "slots": [
+        {
+          "contentHash": "sha256:bcb2462a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#987bdc68)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca7ef76b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#98dbcbb1)",
+      "slots": [
+        {
+          "contentHash": "sha256:545ff302",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9939746e)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ed7254e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#99c9147b)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e222209",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9a444b0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:4cf64a8b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9a4cfb61)",
+      "slots": [
+        {
+          "contentHash": "sha256:89571eb7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9b211bd5)",
+      "slots": [
+        {
+          "contentHash": "sha256:5de64f20",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9b264377)",
+      "slots": [
+        {
+          "contentHash": "sha256:65b75aba",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9b2ce5e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:cdf766ef",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9bf7c387)",
+      "slots": [
+        {
+          "contentHash": "sha256:db792f96",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9c6b1e43)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f766cad",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9d520cd3)",
+      "slots": [
+        {
+          "contentHash": "sha256:d633fe4f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9e0ab973)",
+      "slots": [
+        {
+          "contentHash": "sha256:a98ed7a4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#9ed10b55)",
+      "slots": [
+        {
+          "contentHash": "sha256:a353fa8d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#a1511587)",
+      "slots": [
+        {
+          "contentHash": "sha256:555de251",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#a154811c)",
+      "slots": [
+        {
+          "contentHash": "sha256:739f7c0b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#a22b8485)",
+      "slots": [
+        {
+          "contentHash": "sha256:090c9b7f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#a2cb19b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:02fd0893",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#a3316360)",
+      "slots": [
+        {
+          "contentHash": "sha256:615f4169",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#a3879d79)",
+      "slots": [
+        {
+          "contentHash": "sha256:9523c0c1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#a3c0de93)",
+      "slots": [
+        {
+          "contentHash": "sha256:292dbd45",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#a414267c)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f2af9a6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#a47b4806)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e622cdd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#a4e7aee0)",
+      "slots": [
+        {
+          "contentHash": "sha256:f14f8110",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#a5098a63)",
+      "slots": [
+        {
+          "contentHash": "sha256:b253c95a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#a596c18d)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc7cfc65",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#a658fc47)",
+      "slots": [
+        {
+          "contentHash": "sha256:091e436d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#a6f4abef)",
+      "slots": [
+        {
+          "contentHash": "sha256:93a3e230",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#a782ee36)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d3a7842",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#a832c8b1)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e091da8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#a8a0ef00)",
+      "slots": [
+        {
+          "contentHash": "sha256:9502a869",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#ab8687f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:b97bf998",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#acbc5fad)",
+      "slots": [
+        {
+          "contentHash": "sha256:87e6ff18",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#ae62230a)",
+      "slots": [
+        {
+          "contentHash": "sha256:37fa7eba",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#af1124bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:5977d6b1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#af56d8e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4330a23",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#afc558cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:31fdf69c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#afd0d7d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:d31497f2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b0a92e01)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f74eb80",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b198c360)",
+      "slots": [
+        {
+          "contentHash": "sha256:21e145b8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b1b59fad)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b7ed29d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b22df454)",
+      "slots": [
+        {
+          "contentHash": "sha256:f831caf1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b240e520)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4e9938b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b34ba7a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:3c38c59b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b38c211e)",
+      "slots": [
+        {
+          "contentHash": "sha256:90f392fb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b4d6266b)",
+      "slots": [
+        {
+          "contentHash": "sha256:490d7087",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b5422858)",
+      "slots": [
+        {
+          "contentHash": "sha256:ba8070a5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b58646de)",
+      "slots": [
+        {
+          "contentHash": "sha256:b15b9809",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b696063f)",
+      "slots": [
+        {
+          "contentHash": "sha256:f27cfc0e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b6a9de71)",
+      "slots": [
+        {
+          "contentHash": "sha256:fbcdfc98",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b6ff018f)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a040068",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b7258650)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2a36b93",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b7700f7d)",
+      "slots": [
+        {
+          "contentHash": "sha256:0414921b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b77b4e65)",
+      "slots": [
+        {
+          "contentHash": "sha256:a03bee92",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b7ff75ea)",
+      "slots": [
+        {
+          "contentHash": "sha256:84fa74ba",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b8ca3cf5)",
+      "slots": [
+        {
+          "contentHash": "sha256:39a488e6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#b965de3f)",
+      "slots": [
+        {
+          "contentHash": "sha256:5cf7f619",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#ba6758f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc23845e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#bb5095c3)",
+      "slots": [
+        {
+          "contentHash": "sha256:7165f665",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#bb70639c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8537a5a2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#bc7bc5e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea6a5264",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#bc8511a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:14efd705",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#bebbcd6f)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e4e0bd4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#beeaf9a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:dfea9525",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#bf073ae8)",
+      "slots": [
+        {
+          "contentHash": "sha256:699b7721",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#bf59a231)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3d4824b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#bff90840)",
+      "slots": [
+        {
+          "contentHash": "sha256:98ecd46c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#c0007a7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8dfa7946",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#c01c2d69)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9f5cea5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#c029e92b)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d3cf6b3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#c04326c1)",
+      "slots": [
+        {
+          "contentHash": "sha256:c05b0339",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#c0fea493)",
+      "slots": [
+        {
+          "contentHash": "sha256:1cee30d9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#c11d03e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:93baf552",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#c1800b86)",
+      "slots": [
+        {
+          "contentHash": "sha256:fffedba8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#c1fd1927)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f8bee28",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#c50a1472)",
+      "slots": [
+        {
+          "contentHash": "sha256:628a3355",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#c56fa9a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:fbeb8ff7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#c7412293)",
+      "slots": [
+        {
+          "contentHash": "sha256:4fb02507",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#c79a3b23)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ffa3d3e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#c79e00aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f436044",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#c98ab03a)",
+      "slots": [
+        {
+          "contentHash": "sha256:52042ec3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#cb317498)",
+      "slots": [
+        {
+          "contentHash": "sha256:4fe07137",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#cb8e41e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:12e06f9a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#cbbac82a)",
+      "slots": [
+        {
+          "contentHash": "sha256:be87af98",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#cbda23d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:033d1971",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#cc0a325f)",
+      "slots": [
+        {
+          "contentHash": "sha256:96bcb626",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#cc1d431a)",
+      "slots": [
+        {
+          "contentHash": "sha256:2811a8c0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#cc1da362)",
+      "slots": [
+        {
+          "contentHash": "sha256:b03b3233",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#cca558fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc05ccd1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#ccd5de8b)",
+      "slots": [
+        {
+          "contentHash": "sha256:551650a0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#cd37aca7)",
+      "slots": [
+        {
+          "contentHash": "sha256:459c9cfe",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#cd6d5c99)",
+      "slots": [
+        {
+          "contentHash": "sha256:218158e4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#ce09c569)",
+      "slots": [
+        {
+          "contentHash": "sha256:85140647",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#ceca1cf3)",
+      "slots": [
+        {
+          "contentHash": "sha256:857c687c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#ced19aea)",
+      "slots": [
+        {
+          "contentHash": "sha256:58dde21b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d0cd01c7)",
+      "slots": [
+        {
+          "contentHash": "sha256:d896929a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d12b3e25)",
+      "slots": [
+        {
+          "contentHash": "sha256:13578c40",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d16470b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:4152e6c8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d216d978)",
+      "slots": [
+        {
+          "contentHash": "sha256:acc1ee5e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d27c337d)",
+      "slots": [
+        {
+          "contentHash": "sha256:61c3c53b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d2a8a2f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad75cb6b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d2dc2dbf)",
+      "slots": [
+        {
+          "contentHash": "sha256:8fd86096",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d3437d01)",
+      "slots": [
+        {
+          "contentHash": "sha256:18e9fbb6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d353ca09)",
+      "slots": [
+        {
+          "contentHash": "sha256:878bc2c7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d417193e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c3f42f3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d48b6df3)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf141d9e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d4d21155)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1b20b2b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d5b949e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e5bfc11",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d5d07c79)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ad703b4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d6003160)",
+      "slots": [
+        {
+          "contentHash": "sha256:1422401f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d6d0f01d)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e7886c9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d8159add)",
+      "slots": [
+        {
+          "contentHash": "sha256:f866dbd7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d90432ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:d2a34694",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#d951ad58)",
+      "slots": [
+        {
+          "contentHash": "sha256:8430049a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#dae9affc)",
+      "slots": [
+        {
+          "contentHash": "sha256:19fdac35",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#db35e750)",
+      "slots": [
+        {
+          "contentHash": "sha256:42791d5a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#dc8eb3f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:e112906a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#dd0abc05)",
+      "slots": [
+        {
+          "contentHash": "sha256:84b8c8e7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#de20c6ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5cc030a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#df459ca7)",
+      "slots": [
+        {
+          "contentHash": "sha256:d36b4234",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#e0283742)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf3410ec",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#e12872cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:afe82cfd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#e1d12415)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f35de40",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#e25070f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:a42eb668",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#e48d60f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:d879b43c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#e4b7ea9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ba85663",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#e5af0714)",
+      "slots": [
+        {
+          "contentHash": "sha256:46646c71",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#e6e0fd96)",
+      "slots": [
+        {
+          "contentHash": "sha256:af8864e7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#e6eadc3f)",
+      "slots": [
+        {
+          "contentHash": "sha256:24d1ee8b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#e70d05f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e1bb0f6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#e7356928)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4b841a4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#e85926bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:c13aa601",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#e8713ddc)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b813da0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#e8966388)",
+      "slots": [
+        {
+          "contentHash": "sha256:88ef01d9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#e8ef951d)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1964afb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#e9499170)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7b06c40",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#e9c24020)",
+      "slots": [
+        {
+          "contentHash": "sha256:1cb10001",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#ea7fa943)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5812ca3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#ea825b2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:9497a019",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#eaaac758)",
+      "slots": [
+        {
+          "contentHash": "sha256:6487251d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#eb25cc7b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6cdb5e8a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#eba2b6a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:70d28ed2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#ebb6dd33)",
+      "slots": [
+        {
+          "contentHash": "sha256:b65e6ad3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#ebd6ebb5)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc4827aa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#ebfe0e3a)",
+      "slots": [
+        {
+          "contentHash": "sha256:29f77066",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#ec46096d)",
+      "slots": [
+        {
+          "contentHash": "sha256:57a06f06",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#ed472438)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3650eb8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#ed5cccf3)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d312ada",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#ef195f0e)",
+      "slots": [
+        {
+          "contentHash": "sha256:5444ed2b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#efb5208d)",
+      "slots": [
+        {
+          "contentHash": "sha256:d921e37a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f05be0bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:74cc3abd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f08c3402)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6c97cfa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f09136df)",
+      "slots": [
+        {
+          "contentHash": "sha256:435b260a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f0e1ced5)",
+      "slots": [
+        {
+          "contentHash": "sha256:d948fa79",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f2ac91b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:908c387e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f39ca44a)",
+      "slots": [
+        {
+          "contentHash": "sha256:809c03e1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f4fbba2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:118630c8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f54a0a16)",
+      "slots": [
+        {
+          "contentHash": "sha256:522c05ce",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f5665217)",
+      "slots": [
+        {
+          "contentHash": "sha256:c316f4e2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f6ce0e06)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f1c2407",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f70432d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf8d874a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f7bd86f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:b72266e7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f83dbd51)",
+      "slots": [
+        {
+          "contentHash": "sha256:1fdc135a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f854bc4b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6fe7b6ba",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f8625d2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4a0dcb2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f8875ea4)",
+      "slots": [
+        {
+          "contentHash": "sha256:a42462bc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f8b4bd74)",
+      "slots": [
+        {
+          "contentHash": "sha256:2815cf18",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f901b655)",
+      "slots": [
+        {
+          "contentHash": "sha256:287c4913",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f91353cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:c8aa7ac0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#f97b4d2f)",
+      "slots": [
+        {
+          "contentHash": "sha256:60e343ab",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#fa0e99d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:10af3679",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#fa83aa78)",
+      "slots": [
+        {
+          "contentHash": "sha256:40d1f360",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#fb5f2ab2)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f651a59",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#fd12e242)",
+      "slots": [
+        {
+          "contentHash": "sha256:c61058b4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#fd2278d2)",
+      "slots": [
+        {
+          "contentHash": "sha256:3665ae88",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#fd7053e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:b269869d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"power-off\",\"power-on\",\"reboot\"],\"state\":{\"text\":\"Read the message and choose exactly one of: power-on, power#fe45c5f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:58c024e9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 432,
+    "declared_slots": 432,
+    "re_decides": 0
+  }
+}

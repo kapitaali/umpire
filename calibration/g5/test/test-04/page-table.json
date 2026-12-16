@@ -1,0 +1,4337 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#000be5d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:7435edfc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#00b2533d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a88d762",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#01242673)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ce86653",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#013cdf81)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca7528ef",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#01d19923)",
+      "slots": [
+        {
+          "contentHash": "sha256:de1e3493",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#01decffa)",
+      "slots": [
+        {
+          "contentHash": "sha256:e36f649e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#01ea74e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa60b972",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#02757363)",
+      "slots": [
+        {
+          "contentHash": "sha256:2600ba10",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#02fcbfa4)",
+      "slots": [
+        {
+          "contentHash": "sha256:4747639c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#03a50387)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d269755",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#03e642e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#049aa7a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd937a34",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#04d9b326)",
+      "slots": [
+        {
+          "contentHash": "sha256:3957ec6c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#05d40425)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf7cd771",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#0624ff03)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7771071",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#06336094)",
+      "slots": [
+        {
+          "contentHash": "sha256:78f346e5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#06fb87ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:4bd315a6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#07f4f09e)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#08777875)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ce80ae2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#0924e26a)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9c76086",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#092de146)",
+      "slots": [
+        {
+          "contentHash": "sha256:dcfafd20",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#096413a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b2e480c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#09a1db3d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3d06e83",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#0a256878)",
+      "slots": [
+        {
+          "contentHash": "sha256:63132835",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#0b74ef26)",
+      "slots": [
+        {
+          "contentHash": "sha256:910212d6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#0dfff030)",
+      "slots": [
+        {
+          "contentHash": "sha256:b668d83e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#0e43dc5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:54272b98",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#0e912e1e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b945c718",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#11098bb1)",
+      "slots": [
+        {
+          "contentHash": "sha256:5439400e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#115f4381)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4815175",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#116ce2cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:8248012b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#1174a5b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:88042a55",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#12389ad8)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5d269e9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#12f2d256)",
+      "slots": [
+        {
+          "contentHash": "sha256:671811a0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#13292e03)",
+      "slots": [
+        {
+          "contentHash": "sha256:84a802fb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#136a4824)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b1133b9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#1524ab6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0d64260",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#15c3334f)",
+      "slots": [
+        {
+          "contentHash": "sha256:632e3be5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#17537097)",
+      "slots": [
+        {
+          "contentHash": "sha256:06abcafd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#176b306c)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c6471f6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#1797464d)",
+      "slots": [
+        {
+          "contentHash": "sha256:56c694d6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#17a09b60)",
+      "slots": [
+        {
+          "contentHash": "sha256:dbe64d0f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#180ba665)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#18c6d6d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd648726",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#18e838f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:35fe0469",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#1924a872)",
+      "slots": [
+        {
+          "contentHash": "sha256:c20cb455",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#19b7270e)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ce0c235",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#19fdfe7d)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1fb912a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#1a5737e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2d724e7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#1a73092e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a1c98e6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#1a763b17)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d4c2a18",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#1bf739c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b1fdd42",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#1eb45a50)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ead740d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#1f1db0ea)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a53c8de",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#217cf29b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7bc968d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#220904de)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc02af20",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#221f2416)",
+      "slots": [
+        {
+          "contentHash": "sha256:5aaec8f1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#23673248)",
+      "slots": [
+        {
+          "contentHash": "sha256:a44ca6ff",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#243f206b)",
+      "slots": [
+        {
+          "contentHash": "sha256:80234e11",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#26030e6e)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f551ad6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#2686eb03)",
+      "slots": [
+        {
+          "contentHash": "sha256:13cbb312",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#282f1da6)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f4c7acc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#2950f176)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed8fec99",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#2a09d7dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:4589d93f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#2a458244)",
+      "slots": [
+        {
+          "contentHash": "sha256:db28bdf4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#2cb21fd4)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e1aea0c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#2d16efdc)",
+      "slots": [
+        {
+          "contentHash": "sha256:5438a4a2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#2d6b392a)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#2d7a8ac2)",
+      "slots": [
+        {
+          "contentHash": "sha256:4dc4bda6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#2dbff0f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:46102b0a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#2f9cf3cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ce4a015",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#31b1909d)",
+      "slots": [
+        {
+          "contentHash": "sha256:df944a5b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#325c31ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0a82237",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#33c67be5)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#34982192)",
+      "slots": [
+        {
+          "contentHash": "sha256:17b7acd9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#357f5649)",
+      "slots": [
+        {
+          "contentHash": "sha256:fad337cc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#35846073)",
+      "slots": [
+        {
+          "contentHash": "sha256:572bb00d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#35a4e991)",
+      "slots": [
+        {
+          "contentHash": "sha256:62be937d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#35f3fda9)",
+      "slots": [
+        {
+          "contentHash": "sha256:203aaba2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#36736c1b)",
+      "slots": [
+        {
+          "contentHash": "sha256:0569adbf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#3751cde7)",
+      "slots": [
+        {
+          "contentHash": "sha256:4cf2340d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#378448c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#382dd3a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:435e85e5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#3a22a80d)",
+      "slots": [
+        {
+          "contentHash": "sha256:8fd81e9f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#3a669b1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:6815b731",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#3c7221e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e7dc134",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#3ca056ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5b0a6db",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#3cec6563)",
+      "slots": [
+        {
+          "contentHash": "sha256:5524924f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#3d6aaed9)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#3dbca6de)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c6e4aaa",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#3e3d69bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3b4661f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#3e586a6f)",
+      "slots": [
+        {
+          "contentHash": "sha256:54d5dd7a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#3e721b93)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc6f3447",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#3f466d38)",
+      "slots": [
+        {
+          "contentHash": "sha256:3dc991c7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#3f7bab86)",
+      "slots": [
+        {
+          "contentHash": "sha256:62140558",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#400d9e88)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f466d34",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#406aca0b)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa780953",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#40ca3410)",
+      "slots": [
+        {
+          "contentHash": "sha256:64c1166d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#41c6ed04)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a4104ed",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#41d415a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:e1ec5b12",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#41d5771a)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e83478c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#436993e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3a7f3b5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#4445df7a)",
+      "slots": [
+        {
+          "contentHash": "sha256:0974a549",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#46671692)",
+      "slots": [
+        {
+          "contentHash": "sha256:3727eeca",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#46cd200f)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b9edbc6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#46d14993)",
+      "slots": [
+        {
+          "contentHash": "sha256:b029b29a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#46fa5ca5)",
+      "slots": [
+        {
+          "contentHash": "sha256:18a58418",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#4729150a)",
+      "slots": [
+        {
+          "contentHash": "sha256:1271963c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#478f393a)",
+      "slots": [
+        {
+          "contentHash": "sha256:bcbafea2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#481201a3)",
+      "slots": [
+        {
+          "contentHash": "sha256:d66f623f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#4833e468)",
+      "slots": [
+        {
+          "contentHash": "sha256:8502734c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#48399a82)",
+      "slots": [
+        {
+          "contentHash": "sha256:87c2f916",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#4853658e)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7cfa452",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#48b400cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:74a6ef13",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#497e708b)",
+      "slots": [
+        {
+          "contentHash": "sha256:77d20580",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#49e02001)",
+      "slots": [
+        {
+          "contentHash": "sha256:1268c118",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#4a47dc5e)",
+      "slots": [
+        {
+          "contentHash": "sha256:5bc8a904",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#4c1ad2a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e13e339",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#4ca94d60)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3512ad8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#4d42bddf)",
+      "slots": [
+        {
+          "contentHash": "sha256:9775b938",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#4d6d527d)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#4e04d6cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:796dc311",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#4e752bc1)",
+      "slots": [
+        {
+          "contentHash": "sha256:34604273",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#4eda06ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9779c65",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#4ee23b1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:dfe75b3a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#4f7da80e)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#50eb0d88)",
+      "slots": [
+        {
+          "contentHash": "sha256:69e44faf",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#5108bc3a)",
+      "slots": [
+        {
+          "contentHash": "sha256:e67c390d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#51944925)",
+      "slots": [
+        {
+          "contentHash": "sha256:e548b053",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#5225fa72)",
+      "slots": [
+        {
+          "contentHash": "sha256:45f5d0e7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#531cbaeb)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ce2a4e1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#53434ba8)",
+      "slots": [
+        {
+          "contentHash": "sha256:10ccc3b3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#53580b67)",
+      "slots": [
+        {
+          "contentHash": "sha256:9644d915",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#53b9af35)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#53e15608)",
+      "slots": [
+        {
+          "contentHash": "sha256:ecf61dc3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#54186540)",
+      "slots": [
+        {
+          "contentHash": "sha256:ddda291a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#547a61c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:eda304fd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#5584b3e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f417112",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#55ff08d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:1175daa2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#564ce533)",
+      "slots": [
+        {
+          "contentHash": "sha256:e57ae60d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#56a1cf97)",
+      "slots": [
+        {
+          "contentHash": "sha256:b2f3d244",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#5724fe08)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#5778aab0)",
+      "slots": [
+        {
+          "contentHash": "sha256:c40b948a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#5872f7a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a46e35a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#59034d93)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b0fab9d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#59f9c64d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a15c11e8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#5ac5a7ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:59ed8fae",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#5b1ecb23)",
+      "slots": [
+        {
+          "contentHash": "sha256:da36d601",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#5c18cf14)",
+      "slots": [
+        {
+          "contentHash": "sha256:86d23390",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#5c8dd937)",
+      "slots": [
+        {
+          "contentHash": "sha256:27943a83",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#5d8be221)",
+      "slots": [
+        {
+          "contentHash": "sha256:84f124d8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#5ed06c81)",
+      "slots": [
+        {
+          "contentHash": "sha256:58f134ad",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#5f013224)",
+      "slots": [
+        {
+          "contentHash": "sha256:d14d0de1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#5f22985c)",
+      "slots": [
+        {
+          "contentHash": "sha256:18b486e0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#5fdcb7ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb6fc37c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#6159e5dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:1eeea344",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#62f60203)",
+      "slots": [
+        {
+          "contentHash": "sha256:c07835eb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#63def8f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:7428e06d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#6421d45c)",
+      "slots": [
+        {
+          "contentHash": "sha256:88ed7b4e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#645f0e39)",
+      "slots": [
+        {
+          "contentHash": "sha256:c33b190f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#65183c3f)",
+      "slots": [
+        {
+          "contentHash": "sha256:f8a96040",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#653ad55e)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#65a3ad4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:4398a8a3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#66bde257)",
+      "slots": [
+        {
+          "contentHash": "sha256:88165b14",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#67a1b1bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:1cec796d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#69ea622c)",
+      "slots": [
+        {
+          "contentHash": "sha256:084a7912",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#6ac37626)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca2bc0b5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#6b1f2e45)",
+      "slots": [
+        {
+          "contentHash": "sha256:cae17ba5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#6bce89e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:da930f49",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#6d31aba4)",
+      "slots": [
+        {
+          "contentHash": "sha256:f66d40ac",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#6e040e62)",
+      "slots": [
+        {
+          "contentHash": "sha256:73f5f603",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#6e3bac19)",
+      "slots": [
+        {
+          "contentHash": "sha256:5682dfd0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#6f9403f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7ff94f5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#6fac569b)",
+      "slots": [
+        {
+          "contentHash": "sha256:0660cf92",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#700e6443)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd081dae",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7059bc7a)",
+      "slots": [
+        {
+          "contentHash": "sha256:311804d0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#70a330bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8f2ce70",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#71403b16)",
+      "slots": [
+        {
+          "contentHash": "sha256:c57161a3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#71f3a6b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b96bba1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#725ee103)",
+      "slots": [
+        {
+          "contentHash": "sha256:80ab4d8c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#72a94e09)",
+      "slots": [
+        {
+          "contentHash": "sha256:096132ec",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#72b11c7e)",
+      "slots": [
+        {
+          "contentHash": "sha256:a79d2ace",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#738271a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb7830e0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#73aee401)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#73c59155)",
+      "slots": [
+        {
+          "contentHash": "sha256:5723d46c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#74095a98)",
+      "slots": [
+        {
+          "contentHash": "sha256:a096864b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7443988f)",
+      "slots": [
+        {
+          "contentHash": "sha256:da8813c5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7474b9dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae17b4d4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#74806395)",
+      "slots": [
+        {
+          "contentHash": "sha256:6d050154",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#749251dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed48f2da",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#75cb1979)",
+      "slots": [
+        {
+          "contentHash": "sha256:0340f6ad",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#76a9f53d)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0965a8e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#76bb9fed)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a9a024f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#775e720b)",
+      "slots": [
+        {
+          "contentHash": "sha256:036ffd59",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#77654dbd)",
+      "slots": [
+        {
+          "contentHash": "sha256:18e0cec7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#78f405ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:c552f110",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7a88b6bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:078f9267",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7abf1554)",
+      "slots": [
+        {
+          "contentHash": "sha256:abfd1af7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7b45ff9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0f62d39",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7b5cb860)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7b9101c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb83f0e6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7bc1a832)",
+      "slots": [
+        {
+          "contentHash": "sha256:745a5312",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7bd1112c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9370638",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7bf98581)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1cdebf9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7c9fc367)",
+      "slots": [
+        {
+          "contentHash": "sha256:179d0f5f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7cf4e314)",
+      "slots": [
+        {
+          "contentHash": "sha256:add557df",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7d5ffa2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f11fbb71",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7d7b8a3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:334a1035",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7de25ce2)",
+      "slots": [
+        {
+          "contentHash": "sha256:2736fa89",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7e13b7cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:06ef3926",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7ee7fba6)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e924157",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7f3b4458)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4d83006",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#7f84c59a)",
+      "slots": [
+        {
+          "contentHash": "sha256:71d9278e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#82f41570)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#83c06260)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4b69b39",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#867b5683)",
+      "slots": [
+        {
+          "contentHash": "sha256:20b5d081",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#87b1fc3f)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#89e7b72b)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#8a119d4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:546b4ede",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#8a7920f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#8a8f6e43)",
+      "slots": [
+        {
+          "contentHash": "sha256:70803d2a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#8b20d8ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:e689892c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#8b83e50c)",
+      "slots": [
+        {
+          "contentHash": "sha256:78d8451e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#8c41a0b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:672bb801",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#8c84d46e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f96b9107",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#8cae04b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:c8c14b01",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#8d4232e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:ddaf1ae9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#8f3dcc6f)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#9089b8c0)",
+      "slots": [
+        {
+          "contentHash": "sha256:ffce7c71",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#91a6e63a)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6d3d82d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#91dd8d4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:f63ccf1e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#91f04eb8)",
+      "slots": [
+        {
+          "contentHash": "sha256:94799963",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#92be1c11)",
+      "slots": [
+        {
+          "contentHash": "sha256:d995a3c5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#92fd648c)",
+      "slots": [
+        {
+          "contentHash": "sha256:646e4573",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#9347c010)",
+      "slots": [
+        {
+          "contentHash": "sha256:d993a72d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#948c661f)",
+      "slots": [
+        {
+          "contentHash": "sha256:72aba75a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#9575e27d)",
+      "slots": [
+        {
+          "contentHash": "sha256:7cb1bdfe",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#959f1479)",
+      "slots": [
+        {
+          "contentHash": "sha256:65267946",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#95ab1e3d)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7b65ac4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#95eb689f)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e8606ae",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#9658870e)",
+      "slots": [
+        {
+          "contentHash": "sha256:4fb93efc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#98152902)",
+      "slots": [
+        {
+          "contentHash": "sha256:207ea0fa",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#985d0525)",
+      "slots": [
+        {
+          "contentHash": "sha256:5347b3a0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#99510cea)",
+      "slots": [
+        {
+          "contentHash": "sha256:c27b698e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#995e00d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:d77c301e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#9a4dc277)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b1a3cb5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#9b5116be)",
+      "slots": [
+        {
+          "contentHash": "sha256:08b8f99e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#9b530266)",
+      "slots": [
+        {
+          "contentHash": "sha256:94e5b082",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#9bc30ecf)",
+      "slots": [
+        {
+          "contentHash": "sha256:69aabe0a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#9d3e8e33)",
+      "slots": [
+        {
+          "contentHash": "sha256:27ae3a38",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#9dac50b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:793975ea",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#9db06dd7)",
+      "slots": [
+        {
+          "contentHash": "sha256:93a5643c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#9e0ff07d)",
+      "slots": [
+        {
+          "contentHash": "sha256:7cf243ed",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#9e201c5a)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe0748e4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#9f4e5805)",
+      "slots": [
+        {
+          "contentHash": "sha256:7df0ccbf",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#9fb7185c)",
+      "slots": [
+        {
+          "contentHash": "sha256:433fa4ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#9fcaabaa)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9179ee2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#9fcd1952)",
+      "slots": [
+        {
+          "contentHash": "sha256:e610a521",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a0261f07)",
+      "slots": [
+        {
+          "contentHash": "sha256:321fc6ed",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a047707f)",
+      "slots": [
+        {
+          "contentHash": "sha256:12df59d2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a0c53c4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:1280581b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a10b9e93)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e2cf1b8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a1bdb4d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:4725791b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a1d39f76)",
+      "slots": [
+        {
+          "contentHash": "sha256:f64a729b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a214ced3)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a2d4e131)",
+      "slots": [
+        {
+          "contentHash": "sha256:7816e0db",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a439f92f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8b212cd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a481ed20)",
+      "slots": [
+        {
+          "contentHash": "sha256:bfacb03e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a494d353)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b373b98",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a60250ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:dcf5df3b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a63482af)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2c7afb3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a6724ff1)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4661852",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a6b12e62)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8957b86",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a74545b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:df75d4e0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a82fe4b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:656dc296",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a83e779f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3a1cec8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a8d41e8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:b369d96d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#a9ab62f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:c01243b5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ac112da6)",
+      "slots": [
+        {
+          "contentHash": "sha256:f1236b8a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ac64c365)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0b1f91e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ad3337e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:0420ef8d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#adb2cde3)",
+      "slots": [
+        {
+          "contentHash": "sha256:9748974a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#adc05fab)",
+      "slots": [
+        {
+          "contentHash": "sha256:5feed386",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#adc3b0f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:462c8fd1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#addb4a93)",
+      "slots": [
+        {
+          "contentHash": "sha256:86d91b80",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#b07c2f9f)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d518db0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#b0d0c80c)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9ad3416",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#b274f6a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0ff4936",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#b3471c05)",
+      "slots": [
+        {
+          "contentHash": "sha256:84b3c2b1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#b35dabfd)",
+      "slots": [
+        {
+          "contentHash": "sha256:77da0642",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#b6d39223)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae7f0fe5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#b7e88a89)",
+      "slots": [
+        {
+          "contentHash": "sha256:fdcf6d08",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#b86e8fcb)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b2bc8f0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#b891fc0a)",
+      "slots": [
+        {
+          "contentHash": "sha256:f440ec72",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#b9d97bda)",
+      "slots": [
+        {
+          "contentHash": "sha256:b860b979",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ba823179)",
+      "slots": [
+        {
+          "contentHash": "sha256:18835fa0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#badfa531)",
+      "slots": [
+        {
+          "contentHash": "sha256:90fdb832",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#bbc5d86d)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ce50980",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#bbe3cf75)",
+      "slots": [
+        {
+          "contentHash": "sha256:32d38fa5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#bc5da59a)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7ac1425",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#bee714fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ab52bb6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#bf5ffd3b)",
+      "slots": [
+        {
+          "contentHash": "sha256:56afeb13",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#bf664fbe)",
+      "slots": [
+        {
+          "contentHash": "sha256:c37375dc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c0d2110e)",
+      "slots": [
+        {
+          "contentHash": "sha256:07b34d8a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c1a3bb4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:32905d93",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c1e1abf4)",
+      "slots": [
+        {
+          "contentHash": "sha256:0bdaf6b9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c20fa78c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b033aba",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c21140cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:5703f0cc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c25b87f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c28ccc34)",
+      "slots": [
+        {
+          "contentHash": "sha256:595b50c4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c2cc1e1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:0452b96f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c2f677fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:fdf80453",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c393590d)",
+      "slots": [
+        {
+          "contentHash": "sha256:45897b47",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c3a02119)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e430f06",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c3a6e3e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c51e3ce4)",
+      "slots": [
+        {
+          "contentHash": "sha256:273c26da",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c6161ef0)",
+      "slots": [
+        {
+          "contentHash": "sha256:e66ca502",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c61d0fad)",
+      "slots": [
+        {
+          "contentHash": "sha256:fad06825",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c6f1b437)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f41ff9c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c70d2cad)",
+      "slots": [
+        {
+          "contentHash": "sha256:1df07b56",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c717121f)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf60ff44",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c93fe3ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:79240adf",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c9444ad8)",
+      "slots": [
+        {
+          "contentHash": "sha256:09438c29",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#c98a02fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d300d95",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ca3bccb3)",
+      "slots": [
+        {
+          "contentHash": "sha256:366c0c05",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#cb10f664)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2907308",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#cb8be5ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc47a93d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#cbc93d9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:6daf75c6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#cc0497c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4067325",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#cc3bf18e)",
+      "slots": [
+        {
+          "contentHash": "sha256:79fca2a4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ccf96c9f)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc5a8cc9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#cd3e46bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9f060f2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#cd5f4a73)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f70992c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#cd795fe5)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b74a186",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#cd814ad3)",
+      "slots": [
+        {
+          "contentHash": "sha256:058b0d5d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#cd8c72a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7846edd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ce3f42d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3a407bd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#cee1e5e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:994b3d3f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#cf2c002d)",
+      "slots": [
+        {
+          "contentHash": "sha256:82d89d2c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#cf4e87c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1a65bf9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#cf59b069)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa6d421b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#cf6fda35)",
+      "slots": [
+        {
+          "contentHash": "sha256:62de87ac",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#cfd0646f)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb16db74",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d0877937)",
+      "slots": [
+        {
+          "contentHash": "sha256:436b8f52",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d0924494)",
+      "slots": [
+        {
+          "contentHash": "sha256:5541d33e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d0e19300)",
+      "slots": [
+        {
+          "contentHash": "sha256:1611fe78",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d0e5ddf1)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7f0889a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d14a744e)",
+      "slots": [
+        {
+          "contentHash": "sha256:0903b2ab",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d1aa1b72)",
+      "slots": [
+        {
+          "contentHash": "sha256:596d1ab8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d1dc0a20)",
+      "slots": [
+        {
+          "contentHash": "sha256:dffd7429",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d2424e4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:88cd6b9b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d251e3f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:6cf20be7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d2d2cea9)",
+      "slots": [
+        {
+          "contentHash": "sha256:6fa94100",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d2ec74be)",
+      "slots": [
+        {
+          "contentHash": "sha256:a43814fb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d36ce72e)",
+      "slots": [
+        {
+          "contentHash": "sha256:84710634",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d39b0b0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e1a941fa",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d3c5210c)",
+      "slots": [
+        {
+          "contentHash": "sha256:5884e596",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d418247d)",
+      "slots": [
+        {
+          "contentHash": "sha256:80d3c857",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d437766d)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c4776df",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d53972cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:5bb59d33",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d55a7598)",
+      "slots": [
+        {
+          "contentHash": "sha256:aad4c29d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d5cc9b31)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b25bcec",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d5d02824)",
+      "slots": [
+        {
+          "contentHash": "sha256:3561dca7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d5f1e990)",
+      "slots": [
+        {
+          "contentHash": "sha256:a9e3d1f0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d61956ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:8cc3ed46",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d74cf95e)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7605594",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d761dc67)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d7baba64)",
+      "slots": [
+        {
+          "contentHash": "sha256:551aa120",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d7d63026)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0f8a442",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d7e2003c)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3490d8a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d7fbc5cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:97fabf9f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#d98b693a)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ba857ca",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#db21f71b)",
+      "slots": [
+        {
+          "contentHash": "sha256:770c8540",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#dcd7fa08)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec63a723",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#debf73c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:a19becbb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#dfeec154)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e6903a7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#e038d7ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:96bf3047",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#e053c565)",
+      "slots": [
+        {
+          "contentHash": "sha256:6039cb78",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#e2079b51)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c7fa6cc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#e3072caa)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4d1543d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#e3c4fd01)",
+      "slots": [
+        {
+          "contentHash": "sha256:5069dec4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#e44fa833)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7b8ad12",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#e4b9b0fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:59083287",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#e4d5f612)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb96d804",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#e5177b5f)",
+      "slots": [
+        {
+          "contentHash": "sha256:0fc65692",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#e527af12)",
+      "slots": [
+        {
+          "contentHash": "sha256:62c9325f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#e6fd8575)",
+      "slots": [
+        {
+          "contentHash": "sha256:65fe9ce3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#e711624a)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e4bc094",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#e72bad5a)",
+      "slots": [
+        {
+          "contentHash": "sha256:7035d899",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#e824398f)",
+      "slots": [
+        {
+          "contentHash": "sha256:4d073bbd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#e87a84d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#eac7e399)",
+      "slots": [
+        {
+          "contentHash": "sha256:d2709d6d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#eace6ab0)",
+      "slots": [
+        {
+          "contentHash": "sha256:147f8972",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#eb6e59ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:56b2ec15",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ebbf308b)",
+      "slots": [
+        {
+          "contentHash": "sha256:92caeeef",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ebf4042f)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9f8c552",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ec5ac502)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1e500aa",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ec7ff319)",
+      "slots": [
+        {
+          "contentHash": "sha256:051ce095",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ec8301db)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9ff6af5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#eccb3e42)",
+      "slots": [
+        {
+          "contentHash": "sha256:370d4bf4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ed0ef19b)",
+      "slots": [
+        {
+          "contentHash": "sha256:220d541e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ed809307)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd70dbe2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ede32a9f)",
+      "slots": [
+        {
+          "contentHash": "sha256:a863b8fa",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ef544381)",
+      "slots": [
+        {
+          "contentHash": "sha256:21070cf8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#f02bda5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:751e90cd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#f1424f4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc956de2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#f236d924)",
+      "slots": [
+        {
+          "contentHash": "sha256:05436c30",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#f34027f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:a7b9560e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#f3d56ed9)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#f44828a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:74941dca",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#f4d0d86d)",
+      "slots": [
+        {
+          "contentHash": "sha256:326b52d0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#f5826d6d)",
+      "slots": [
+        {
+          "contentHash": "sha256:dfa61abd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#f63aec16)",
+      "slots": [
+        {
+          "contentHash": "sha256:393d1353",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#f6eab579)",
+      "slots": [
+        {
+          "contentHash": "sha256:12b0d49e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#f77f124c)",
+      "slots": [
+        {
+          "contentHash": "sha256:679b3b86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#f7a19c67)",
+      "slots": [
+        {
+          "contentHash": "sha256:06219e61",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#f7cfd17b)",
+      "slots": [
+        {
+          "contentHash": "sha256:282e9db3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#f7fd6c22)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b6c97fc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#f80cb0ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:9466f646",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#f8ade352)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c581f5b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#f998056e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ba053ab",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#fb377767)",
+      "slots": [
+        {
+          "contentHash": "sha256:146de4ea",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#fb8ef52d)",
+      "slots": [
+        {
+          "contentHash": "sha256:e57a34d2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#fd115b03)",
+      "slots": [
+        {
+          "contentHash": "sha256:7022369e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#fde447fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:672efacf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#fe1dab8f)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e8c92ef",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#fe320c75)",
+      "slots": [
+        {
+          "contentHash": "sha256:487403b8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#fe41e53a)",
+      "slots": [
+        {
+          "contentHash": "sha256:878f22be",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#feef85f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ddfcb9a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ff0aab2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6cd5c1f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ff0b5e07)",
+      "slots": [
+        {
+          "contentHash": "sha256:54287681",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"blocker\",\"major\",\"minor\"],\"state\":{\"text\":\"Read the message and choose exactly one of: blocker, major, minor#ff9e10eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:40263015",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 432,
+    "declared_slots": 432,
+    "re_decides": 0
+  }
+}

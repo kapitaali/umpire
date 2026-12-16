@@ -1,0 +1,4337 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#00346c54)",
+      "slots": [
+        {
+          "contentHash": "sha256:d56f8648",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#007aed9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:69bf65a9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#00ea03e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:c47d3575",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#010331b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ead029e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#0250583d)",
+      "slots": [
+        {
+          "contentHash": "sha256:1efb3243",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#028e77b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf2ed9d1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#03707dc3)",
+      "slots": [
+        {
+          "contentHash": "sha256:6fafefb1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#051d4da5)",
+      "slots": [
+        {
+          "contentHash": "sha256:85c8dee6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#056cc754)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a60b216",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#05b930ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:65b6c0bf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#05bf97e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1edffc1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#05f364db)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e7553f8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#06490ef7)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2e3905b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#0664dea9)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b4e75f6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#069ec86f)",
+      "slots": [
+        {
+          "contentHash": "sha256:a9876e9a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#06a4a3b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:22341bf7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#08c6e50b)",
+      "slots": [
+        {
+          "contentHash": "sha256:a7de7547",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#08c90135)",
+      "slots": [
+        {
+          "contentHash": "sha256:dde59480",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#091a148b)",
+      "slots": [
+        {
+          "contentHash": "sha256:94debe68",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#09840ead)",
+      "slots": [
+        {
+          "contentHash": "sha256:8918bb83",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#0a7a32c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:2401b631",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#0a9154e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c82d5d2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#0ab12108)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c4aa2e5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#0b4a6d30)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c540b8b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#0c15f94a)",
+      "slots": [
+        {
+          "contentHash": "sha256:1fb104d4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#0c3b25a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:76b2c2a0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#0ca2d245)",
+      "slots": [
+        {
+          "contentHash": "sha256:526d4478",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#0ce122ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:a9600045",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#0d4b1a96)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c540b8b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#0d5e40bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:70219661",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#0d98e0bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca9cf18e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#0dd66f6b)",
+      "slots": [
+        {
+          "contentHash": "sha256:489d7413",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#0e3f632a)",
+      "slots": [
+        {
+          "contentHash": "sha256:d224d41a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#0feed14d)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7051200",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#10b274a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:34b7b66b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#12930678)",
+      "slots": [
+        {
+          "contentHash": "sha256:08c0af95",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#13694444)",
+      "slots": [
+        {
+          "contentHash": "sha256:f70b96f2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#13a4dc3b)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4c1cf31",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#155d2b58)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b32c24b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#15e9a83c)",
+      "slots": [
+        {
+          "contentHash": "sha256:07f78b7c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#16422cad)",
+      "slots": [
+        {
+          "contentHash": "sha256:75199951",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#177f6956)",
+      "slots": [
+        {
+          "contentHash": "sha256:3bd3d1d2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#1835d5d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:5092ad1b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#184f4a8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:6fc38019",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#1899b4fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3f1ed5d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#189e593e)",
+      "slots": [
+        {
+          "contentHash": "sha256:7debfe34",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#18f9ae35)",
+      "slots": [
+        {
+          "contentHash": "sha256:15d43c82",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#19305dde)",
+      "slots": [
+        {
+          "contentHash": "sha256:dad9d359",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#1b7d7c15)",
+      "slots": [
+        {
+          "contentHash": "sha256:0de446b6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#1d837221)",
+      "slots": [
+        {
+          "contentHash": "sha256:f343758d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#1e60392e)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc7d94b3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#1edeeebd)",
+      "slots": [
+        {
+          "contentHash": "sha256:71d41716",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#1eed29e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f2da133",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#203c3e8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f7bf30a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#2080f5db)",
+      "slots": [
+        {
+          "contentHash": "sha256:295b7034",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#209898b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c540b8b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#21007804)",
+      "slots": [
+        {
+          "contentHash": "sha256:7d36a271",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#21067f58)",
+      "slots": [
+        {
+          "contentHash": "sha256:86f95f47",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#21ba7768)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac0184ed",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#21c395ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3557882",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#21f5b170)",
+      "slots": [
+        {
+          "contentHash": "sha256:53c58260",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#2264d1dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd8bb5bc",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#22cc1d87)",
+      "slots": [
+        {
+          "contentHash": "sha256:8efc6966",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#240464f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c540b8b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#25dcb159)",
+      "slots": [
+        {
+          "contentHash": "sha256:8bbab076",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#26e2615b)",
+      "slots": [
+        {
+          "contentHash": "sha256:accd154a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#27bc5a03)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6ed658c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#27d72202)",
+      "slots": [
+        {
+          "contentHash": "sha256:afb94f57",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#27f97a02)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b9a1b35",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#28911537)",
+      "slots": [
+        {
+          "contentHash": "sha256:f376b35c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#297b1c75)",
+      "slots": [
+        {
+          "contentHash": "sha256:9308979d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#29952323)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c3bef43",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#29b30520)",
+      "slots": [
+        {
+          "contentHash": "sha256:126334dc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#2a8ebe82)",
+      "slots": [
+        {
+          "contentHash": "sha256:cfcf48cd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#2a949b41)",
+      "slots": [
+        {
+          "contentHash": "sha256:38a29264",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#2b572328)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b8838c2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#2c01ab82)",
+      "slots": [
+        {
+          "contentHash": "sha256:12fe8224",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#2c443bfe)",
+      "slots": [
+        {
+          "contentHash": "sha256:02bc13ca",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#2c5b1370)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff435b8c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#2c8819d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:809c2fa1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#2cec087a)",
+      "slots": [
+        {
+          "contentHash": "sha256:a347bf30",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#2e68f600)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5ebaeec",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#30ac2921)",
+      "slots": [
+        {
+          "contentHash": "sha256:3fe6477d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#30e89039)",
+      "slots": [
+        {
+          "contentHash": "sha256:db91a861",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#31c2e1f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:f451d1c1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#323e7ea0)",
+      "slots": [
+        {
+          "contentHash": "sha256:8bd899ec",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#3288dea1)",
+      "slots": [
+        {
+          "contentHash": "sha256:0771b6ee",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#32b50829)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a86174a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#33261b01)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ef138f4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#3355843c)",
+      "slots": [
+        {
+          "contentHash": "sha256:a591fec4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#33c9b817)",
+      "slots": [
+        {
+          "contentHash": "sha256:6825a787",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#3410bc82)",
+      "slots": [
+        {
+          "contentHash": "sha256:79ab59d7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#34926843)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c01ea35",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#3529f910)",
+      "slots": [
+        {
+          "contentHash": "sha256:bebe915e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#356e2074)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb82eeb5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#3580702e)",
+      "slots": [
+        {
+          "contentHash": "sha256:452e4448",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#3732388c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4821172",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#37d1ef1b)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a7fad95",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#38b0541c)",
+      "slots": [
+        {
+          "contentHash": "sha256:7dac601b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#39e13188)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e2202f7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#3af7f88e)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c540b8b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#3cf73cb8)",
+      "slots": [
+        {
+          "contentHash": "sha256:797c5861",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#3de88c91)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e32395b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#3e3e6933)",
+      "slots": [
+        {
+          "contentHash": "sha256:62f43442",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#3faed927)",
+      "slots": [
+        {
+          "contentHash": "sha256:da8c810c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#40592ea1)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a2e06ce",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#40eacdc2)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a47855c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#4111d857)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf151db9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#411aa66b)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3d22ab9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#41318518)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7076ca9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#41b137fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4c1763a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#429c6562)",
+      "slots": [
+        {
+          "contentHash": "sha256:bcc14b8b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#429ce4a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:b11428b9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#42fa0ca6)",
+      "slots": [
+        {
+          "contentHash": "sha256:f6eeb2f0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#4363deb0)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b043f46",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#450e5818)",
+      "slots": [
+        {
+          "contentHash": "sha256:8fd65e3b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#463ab99d)",
+      "slots": [
+        {
+          "contentHash": "sha256:94fc8ac4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#4688d7fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ede9bf5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#47261330)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d14c646",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#4760992d)",
+      "slots": [
+        {
+          "contentHash": "sha256:216bb242",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#47ade4a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:292a8216",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#4be5cc84)",
+      "slots": [
+        {
+          "contentHash": "sha256:4836d08c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#4dd6e0de)",
+      "slots": [
+        {
+          "contentHash": "sha256:1eb88bb3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#4e233e57)",
+      "slots": [
+        {
+          "contentHash": "sha256:86827237",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#4e6ddb32)",
+      "slots": [
+        {
+          "contentHash": "sha256:ccb288d3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#4ea1b64e)",
+      "slots": [
+        {
+          "contentHash": "sha256:298e6afa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#4f5cf2bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:38ed685f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#50695e07)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b499fe6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#50cc6de4)",
+      "slots": [
+        {
+          "contentHash": "sha256:43ff275a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#51ea2a5f)",
+      "slots": [
+        {
+          "contentHash": "sha256:da44b6e7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#527893f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:92bcbbbb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#53360dc5)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4239774",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#53ecb6be)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd92dfcf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#54004cde)",
+      "slots": [
+        {
+          "contentHash": "sha256:4d96182b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#5431bf9c)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8259aff",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#5501a0d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3438f21",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#553b4e2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e988269",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#557cd86f)",
+      "slots": [
+        {
+          "contentHash": "sha256:499b6e72",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#564845da)",
+      "slots": [
+        {
+          "contentHash": "sha256:9355c561",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#579a068b)",
+      "slots": [
+        {
+          "contentHash": "sha256:49d8695f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#59400b33)",
+      "slots": [
+        {
+          "contentHash": "sha256:064663b4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#5acb06d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:dbab453a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#5ad1afdd)",
+      "slots": [
+        {
+          "contentHash": "sha256:e78b29bc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#5ada11da)",
+      "slots": [
+        {
+          "contentHash": "sha256:16f981c6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#5aeb137d)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3ed9ca6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#5c84978b)",
+      "slots": [
+        {
+          "contentHash": "sha256:35c1c208",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#5cc82386)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a981835",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#5d5c4e65)",
+      "slots": [
+        {
+          "contentHash": "sha256:803388d1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#5dac1503)",
+      "slots": [
+        {
+          "contentHash": "sha256:83afbf22",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#5ee69b28)",
+      "slots": [
+        {
+          "contentHash": "sha256:4866e46e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#5f45d109)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f22ea70",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#61c71f31)",
+      "slots": [
+        {
+          "contentHash": "sha256:777b10ee",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#61d901b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:212be783",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#61fb14bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ddba9a2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#62ee19de)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa7a4380",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#6533de8f)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c540b8b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#655ff8e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e05699b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#664aeea6)",
+      "slots": [
+        {
+          "contentHash": "sha256:bfa504bb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#6691bf4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:75b007ad",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#671bbb27)",
+      "slots": [
+        {
+          "contentHash": "sha256:649066cc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#67ae90e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a3db244",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#67be3127)",
+      "slots": [
+        {
+          "contentHash": "sha256:d148703f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#685a0a76)",
+      "slots": [
+        {
+          "contentHash": "sha256:3cf14a19",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#6a4906c3)",
+      "slots": [
+        {
+          "contentHash": "sha256:6fb020aa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#6a4ae016)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1bc72b8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#6b117239)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a482d62",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#6b5066dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c7e1a09",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#6c9c6c8e)",
+      "slots": [
+        {
+          "contentHash": "sha256:788dbfe6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#6ccc4fdf)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec870efb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#6dc1f02e)",
+      "slots": [
+        {
+          "contentHash": "sha256:6944cdf6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#6e02761b)",
+      "slots": [
+        {
+          "contentHash": "sha256:e115534d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#6e02d811)",
+      "slots": [
+        {
+          "contentHash": "sha256:20765552",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#6e4b6506)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b37a8b1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#6e67e66d)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb406880",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#6ea1db82)",
+      "slots": [
+        {
+          "contentHash": "sha256:80f1f31a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#6f281f09)",
+      "slots": [
+        {
+          "contentHash": "sha256:09c05e6c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#6f4ffbca)",
+      "slots": [
+        {
+          "contentHash": "sha256:6eeade90",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#700125e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:fdcb9c4d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#70d2c918)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9f0aa58",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#7176046a)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e1582f2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#728ab562)",
+      "slots": [
+        {
+          "contentHash": "sha256:727a6315",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#72e47605)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3a2b50f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#72ef09e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:356fcb83",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#72fd8f7b)",
+      "slots": [
+        {
+          "contentHash": "sha256:076cb846",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#74082867)",
+      "slots": [
+        {
+          "contentHash": "sha256:6d5c404b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#7420831f)",
+      "slots": [
+        {
+          "contentHash": "sha256:1bbfd1b5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#74bbf910)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c5ff53d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#75936476)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca184031",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#766cf910)",
+      "slots": [
+        {
+          "contentHash": "sha256:427c8a81",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#78a45e46)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc041d63",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#791180a3)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ffb1ad5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#7ad5f6e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:473dcd21",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#7d69c8a3)",
+      "slots": [
+        {
+          "contentHash": "sha256:74523a7a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#7daa6320)",
+      "slots": [
+        {
+          "contentHash": "sha256:66725c96",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#7dcb875e)",
+      "slots": [
+        {
+          "contentHash": "sha256:374a47fe",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#7dd3e298)",
+      "slots": [
+        {
+          "contentHash": "sha256:88ee61de",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#7dfca670)",
+      "slots": [
+        {
+          "contentHash": "sha256:faa09c68",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#7e39975f)",
+      "slots": [
+        {
+          "contentHash": "sha256:39ec9682",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#7e4aadf6)",
+      "slots": [
+        {
+          "contentHash": "sha256:5efcb72e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#7edc0c8f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d06471eb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#7f607880)",
+      "slots": [
+        {
+          "contentHash": "sha256:e76711d3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#7f8e9c29)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8f7baf7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#801b5005)",
+      "slots": [
+        {
+          "contentHash": "sha256:be19f3d2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#80450dac)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee98fa73",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#807fd76e)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2eb3981",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#808982fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:899249f0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#816410bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e57b16f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#81d3d7fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:26a082a7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#83ec1dce)",
+      "slots": [
+        {
+          "contentHash": "sha256:39c550e7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#83f4c865)",
+      "slots": [
+        {
+          "contentHash": "sha256:993a926e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#844031e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:b37159b0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#84b44c1e)",
+      "slots": [
+        {
+          "contentHash": "sha256:24d3c0dc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#85160580)",
+      "slots": [
+        {
+          "contentHash": "sha256:808809cd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#85e7e491)",
+      "slots": [
+        {
+          "contentHash": "sha256:d45ec1c7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#875192ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:e03aac00",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#87a451fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:e93841be",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#88318bc2)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f1857ed",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#883d209c)",
+      "slots": [
+        {
+          "contentHash": "sha256:a806895a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#885f5df3)",
+      "slots": [
+        {
+          "contentHash": "sha256:d298aff3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#88f54f9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:b26b60d8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#8aee30d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:269aa1ad",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#8b675777)",
+      "slots": [
+        {
+          "contentHash": "sha256:baedcb89",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#8bedb7e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5dfdeeb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#8c985637)",
+      "slots": [
+        {
+          "contentHash": "sha256:d47d3691",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#8cc3b556)",
+      "slots": [
+        {
+          "contentHash": "sha256:704da494",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#8d0a089d)",
+      "slots": [
+        {
+          "contentHash": "sha256:86e79d0f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#8d459aa2)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0db74ae",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#8d7e79e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b0df300",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#8de60f37)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a472986",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#8e23c8e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a0d2b64",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#8e3f051b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a9d3f62",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#9007eddd)",
+      "slots": [
+        {
+          "contentHash": "sha256:b72531cd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#934b0b87)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f7cfe73",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#935148a3)",
+      "slots": [
+        {
+          "contentHash": "sha256:4aa3c36c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#93de8472)",
+      "slots": [
+        {
+          "contentHash": "sha256:79a20b1e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#93f901a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:7079981d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#95122f45)",
+      "slots": [
+        {
+          "contentHash": "sha256:f18a4c01",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#95d5d816)",
+      "slots": [
+        {
+          "contentHash": "sha256:72cd3431",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#9650f25a)",
+      "slots": [
+        {
+          "contentHash": "sha256:73e2afd0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#968c09c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb5930fe",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#983d10d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:b06f6525",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#98ef54ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c5d6506",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#9a31d0e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:21d4d5f8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#9aab322c)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ad9b34a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#9cba5d22)",
+      "slots": [
+        {
+          "contentHash": "sha256:083cf0ad",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#9cf1c31c)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4bef1c0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#9cff016f)",
+      "slots": [
+        {
+          "contentHash": "sha256:17f05e6e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#9d239d01)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3f6888c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#9da15165)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b781979",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#9e024ceb)",
+      "slots": [
+        {
+          "contentHash": "sha256:b5d9114f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#9e2867b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:7abb2a56",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#9e6246a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:62c33db2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#9ee234bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:5795ac8e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#9fb2dacd)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc530049",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a0c6064a)",
+      "slots": [
+        {
+          "contentHash": "sha256:ecf3eb06",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a12ee5b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:352c21fc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a134aa0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a12ec70",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a1953875)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7b5482f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a26841c3)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec8600df",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a2834501)",
+      "slots": [
+        {
+          "contentHash": "sha256:8354836d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a2c05864)",
+      "slots": [
+        {
+          "contentHash": "sha256:bddc38d9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a3a9caa4)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf4cb5f6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a3bcf137)",
+      "slots": [
+        {
+          "contentHash": "sha256:8842af0d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a4f95c6d)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4f76c9b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a58553cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:60f57036",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a5ce9183)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea153266",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a6b6bdec)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6b89ba3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a6e40d30)",
+      "slots": [
+        {
+          "contentHash": "sha256:caad4e2f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a79649bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e46be71",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a841e715)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3c9a0bd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a991358c)",
+      "slots": [
+        {
+          "contentHash": "sha256:43972cf3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#a99749cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:1bdc897a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#aa3a302a)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2955568",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#aa491245)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc5a825f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#aa78a317)",
+      "slots": [
+        {
+          "contentHash": "sha256:872de193",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#aafc8877)",
+      "slots": [
+        {
+          "contentHash": "sha256:424563dd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ab3e5ed9)",
+      "slots": [
+        {
+          "contentHash": "sha256:7817b717",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#abb76bc8)",
+      "slots": [
+        {
+          "contentHash": "sha256:8370aeea",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#abeee157)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ff485bc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#acac9d5e)",
+      "slots": [
+        {
+          "contentHash": "sha256:1cd98f34",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ad173b4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:94a3153c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ad7109a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:06df57ed",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ae1d22dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:c469283c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ae3df551)",
+      "slots": [
+        {
+          "contentHash": "sha256:bcaf0a4f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#aee0f4e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f965664",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#af7c60ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:5146427a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#af915785)",
+      "slots": [
+        {
+          "contentHash": "sha256:952f71ff",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#b0aad294)",
+      "slots": [
+        {
+          "contentHash": "sha256:61276fd6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#b12e7ef7)",
+      "slots": [
+        {
+          "contentHash": "sha256:69daca0e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#b16e535f)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd4319ba",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#b2e06220)",
+      "slots": [
+        {
+          "contentHash": "sha256:74890fc9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#b346bd4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd9548ae",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#b34d6187)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7a00fca",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#b4d631c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:62eae0ad",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#b5074d8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:a1b58f8f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#b51a600a)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8d7e53c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#b5335b6b)",
+      "slots": [
+        {
+          "contentHash": "sha256:56e2df7d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#b62d7d29)",
+      "slots": [
+        {
+          "contentHash": "sha256:00d5357d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#b6ea2e24)",
+      "slots": [
+        {
+          "contentHash": "sha256:361d3e7e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#b757f563)",
+      "slots": [
+        {
+          "contentHash": "sha256:e515bb84",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#b9deff0c)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c5307bf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#b9f5f63e)",
+      "slots": [
+        {
+          "contentHash": "sha256:322591db",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#baadfffa)",
+      "slots": [
+        {
+          "contentHash": "sha256:0dbf3634",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#bb32df0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:36d42652",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#bb8fbe23)",
+      "slots": [
+        {
+          "contentHash": "sha256:759fbed4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#bc5139b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:98299b43",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#bc84c7d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:deb53d2f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#bd3a7059)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4237f41",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#bdadbaa3)",
+      "slots": [
+        {
+          "contentHash": "sha256:7aea1782",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#be0a9913)",
+      "slots": [
+        {
+          "contentHash": "sha256:1539e80f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#beda5000)",
+      "slots": [
+        {
+          "contentHash": "sha256:bdfd8cd6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#c2577468)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef434d74",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#c31d825c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8266a4d0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#c3d3d125)",
+      "slots": [
+        {
+          "contentHash": "sha256:64d75c2f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#c4615caf)",
+      "slots": [
+        {
+          "contentHash": "sha256:9006e8d6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#c4c3a5c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:0d13caf3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#c4f3333e)",
+      "slots": [
+        {
+          "contentHash": "sha256:81baacde",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#c61df924)",
+      "slots": [
+        {
+          "contentHash": "sha256:39716ef0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#c644907d)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b5ef7d2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#c7bdbb9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3b2999f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#c7de25fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b6b4518",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#c83401ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:3fafa143",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#c88bec97)",
+      "slots": [
+        {
+          "contentHash": "sha256:45ac0e69",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#c9864d5a)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2559a46",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#c9f31634)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ff61fd7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ca55fb05)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a46c0f1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#caea24ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:a505c994",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#cb1455b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:75e68d6b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#cb9c0431)",
+      "slots": [
+        {
+          "contentHash": "sha256:92047160",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#cbc2f67f)",
+      "slots": [
+        {
+          "contentHash": "sha256:efc71fe0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#cbebb245)",
+      "slots": [
+        {
+          "contentHash": "sha256:82f69984",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#cc281725)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9977ab4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ccb48ede)",
+      "slots": [
+        {
+          "contentHash": "sha256:e48b10ef",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#cd3438d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:553a84f2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#cdde0c24)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a7ee25e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ce554143)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0b81893",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#cf11f466)",
+      "slots": [
+        {
+          "contentHash": "sha256:28b53000",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#cf6df934)",
+      "slots": [
+        {
+          "contentHash": "sha256:8be3df9e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#cf8d9ac7)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f3c48e1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#cfc75d8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:568edc89",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#cff2786b)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e119483",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#cffbc80b)",
+      "slots": [
+        {
+          "contentHash": "sha256:22020ed7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d062469e)",
+      "slots": [
+        {
+          "contentHash": "sha256:2dccae09",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d0630a85)",
+      "slots": [
+        {
+          "contentHash": "sha256:befc0ba3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d109cc93)",
+      "slots": [
+        {
+          "contentHash": "sha256:c900852e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d1ca72b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ee024aa",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d2666e3e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c20e9fd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d2926c81)",
+      "slots": [
+        {
+          "contentHash": "sha256:6db6aaf3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d2e70eac)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e0b72b4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d33a40ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d597c2b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d4468105)",
+      "slots": [
+        {
+          "contentHash": "sha256:14021e61",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d464d53f)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a9bd916",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d4c8418f)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3d27f56",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d570c925)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9ec646a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d5a6e1e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac5ca02d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d5cefa01)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a5c9d4d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d5e09856)",
+      "slots": [
+        {
+          "contentHash": "sha256:89700214",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d5f5924c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d09dff3a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d642a772)",
+      "slots": [
+        {
+          "contentHash": "sha256:491e0ebb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d6ef9940)",
+      "slots": [
+        {
+          "contentHash": "sha256:0722ba9f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d6f74a30)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7efd47a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d72ec53e)",
+      "slots": [
+        {
+          "contentHash": "sha256:34f7c6b3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d7f2ef8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:e38426cc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#d9537046)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3af42b1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#da7cced7)",
+      "slots": [
+        {
+          "contentHash": "sha256:74148a33",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#dacb4e7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:9bba641a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#daef90f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d6ddfb6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#db00791d)",
+      "slots": [
+        {
+          "contentHash": "sha256:81835db1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#db4c6afa)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d34ced8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#dcb91b07)",
+      "slots": [
+        {
+          "contentHash": "sha256:bcb8f976",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#dcdcf601)",
+      "slots": [
+        {
+          "contentHash": "sha256:1cad6052",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#dd295abd)",
+      "slots": [
+        {
+          "contentHash": "sha256:e22531f6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#de60768e)",
+      "slots": [
+        {
+          "contentHash": "sha256:77f4692b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#de81e7b1)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f251a48",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#deb901a3)",
+      "slots": [
+        {
+          "contentHash": "sha256:4bdf8133",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#dec112de)",
+      "slots": [
+        {
+          "contentHash": "sha256:02aef3ec",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ded59b83)",
+      "slots": [
+        {
+          "contentHash": "sha256:56a90444",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#dff9d5f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:14c1e974",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e036e423)",
+      "slots": [
+        {
+          "contentHash": "sha256:bbc9bf5a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e070770e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5468b9b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e25e07a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c540b8b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e273b8a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:7137dcce",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e2ce86a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0f47736",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e357b0ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:35f676b5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e3c5971c)",
+      "slots": [
+        {
+          "contentHash": "sha256:85491d13",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e421cc3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9d1fc66",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e44032e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7e51c6e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e4aec490)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f9aa4da",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e57b2a1a)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c7ca503",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e6d37356)",
+      "slots": [
+        {
+          "contentHash": "sha256:11783c16",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e791ec3b)",
+      "slots": [
+        {
+          "contentHash": "sha256:d2f9fabc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e7be9b21)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4c6a6e7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e89f7e0a)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb0f38f7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e8a302b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:ba7750ad",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e9084bcb)",
+      "slots": [
+        {
+          "contentHash": "sha256:7fba1c8d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#e9c849ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:d16b2cbd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ea0dbe9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:ba740d07",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ea48ccb6)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb08963d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#eb26ac43)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6e3d8e8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ec089309)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e59be2f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ec14f3e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:053b808b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ec753a4c)",
+      "slots": [
+        {
+          "contentHash": "sha256:34de3160",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#eca7d0cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:05f453d8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ee5eac19)",
+      "slots": [
+        {
+          "contentHash": "sha256:942bb077",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ee7d47af)",
+      "slots": [
+        {
+          "contentHash": "sha256:8db53034",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#eea7b8f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:c99cd4b4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ef15df28)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e92f40b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#f1979e43)",
+      "slots": [
+        {
+          "contentHash": "sha256:081c2578",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#f2a9f18b)",
+      "slots": [
+        {
+          "contentHash": "sha256:59e8e4f3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#f33ff007)",
+      "slots": [
+        {
+          "contentHash": "sha256:ba7ebc4f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#f4ceb6e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ce26571",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#f5622584)",
+      "slots": [
+        {
+          "contentHash": "sha256:14d45514",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#f5f26404)",
+      "slots": [
+        {
+          "contentHash": "sha256:f27dd61e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#f7b8c1a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:12f2f378",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#f89e72ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9e08eeb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#f9052347)",
+      "slots": [
+        {
+          "contentHash": "sha256:64f62a73",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#f90f5fd8)",
+      "slots": [
+        {
+          "contentHash": "sha256:56c75461",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#f94df7e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c540b8b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#f9e4472d)",
+      "slots": [
+        {
+          "contentHash": "sha256:7700eaaf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#fb5e795e)",
+      "slots": [
+        {
+          "contentHash": "sha256:38d27e4d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#fc97b6e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:eaee4a62",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#fd164ded)",
+      "slots": [
+        {
+          "contentHash": "sha256:47656412",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#fdc49b52)",
+      "slots": [
+        {
+          "contentHash": "sha256:daebea68",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#fdc61a42)",
+      "slots": [
+        {
+          "contentHash": "sha256:fce2600d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#fe135b44)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb85d026",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#fe207d12)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c540b8b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#fe92cd30)",
+      "slots": [
+        {
+          "contentHash": "sha256:7cd9e82a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#fe9dcd04)",
+      "slots": [
+        {
+          "contentHash": "sha256:061857dd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#fecf46cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:a407c89a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#fef38f66)",
+      "slots": [
+        {
+          "contentHash": "sha256:9059c1fb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ff802963)",
+      "slots": [
+        {
+          "contentHash": "sha256:b67466e5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"compare\",\"purchase\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: purchase, compare#ff887799)",
+      "slots": [
+        {
+          "contentHash": "sha256:83cb938f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 432,
+    "declared_slots": 432,
+    "re_decides": 0
+  }
+}

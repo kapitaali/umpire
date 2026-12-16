@@ -1,0 +1,4337 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#00661278)",
+      "slots": [
+        {
+          "contentHash": "sha256:7969e02a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#02773803)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9eacf5f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#02ceb7fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:e966b6e4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#0447ac11)",
+      "slots": [
+        {
+          "contentHash": "sha256:eade9ac4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#04734b8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:c010e6df",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#047ba2e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:54057d0c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#0521eefd)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ce0aab0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#0534f8d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:f20f4ed8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#053def6b)",
+      "slots": [
+        {
+          "contentHash": "sha256:02513173",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#0726e74d)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a3fa759",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#08820d69)",
+      "slots": [
+        {
+          "contentHash": "sha256:dede0871",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#0932a522)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa23301b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#09828193)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b114d36",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#09da90bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:67778257",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#0ad09ba6)",
+      "slots": [
+        {
+          "contentHash": "sha256:00d7be30",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#0bdb5788)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9e2b0ec",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#0be86331)",
+      "slots": [
+        {
+          "contentHash": "sha256:113d9738",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#0bedff78)",
+      "slots": [
+        {
+          "contentHash": "sha256:79f4404b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#0cbc6f56)",
+      "slots": [
+        {
+          "contentHash": "sha256:81ea805a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#0d2d0b06)",
+      "slots": [
+        {
+          "contentHash": "sha256:732f0275",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#0ddd2444)",
+      "slots": [
+        {
+          "contentHash": "sha256:c125085d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#0e80a627)",
+      "slots": [
+        {
+          "contentHash": "sha256:8dc96553",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#0f040723)",
+      "slots": [
+        {
+          "contentHash": "sha256:43ecfa3f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#0f39a172)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3b04f84",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#0f735ac7)",
+      "slots": [
+        {
+          "contentHash": "sha256:60804a8b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#0fcac01f)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb8ef353",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#103928eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3502045",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#1209bc13)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2225b7a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#132c877e)",
+      "slots": [
+        {
+          "contentHash": "sha256:66c8ec7b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#13b97d55)",
+      "slots": [
+        {
+          "contentHash": "sha256:d555e2ba",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#146b8b19)",
+      "slots": [
+        {
+          "contentHash": "sha256:733a10e2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#1493e514)",
+      "slots": [
+        {
+          "contentHash": "sha256:730b979b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#1546d8cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:6dec7e6b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#170b4b9e)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0216c84",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#17a49f6f)",
+      "slots": [
+        {
+          "contentHash": "sha256:ffec5d77",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#186e91ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:01e5d092",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#194f4095)",
+      "slots": [
+        {
+          "contentHash": "sha256:7231e4b8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#19985ba1)",
+      "slots": [
+        {
+          "contentHash": "sha256:4476d0e4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#1ab7ba99)",
+      "slots": [
+        {
+          "contentHash": "sha256:c83626bf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#1b943fe2)",
+      "slots": [
+        {
+          "contentHash": "sha256:0af9d779",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#1ba555e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:79d3699d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#1c85f277)",
+      "slots": [
+        {
+          "contentHash": "sha256:6bd7f5f1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#1e364792)",
+      "slots": [
+        {
+          "contentHash": "sha256:08a49611",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#1e39b05c)",
+      "slots": [
+        {
+          "contentHash": "sha256:02f36c18",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#1e52cff3)",
+      "slots": [
+        {
+          "contentHash": "sha256:bdf625a0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#1ed6f833)",
+      "slots": [
+        {
+          "contentHash": "sha256:15145150",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#201815c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:0bee206f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#213a1985)",
+      "slots": [
+        {
+          "contentHash": "sha256:af563eca",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#21e70e1b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff4e0ad7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#22c87a11)",
+      "slots": [
+        {
+          "contentHash": "sha256:110da4e8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#232af048)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b37ffc7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#232c3329)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf9c432e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#2541cbfe)",
+      "slots": [
+        {
+          "contentHash": "sha256:1667b396",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#25b0d144)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1a11c7a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#265496bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:86e47066",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#26932002)",
+      "slots": [
+        {
+          "contentHash": "sha256:66803d66",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#2695b3d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:728bac49",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#27694094)",
+      "slots": [
+        {
+          "contentHash": "sha256:620df34c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#283adf44)",
+      "slots": [
+        {
+          "contentHash": "sha256:a038d687",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#28943caf)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9e2936b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#28aac239)",
+      "slots": [
+        {
+          "contentHash": "sha256:b2850c20",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#29096aa9)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd65fe18",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#296baf3f)",
+      "slots": [
+        {
+          "contentHash": "sha256:f68c72ac",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#29e5b31d)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f10d359",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#2a3db7b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:4d8259e9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#2aefe062)",
+      "slots": [
+        {
+          "contentHash": "sha256:a81366f0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#2c6d806d)",
+      "slots": [
+        {
+          "contentHash": "sha256:011e1923",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#2cab2c9c)",
+      "slots": [
+        {
+          "contentHash": "sha256:18ed29ca",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#2cf926c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a88fb99",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#2d2b533c)",
+      "slots": [
+        {
+          "contentHash": "sha256:750de588",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#2d39b275)",
+      "slots": [
+        {
+          "contentHash": "sha256:20ec3fb1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#2dbb6dbd)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9d5909c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#2e1ac97b)",
+      "slots": [
+        {
+          "contentHash": "sha256:833f839f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#2e69a547)",
+      "slots": [
+        {
+          "contentHash": "sha256:76912a19",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#2eead27e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f8ba2e04",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#2ffb4e23)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb58fc61",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3022d0df)",
+      "slots": [
+        {
+          "contentHash": "sha256:9cc94d33",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#30aeb448)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2faf59b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#319dc85a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d204126",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#31ab2c00)",
+      "slots": [
+        {
+          "contentHash": "sha256:76c845bc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#31cb7932)",
+      "slots": [
+        {
+          "contentHash": "sha256:9fc2b121",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#320c115f)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9151da9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#32a18a50)",
+      "slots": [
+        {
+          "contentHash": "sha256:7362b06b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#330d923a)",
+      "slots": [
+        {
+          "contentHash": "sha256:070a1f21",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3325b9f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:d35e2738",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#33332c57)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4522835",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#340e995f)",
+      "slots": [
+        {
+          "contentHash": "sha256:51d0a2da",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#348824fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:658d1e9b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#35743833)",
+      "slots": [
+        {
+          "contentHash": "sha256:ecdd5d19",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#35ed3a36)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b27180d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3906c885)",
+      "slots": [
+        {
+          "contentHash": "sha256:23b1e700",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3909fca9)",
+      "slots": [
+        {
+          "contentHash": "sha256:b65363a1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#39106b56)",
+      "slots": [
+        {
+          "contentHash": "sha256:78ea88c2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3932db74)",
+      "slots": [
+        {
+          "contentHash": "sha256:e45708d8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3a38521c)",
+      "slots": [
+        {
+          "contentHash": "sha256:123b1c3d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3a5b8ff5)",
+      "slots": [
+        {
+          "contentHash": "sha256:6dfe72b6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3aa5fb91)",
+      "slots": [
+        {
+          "contentHash": "sha256:d59d37d8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3b87fccb)",
+      "slots": [
+        {
+          "contentHash": "sha256:10fb3430",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3baedac4)",
+      "slots": [
+        {
+          "contentHash": "sha256:f21db340",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3d1cb0fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:4d42821f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3d22c977)",
+      "slots": [
+        {
+          "contentHash": "sha256:015beee6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3d544fcb)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7393376",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3e02e8d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3197bcc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3e3521bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8ef04a0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3ebb7dab)",
+      "slots": [
+        {
+          "contentHash": "sha256:b839747b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3f04acc6)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a71ad72",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#3ff76c3e)",
+      "slots": [
+        {
+          "contentHash": "sha256:968da7d2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#404c2fc0)",
+      "slots": [
+        {
+          "contentHash": "sha256:89aaa65b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#4073ce4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:059f2c47",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#416a0a3a)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c0c4112",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#41866177)",
+      "slots": [
+        {
+          "contentHash": "sha256:88deb2d6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#41c39dc3)",
+      "slots": [
+        {
+          "contentHash": "sha256:30186a2b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#4219b08d)",
+      "slots": [
+        {
+          "contentHash": "sha256:720fcfbe",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#425c5e7b)",
+      "slots": [
+        {
+          "contentHash": "sha256:7fa7faef",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#42e8c7de)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c7826c5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#42ea13a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:3eb7f927",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#4399499b)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0c73500",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#43d23fee)",
+      "slots": [
+        {
+          "contentHash": "sha256:11a50e4c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#44d43465)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c094416",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#462fa2d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b87d20f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#46455f02)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0c9227b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#464da7f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:8613d10a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#4694ef28)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e8b2739",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#46d26890)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ac4198b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#4977c7da)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e8f3fd2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#4a238e4c)",
+      "slots": [
+        {
+          "contentHash": "sha256:0fc01837",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#4c417e8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd3153b2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#4cb65999)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ca8d383",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#4d664a7e)",
+      "slots": [
+        {
+          "contentHash": "sha256:5bcc82e2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#4e118bb3)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4170db9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#4ecffa40)",
+      "slots": [
+        {
+          "contentHash": "sha256:1133ffb2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#4f57d02e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3554648a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#5024c2a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:22da418b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#50656120)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9539774",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#506cafd9)",
+      "slots": [
+        {
+          "contentHash": "sha256:836b5064",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#51208cea)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0185f05",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#51cb1f58)",
+      "slots": [
+        {
+          "contentHash": "sha256:19facb20",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#528fe62c)",
+      "slots": [
+        {
+          "contentHash": "sha256:49ebe836",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#52c05d81)",
+      "slots": [
+        {
+          "contentHash": "sha256:d260f595",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#52c0e5c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b278c51",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#52cf8f33)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c4c80d0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#53125085)",
+      "slots": [
+        {
+          "contentHash": "sha256:795d25a7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#534ae65b)",
+      "slots": [
+        {
+          "contentHash": "sha256:e272bc86",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#53b5b678)",
+      "slots": [
+        {
+          "contentHash": "sha256:b86ffe86",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#54684a68)",
+      "slots": [
+        {
+          "contentHash": "sha256:20ae86da",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#5476d13b)",
+      "slots": [
+        {
+          "contentHash": "sha256:cfc06a98",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#553fd0fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:31b61f45",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#566591aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3ed65af",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#5686faf9)",
+      "slots": [
+        {
+          "contentHash": "sha256:fea522e9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#56929890)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc643580",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#57053e65)",
+      "slots": [
+        {
+          "contentHash": "sha256:d80316ea",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#58c5c0ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:301f5ca0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#590e4361)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7b3ab6f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#597f80be)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f8eb526",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#598f9a19)",
+      "slots": [
+        {
+          "contentHash": "sha256:58981cac",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#59bd9373)",
+      "slots": [
+        {
+          "contentHash": "sha256:d400e88f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#5a265029)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b0062a2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#5a335cdf)",
+      "slots": [
+        {
+          "contentHash": "sha256:c473ef45",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#5a5217b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:45f67d13",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#5ab9d621)",
+      "slots": [
+        {
+          "contentHash": "sha256:d66bdc58",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#5aec2e67)",
+      "slots": [
+        {
+          "contentHash": "sha256:46ee5ff8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#5ccb73d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:11d06ec0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#5d0b7255)",
+      "slots": [
+        {
+          "contentHash": "sha256:7fc86f22",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#5d341d20)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c395290",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#5de397d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f9ed5a0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#5e24edf8)",
+      "slots": [
+        {
+          "contentHash": "sha256:1472ee78",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#5e56bb97)",
+      "slots": [
+        {
+          "contentHash": "sha256:be12bafa",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#5fe46ec0)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb624692",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#61831004)",
+      "slots": [
+        {
+          "contentHash": "sha256:08f3ccac",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#61bbd061)",
+      "slots": [
+        {
+          "contentHash": "sha256:eee004b5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#61d36dbd)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9d2b3b6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#6455e1af)",
+      "slots": [
+        {
+          "contentHash": "sha256:34b61f10",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#64828121)",
+      "slots": [
+        {
+          "contentHash": "sha256:8bfc3f61",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#64a32a53)",
+      "slots": [
+        {
+          "contentHash": "sha256:6d65483d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#64b66e30)",
+      "slots": [
+        {
+          "contentHash": "sha256:353c1df8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#64ebab46)",
+      "slots": [
+        {
+          "contentHash": "sha256:48c9da99",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#65cb1082)",
+      "slots": [
+        {
+          "contentHash": "sha256:a50d212e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#6697b922)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3d3b6c1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#673b9dcb)",
+      "slots": [
+        {
+          "contentHash": "sha256:816baaef",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#673dcc94)",
+      "slots": [
+        {
+          "contentHash": "sha256:5bfc708b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#674e0c0b)",
+      "slots": [
+        {
+          "contentHash": "sha256:31d0b54d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#67b555b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:f349ef03",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#67faea20)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0bdb273",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#68681e4b)",
+      "slots": [
+        {
+          "contentHash": "sha256:0807eb95",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#68974965)",
+      "slots": [
+        {
+          "contentHash": "sha256:23314e71",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#68e6c942)",
+      "slots": [
+        {
+          "contentHash": "sha256:be12bafa",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#6a69ffcc)",
+      "slots": [
+        {
+          "contentHash": "sha256:37970355",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#6c59e484)",
+      "slots": [
+        {
+          "contentHash": "sha256:334fca09",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#6c829ed2)",
+      "slots": [
+        {
+          "contentHash": "sha256:21c64353",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#6cf86eeb)",
+      "slots": [
+        {
+          "contentHash": "sha256:df0f236b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#6d1696e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:d85c4543",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#6d3f30fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e5e1fed",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#6d5ca6be)",
+      "slots": [
+        {
+          "contentHash": "sha256:8cf614f9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#6e16c64a)",
+      "slots": [
+        {
+          "contentHash": "sha256:6d6e7725",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#6e260fc0)",
+      "slots": [
+        {
+          "contentHash": "sha256:76e31616",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#6f1c8a8f)",
+      "slots": [
+        {
+          "contentHash": "sha256:cddbea80",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#6f998796)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b0531e6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#6fa04e31)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f079353",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#71058d1e)",
+      "slots": [
+        {
+          "contentHash": "sha256:570b1271",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#710bdd1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:acb2a8d2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#716242c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5295e25",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#71ed7ea7)",
+      "slots": [
+        {
+          "contentHash": "sha256:39d4b390",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#72431481)",
+      "slots": [
+        {
+          "contentHash": "sha256:86941787",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#72b02863)",
+      "slots": [
+        {
+          "contentHash": "sha256:84ca2dfc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#736aab4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:887e2418",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#75398c48)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5385d40",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#779de63c)",
+      "slots": [
+        {
+          "contentHash": "sha256:023512a7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#79c09526)",
+      "slots": [
+        {
+          "contentHash": "sha256:384b1942",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#7aad7c90)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9bfa99c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#7bb08b12)",
+      "slots": [
+        {
+          "contentHash": "sha256:8fccf866",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#7c2a8e22)",
+      "slots": [
+        {
+          "contentHash": "sha256:9855f3e5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#7c78e107)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c66d426",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#7ce6d07a)",
+      "slots": [
+        {
+          "contentHash": "sha256:0dc4e807",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#7d28aa00)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb55333b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#7d2a60b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:242763a6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#7d88ae65)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4854d9c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#7d9c0606)",
+      "slots": [
+        {
+          "contentHash": "sha256:b43702f4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#7dc8492a)",
+      "slots": [
+        {
+          "contentHash": "sha256:e69591c0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#7e6e91ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:f417260a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#7eb5375f)",
+      "slots": [
+        {
+          "contentHash": "sha256:89be4607",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#7ffdba0e)",
+      "slots": [
+        {
+          "contentHash": "sha256:48cd599f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#80e523f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ba45133",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#80f9259e)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a40c589",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8195750c)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c137202",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#81a21062)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc6c2f19",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#82c2ccc7)",
+      "slots": [
+        {
+          "contentHash": "sha256:f88336a6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#83c7a4f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:fbaa7c1b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8469cee0)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0dcb7db",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8524a613)",
+      "slots": [
+        {
+          "contentHash": "sha256:76e09118",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8591ed00)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ca5d910",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#87c8cce6)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ff9f04a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8819d228)",
+      "slots": [
+        {
+          "contentHash": "sha256:b74f62d9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#881b0d32)",
+      "slots": [
+        {
+          "contentHash": "sha256:23735e61",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#89a08eb8)",
+      "slots": [
+        {
+          "contentHash": "sha256:00e6944e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8a391941)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f67c9a8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8a6beeae)",
+      "slots": [
+        {
+          "contentHash": "sha256:fbf08cac",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8b0ad918)",
+      "slots": [
+        {
+          "contentHash": "sha256:cab83eb9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8be6cef8)",
+      "slots": [
+        {
+          "contentHash": "sha256:672c677e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8bf4a018)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c0d5ffa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8bf8f3f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb6de3c5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8d32d4c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ae83409",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8dc76069)",
+      "slots": [
+        {
+          "contentHash": "sha256:d6c2f82b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8dda4582)",
+      "slots": [
+        {
+          "contentHash": "sha256:7be89c30",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8ed96ddc)",
+      "slots": [
+        {
+          "contentHash": "sha256:522e8b33",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8f2ec8ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:eac8382c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8f38ec0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:fca1fb09",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8fd077e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec47544b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#8fe9f458)",
+      "slots": [
+        {
+          "contentHash": "sha256:47abeb03",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#905fb907)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ef3941a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#9068fd0b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f621df8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#90b36879)",
+      "slots": [
+        {
+          "contentHash": "sha256:55671822",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#90c5bd47)",
+      "slots": [
+        {
+          "contentHash": "sha256:d6c496e8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#919fadf7)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb79dac6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#92e22c9c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a9e13d8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#9373e8f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:d078ba1a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#9387cc51)",
+      "slots": [
+        {
+          "contentHash": "sha256:9295a9b7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#9626d359)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee63a1e8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#9679be06)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ddf7c85",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#97553ad0)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1fa1414",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#979ab93e)",
+      "slots": [
+        {
+          "contentHash": "sha256:7dae6fff",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#97a5c340)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3f9522e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#9808a0da)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc07e5eb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#98c33822)",
+      "slots": [
+        {
+          "contentHash": "sha256:88d301e3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#9a9e08f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:c6f0eaea",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#9b2d4270)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e651713",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#9b411a65)",
+      "slots": [
+        {
+          "contentHash": "sha256:93cddb42",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#9f02c324)",
+      "slots": [
+        {
+          "contentHash": "sha256:f354e4cd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#9f3e68c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:be12bafa",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#a0e3c1e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:2fc12bd5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#a1d0148b)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb59c1d3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#a1dde5b1)",
+      "slots": [
+        {
+          "contentHash": "sha256:154d7ee7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#a2213162)",
+      "slots": [
+        {
+          "contentHash": "sha256:12e9f2a8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#a2c715df)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3c6b0bb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#a364d509)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f0fef9a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#a4ab4a34)",
+      "slots": [
+        {
+          "contentHash": "sha256:636e30cf",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#a5ae2b35)",
+      "slots": [
+        {
+          "contentHash": "sha256:513dc9fc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#a6cbe13a)",
+      "slots": [
+        {
+          "contentHash": "sha256:980b1047",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#a703eb5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d6a94333",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#a7ce1ef1)",
+      "slots": [
+        {
+          "contentHash": "sha256:f939e749",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#a832f33e)",
+      "slots": [
+        {
+          "contentHash": "sha256:fbbc5168",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#a9c672c0)",
+      "slots": [
+        {
+          "contentHash": "sha256:42d00e16",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#aa91b668)",
+      "slots": [
+        {
+          "contentHash": "sha256:03280bfb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#abc83d0a)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0b598cc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#ac9e241c)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0d38c66",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#ae57482b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ced2665c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#af0942fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:740a612f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#af17310b)",
+      "slots": [
+        {
+          "contentHash": "sha256:759b8d3c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#af590bbc)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7129c91",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#af6ad18f)",
+      "slots": [
+        {
+          "contentHash": "sha256:ebe9ffff",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#af99bec1)",
+      "slots": [
+        {
+          "contentHash": "sha256:340320fb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#b136e318)",
+      "slots": [
+        {
+          "contentHash": "sha256:9946664c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#b161a7ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae0d51b8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#b18a05fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0bd815b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#b342eaf7)",
+      "slots": [
+        {
+          "contentHash": "sha256:0def95ee",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#b46d2554)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0602b7d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#b512f01d)",
+      "slots": [
+        {
+          "contentHash": "sha256:531d384f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#b54a6076)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c565351",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#b5644a4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:7982e3a6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#b5bc843d)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e3597b2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#b68ff5b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ce58828",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#b6a5fee0)",
+      "slots": [
+        {
+          "contentHash": "sha256:e02144a1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#b850cf23)",
+      "slots": [
+        {
+          "contentHash": "sha256:af63475d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#b9d4a455)",
+      "slots": [
+        {
+          "contentHash": "sha256:206b15d7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#ba5f4d4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f18375d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#ba8057b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f663978",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#bb8700f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea5c6815",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#bbb7d687)",
+      "slots": [
+        {
+          "contentHash": "sha256:32352539",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#bbe275da)",
+      "slots": [
+        {
+          "contentHash": "sha256:924c8140",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#bcd5ea61)",
+      "slots": [
+        {
+          "contentHash": "sha256:8da9af54",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#bcfbefcb)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3a8694a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#bd0d17a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:bcffa8aa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#bd8302d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:42f88e74",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#be0cd3f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:768cc7dd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#bffcb120)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6d4583d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c0936f54)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f24ff84",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c0cd6c0a)",
+      "slots": [
+        {
+          "contentHash": "sha256:29eb950b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c1ea61dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:4cfbaa5c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c1ed3f6d)",
+      "slots": [
+        {
+          "contentHash": "sha256:e88fe643",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c3427878)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc977739",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c395334d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea523399",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c3b58014)",
+      "slots": [
+        {
+          "contentHash": "sha256:654315c1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c3c5197a)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d9a06a9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c460eb83)",
+      "slots": [
+        {
+          "contentHash": "sha256:a9b55f09",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c5d2c40b)",
+      "slots": [
+        {
+          "contentHash": "sha256:68de65af",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c6cb3305)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9379391",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c79fa4d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b007553",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c7b5e175)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1bed283",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c7d0317b)",
+      "slots": [
+        {
+          "contentHash": "sha256:034b52d6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c81b5365)",
+      "slots": [
+        {
+          "contentHash": "sha256:3fd23c68",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c85315ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f5cbf8c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c8d80db5)",
+      "slots": [
+        {
+          "contentHash": "sha256:d2ec3fa9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c9024be6)",
+      "slots": [
+        {
+          "contentHash": "sha256:4627c9d6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c92e75be)",
+      "slots": [
+        {
+          "contentHash": "sha256:c22c1e5f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#c9a249b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:b31b6cab",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#cae42363)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee80aa3b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#cb694b89)",
+      "slots": [
+        {
+          "contentHash": "sha256:285b266a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#cbc57926)",
+      "slots": [
+        {
+          "contentHash": "sha256:8817256c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#cc306623)",
+      "slots": [
+        {
+          "contentHash": "sha256:270d7ba2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#cdb6cb87)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e38cb70",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#cf20ab56)",
+      "slots": [
+        {
+          "contentHash": "sha256:de3be99c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#d0dfd29a)",
+      "slots": [
+        {
+          "contentHash": "sha256:46c35098",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#d1161cba)",
+      "slots": [
+        {
+          "contentHash": "sha256:acc5302d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#d13e5356)",
+      "slots": [
+        {
+          "contentHash": "sha256:104275e9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#d27efd99)",
+      "slots": [
+        {
+          "contentHash": "sha256:76ae2454",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#d2a06f91)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b8a753a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#d386f2a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:2089df87",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#d3fc9e3b)",
+      "slots": [
+        {
+          "contentHash": "sha256:deadd418",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#d5987e9c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d9fbf41",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#d5e078c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d15d4d0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#d79cfd2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f2886f1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#d8553313)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a85a11b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#d883269c)",
+      "slots": [
+        {
+          "contentHash": "sha256:6be910d5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#d9056bc5)",
+      "slots": [
+        {
+          "contentHash": "sha256:80a6ce84",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#d9bf6691)",
+      "slots": [
+        {
+          "contentHash": "sha256:a71b77cd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#d9ef11e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0c69bd0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#da2840ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f900fb5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#da950cc2)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b2e555d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#db9ad52b)",
+      "slots": [
+        {
+          "contentHash": "sha256:34cfe96a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#dcda3563)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f33a37a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#dce675b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:43bd0d8d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#dcfc2d42)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b618322",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#de0fe508)",
+      "slots": [
+        {
+          "contentHash": "sha256:122367f0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#de656967)",
+      "slots": [
+        {
+          "contentHash": "sha256:fefd1714",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#dede2227)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd0bbe18",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#defd091f)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e3f7349",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e03bdf12)",
+      "slots": [
+        {
+          "contentHash": "sha256:06942491",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e09bb9d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:2151a3c6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e0ff383f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d2c9d796",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e10bc525)",
+      "slots": [
+        {
+          "contentHash": "sha256:be12bafa",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e149f3ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5469828",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e16223da)",
+      "slots": [
+        {
+          "contentHash": "sha256:360bd033",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e163715b)",
+      "slots": [
+        {
+          "contentHash": "sha256:d25aace7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e1ee7b7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:61bf3881",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e280c8be)",
+      "slots": [
+        {
+          "contentHash": "sha256:07a9ff37",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e353ad31)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9cf6f90",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e3a6d954)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc120637",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e4486514)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0897c5a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e502f4c0)",
+      "slots": [
+        {
+          "contentHash": "sha256:6371dbe3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e5661f45)",
+      "slots": [
+        {
+          "contentHash": "sha256:a52194f0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e5ec8671)",
+      "slots": [
+        {
+          "contentHash": "sha256:d021425c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e608c84b)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9c33918",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e60d6d48)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c2f08c7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e64c7f16)",
+      "slots": [
+        {
+          "contentHash": "sha256:55f16816",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e6ac5e17)",
+      "slots": [
+        {
+          "contentHash": "sha256:aaa28193",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e74b1871)",
+      "slots": [
+        {
+          "contentHash": "sha256:eba870be",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e7ebca30)",
+      "slots": [
+        {
+          "contentHash": "sha256:e885d287",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e80c2733)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a18d9b7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#e85efc4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7a1114d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#ea02a3e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:63e329c9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#ea398490)",
+      "slots": [
+        {
+          "contentHash": "sha256:369ef728",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#eaccac92)",
+      "slots": [
+        {
+          "contentHash": "sha256:78e359ba",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#eb054041)",
+      "slots": [
+        {
+          "contentHash": "sha256:570d9105",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#eb2a065f)",
+      "slots": [
+        {
+          "contentHash": "sha256:23414930",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#eb6e1ae5)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c782b96",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#eb826176)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff1dd47f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#ec573f2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:04abf09f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#ee1ea869)",
+      "slots": [
+        {
+          "contentHash": "sha256:ffe4661d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#ee963934)",
+      "slots": [
+        {
+          "contentHash": "sha256:243045f7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#ef732048)",
+      "slots": [
+        {
+          "contentHash": "sha256:975210b8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#ef7f5a8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:45e56836",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f02bb8cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab0fd982",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f060a575)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc6d1254",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f265f410)",
+      "slots": [
+        {
+          "contentHash": "sha256:257764f7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f26e7dcb)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c84f1fb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f28e82de)",
+      "slots": [
+        {
+          "contentHash": "sha256:28143fdc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f2d3f196)",
+      "slots": [
+        {
+          "contentHash": "sha256:b68d19df",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f3fdbab8)",
+      "slots": [
+        {
+          "contentHash": "sha256:ba558a53",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f431f51e)",
+      "slots": [
+        {
+          "contentHash": "sha256:56ba4b83",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f4cd7d25)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c0b6221",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f61f7777)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb4a0ae4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f6a22280)",
+      "slots": [
+        {
+          "contentHash": "sha256:4251984d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f6ee57c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b172865",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f702a02f)",
+      "slots": [
+        {
+          "contentHash": "sha256:0314e924",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f71f3eb6)",
+      "slots": [
+        {
+          "contentHash": "sha256:58afee5c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f753f545)",
+      "slots": [
+        {
+          "contentHash": "sha256:08fd10c3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f7f29b12)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b23f552",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f7fbe26c)",
+      "slots": [
+        {
+          "contentHash": "sha256:248e3df8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f91e8864)",
+      "slots": [
+        {
+          "contentHash": "sha256:802befeb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#f93c7292)",
+      "slots": [
+        {
+          "contentHash": "sha256:d8b2cb82",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#fb0a537b)",
+      "slots": [
+        {
+          "contentHash": "sha256:82fcae0d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#fb4af5fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:078a8bab",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#fc82b495)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc158705",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#fc8631c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:e448ef71",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#fd45dbb7)",
+      "slots": [
+        {
+          "contentHash": "sha256:907a820b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#fd916ab0)",
+      "slots": [
+        {
+          "contentHash": "sha256:34f02250",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#fe05e70f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e20319fb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#fe238264)",
+      "slots": [
+        {
+          "contentHash": "sha256:39d259e8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#fe2df2fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:c08a18ff",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#fec2f6fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:06829336",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#ff533d25)",
+      "slots": [
+        {
+          "contentHash": "sha256:ccdc18ea",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#ff773d3d)",
+      "slots": [
+        {
+          "contentHash": "sha256:04ba7081",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"archive\",\"publish\",\"review\"],\"state\":{\"text\":\"Read the message and choose exactly one of: archive, review, p#ff7e19b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:c601a2e0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 432,
+    "declared_slots": 432,
+    "re_decides": 0
+  }
+}

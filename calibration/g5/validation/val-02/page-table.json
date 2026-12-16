@@ -1,0 +1,4337 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#01201bc2)",
+      "slots": [
+        {
+          "contentHash": "sha256:299bb1be",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#02932d5e)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ba02098",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#02bc94dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:61fb830a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#038e603b)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5cab367",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#04016bbd)",
+      "slots": [
+        {
+          "contentHash": "sha256:d50be480",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#041abbf6)",
+      "slots": [
+        {
+          "contentHash": "sha256:73f0c311",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#045327e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:0377a3e6",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#048f2e62)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9162da4",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#0494369e)",
+      "slots": [
+        {
+          "contentHash": "sha256:643f400f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#04974c63)",
+      "slots": [
+        {
+          "contentHash": "sha256:f61daa23",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#064f4dd3)",
+      "slots": [
+        {
+          "contentHash": "sha256:eef47854",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#06895c28)",
+      "slots": [
+        {
+          "contentHash": "sha256:caf30de5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#06a06121)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ae3a1b4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#06c7690f)",
+      "slots": [
+        {
+          "contentHash": "sha256:c13e2cbc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#0723fc0a)",
+      "slots": [
+        {
+          "contentHash": "sha256:84ed9789",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#0753fe72)",
+      "slots": [
+        {
+          "contentHash": "sha256:f6eddac8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#0799115a)",
+      "slots": [
+        {
+          "contentHash": "sha256:54f273f0",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#08f78912)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb102cd6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#099ed883)",
+      "slots": [
+        {
+          "contentHash": "sha256:a119df6a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#09c233d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:d21c8185",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#0a3afb61)",
+      "slots": [
+        {
+          "contentHash": "sha256:581f1cfb",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#0b6720c3)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a70fd70",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#0d8d074c)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca567ef9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#0dd9f15b)",
+      "slots": [
+        {
+          "contentHash": "sha256:06b6d516",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#10339e4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:026cf46f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#110aa97b)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#113cb7fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc7b29a9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#116fcd76)",
+      "slots": [
+        {
+          "contentHash": "sha256:90b71899",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#12152d31)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a4e7af3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#1521d57b)",
+      "slots": [
+        {
+          "contentHash": "sha256:c32bf6c8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#154a14ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:42a7ecbd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#1550adbc)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5c06e7f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#15940cdd)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb23a1e6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#16370b14)",
+      "slots": [
+        {
+          "contentHash": "sha256:555c99c5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#18102c1e)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac22292f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#18570c59)",
+      "slots": [
+        {
+          "contentHash": "sha256:0714aacb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#1923556e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8873d028",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#19cda3e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:59395f4a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#1a189ca8)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ac6cefe",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#1af327ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2bb0ce5",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#1b058d1a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d15dc01",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#1bb94e98)",
+      "slots": [
+        {
+          "contentHash": "sha256:073fffe6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#1c4eff18)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3807d0f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#1deb6f1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:45dfb0f1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#1dffdc80)",
+      "slots": [
+        {
+          "contentHash": "sha256:23794b4a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#1e8217fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:e910f5e6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#1ed52728)",
+      "slots": [
+        {
+          "contentHash": "sha256:90c551d3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#1ef3f6c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:813efc20",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#1fc28c96)",
+      "slots": [
+        {
+          "contentHash": "sha256:d88f0dd3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#20cf8357)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#21d77c7f)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e9328d2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#2275331a)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5bb2d5e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#22bc31a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:87849016",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#232bd2f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:12e7ac38",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#23e14e10)",
+      "slots": [
+        {
+          "contentHash": "sha256:ddef0add",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#23ed97e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:248c7c81",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#25c39b4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:4d50eeb5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#274051c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e8dec6f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#27fb440e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3869b2a2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#280fddd7)",
+      "slots": [
+        {
+          "contentHash": "sha256:e1ee8f7d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#286895b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:de3d1c7b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#28961b73)",
+      "slots": [
+        {
+          "contentHash": "sha256:354c563f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#28c05ed0)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f7bf632",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#28cffd04)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd77395b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#293d153f)",
+      "slots": [
+        {
+          "contentHash": "sha256:46b39aad",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#2a0a4dbe)",
+      "slots": [
+        {
+          "contentHash": "sha256:56f3d4a8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#2a16cfec)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b4beae5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#2a44ec33)",
+      "slots": [
+        {
+          "contentHash": "sha256:1cd58b86",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#2a7d1ea4)",
+      "slots": [
+        {
+          "contentHash": "sha256:10fcdaf6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#2bf418f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a628cd7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#2c42b8e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#2d135b60)",
+      "slots": [
+        {
+          "contentHash": "sha256:50d65d43",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#2d806c40)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c524cc6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#2d893090)",
+      "slots": [
+        {
+          "contentHash": "sha256:31366e00",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#2ea94c98)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9c6ef93",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#2ee688a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:e77a90b7",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#2f12dd9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:27c9dac5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#2f56305d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8a07069",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#3058bbf0)",
+      "slots": [
+        {
+          "contentHash": "sha256:edf837c5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#31c72da8)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8df4cf3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#3289defd)",
+      "slots": [
+        {
+          "contentHash": "sha256:162d176d",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#33284cac)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7ca16d8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#333863bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d4a9c15",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#33c96dee)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4c15031",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#33e0042e)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#351dfd9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:f68f6e4f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#35466bbb)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe80a37b",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#3552ae2f)",
+      "slots": [
+        {
+          "contentHash": "sha256:af34ed40",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#3609ea34)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#370713a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:5c043ddc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#372159b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:b105269e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#375101ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ca2c3d1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#37af8937)",
+      "slots": [
+        {
+          "contentHash": "sha256:6938dee1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#3892a904)",
+      "slots": [
+        {
+          "contentHash": "sha256:833aa8fc",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#38b0ad51)",
+      "slots": [
+        {
+          "contentHash": "sha256:53eb982c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#38e7bdc1)",
+      "slots": [
+        {
+          "contentHash": "sha256:72319d39",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#38f499ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#390fcf13)",
+      "slots": [
+        {
+          "contentHash": "sha256:5bf7ebd9",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#396624d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb1dbd49",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#3a1535ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ad1bba0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#3a8c14c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:0fe44913",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#3abd33ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:8175e0e5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#3aea507c)",
+      "slots": [
+        {
+          "contentHash": "sha256:56af1d0d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#3b424adf)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e8647a5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#3b58a7e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9e5e333",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#3ba85210)",
+      "slots": [
+        {
+          "contentHash": "sha256:be77ea1b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#3cac0980)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d79dde5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#3f0009bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0a77df8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#3f0b533a)",
+      "slots": [
+        {
+          "contentHash": "sha256:04384eb7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#3f3be396)",
+      "slots": [
+        {
+          "contentHash": "sha256:08a31116",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#4048ba0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed42006a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#404928bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd142547",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#42374aaa)",
+      "slots": [
+        {
+          "contentHash": "sha256:803e5753",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#424eb88c)",
+      "slots": [
+        {
+          "contentHash": "sha256:0682dc0e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#42d5be0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:9fa1151b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#445cbb0a)",
+      "slots": [
+        {
+          "contentHash": "sha256:406aec4a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#448c1263)",
+      "slots": [
+        {
+          "contentHash": "sha256:d661f994",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#449598cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1d79cb1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#44b65d22)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f39736e",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#45092f48)",
+      "slots": [
+        {
+          "contentHash": "sha256:ba638066",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#45904b81)",
+      "slots": [
+        {
+          "contentHash": "sha256:36ecd8a9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#461f77ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b23690d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#465edc44)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc1b8139",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#47b66f88)",
+      "slots": [
+        {
+          "contentHash": "sha256:930d70df",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#48e911c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc1e837c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#498a9af1)",
+      "slots": [
+        {
+          "contentHash": "sha256:14befb78",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#4a7037c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:86d02c91",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#4acb7bb9)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f4112b1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#4b57de01)",
+      "slots": [
+        {
+          "contentHash": "sha256:f329fbc5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#4bd2b5e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0751064",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#4cad60ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ef27671",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#4d5f1bc9)",
+      "slots": [
+        {
+          "contentHash": "sha256:1cc9e8d7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#4e5d338a)",
+      "slots": [
+        {
+          "contentHash": "sha256:807f5d29",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#4e7e9bb7)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4dd5fec",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#4eb11cd5)",
+      "slots": [
+        {
+          "contentHash": "sha256:03cb504d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#4ecff575)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a4afa71",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#504c3f01)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ece8f84",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#51aa3591)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#51b64a26)",
+      "slots": [
+        {
+          "contentHash": "sha256:5c6a2705",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#52018d74)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e2d643c",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#5224b4fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#536d54d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:4302a22d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#5475fb73)",
+      "slots": [
+        {
+          "contentHash": "sha256:c29790cc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#547fe533)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9ce8745",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#550397a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:4175813c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#5636e0f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad03b076",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#5661291d)",
+      "slots": [
+        {
+          "contentHash": "sha256:60ba4133",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#56d31abf)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca5df461",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#57aeb006)",
+      "slots": [
+        {
+          "contentHash": "sha256:62690ada",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#580c41d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec2c10f5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#580c7bfe)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ca58399",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#5882d448)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ffd9125",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#58f39133)",
+      "slots": [
+        {
+          "contentHash": "sha256:96fe8e27",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#5a309d15)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#5aa42654)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6f87216",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#5b164958)",
+      "slots": [
+        {
+          "contentHash": "sha256:d8a72fdc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#5b644784)",
+      "slots": [
+        {
+          "contentHash": "sha256:84a6530b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#5c83d07c)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad070b9a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#5caddc1a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8cd142db",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#5d49d90e)",
+      "slots": [
+        {
+          "contentHash": "sha256:c8131a09",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#5d68d83a)",
+      "slots": [
+        {
+          "contentHash": "sha256:77bcb697",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#5d707680)",
+      "slots": [
+        {
+          "contentHash": "sha256:5798d455",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#5da8627b)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#5e31a1b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4679853",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#603564ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:75a64e12",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#60454070)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#6063e415)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b49fa30",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#60772659)",
+      "slots": [
+        {
+          "contentHash": "sha256:ebbfe350",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#6288d777)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f81c462",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#62be839d)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd93fc7e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#62e2bb04)",
+      "slots": [
+        {
+          "contentHash": "sha256:d78554af",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#63f47f3a)",
+      "slots": [
+        {
+          "contentHash": "sha256:0d613ba5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#64f37615)",
+      "slots": [
+        {
+          "contentHash": "sha256:3bab8e9a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#6570a491)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9011d21",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#65ae6085)",
+      "slots": [
+        {
+          "contentHash": "sha256:54c53947",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#6723a594)",
+      "slots": [
+        {
+          "contentHash": "sha256:6dae0c01",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#67f3f98b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d6c2a58",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#68ca40bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#69b3252d)",
+      "slots": [
+        {
+          "contentHash": "sha256:e514034f",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#69d9dd9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:1485560d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#6a3249f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d1e8792",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#6abe30d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7436295",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#6ad5598f)",
+      "slots": [
+        {
+          "contentHash": "sha256:0665fea8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#6ba82795)",
+      "slots": [
+        {
+          "contentHash": "sha256:c2b0a3a3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#6c9db7ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:b24f8b97",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#6cc618a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:63bd2bbd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#6cfac991)",
+      "slots": [
+        {
+          "contentHash": "sha256:56d084c6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#6e6f3617)",
+      "slots": [
+        {
+          "contentHash": "sha256:e096074a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#6ff0965c)",
+      "slots": [
+        {
+          "contentHash": "sha256:b99be2cf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#70d19a71)",
+      "slots": [
+        {
+          "contentHash": "sha256:a573958d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#711bd573)",
+      "slots": [
+        {
+          "contentHash": "sha256:4fb84b37",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#7170bf89)",
+      "slots": [
+        {
+          "contentHash": "sha256:830c5028",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#72494736)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d59a35f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#72bbeacf)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae645356",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#72d17145)",
+      "slots": [
+        {
+          "contentHash": "sha256:13fa95e5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#7356c5e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:5cf0bdd8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#735a1768)",
+      "slots": [
+        {
+          "contentHash": "sha256:a7214805",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#73799266)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ba0a321",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#73a1305f)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4dcde44",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#753b83f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:3687953f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#76282040)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2d0e327",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#7709d360)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c0cca8e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#774b63c0)",
+      "slots": [
+        {
+          "contentHash": "sha256:510500d8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#77514ce3)",
+      "slots": [
+        {
+          "contentHash": "sha256:a350148b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#78a1b0cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d671996",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#78c45553)",
+      "slots": [
+        {
+          "contentHash": "sha256:efdaf0b5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#790f63a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:7dbe0284",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#79b2e697)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#7a514a22)",
+      "slots": [
+        {
+          "contentHash": "sha256:321c8fb4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#7a5ae02b)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e8572c7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#7db518d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd432c43",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#7e5c7955)",
+      "slots": [
+        {
+          "contentHash": "sha256:89f3603e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#7f4f91b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:244732cd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#8048d86a)",
+      "slots": [
+        {
+          "contentHash": "sha256:727390a5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#809b9ede)",
+      "slots": [
+        {
+          "contentHash": "sha256:74064bb2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#81f6d36d)",
+      "slots": [
+        {
+          "contentHash": "sha256:23e7253a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#8218275e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f6375d00",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#836b2af9)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3db3683",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#83c2d5a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c947a9e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#83d26a51)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ddc7a24",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#84939f63)",
+      "slots": [
+        {
+          "contentHash": "sha256:3267a719",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#84eba07d)",
+      "slots": [
+        {
+          "contentHash": "sha256:db61bd2b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#853a70fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ec2c616",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#85b5e57c)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c8a7fb5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#86084707)",
+      "slots": [
+        {
+          "contentHash": "sha256:97fa5639",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#8674b101)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e14478d",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#8a6b9a31)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#8a968a7d)",
+      "slots": [
+        {
+          "contentHash": "sha256:62c10dae",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#8af410b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:5772eaf1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#8af4378b)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2c38fe8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#8bf4e2cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6d6342a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#8c02b8f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a2cd50a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#8c09275a)",
+      "slots": [
+        {
+          "contentHash": "sha256:82553a94",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#8c44c745)",
+      "slots": [
+        {
+          "contentHash": "sha256:e379f114",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#8d3b0c11)",
+      "slots": [
+        {
+          "contentHash": "sha256:d70e2458",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#8dbd68fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:7640fc16",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#8f41557f)",
+      "slots": [
+        {
+          "contentHash": "sha256:7bd7e8b8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#8f66be11)",
+      "slots": [
+        {
+          "contentHash": "sha256:504a2632",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#8f9b0486)",
+      "slots": [
+        {
+          "contentHash": "sha256:5dcf25bd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#8fa77c32)",
+      "slots": [
+        {
+          "contentHash": "sha256:647ce92e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#90f46273)",
+      "slots": [
+        {
+          "contentHash": "sha256:14e8ff0a",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#91560b3d)",
+      "slots": [
+        {
+          "contentHash": "sha256:09ff007b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#9157817f)",
+      "slots": [
+        {
+          "contentHash": "sha256:daf92a31",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#92872739)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#92e48162)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#931b4d84)",
+      "slots": [
+        {
+          "contentHash": "sha256:65761b93",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#94c07f48)",
+      "slots": [
+        {
+          "contentHash": "sha256:0781e613",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#958e6b50)",
+      "slots": [
+        {
+          "contentHash": "sha256:97271514",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#95ee714f)",
+      "slots": [
+        {
+          "contentHash": "sha256:832a43fb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#9647a06a)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#96961854)",
+      "slots": [
+        {
+          "contentHash": "sha256:8cb25c33",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#976ae12b)",
+      "slots": [
+        {
+          "contentHash": "sha256:1809f8e8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#97cab638)",
+      "slots": [
+        {
+          "contentHash": "sha256:b016e765",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#97ea9bf5)",
+      "slots": [
+        {
+          "contentHash": "sha256:e429a1cb",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#9900c6bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:479dfdac",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#9a349b80)",
+      "slots": [
+        {
+          "contentHash": "sha256:fdcb3d0c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#9a70ec79)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3114ed4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#9af9bfab)",
+      "slots": [
+        {
+          "contentHash": "sha256:709ebdf8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#9baafa0c)",
+      "slots": [
+        {
+          "contentHash": "sha256:dfbf8a09",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#9c4b51c7)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8be6ddd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#9ed0825a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e3d8b64",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#9f795778)",
+      "slots": [
+        {
+          "contentHash": "sha256:15edd0bf",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#a051a193)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2cb8072",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#a42e15cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:dca39a3c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#a42f2415)",
+      "slots": [
+        {
+          "contentHash": "sha256:35a207b0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#a449f063)",
+      "slots": [
+        {
+          "contentHash": "sha256:329e8d85",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#a44c0e6d)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e5d90f0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#a49bf946)",
+      "slots": [
+        {
+          "contentHash": "sha256:17dfa6c2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#a4a7a0e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:65788efe",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#a4cc7ff6)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#a53e7411)",
+      "slots": [
+        {
+          "contentHash": "sha256:c61ea07b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#a57aa71f)",
+      "slots": [
+        {
+          "contentHash": "sha256:43233f16",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#a58f55bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd1c2a5e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#a61d596c)",
+      "slots": [
+        {
+          "contentHash": "sha256:b13cc1f2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#a8f4948e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f353eba3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#a9b18174)",
+      "slots": [
+        {
+          "contentHash": "sha256:42b67926",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#a9b4cb91)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2c197d4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#aa78b436)",
+      "slots": [
+        {
+          "contentHash": "sha256:08ab9cea",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#ab68b3e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4faa533",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#ac7fda41)",
+      "slots": [
+        {
+          "contentHash": "sha256:703d2c60",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#ad435c4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:37b343c7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#ad7356b1)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3f9fdd1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#ae1434a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:4af1cbbc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#ae2a908e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d6d449f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#ae4533bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8f1dd0b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#ae9cc28e)",
+      "slots": [
+        {
+          "contentHash": "sha256:5adf2843",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#af5e414b)",
+      "slots": [
+        {
+          "contentHash": "sha256:71859748",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#aff1d167)",
+      "slots": [
+        {
+          "contentHash": "sha256:60e1a6dc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b01b29c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:73ec5b4c",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b1132436)",
+      "slots": [
+        {
+          "contentHash": "sha256:20078bb5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b1242eda)",
+      "slots": [
+        {
+          "contentHash": "sha256:422972f4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b202c244)",
+      "slots": [
+        {
+          "contentHash": "sha256:189e4dc3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b222f911)",
+      "slots": [
+        {
+          "contentHash": "sha256:24506b84",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b2a5df24)",
+      "slots": [
+        {
+          "contentHash": "sha256:70fc26fd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b33102e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:fdfaa419",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b382b363)",
+      "slots": [
+        {
+          "contentHash": "sha256:cff8094b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b3edf6b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:53606751",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b538dc11)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7bc2df6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b659d0d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:637924b0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b6706664)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5ca123b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b6ff0be7)",
+      "slots": [
+        {
+          "contentHash": "sha256:54a74812",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b77ef4b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:b23da14e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b79573c1)",
+      "slots": [
+        {
+          "contentHash": "sha256:74791809",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b797f177)",
+      "slots": [
+        {
+          "contentHash": "sha256:780f39ad",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b7bcaf2c)",
+      "slots": [
+        {
+          "contentHash": "sha256:0cb78091",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b828da05)",
+      "slots": [
+        {
+          "contentHash": "sha256:072cbeb0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b8765181)",
+      "slots": [
+        {
+          "contentHash": "sha256:70bd9cc7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b89c2583)",
+      "slots": [
+        {
+          "contentHash": "sha256:17b4434e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b8b081b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8db6f51",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b8f34862)",
+      "slots": [
+        {
+          "contentHash": "sha256:5c6c3170",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b9e1cbec)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b2109a6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#b9ec77a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:783de282",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#bb4b3741)",
+      "slots": [
+        {
+          "contentHash": "sha256:da9d6ddf",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#bb5fe624)",
+      "slots": [
+        {
+          "contentHash": "sha256:47ae306c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#bba6d9ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:39ff98e8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#bc4ae8cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:61ac6640",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#bc55f976)",
+      "slots": [
+        {
+          "contentHash": "sha256:d2576f7f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#bde56d86)",
+      "slots": [
+        {
+          "contentHash": "sha256:e493a6fc",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#bf2b0fa5)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e42e5dd",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#bf39fc77)",
+      "slots": [
+        {
+          "contentHash": "sha256:d03b4af1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#bfd110a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc486cb5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c0233a79)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9dfdf6d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c03d5682)",
+      "slots": [
+        {
+          "contentHash": "sha256:b21baddf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c04e476d)",
+      "slots": [
+        {
+          "contentHash": "sha256:6d316a30",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c0787c3f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d8eea096",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c0a07fa0)",
+      "slots": [
+        {
+          "contentHash": "sha256:4d82c6ea",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c0bc5f5b)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3709060",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c1058667)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca457627",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c1df9799)",
+      "slots": [
+        {
+          "contentHash": "sha256:673630c0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c2912865)",
+      "slots": [
+        {
+          "contentHash": "sha256:b543fbc6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c29831f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:16bf57cf",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c2f0d04f)",
+      "slots": [
+        {
+          "contentHash": "sha256:8152c909",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c347bb43)",
+      "slots": [
+        {
+          "contentHash": "sha256:45f0811d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c4060af3)",
+      "slots": [
+        {
+          "contentHash": "sha256:9cb5f638",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c46093ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:24eeacc3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c4b094d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:cdfb9c89",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c4df6332)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f23a313",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c51630fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:a800f418",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c549b1b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:abf38522",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c5650669)",
+      "slots": [
+        {
+          "contentHash": "sha256:228346c2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c6fd0b7d)",
+      "slots": [
+        {
+          "contentHash": "sha256:edf23a31",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c7cbcd40)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2059a7b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c8f18fd3)",
+      "slots": [
+        {
+          "contentHash": "sha256:2774f604",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c90da8c0)",
+      "slots": [
+        {
+          "contentHash": "sha256:225dbe91",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c9999caf)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2e039f0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#c9f6cc77)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b9df85f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#caae0f0a)",
+      "slots": [
+        {
+          "contentHash": "sha256:0fb16dda",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#cac61a60)",
+      "slots": [
+        {
+          "contentHash": "sha256:d09edf97",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#cc77b940)",
+      "slots": [
+        {
+          "contentHash": "sha256:7937277d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#cd07b8ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:a1757a3a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#cd20160e)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#cd3fb05f)",
+      "slots": [
+        {
+          "contentHash": "sha256:66e22225",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#cd563d1b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab3b3615",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#cd5bad16)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd74c097",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#cd603e17)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9a03c8e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#cea3ece3)",
+      "slots": [
+        {
+          "contentHash": "sha256:22b3f53e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#cec2c51a)",
+      "slots": [
+        {
+          "contentHash": "sha256:eeb8fa0a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#d0495174)",
+      "slots": [
+        {
+          "contentHash": "sha256:796da05d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#d104e94b)",
+      "slots": [
+        {
+          "contentHash": "sha256:2fa78179",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#d18ec56e)",
+      "slots": [
+        {
+          "contentHash": "sha256:69cdfe3b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#d271f610)",
+      "slots": [
+        {
+          "contentHash": "sha256:4852827d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#d318a9bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc9f03df",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#d48e9f90)",
+      "slots": [
+        {
+          "contentHash": "sha256:40a46939",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#d4c19176)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e4364a4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#d4d0fcb5)",
+      "slots": [
+        {
+          "contentHash": "sha256:af3641b4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#d54a91ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:a201ade7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#d5ac7e53)",
+      "slots": [
+        {
+          "contentHash": "sha256:01c51388",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#d65096de)",
+      "slots": [
+        {
+          "contentHash": "sha256:940f2d1f",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#d6f82a48)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c03b605",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#d71e5d18)",
+      "slots": [
+        {
+          "contentHash": "sha256:45539b22",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#d7ff97ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:a289064b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#d80c914b)",
+      "slots": [
+        {
+          "contentHash": "sha256:a9468d6b",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#da4728f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:63aa5597",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#daafe141)",
+      "slots": [
+        {
+          "contentHash": "sha256:408ece64",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#dbb94db7)",
+      "slots": [
+        {
+          "contentHash": "sha256:c530f4da",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#dd06fead)",
+      "slots": [
+        {
+          "contentHash": "sha256:891aa0fe",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#dfc38b10)",
+      "slots": [
+        {
+          "contentHash": "sha256:d26b85b1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#e0281d92)",
+      "slots": [
+        {
+          "contentHash": "sha256:c8d2f31e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#e0a6b63e)",
+      "slots": [
+        {
+          "contentHash": "sha256:e51a4b3d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#e0ea721c)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb660e79",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#e12132ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:b25ee98e",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#e1ad170b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ef5de9e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#e1e5e437)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1d5594b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#e1fa3928)",
+      "slots": [
+        {
+          "contentHash": "sha256:701c04cc",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#e28db5ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:172ca8e2",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#e34c2017)",
+      "slots": [
+        {
+          "contentHash": "sha256:6343816d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#e34c26a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:82ce675a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#e40c69f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:18704b5e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#e715eeac)",
+      "slots": [
+        {
+          "contentHash": "sha256:d28fb4a9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#e73ca932)",
+      "slots": [
+        {
+          "contentHash": "sha256:88439714",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#e7a4f8c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:38549b39",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#e7f3d64d)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe771e62",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#e9f95c7b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d85788c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#eb8f1cb5)",
+      "slots": [
+        {
+          "contentHash": "sha256:9fbe55a5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#ec4a874f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e83934fa",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#ecf66f38)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a31346a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#ed897e98)",
+      "slots": [
+        {
+          "contentHash": "sha256:81ca1868",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#edbe8156)",
+      "slots": [
+        {
+          "contentHash": "sha256:d32e0858",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#edda3c6c)",
+      "slots": [
+        {
+          "contentHash": "sha256:c6a988a9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#ee54861b)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ad3d67c",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#ee57aaa9)",
+      "slots": [
+        {
+          "contentHash": "sha256:72946327",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#ee86ef0e)",
+      "slots": [
+        {
+          "contentHash": "sha256:1bfbffdb",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#efbeba45)",
+      "slots": [
+        {
+          "contentHash": "sha256:153f0308",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#f028f2bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9320840",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#f21c013d)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#f29f9074)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#f2f276f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:c72cb829",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#f327e084)",
+      "slots": [
+        {
+          "contentHash": "sha256:ded0f2c2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#f344b1da)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6aa6e23",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#f399ffe1)",
+      "slots": [
+        {
+          "contentHash": "sha256:efc98513",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#f3c9b3b1)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d5ca575",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#f4496880)",
+      "slots": [
+        {
+          "contentHash": "sha256:90195cc6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#f57ec6ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:e15f0b0f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#f6983d49)",
+      "slots": [
+        {
+          "contentHash": "sha256:a35d19d0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#f6fd12a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b95e757",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#f73d3295)",
+      "slots": [
+        {
+          "contentHash": "sha256:df222464",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#f78e96af)",
+      "slots": [
+        {
+          "contentHash": "sha256:9765f341",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#f9177088)",
+      "slots": [
+        {
+          "contentHash": "sha256:14b510c9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#f91b35a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:7eff32e6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#fa5c807a)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2e46b65",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#faa71e99)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c993f62",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#fb1cf73c)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c4a1b91",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#fb642adc)",
+      "slots": [
+        {
+          "contentHash": "sha256:b5c7e481",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#fbf07f0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb6c0408",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#fc0f5314)",
+      "slots": [
+        {
+          "contentHash": "sha256:c88fcd93",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#fc27e98d)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0bcae7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#fc8e0872)",
+      "slots": [
+        {
+          "contentHash": "sha256:40030445",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#fd025841)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b15c7a4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#fd1073c1)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b90a5d4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#feb391a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:c125aca9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#ff42f902)",
+      "slots": [
+        {
+          "contentHash": "sha256:69a181aa",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"fund\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, amend, refuse.\\nE#ffe29f89)",
+      "slots": [
+        {
+          "contentHash": "sha256:918e2e35",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 432,
+    "declared_slots": 432,
+    "re_decides": 0
+  }
+}
