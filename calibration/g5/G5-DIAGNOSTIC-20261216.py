@@ -19,6 +19,7 @@ import sys
 U = pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(U / "spec"))
 from calibration_tools import brier, ece, isotonic_apply, isotonic_fit  # noqa: E402
+import g5_eval as g5ev  # noqa: E402  (read-only reuse of the frozen evaluator's bootstrap/rule)
 
 manifest = json.loads((U / "calibration/g5/manifest.json").read_text())
 verdict = json.loads((U / "calibration/g5/verdict.json").read_text())
@@ -146,3 +147,96 @@ for sid in ("test-04", "test-06"):
         print(f"    map(0.5)={isotonic_apply(PTS, 0.5):.4f}, raw brier contrib="
               f"{sum((0.5-y[i])**2 for i in c05)/len(t):.4f}, "
               f"artifact contrib={sum((isotonic_apply(PTS,0.5)-y[i])**2 for i in c05)/len(t):.4f}")
+
+
+def set_arrays(e):
+    corpus = {r["id"]: r for r in load(e["corpus"]["path"])}
+    raw = load(e["raw"]["path"])
+    held = [r for r in raw if corpus.get(r["id"], {}).get("split") == "test"]
+    fit = [r for r in raw if corpus.get(r["id"], {}).get("split") == "train"]
+    y = [1.0 if r["correct"] else 0.0 for r in held]
+    t = [top(r) for r in held]
+    a = [isotonic_apply(PTS, x) for x in t]
+    sm = json.loads((U / e["split"]["path"]).read_text())
+    ti = cross_fit(fit, held, sm["per_set_seed"])
+    return y, t, a, ti
+
+
+print("\nExploratory lambda grid (same rule: primary Brier; paired within-set + cluster-set "
+      "bootstrap n=2000 seed=42):")
+g5_data = {e["id"]: set_arrays(e) for e in manifest["test"]}
+for lam in g5ev.LAMBDA_GRID:
+    ti_points, raw_cis = [], []
+    raw_fail = []
+    for e in manifest["test"]:
+        sid = e["id"]
+        y, t, a, ti = g5_data[sid]
+        conf = [lam * aa + (1.0 - lam) * tt for aa, tt in zip(a, t)]
+        ti_points.append(brier(conf, y) - brier(ti, y))
+        raw_ci = g5ev.percentile_ci(g5ev.paired_bootstrap(t, y, conf, y, brier))
+        raw_cis.append(raw_ci)
+        if raw_ci[0] > g5ev.MARGIN:
+            raw_fail.append(f"{sid} raw-CI-lo {raw_ci[0]:+.4f}")
+    agg_ci = g5ev.percentile_ci(g5ev.cluster_bootstrap(ti_points))
+    lam_verdict = g5ev.verdict_candidate(agg_ci, ti_points, raw_cis, True, len(ti_points))
+    triggers = []
+    if agg_ci[0] > g5ev.MARGIN:
+        triggers.append("aggregate CI lower > +0.02")
+    if raw_fail:
+        triggers.append("per-set " + ", ".join(raw_fail))
+    print(f"  lambda={lam:.1f} agg d(S,T_i) {sum(ti_points)/len(ti_points):+.4f} "
+          f"[{agg_ci[0]:+.4f},{agg_ci[1]:+.4f}] -> {lam_verdict}"
+          + (f" | FAIL trigger: {'; '.join(triggers)}" if triggers else " | no FAIL trigger"))
+
+print("\nExploratory what-if dropping the two key-colliding sets (NOT permitted post hoc):")
+subset = [e for e in manifest["test"] if e["id"] not in ("test-04", "test-06")]
+lam_pinned = verdict["constants"]["lambda_shrunk"]
+ti_points, raw_cis = [], []
+for e in subset:
+    sid = e["id"]
+    y, t, a, ti = g5_data[sid]
+    conf = [lam_pinned * aa + (1.0 - lam_pinned) * tt for aa, tt in zip(a, t)]
+    dti = brier(conf, y) - brier(ti, y)
+    raw_ci = g5ev.percentile_ci(g5ev.paired_bootstrap(t, y, conf, y, brier))
+    ti_points.append(dti)
+    raw_cis.append(raw_ci)
+    print(f"  {sid}: d(S,T_i) {dti:+.4f}  d(S,raw) {brier(conf, y)-brier(t, y):+.4f} "
+          f"CI [{raw_ci[0]:+.4f},{raw_ci[1]:+.4f}]")
+agg_ci = g5ev.percentile_ci(g5ev.cluster_bootstrap(ti_points))
+subset_verdict = g5ev.verdict_candidate(agg_ci, ti_points, raw_cis, True, len(subset))
+print(f"  six sets: mean d(S,T_i) {sum(ti_points)/len(ti_points):+.4f} "
+      f"[{agg_ci[0]:+.4f},{agg_ci[1]:+.4f}] max per-set d(S,T_i) {max(ti_points):+.4f} "
+      f"-> {subset_verdict}")
+
+print("\nFirst-character collision audit (G3/G4/G5 held-out rows, read-only):")
+for exp, base in (("g3", "calibration/g3"), ("g4", "calibration/g4"), ("g5", "calibration/g5")):
+    em = json.loads((U / base / "manifest.json").read_text())
+    ev = json.loads((U / base / "verdict.json").read_text())
+    vby = {s["id"]: s for s in ev["sets"]}
+    arm = ev.get("headline_candidate") or "A"
+    for e in (em.get("test") or em.get("sets") or []):
+        labs = e["labels"]
+        by_init = {}
+        for lab in labs:
+            by_init.setdefault(lab[:1], []).append(lab)
+        shared = {c: ls for c, ls in by_init.items() if len(ls) > 1}
+        if not shared:
+            continue
+        corpus = {r["id"]: r for r in load(e["corpus"]["path"])}
+        raw = load(e["raw"]["path"])
+        held = [r for r in raw if corpus.get(r["id"], {}).get("split") == "test"]
+        coll = [r for r in held
+                if len(by_init.get((r["record"].get("key") or "")[:1], [])) > 1]
+        c05 = [r for r in coll if abs(top(r) - 0.5) < 0.01]
+        sw05 = [r for r in held if abs(top(r) - 0.5) < 0.01]
+        acc = sum(1 for r in coll if r["correct"]) / len(coll) if coll else float("nan")
+        vs = vby[e["id"]]
+        d = (vs["candidates"][arm] if "candidates" in vs else vs)
+        ti = d["delta_vs_t_i"]["brier"]
+        rw = d["delta_vs_raw"]["brier"]
+        labels_txt = "/".join(f"{'+'.join(ls)}({c})" for c, ls in shared.items())
+        print(f"  {exp} {e['id']} [{labels_txt}] held={len(held)} "
+              f"key-colliding={len(coll)} top=0.5-in-collision={len(c05)} "
+              f"top=0.5-setwide={len(sw05)} acc@collision={acc:.4f} | arm {arm} "
+              f"dBrier vs T_i {ti['delta']:+.4f} [{ti['ci95'][0]:+.4f},{ti['ci95'][1]:+.4f}] "
+              f"vs raw {rw['delta']:+.4f} [{rw['ci95'][0]:+.4f},{rw['ci95'][1]:+.4f}]")

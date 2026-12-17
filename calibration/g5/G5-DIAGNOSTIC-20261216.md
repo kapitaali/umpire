@@ -20,7 +20,8 @@ script `calibration/g5/G5-DIAGNOSTIC-20261216.py`, output
    first-character choice point is attributed to **every** label sharing that first character,
    **split evenly**. So on those two sets every held-out row whose chosen key begins with the
    shared character gets the two labels exactly equal (e.g. `major=minor=0.4999999983`);
-   115/144 rows on test-04 and 87/144 on test-06 are affected (107 and 85 at top≈0.5).
+   115/144 rows on test-04 and 87/144 rows on test-06 have a key-colliding initial (107 and 84
+   of those at top≈0.5; test-06 has 85 top≈0.5 rows set-wide, one with a non-colliding key).
    That is the documented M1 limitation in `harness/gbnf.py` ("probability attribution when
    two labels share a first-character run").
 3. The support-fit isotonic map (`cal-v1`) was fitted on `corpus-v2` labels
@@ -77,7 +78,8 @@ colliding labels are always exactly equal by construction.)
   λ=0.0 agg CI [+0.0285,+0.0879] FAIL (aggregate lower bound > +0.02);
   λ=0.1 +0.0253 / FAIL (aggregate); λ=0.2 +0.0222 / FAIL (aggregate and raw guard);
   λ=0.3..1.0 / FAIL (per-set raw guard on test-04/06 fires; Δ-vs-raw lower bounds reach
-  +0.035 at λ=0.3 and +0.19 at λ=1.0). So no post-hoc λ would have passed this corpus, and
+  +0.035 on test-04 / +0.040 on test-06 at λ=0.3 and +0.19 at λ=1.0). So no post-hoc λ would
+  have passed this corpus, and
   even raw (λ=0, S≡F) fails the aggregate lower-bound condition against T_i (+0.0285).
 
 ## 4. What-if the two collision sets were screened out (exploratory only; not permitted post hoc)
@@ -95,10 +97,17 @@ not PASS. So removing the artifact does not manufacture a PASS on these 8 sets.
 | G4 | test-04 | `respond_today`/`respond_later` (`r`) | 112/144 (106 at 0.5) | 0.607 | guard breach (+0.0543) |
 | G4 | test-08 | `book_flight`/`book_hotel` (`b`) | 96/144 (96 at 0.5) | 1.000 | guard breach (+0.2400) |
 | G5 | test-04 | `major`/`minor` (`m`) | 115/144 (107 at 0.5) | 0.739 | FAIL guard (+0.2370) |
-| G5 | test-06 | `change`/`compensate` (`c`) | 87/144 (85 at 0.5) | 0.966 | FAIL guard (+0.2344) |
+| G5 | test-06 | `change`/`compensate` (`c`) | 87/144 (84 at 0.5) | 0.966 | FAIL guard (+0.2344) |
 
 (G4 `test-06` acc 0.472 with no collision is a separate near-chance-set failure; the collision
 pattern accounts for the largest guard breaches across all three experiments.)
+
+The outcome numbers are point Brier deltas for each experiment's reported arm: G3 `g3-03`
+artifact Δvs T_i +0.4485 (CI [+0.3904,+0.5062]); G4 headline D Δvs T_i +0.0543
+[+0.0361,+0.0706] (test-04) and +0.2400 [+0.2125,+0.2675] (test-08); G5 headline S Δvs raw
++0.2370 [+0.1908,+0.2803] (test-04) and +0.2344 [+0.1883,+0.2774] (test-06), where the FAIL
+trigger is the per-set raw CI lower > +0.02. The script prints both deltas and CIs for every
+colliding set.
 
 ## 6. Reading and implications (no verdict changes; owner decides any next card)
 
@@ -123,7 +132,6 @@ pattern accounts for the largest guard breaches across all three experiments.)
   no model calls; bootstrap conventions match the frozen evaluator (n=2000, seed=42;
   cluster over sets) except where marked "exploratory".
 - Repro: `python3 calibration/g5/G5-DIAGNOSTIC-20261216.py` (read-only; prints map transitions,
-  per-set table, decomposition, band accuracy). `calibration/g5/g5diag-out.txt` is its output.
-  Lambda counterfactual and
-  G3/G4/G5 collision checks were run as ad-hoc read-only snippets in the same session; all
-  numbers quoted above are reproduced from committed files only.
+  per-set table, decomposition, band accuracy, λ-grid counterfactual, six-set what-if, and
+  G3/G4/G5 collision audit). `calibration/g5/g5diag-out.txt` is its output. All numbers quoted
+  above are reproduced by that single command from committed files.

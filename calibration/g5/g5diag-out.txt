@@ -46,3 +46,32 @@ For the two failing sets, accuracy by raw top band (mapping region):
   test-06 map->1.0 (>=0.9999)          n= 44 acc=1.000 meanA=0.933
   test-06 top=0.5 rows n=85 acc=0.953
     map(0.5)=0.1667, raw brier contrib=0.1476, artifact contrib=0.3914
+
+Exploratory lambda grid (same rule: primary Brier; paired within-set + cluster-set bootstrap n=2000 seed=42):
+  lambda=0.0 agg d(S,T_i) +0.0577 [+0.0285,+0.0879] -> FAIL | FAIL trigger: aggregate CI lower > +0.02
+  lambda=0.1 agg d(S,T_i) +0.0566 [+0.0253,+0.0900] -> FAIL | FAIL trigger: aggregate CI lower > +0.02
+  lambda=0.2 agg d(S,T_i) +0.0564 [+0.0222,+0.0951] -> FAIL | FAIL trigger: aggregate CI lower > +0.02; per-set test-04 raw-CI-lo +0.0213, test-06 raw-CI-lo +0.0253
+  lambda=0.3 agg d(S,T_i) +0.0573 [+0.0187,+0.1015] -> FAIL | FAIL trigger: per-set test-04 raw-CI-lo +0.0351, test-06 raw-CI-lo +0.0403
+  lambda=0.4 agg d(S,T_i) +0.0592 [+0.0157,+0.1106] -> FAIL | FAIL trigger: per-set test-04 raw-CI-lo +0.0510, test-06 raw-CI-lo +0.0568
+  lambda=0.5 agg d(S,T_i) +0.0620 [+0.0126,+0.1217] -> FAIL | FAIL trigger: per-set test-04 raw-CI-lo +0.0689, test-06 raw-CI-lo +0.0749
+  lambda=0.6 agg d(S,T_i) +0.0659 [+0.0100,+0.1354] -> FAIL | FAIL trigger: per-set test-04 raw-CI-lo +0.0889, test-06 raw-CI-lo +0.0946
+  lambda=0.7 agg d(S,T_i) +0.0708 [+0.0083,+0.1475] -> FAIL | FAIL trigger: per-set test-04 raw-CI-lo +0.1111, test-06 raw-CI-lo +0.1158
+  lambda=0.8 agg d(S,T_i) +0.0767 [+0.0086,+0.1634] -> FAIL | FAIL trigger: per-set test-04 raw-CI-lo +0.1356, test-06 raw-CI-lo +0.1386
+  lambda=0.9 agg d(S,T_i) +0.0835 [+0.0072,+0.1785] -> FAIL | FAIL trigger: per-set test-04 raw-CI-lo +0.1621, test-06 raw-CI-lo +0.1626
+  lambda=1.0 agg d(S,T_i) +0.0914 [+0.0071,+0.1994] -> FAIL | FAIL trigger: per-set test-04 raw-CI-lo +0.1908, test-06 raw-CI-lo +0.1883
+
+Exploratory what-if dropping the two key-colliding sets (NOT permitted post hoc):
+  test-01: d(S,T_i) +0.0115  d(S,raw) +0.0082 CI [-0.0121,+0.0260]
+  test-02: d(S,T_i) +0.0016  d(S,raw) -0.0538 CI [-0.0899,-0.0204]
+  test-03: d(S,T_i) +0.0005  d(S,raw) -0.0663 CI [-0.1049,-0.0318]
+  test-05: d(S,T_i) +0.0056  d(S,raw) -0.0125 CI [-0.0435,+0.0130]
+  test-07: d(S,T_i) +0.0127  d(S,raw) +0.0095 CI [-0.0159,+0.0323]
+  test-08: d(S,T_i) +0.0276  d(S,raw) -0.0868 CI [-0.1234,-0.0534]
+  six sets: mean d(S,T_i) +0.0099 [+0.0033,+0.0179] max per-set d(S,T_i) +0.0276 -> INCONCLUSIVE
+
+First-character collision audit (G3/G4/G5 held-out rows, read-only):
+  g3 g3-03 [policy+procedure(p)] held=144 key-colliding=105 top=0.5-in-collision=102 top=0.5-setwide=102 acc@collision=0.9048 | arm A dBrier vs T_i +0.4485 [+0.3904,+0.5062] vs raw +0.2931 [+0.2567,+0.3281]
+  g4 test-04 [respond_today+respond_later(r)] held=144 key-colliding=112 top=0.5-in-collision=106 top=0.5-setwide=106 acc@collision=0.6071 | arm D dBrier vs T_i +0.0543 [+0.0361,+0.0706] vs raw +0.0271 [+0.0126,+0.0408]
+  g4 test-08 [book_flight+book_hotel(b)] held=144 key-colliding=96 top=0.5-in-collision=96 top=0.5-setwide=96 acc@collision=1.0000 | arm D dBrier vs T_i +0.2400 [+0.2125,+0.2675] vs raw +0.0733 [+0.0649,+0.0817]
+  g5 test-04 [major+minor(m)] held=144 key-colliding=115 top=0.5-in-collision=107 top=0.5-setwide=107 acc@collision=0.7391 | arm S dBrier vs T_i +0.3158 [+0.2451,+0.3840] vs raw +0.2370 [+0.1908,+0.2803]
+  g5 test-06 [change+compensate(c)] held=144 key-colliding=87 top=0.5-in-collision=84 top=0.5-setwide=85 acc@collision=0.9655 | arm S dBrier vs T_i +0.3562 [+0.2947,+0.4176] vs raw +0.2344 [+0.1883,+0.2774]
