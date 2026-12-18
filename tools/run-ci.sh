@@ -50,9 +50,12 @@ log "gate 2/3: unit suites"
 "$PY" -m unittest calibration/test_g5_roster.py 2>&1 | tail -3
 "$PY" -m unittest calibration/test_g5_authoring.py 2>&1 | tail -3
 "$PY" -m unittest calibration/test_make_corpus_g5.py 2>&1 | tail -3
+"$PY" -m unittest calibration/test_g6_screen.py 2>&1 | tail -3
+"$PY" -m unittest calibration/test_g6_roster.py 2>&1 | tail -3
 "$PY" -m unittest discover -s spec -p 'test_g3_eval.py' 2>&1 | tail -3
 "$PY" -m unittest discover -s spec -p 'test_g4_eval.py' 2>&1 | tail -3
 "$PY" -m unittest discover -s spec -p 'test_g5_eval.py' 2>&1 | tail -3
+"$PY" -m unittest discover -s spec -p 'test_g6_eval.py' 2>&1 | tail -3
 "$PY" -m unittest harness/test_replay_audit.py 2>&1 | tail -3
 "$PY" -m unittest tools/install_pins_test.py 2>&1 | tail -3
 
@@ -83,6 +86,16 @@ if [ -f calibration/g5/roster.json ]; then
   "$PY" calibration/g5_roster.py check calibration/g5/roster.json 2>&1 | tail -1
 else
   echo "g5 roster: not selected yet - skipped"
+fi
+if [ -f calibration/g6/verdict.json ]; then
+  "$PY" spec/g6_eval.py check calibration/g6/verdict.json 2>&1 | tail -1
+else
+  echo "g6 verdict: not run yet - skipped"
+fi
+if [ -f calibration/g6/roster.json ]; then
+  "$PY" calibration/g6_roster.py check calibration/g6/roster.json 2>&1 | tail -1
+else
+  echo "g6 roster: not selected yet - skipped"
 fi
 
 log "gate 2/3: packaging invariants (stdlib-only offline gates)"

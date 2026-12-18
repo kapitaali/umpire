@@ -127,6 +127,10 @@ pre-freeze decode. Protocol, frozen here:
   descriptive for the screen record and does not change eligibility or the decision rule; it is
   computed from the same pilot capture the screen already reads, so the no-arm-delta rule is
   unchanged.
+- **Validation roster selection (proposed):** among eligible validation candidates, select the
+  lowest-id `confident` candidate and the lowest-id `mixed` candidate first (ensuring regime
+  coverage); if slots remain, fill in ascending id. Every unselected candidate is recorded under
+  dropped with its F-only stats and reason.
 - Candidate pools must overfill the roster (≥10 test candidates for 8 slots, ≥5 fit candidates
   for ≥4 slots, ≥3 validation candidates for 2 slots) so screening drops do not force
   extra-roster improvisation. The eligible roster + selection rule are frozen add-only (A1/A3
