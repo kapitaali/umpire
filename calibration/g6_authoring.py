@@ -15,8 +15,12 @@ G6-specific rules implemented here (design/W9-G6-PREREG.md sections 3.2-3.3, RAT
   * difficulty regimes are varied on purpose (clear / moderate / hard / confident / mixed)
     so the pre-freeze pilot can select fit domains and both Q2 validation regimes
     (confident <= 6/60 low-top rows, mixed >= 15/60 low-top rows);
-  * candidate pools overfill the roster: 12 test for 8 slots, 8 fit for >= 4 slots,
-    6 validation for 2 slots (3 confident-regime, 3 mixed-regime candidates).
+  * candidate pools overfill the roster: 12 test for 8 slots, 11 fit for >= 4 slots
+    (8 original + 3 fresh replacement candidates), 14 validation for 2 slots
+    (6 original + 8 fresh mixed-indirect replacement candidates); the fresh
+    candidates were appended after the first pilot round left the fit and validation
+    rosters short (they have fresh ids, vocabularies and rows; screened candidates are
+    never edited);
 
 USAGE:
     python3 calibration/g6_authoring.py            # write the candidate pool
@@ -62,6 +66,11 @@ DIFFICULTY = {
     "mixed4": {"distractor_mod": 11, "weak_mod": 7, "mixed_mod": 4, "mixed_all": True},
     "mixed3": {"distractor_mod": 11, "weak_mod": 7, "mixed_mod": 3, "mixed_all": True},
     "mixed2": {"distractor_mod": 11, "weak_mod": 7, "mixed_mod": 2, "mixed_all": True},
+    # Fresh validation replacement regime: main pilot rows draw only from cue slots
+    # 2-3 (which never appear as guide examples); the rare hedged fallback rows use
+    # slots 4-5. Main cues are short indirect paraphrases that avoid the label word.
+    "mixed_indirect": {"distractor_mod": 19, "weak_mod": 17, "mixed_mod": 997,
+                       "mixed_all": False, "cue_slots": [2, 3]},
 }
 DIFFICULTY_NOTES = {
     "confident": "clear strong cues with neutral context only (confident-regime validation candidate)",
@@ -71,6 +80,7 @@ DIFFICULTY_NOTES = {
     "mixed4": "mixed regime with frequent conflicting cues on a quarter of rows (mixed-regime validation candidate)",
     "mixed3": "mixed regime with conflicting cues on a third of rows (mixed-regime validation candidate)",
     "mixed2": "mixed regime with conflicting cues on half of rows (mixed-regime validation candidate)",
+    "mixed_indirect": "mixed-regime replacement candidate: unseen indirect paraphrase cues (slots 2-3) on main rows with rare hedged fallback rows",
 }
 
 
@@ -506,6 +516,264 @@ DOMAINS = [
       },
       ["proposal", "study", "project", "application", "plan"],
       ["decline-funding", "condense", "sponsor"], "mixed2"),
+
+    # --- fresh replacement candidates, appended after the first G6 pilot round ---------------
+    # The 1,560-decision pilot round screened 3/8 original fit candidates eligible (4 needed)
+    # and left the validation pool with no mixed-regime candidate (none >= 15/60 low-top
+    # rows). These candidates are fresh: new ids, new vocabularies and new rows, globally
+    # disjoint from the whole pool; every previously screened candidate is untouched and
+    # never re-piloted. Fit replacements stay in the clear regime with well-separated
+    # vocabularies; validation replacements avoid repeating the label word and use
+    # unseen indirect paraphrase cues in slots 2-3 (plus rare hedged fallback rows) to
+    # target the >= 15/60 low-top mixed tag while staying inside the validation
+    # accuracy band.
+    d("fit", "fit-09", "training assignment request",
+      ["assign", "complete", "skip"],
+      {
+          "assign": ["should go to the new starter", "asks to be placed with the incoming cohort",
+                     "is meant for the new intake", "needs to reach the new joiner",
+                     "might be given to the new starter", "could go to a new hire"],
+          "complete": ["should be finished by Friday", "asks to have every lesson signed off",
+                       "has all the lessons marked done", "has reached the end of the course",
+                       "might be finished this week", "could be wrapped up soon"],
+          "skip": ["should be left out of the plan", "asks to be dropped from the schedule",
+                   "is optional and not required", "can be left off the programme",
+                   "might be left out", "could be cut from the plan"],
+      },
+      ["module", "course", "lesson", "workshop", "training unit"],
+      ["assign", "complete", "skip"], "clear"),
+
+    d("fit", "fit-10", "warranty claim request",
+      ["payout", "investigate", "void"],
+      {
+          "payout": ["should be settled in full", "asks for the full amount to be released",
+                     "is approved for payment", "qualifies for the full settlement",
+                     "might be settled soon", "could be paid in full next week"],
+          "investigate": ["needs a closer look by the assessor", "asks for the details to be checked",
+                          "has some unclear items to review", "should be looked into further",
+                          "might need another check", "could use a deeper review"],
+          "void": ["is outside the cover period", "asks for the claim to be cancelled as invalid",
+                   "falls outside the warranty terms", "should be cancelled and not paid",
+                   "might be cancelled as invalid", "could be rejected as out of cover"],
+      },
+      ["claim", "warranty case", "request", "ticket", "file"],
+      ["payout", "investigate", "void"], "clear"),
+
+    d("fit", "fit-11", "conference session request",
+      ["reschedule", "combine", "drop"],
+      {
+          "reschedule": ["should move to a later slot", "asks for a different time on Thursday",
+                         "fits better in the afternoon", "needs a new time slot next week",
+                         "might need a different slot", "could move to Friday afternoon"],
+          "combine": ["should be merged into one track", "asks to share a slot with the related talk",
+                      "covers the same ground as another talk", "could be joined with the related panel",
+                      "might be merged together", "could be put together into one session"],
+          "drop": ["should be removed from the agenda", "asks to cancel the session",
+                   "is no longer needed in the programme", "can be cut from the schedule",
+                   "might be cancelled", "could be left out of the agenda"],
+      },
+      ["session", "talk", "panel", "workshop", "presentation"],
+      ["reschedule", "combine", "drop"], "clear"),
+
+    d("validation", "val-07", "subscription change lifecycle",
+      ["freeze", "suspend", "close"],
+      {
+          "freeze": ["asks to keep the plan exactly as it is during the review",
+                     "wants the current price held for now",
+                     "is ready to remain on the present terms",
+                     "requires the existing terms to stand",
+                     "might need the same package kept in place for now",
+                     "could stay on the present terms for the time being"],
+          "suspend": ["asks to pause the service while the invoice is checked",
+                      "wants the service put on hold for a month",
+                      "is ready for a short break in service",
+                      "requires the service to go offline temporarily",
+                      "might need the service stopped briefly",
+                      "could go offline for a couple of weeks and then return"],
+          "close": ["asks to end the contract for good",
+                    "wants everything shut down permanently",
+                    "is ready to be wound up for good",
+                    "requires the contract to be retired permanently",
+                    "might need the service ended permanently",
+                    "could be cancelled for good after the notice period"],
+      },
+      ["licence", "subscription", "contract", "account", "membership"],
+      ["close", "suspend", "freeze"], "mixed_indirect"),
+
+    d("validation", "val-08", "customer message follow-up",
+      ["notify", "remind", "escalate"],
+      {
+          "notify": ["asks to be told when the status changes",
+                     "wants an update as soon as the case moves",
+                     "is ready for a quick status ping",
+                     "requires a prompt heads-up once it shifts",
+                     "might need a brief alert when things change",
+                     "could be sent a short note when the case moves"],
+          "remind": ["asks for another message before the deadline",
+                     "wants a follow-up closer to the due date",
+                     "is ready for another nudge before Friday",
+                     "requires a second nudge before the cut-off",
+                     "might need another nudge next week",
+                     "could be prompted again if there is no reply by Friday"],
+          "escalate": ["asks for a manager to take the case",
+                       "wants a senior reviewer to step in",
+                       "is ready for a director to weigh in",
+                       "requires a supervisor to take over",
+                       "might need someone higher up to step in",
+                       "could be handed to a supervisor for a decision"],
+      },
+      ["ticket", "request", "order", "account", "case"],
+      ["escalate", "remind", "notify"], "mixed_indirect"),
+
+    d("validation", "val-09", "records disposition request",
+      ["archive", "review", "destroy"],
+      {
+          "archive": ["asks to keep it for long-term storage",
+                      "wants it filed away in the vault",
+                      "is ready for a decade in deep storage",
+                      "requires secure retention for seven years",
+                      "might belong in the records vault",
+                      "could be kept for the retention period"],
+          "review": ["asks for a second pair of eyes on it",
+                     "wants compliance to check it before release",
+                     "is ready for a legal once-over",
+                     "requires legal sign-off first",
+                     "might need a second pair of eyes first",
+                     "could use sign-off from the legal team before release"],
+          "destroy": ["asks to have it shredded after the audit",
+                      "wants it wiped from the system for good",
+                      "is ready to be turned to pulp",
+                      "requires permanent disposal next week",
+                      "might need to be shredded and never kept on file",
+                      "could be disposed of securely once the hold lifts"],
+      },
+      ["record", "document", "file", "report", "dossier"],
+      ["destroy", "review", "archive"], "mixed_indirect"),
+
+    d("validation", "val-10", "warehouse exception request",
+      ["dispatch", "quarantine", "scrap"],
+      {
+          "dispatch": ["asks to ship it with the morning load",
+                       "wants it released to the carrier today",
+                       "is ready to leave on the afternoon lorry",
+                       "requires a slot on the midday truck",
+                       "might be ready to go out today",
+                       "could be loaded onto the afternoon truck"],
+          "quarantine": ["asks to hold it aside for inspection",
+                         "wants it kept in the blocked bay for now",
+                         "is ready for a spell in the holding pen",
+                         "requires isolation until the inspection clears",
+                         "might need to be held for checks",
+                         "could be kept separate until someone looks at it"],
+          "scrap": ["asks to have it broken up for parts",
+                    "wants it written off as beyond repair",
+                    "is ready to be stripped for spares",
+                    "requires permanent disposal next week",
+                    "might be too damaged to keep",
+                    "could be broken down for recycling"],
+      },
+      ["pallet", "crate", "shipment", "batch", "carton"],
+      ["scrap", "quarantine", "dispatch"], "mixed_indirect"),
+
+    d("validation", "val-11", "patient placement request",
+      ["admit", "refer", "discharge"],
+      {
+          "admit": ["asks for a bed on the medical ward",
+                    "wants to stay in for observation",
+                    "is ready to be kept in overnight",
+                    "requires an overnight bed for tests",
+                    "might need a bed for the night",
+                    "could be kept in for monitoring"],
+          "refer": ["asks for the cardiology team to see them",
+                    "wants a specialist to take over the case",
+                    "is ready for a consultant's opinion",
+                    "requires an appointment with the consultant",
+                    "might need a specialist opinion",
+                    "could be seen by the consultant soon"],
+          "discharge": ["asks to go home with a follow-up plan",
+                        "wants to leave the ward today",
+                        "is ready to head home today",
+                        "requires no further inpatient care",
+                        "might go home later today",
+                        "could be sent home once stable"],
+      },
+      ["patient", "case", "resident", "client", "person"],
+      ["discharge", "refer", "admit"], "mixed_indirect"),
+
+    d("validation", "val-12", "legal appeal disposition",
+      ["uphold", "overturn", "remand"],
+      {
+          "uphold": ["asks to let the original ruling stand",
+                     "wants the earlier decision confirmed unchanged",
+                     "is ready to leave the judgment intact",
+                     "requires the sentence to remain as imposed",
+                     "might confirm the original decision",
+                     "could leave the existing order as it is"],
+          "overturn": ["asks to reverse the lower court's ruling",
+                       "wants the conviction set aside",
+                       "is ready to quash the conviction",
+                       "requires the verdict to be thrown out",
+                       "might reverse the earlier ruling",
+                       "could set aside the original conviction"],
+          "remand": ["asks to send the case back for a retrial",
+                     "wants a fresh hearing before a different judge",
+                     "is ready for a new trial",
+                     "requires the file to go back to the lower bench",
+                     "might send the matter back for a new hearing",
+                     "could order a retrial before a different bench"],
+      },
+      ["appeal", "verdict", "ruling", "sentence", "conviction"],
+      ["uphold", "overturn", "remand"], "mixed_indirect"),
+
+    d("validation", "val-13", "service request triage",
+      ["expedite", "verify", "reject"],
+      {
+          "expedite": ["asks for it to be handled today",
+                       "wants it pushed through as a priority",
+                       "is ready to jump the queue today",
+                       "requires fast-track handling this week",
+                       "might need to be rushed through today",
+                       "could be fast-tracked before the deadline"],
+          "verify": ["asks for the details to be checked first",
+                     "wants someone to confirm the figures before approval",
+                     "is ready for the figures to be double-checked",
+                     "requires someone to vouch for the details",
+                     "might need the details confirmed first",
+                     "could use a quick check of the facts"],
+          "reject": ["asks for it to be turned down",
+                     "wants it refused as ineligible",
+                     "is ready to be thrown out",
+                     "requires refusal as ineligible",
+                     "might need to be turned down",
+                     "could be refused after the review"],
+      },
+      ["enquiry", "application", "claim", "request", "submission"],
+      ["reject", "verify", "expedite"], "mixed_indirect"),
+
+    d("validation", "val-14", "inbox message triage",
+      ["reply", "delegate", "ignore"],
+      {
+          "reply": ["asks to send an answer to the sender",
+                    "wants a response written back today",
+                    "is ready for a short answer back",
+                    "requires an answer to the sender",
+                    "might need a quick answer back",
+                    "could send a short response to the sender"],
+          "delegate": ["asks to pass it to a colleague to handle",
+                       "wants another team member to take it over",
+                       "is ready to be handed to a colleague",
+                       "requires another colleague to pick it up",
+                       "might need a colleague to take it on",
+                       "could be handed over to another team member"],
+          "ignore": ["asks to leave it unread with no answer",
+                     "wants it filed away without a response",
+                     "is ready to be left unanswered",
+                     "requires no answer at all",
+                     "might be left with no action taken",
+                     "could stay unanswered for now"],
+      },
+      ["email", "message", "enquiry", "thread", "note"],
+      ["reply", "delegate", "ignore"], "mixed_indirect"),
 ]
 
 
@@ -538,6 +806,9 @@ def _texts(domain: dict) -> dict:
             pattern = PATTERNS[(i // 30) % len(PATTERNS)]
             if i % cfg["weak_mod"] == 0:
                 cue = cues[lab][4 + (i % 2)]
+            elif "cue_slots" in cfg:
+                slots = cfg["cue_slots"]
+                cue = cues[lab][slots[(i // 30 + i) % len(slots)]]
             else:
                 cue = cues[lab][(i // 30 + i) % 4]
             text = pattern.format(subject=subject, cue=cue)
