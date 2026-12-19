@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""G6 corpus builder — mechanical corpus assembly for the PROPOSED G6 card (umpire-side).
+"""G6 corpus builder — mechanical corpus assembly for the RATIFIED G6 card (umpire-side).
 
-Implements the corpus-construction rules of `design/W9-G6-PREREG.md` (PROPOSED; owner
-ratification of Q1-Q3 required before authoring counts as frozen). This is offline
-machinery; it creates no G6 corpus, pilot, capture, model call or verdict unless the
-owner authorizes and supplies authored `authoring.json` inputs.
+Implements the corpus-construction rules of `design/W9-G6-PREREG.md` (RATIFIED 2026-12-19:
+Q1 Option A, Q2 6/60+15/60, Q3 minimax, Q4 run G6 now). This is offline machinery; it
+creates no capture, model call or verdict unless the owner supplies authored
+`authoring.json` inputs and issues the separate capture authorization.
 
 Carries forward the G3/G5 authoring rules (A1-A4, vocabulary and row disjointness,
 deterministic recorded-seed splits, A4 provenance, 60-row dedicated pilot subset),
-with the proposed G6 changes:
+with the ratified G6 changes:
   * 3-label vocabularies, pairwise-disjoint label names across all fit/validation/test
     candidates and from the support corpus's four labels;
   * Q1 Option A: selected screen records must carry pairwise-distinct label initials;
@@ -597,7 +597,7 @@ def finalize(stage: str, cap: int, per_set_cap: int) -> int:
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description="G6 corpus builder (PROPOSED, umpire-side)")
+    ap = argparse.ArgumentParser(description="G6 corpus builder (RATIFIED, umpire-side)")
     sub = ap.add_subparsers(dest="cmd", required=True)
     b = sub.add_parser("build", help="build one set from its authoring.json")
     b.add_argument("--set", required=True)

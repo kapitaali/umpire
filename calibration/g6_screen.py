@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
 """G6 pilot screen — pre-freeze eligibility record, with Q1 initials and Q2 regime tags.
 
-Implements the pilot-screen protocol of `design/W9-G6-PREREG.md` section 3.2 (PROPOSED;
-owner ratification required before any G6 capture):
+Implements the pilot-screen protocol of `design/W9-G6-PREREG.md` section 3.2 (RATIFIED
+2026-12-19; Q1 Option A, Q2 6/60+15/60; a separate owner capture authorization is still
+required):
 
   * the pilot subset is 60 dedicated rows per candidate corpus, disjoint from the final
     corpus rows; the pilot is captured once under the pinned local server;
   * eligibility uses ONLY raw (F) statistics of the top probability — mean accuracy and
     raw Brier. No calibration arm (A, D, S, T_i) is read, fitted or consulted here;
-  * Q1 (proposed Option A): every label vocabulary must have pairwise-distinct first
+  * Q1 (ratified Option A): every label vocabulary must have pairwise-distinct first
     characters; a shared initial makes the candidate ineligible;
-  * Q2 (proposed): validation candidates carry the integer-count regime tag on raw top
+  * Q2 (ratified): validation candidates carry the integer-count regime tag on raw top
     probability < 0.95 — confident iff <= 6/60 rows, mixed iff >= 15/60 rows;
   * bands (3-label vocabularies, frozen from G5):
         test:       accuracy in [0.55, 0.98] and raw Brier in [0.02, 0.30]

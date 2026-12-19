@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests for the G6 roster selector (calibration/g6_roster.py), draft machinery."""
+"""Tests for the G6 roster selector (calibration/g6_roster.py)."""
 
 import json
 import pathlib

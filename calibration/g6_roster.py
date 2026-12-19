@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""G6 roster — apply the proposed pilot-screen selection rule (umpire-side).
+"""G6 roster — apply the ratified pilot-screen selection rule (umpire-side).
 
-Implements `design/W9-G6-PREREG.md` sections 3.2–3.3 (PROPOSED; owner ratification
-required before any G6 capture):
+Implements `design/W9-G6-PREREG.md` sections 3.2–3.3 (RATIFIED 2026-12-19; a separate
+owner capture authorization is still required):
 
   * a candidate is selectable only with `screen.json` `eligible: true` (F-only bands plus
     Q1 pairwise-distinct label initials, computed by `calibration/g6_screen.py`);
@@ -36,7 +36,7 @@ SELECTION_RULE = ("eligible screen.json only (Q1 distinct initials + F-only band
                   "fit/test ascending set_id; validation coverage: lowest-id eligible "
                   "confident + lowest-id eligible mixed first, then ascending set_id; "
                   "all others recorded under dropped with F-only stats and reason "
-                  "(design/W9-G6-PREREG.md sections 3.2-3.3, PROPOSED)")
+                  "(design/W9-G6-PREREG.md sections 3.2-3.3, RATIFIED 2026-12-19)")
 
 
 def fail(msg: str) -> "NoReturn":
@@ -179,7 +179,7 @@ def print_report(roster: dict) -> None:
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description="G6 roster (proposed pilot-screen selection)")
+    ap = argparse.ArgumentParser(description="G6 roster (ratified pilot-screen selection)")
     ap.add_argument("mode", choices=("report", "write", "check"))
     ap.add_argument("path", nargs="?")
     args = ap.parse_args(argv)

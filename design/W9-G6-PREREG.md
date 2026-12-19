@@ -1,11 +1,10 @@
-# W9-G6 — repaired-attribution calibration transfer: preregistration (PROPOSED)
+# W9-G6 — repaired-attribution calibration transfer: preregistration (RATIFIED 2026-12-19)
 
-**Status: PROPOSED draft for owner ratification. No capture, decode, model call or spend is
-authorized by this card. Q1–Q3 below are recommendations, not ratified decisions; the card
-becomes a preregistration of record only when the owner resolves them and records the
-ratification date beside this header.**
-Draft date: **2026-12-18**. Repo/lane: **umpire** (`design/` is the pre-registration home per
-umpire `AGENTS.md` §3).
+**Status: RATIFIED design and decision rule (owner, 2026-12-19). No capture, decode, model call
+or spend is authorized by this card. Q1–Q4 were resolved by the owner on 2026-12-19 (§12); this
+file is the preregistration of record.**
+Draft date: **2026-12-18**. Ratified: **2026-12-19**. Repo/lane: **umpire** (`design/` is the
+pre-registration home per umpire `AGENTS.md` §3).
 
 Predecessors are frozen: G3 (`design/W9-G3-PREREG.md`, verdict FAIL), G4
 (`design/W9-G4-PREREG.md`, verdict FAIL) and G5 (`design/W9-G5-PREREG.md`, verdict FAIL).
@@ -115,19 +114,19 @@ pre-freeze decode. Protocol, frozen here:
   recorded with their stats and reason, and are never edited and re-piloted into eligibility —
   a replacement candidate is authored fresh. No arm delta (A/D/S/Tᵢ) may be computed or
   consulted during screening.)
-- **Q1 eligibility (proposed Option A):** every candidate vocabulary must have
+- **Q1 eligibility (ratified Option A, 2026-12-19):** every candidate vocabulary must have
   **pairwise-distinct first characters**. A shared-initial vocabulary is ineligible and recorded
   as such; the M1 limitation remains documented for other users. Under Option B (full-label
   likelihood, separate infrastructure card) the shared-initial restriction is lifted, and at
   least one validation domain must then exercise the repaired shared-initial statistic.
-- **Q2 validation regime tags (proposed):** on the same F-only pilot capture, count pilot rows
+- **Q2 validation regime tags (ratified 2026-12-19):** on the same F-only pilot capture, count pilot rows
   with raw top probability < 0.95. At least one **confident** validation domain must have at
   most **6/60** such rows; at least one **mixed/low-confidence** validation domain must have at
   least **15/60**. Both must remain inside the unchanged validation accuracy band. The tag is
   descriptive for the screen record and does not change eligibility or the decision rule; it is
   computed from the same pilot capture the screen already reads, so the no-arm-delta rule is
   unchanged.
-- **Validation roster selection (proposed):** among eligible validation candidates, select the
+- **Validation roster selection (ratified 2026-12-19):** among eligible validation candidates, select the
   lowest-id `confident` candidate and the lowest-id `mixed` candidate first (ensuring regime
   coverage); if slots remain, fill in ascending id. Every unselected candidate is recorded under
   dropped with its F-only stats and reason.
@@ -197,15 +196,16 @@ For candidate X ∈ {S (primary), D (secondary)}: Δ_X = X − Tᵢ per set (tra
 aggregate cluster bootstrap supporting only), plus Δ vs raw reported for every arm. “Beats raw”
 alone is not a PASS.
 
-**Q3 (proposed): minimax over the validation roster.** λ = argmin over {0, 0.1, …, 1.0} of the
+**Q3 (ratified 2026-12-19): minimax over the validation roster.** λ = argmin over {0, 0.1, …, 1.0} of the
 maximum over validation domains of that domain's Brier at λ. Ties → smallest λ; tie tolerance
 **1e-12** (the G5 `select_lambda` constant: only a strict improvement above 1e-12 moves the
 choice, so the smallest λ wins exact ties). Iterate the λ grid ascending and the validation
 domains in manifest id order so the choice is deterministic and the evaluator stays byte-stable.
 Report every per-domain Brier curve beside the headline aggregate. With domains at different
 Brier levels the higher-Brier domain dominates the maximum; that worst-case robustness is the
-intended property of minimax. Equal-weight mean of per-domain Brier is the simpler, less extreme
-alternative; the owner must pick one at ratification. The S formula and grid are unchanged.
+intended property of minimax. Equal-weight mean of per-domain Brier was the simpler, less extreme
+alternative; the owner ratified minimax on 2026-12-19 and rejected the mean. The S formula and
+grid are unchanged.
 
 ## 6. Decision rule (unchanged from ratified G3 §6.1 / G4 / G5)
 
@@ -260,14 +260,14 @@ No re-scoring/re-running G3–G5; no “G5 was actually PASS”; no post-hoc dro
 from G5; no margin change; no tuning λ/D on test captures; no widening of the claim beyond the
 screened regime; no publication authorization.
 
-## 12. Owner decisions required before ratification
+## 12. Owner ratification record (2026-12-19)
 
-| id | decision | proposed | status |
-|---|---|---|---|
-| Q1 | attribution repair | **Option A** — screen pairwise-distinct label initials pre-freeze; Option B (`harvest_probs` full-label likelihood) is a separate infrastructure card and, if chosen, must also require a shared-initial validation domain | open (recommended A) |
-| Q2 | validation regime tags | integer counts on the 60-row pilot: confident ≤6/60, mixed ≥15/60, both inside the unchanged accuracy band; ≥3 validation candidates for 2 slots; F-only, no arm deltas | proposed; owner adopted the integer form in the 2026-12-17 outline review, card ratification still required |
-| Q3 | λ over the validation roster | minimax (maximum per-domain Brier), ties → smallest λ, tolerance 1e-12, manifest-id order, per-domain curves reported; equal-weight mean is the alternative | open (recommended minimax) |
-| Q4 | run timing | run G6 now or consolidate the three-way negative result first (D17/paper timing is the owner's) | open |
+| id | decision | ratified choice |
+|---|---|---|
+| Q1 | attribution repair | **Option A** — screen pairwise-distinct label initials pre-freeze. Option B (`harvest_probs` full-label likelihood) remains a separate infrastructure card and, if ever chosen, must also require a shared-initial validation domain. |
+| Q2 | validation regime tags | Integer counts on the 60-row pilot: confident ≤6/60, mixed ≥15/60, both inside the unchanged accuracy band; ≥3 validation candidates for 2 slots; F-only, no arm deltas. Ratified 2026-12-19. |
+| Q3 | λ over the validation roster | Minimax (maximum per-domain Brier), ties → smallest λ, tolerance 1e-12, manifest-id order, per-domain curves reported. Ratified 2026-12-19; equal-weight mean rejected. |
+| Q4 | run timing | **Run G6 now** — finalize this card and author/build the G6 corpora. Pilot and corpus capture still require a separate owner capture authorization with decision caps (§7). |
 
-Until Q1–Q3 are ratified and the status header is changed, this file is a **draft**, not a
-preregistration of record. No G6 corpus, pilot, capture, decode or spend may start from it.
+This file is the preregistration of record as of 2026-12-19. No G6 corpus, pilot, capture, decode
+or spend may start from it without the separate capture authorization.

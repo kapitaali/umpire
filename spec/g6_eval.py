@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """G6 evaluator — repaired-attribution calibration transfer on screened sets (umpire-side).
 
-DRAFT OFFLINE MACHINERY for `design/W9-G6-PREREG.md` as of 2026-12-18 (PROPOSED; owner
-ratification of Q1-Q3 is still required). The draft card authorizes no corpus, pilot,
-capture, decode, model call, spend or verdict; this module only makes the proposed
-evaluator testable in a synthetic temp tree.
+RATIFIED MACHINERY for `design/W9-G6-PREREG.md` (RATIFIED 2026-12-19; Q1 Option A,
+Q2 6/60+15/60, Q3 minimax; Q4 run G6 now). This card authorizes no capture, decode,
+model call, spend or verdict by itself; a separate owner capture authorization is
+still required. The module makes the ratified evaluator testable offline.
 
 It carries forward the G5 evaluator contract (`spec/g5_eval.py`, design
 `design/W9-G5-PREREG.md`) and the ratified G3 decision rule (`design/W9-G3-PREREG.md`
-section 6.1, erratum E1-E4), with the three proposed G6 changes:
+section 6.1, erratum E1-E4), with the three ratified G6 changes:
 
   * Q1 (Option A): every label vocabulary must have pairwise-distinct first characters.
     The screen record's Q1 fields are recomputed and compared here; an eligible record
@@ -87,7 +87,7 @@ SCREEN_BANDS = {
     },
 }
 
-# Q1/Q2 proposed screen constants (must match calibration/g6_screen.py; differential test)
+# Q1/Q2 ratified screen constants (must match calibration/g6_screen.py; differential test)
 PILOT_N = 60
 LOW_CONF_TOP = 0.95
 CONFIDENT_MAX_LOW = 6
@@ -690,8 +690,9 @@ def compute(root: pathlib.Path = ROOT) -> dict:
 
     return {
         "schema": "umpire-g6-verdict/0.1",
-        "design": ("design/W9-G6-PREREG.md (PROPOSED draft 2026-12-18; owner ratification of "
-                   "Q1-Q3 required before use); decision rule carried from W9-G3 section 6.1"),
+        "design": ("design/W9-G6-PREREG.md (RATIFIED 2026-12-19; Q1 Option A, Q2 6/60+15/60, "
+                   "Q3 minimax; Q4 run G6 now; separate capture authorization required); "
+                   "decision rule carried from W9-G3 section 6.1"),
         "artifact": artifact.get("data_version"),
         "corpus_manifest_sha256": sha256_file(root / "calibration" / "g6" / "manifest.json"),
         "apply_path": manifest["apply_path"]["path"],

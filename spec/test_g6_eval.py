@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
-"""Tests for the proposed G6 evaluator (spec/g6_eval.py), synthetic temp trees only.
+"""Tests for the ratified G6 evaluator (spec/g6_eval.py), synthetic temp trees only.
 
 Run:
     python3 spec/test_g6_eval.py
     python3 -m unittest discover -s spec -p 'test_g6_eval.py'
 
-Draft machinery for design/W9-G6-PREREG.md (PROPOSED, not ratified). Covers the G5
-contract carried forward plus the three proposed changes: Q1 distinct initials screen
-integrity, Q2 validation regime coverage (>=2 domains, confident + mixed), and Q3
-minimax lambda selection over the validation roster with tie tolerance, manifest-id
-ordering and per-domain curves in the verdict/report.
+Verified machinery for design/W9-G6-PREREG.md (RATIFIED 2026-12-19; separate capture
+authorization still required). Covers the G5 contract carried forward plus the three
+ratified changes: Q1 distinct initials screen integrity, Q2 validation regime coverage
+(>=2 domains, confident + mixed), and Q3 minimax lambda selection over the validation
+roster with tie tolerance, manifest-id ordering and per-domain curves in the
+verdict/report.
 """
 
 import json
@@ -320,7 +321,7 @@ class TestModesAndDrift(unittest.TestCase):
         self.assertEqual(w.returncode, 0, w.stderr)
         data = json.loads(verdict.read_text())
         self.assertEqual(data["schema"], "umpire-g6-verdict/0.1")
-        self.assertIn("PROPOSED", data["design"])
+        self.assertIn("RATIFIED 2026-12-19", data["design"])
         self.assertEqual(data["headline_candidate"], "S")
         self.assertIn(data["constants"]["lambda_shrunk"], g6_eval.LAMBDA_GRID)
         self.assertEqual(data["validation_regimes"],

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests for the G6 corpus builder (calibration/make_corpus_g6.py), draft machinery."""
+"""Tests for the G6 corpus builder (calibration/make_corpus_g6.py)."""
 
 import hashlib
 import json

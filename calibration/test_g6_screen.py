@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests for the G6 pilot screen (calibration/g6_screen.py), draft machinery."""
+"""Tests for the G6 pilot screen (calibration/g6_screen.py)."""
 
 import hashlib
 import json
