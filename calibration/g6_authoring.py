@@ -16,11 +16,12 @@ G6-specific rules implemented here (design/W9-G6-PREREG.md sections 3.2-3.3, RAT
     so the pre-freeze pilot can select fit domains and both Q2 validation regimes
     (confident <= 6/60 low-top rows, mixed >= 15/60 low-top rows);
   * candidate pools overfill the roster: 12 test for 8 slots, 11 fit for >= 4 slots
-    (8 original + 3 fresh replacement candidates), 14 validation for 2 slots
-    (6 original + 8 fresh mixed-indirect replacement candidates); the fresh
-    candidates were appended after the first pilot round left the fit and validation
-    rosters short (they have fresh ids, vocabularies and rows; screened candidates are
-    never edited);
+    (8 original + 3 fresh replacement candidates), 18 validation for 2 slots
+    (6 original + 12 fresh mixed-indirect replacement candidates: 8 in the replacement
+    round, then 4 more after the closest replacement, val-12, reached 14/60 low-top rows,
+    one short of the 15/60 mixed tag); the fresh candidates were appended after pilot
+    rounds left rosters short (they have fresh ids, vocabularies and rows; screened
+    candidates are never edited);
 
 USAGE:
     python3 calibration/g6_authoring.py            # write the candidate pool
@@ -527,6 +528,14 @@ DOMAINS = [
     # unseen indirect paraphrase cues in slots 2-3 (plus rare hedged fallback rows) to
     # target the >= 15/60 low-top mixed tag while staying inside the validation
     # accuracy band.
+    #
+    # Second replacement round (val-15..val-18): the authorized 660-decision replacement
+    # round made the fit roster complete (fit-10/11 eligible) and produced three eligible
+    # confident validation candidates (val-10/11/13), but the closest mixed attempt val-12
+    # scored 14/60 low-top rows (accuracy 0.9167) — one short of the frozen >= 15/60 tag.
+    # These four additional fresh validation candidates are authored after inspecting only
+    # that F-only screen evidence: formal/abstract stored cues in slots 2-3, clear guide
+    # examples, fresh vocabularies and rows, and no edits to any screened candidate.
     d("fit", "fit-09", "training assignment request",
       ["assign", "complete", "skip"],
       {
@@ -774,6 +783,106 @@ DOMAINS = [
       },
       ["email", "message", "enquiry", "thread", "note"],
       ["reply", "delegate", "ignore"], "mixed_indirect"),
+
+    d("validation", "val-15", "insurance claim disposition",
+      ["honor", "rescind", "adjust"],
+      {
+          "honor": ["asks to pay the claim exactly as filed",
+                    "wants the original offer kept in force",
+                    "is ready to leave the original offer undisturbed",
+                    "requires the settlement to remain as written",
+                    "might need the settlement kept as written",
+                    "could be paid exactly as filed"],
+          "rescind": ["asks to cancel the policy back to day one",
+                      "wants the settlement withdrawn entirely",
+                      "requires the agreement to be treated as never made",
+                      "is ready to have the policy unwound from the start",
+                      "might need the policy cancelled from the start",
+                      "could be withdrawn entirely"],
+          "adjust": ["asks for the payout figure to be amended",
+                     "wants the settlement recalculated",
+                     "is ready for the figures to be refigured",
+                     "requires the settlement to be varied in part",
+                     "might need the figure recalculated",
+                     "could be varied in part"],
+      },
+      ["claim", "policy", "settlement", "cover note", "claim file"],
+      ["rescind", "adjust", "honor"], "mixed_indirect"),
+
+    d("validation", "val-16", "motion handling request",
+      ["carry", "table", "amend"],
+      {
+          "carry": ["asks to adopt the proposal unchanged",
+                    "wants the motion passed as written",
+                    "is ready to leave the wording as drafted",
+                    "requires the proposal to stand without edits",
+                    "might be passed as written",
+                    "could be adopted unchanged"],
+          "table": ["asks to postpone the vote to next month",
+                    "wants the matter set aside until later",
+                    "requires the item to be held over to the next sitting",
+                    "is ready to let the matter wait until the autumn",
+                    "might be held over until next month",
+                    "could wait until the next sitting"],
+          "amend": ["asks to change the wording before the vote",
+                    "wants the text revised before adoption",
+                    "is ready for the text to be recast before the vote",
+                    "requires the draft to be altered in places",
+                    "might need the wording revised",
+                    "could be altered before the vote"],
+      },
+      ["motion", "resolution", "proposal", "amendment", "agenda item"],
+      ["table", "amend", "carry"], "mixed_indirect"),
+
+    d("validation", "val-17", "lab result action",
+      ["recheck", "elevate", "accept"],
+      {
+          "recheck": ["asks to run the sample again",
+                      "wants a second test before deciding",
+                      "is ready for another pass through the analyser",
+                      "requires the assay to be repeated on a fresh vial",
+                      "might need the sample run again",
+                      "could be tested a second time"],
+          "elevate": ["asks for a doctor to review it today",
+                      "wants the result passed to the specialist now",
+                      "requires the finding to be brought to the consultant's attention",
+                      "is ready to have the result flagged for urgent review",
+                      "might need a doctor to look at it today",
+                      "could be sent to the specialist today"],
+          "accept": ["asks to file the result as normal",
+                     "wants the report stored with the routine batch",
+                     "is ready to take its place in the routine batch",
+                     "requires no further action beyond the standard record",
+                     "might be filed with the routine results",
+                     "could be stored as a routine result"],
+      },
+      ["sample", "swab", "blood test", "result slip", "lab report"],
+      ["elevate", "recheck", "accept"], "mixed_indirect"),
+
+    d("validation", "val-18", "supplier quote response",
+      ["engage", "clarify", "rebuff"],
+      {
+          "engage": ["asks to award the contract to the supplier",
+                     "wants to take the quote as offered",
+                     "is ready to have the offer taken up",
+                     "requires the offer to be taken up as it stands",
+                     "might need the offer taken up as offered",
+                     "could be accepted as it stands"],
+          "clarify": ["asks for the supplier to explain the out-of-scope fees",
+                      "wants questions sent back before signing",
+                      "is ready for the supplier to account for the extra line items",
+                      "requires the scope questions to be put back to the vendor",
+                      "might need the fees explained first",
+                      "could ask the supplier about the extra fees"],
+          "rebuff": ["asks to turn the quote down",
+                     "wants the supplier told they lost the bid",
+                     "is ready to let the quote lapse",
+                     "requires the supplier to be told the bid was unsuccessful",
+                     "might need the quote turned down",
+                     "could be rejected as too costly"],
+      },
+      ["quote", "estimate", "bid", "tender", "cost sheet"],
+      ["rebuff", "clarify", "engage"], "mixed_indirect"),
 ]
 
 
