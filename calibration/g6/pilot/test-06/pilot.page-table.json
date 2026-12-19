@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#0b0de68a)",
+      "slots": [
+        {
+          "contentHash": "sha256:01326b46",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#123839ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:4cb20b24",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#12aa7120)",
+      "slots": [
+        {
+          "contentHash": "sha256:00df2dd6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#18e15017)",
+      "slots": [
+        {
+          "contentHash": "sha256:07b514b4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#1b233355)",
+      "slots": [
+        {
+          "contentHash": "sha256:04719239",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#1cdd6c77)",
+      "slots": [
+        {
+          "contentHash": "sha256:2feefcd8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#2fc30c8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:23d7f7e4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#34acf50c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d76d9d5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#3cef1e2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:0966d988",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#3fb538f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:86509f7a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#453eb5ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:69f7f607",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#485363d2)",
+      "slots": [
+        {
+          "contentHash": "sha256:7bbad9ef",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#4e5e373d)",
+      "slots": [
+        {
+          "contentHash": "sha256:102fe6f8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#5390a58b)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5880559",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#551e658d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a344f0a7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#564dc8e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a71eabe",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#587bc40b)",
+      "slots": [
+        {
+          "contentHash": "sha256:468f7f7f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#5987f024)",
+      "slots": [
+        {
+          "contentHash": "sha256:5cf2d45d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#5a9bc024)",
+      "slots": [
+        {
+          "contentHash": "sha256:0978cbc3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#5b7bda5f)",
+      "slots": [
+        {
+          "contentHash": "sha256:53bf4b69",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#5d4dfae1)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1d1c67c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#61952bdf)",
+      "slots": [
+        {
+          "contentHash": "sha256:18402ae0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#640d4dcb)",
+      "slots": [
+        {
+          "contentHash": "sha256:38fccff3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#70593e88)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c78ac7f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#72fdab5d)",
+      "slots": [
+        {
+          "contentHash": "sha256:18bd6a09",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#765fb6ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f7bea2b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#76c176e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:da7ba322",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#7748c6b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7562ba2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#7f2c924a)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e746941",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#7f3c5029)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6b0be02",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#7f6aad5d)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c7a8031",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#82368b63)",
+      "slots": [
+        {
+          "contentHash": "sha256:78201f1f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#82d158c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:50611a89",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#879de72b)",
+      "slots": [
+        {
+          "contentHash": "sha256:517a1ee9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#8a520d98)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed5932f8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#8b1e4951)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e152003",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#9081e0ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:666d8010",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#a0a0b882)",
+      "slots": [
+        {
+          "contentHash": "sha256:e78c26b8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#a9ee72bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:c6e19875",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#aac95500)",
+      "slots": [
+        {
+          "contentHash": "sha256:df6283d4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#bce3d427)",
+      "slots": [
+        {
+          "contentHash": "sha256:84a840e2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#be1f2a61)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e5d10a7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#bef346b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:2db890b2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#c10e2799)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8aa74e1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#c43e40e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0b9fddf",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#c5e5b342)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4bb40c7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#c747af78)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa8307d6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#cab07f28)",
+      "slots": [
+        {
+          "contentHash": "sha256:2bba2c91",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#cc4f1994)",
+      "slots": [
+        {
+          "contentHash": "sha256:7323c39b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#cd327533)",
+      "slots": [
+        {
+          "contentHash": "sha256:f54310a3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#cd9437ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4a3f981",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#d9a93b19)",
+      "slots": [
+        {
+          "contentHash": "sha256:72c3f18b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#e099632a)",
+      "slots": [
+        {
+          "contentHash": "sha256:92c6b219",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#e516b1c3)",
+      "slots": [
+        {
+          "contentHash": "sha256:81b460c2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#e74f2a8b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f82b1209",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#e9270adb)",
+      "slots": [
+        {
+          "contentHash": "sha256:a889cd7d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#ecf1a348)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a023571",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#fa1aa1c7)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ba696b8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#fa9fb10c)",
+      "slots": [
+        {
+          "contentHash": "sha256:9421218a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"book\",\"compensate\",\"modify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: book, modify, comp#fc714b1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7b525df",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

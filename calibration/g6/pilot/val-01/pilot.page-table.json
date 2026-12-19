@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#07f6bb35)",
+      "slots": [
+        {
+          "contentHash": "sha256:35346bac",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#095e5618)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad90c3d9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#134d48ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc1568c4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#1af61ad7)",
+      "slots": [
+        {
+          "contentHash": "sha256:53af14aa",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#20641e5e)",
+      "slots": [
+        {
+          "contentHash": "sha256:2be24d45",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#23433357)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e537513",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#26835d19)",
+      "slots": [
+        {
+          "contentHash": "sha256:d32a1291",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#272c19d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:d414da78",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#286da5a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:0afafde7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#2a133089)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e15d7a8",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#2cf9801e)",
+      "slots": [
+        {
+          "contentHash": "sha256:815de8a8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#51eb0ff8)",
+      "slots": [
+        {
+          "contentHash": "sha256:54eeaa04",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#55dd2e1a)",
+      "slots": [
+        {
+          "contentHash": "sha256:b981027e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#59708dc7)",
+      "slots": [
+        {
+          "contentHash": "sha256:49a7ae9d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#5c05702c)",
+      "slots": [
+        {
+          "contentHash": "sha256:5170330e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#5dddd2ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f7753ac",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#5eb20755)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e826914",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#618478e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:3bce4fc3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#630fbc8f)",
+      "slots": [
+        {
+          "contentHash": "sha256:a60a8e62",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#68d0e0f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:f1762eed",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#6c21d9f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:caa328f3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#723839e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd4519da",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#73f8dca8)",
+      "slots": [
+        {
+          "contentHash": "sha256:19e69f50",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#752adeda)",
+      "slots": [
+        {
+          "contentHash": "sha256:891162ef",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#7cc6c557)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ed36c32",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#80ada0b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:1525ae58",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#89ea2d03)",
+      "slots": [
+        {
+          "contentHash": "sha256:17060a3b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#8f6cf667)",
+      "slots": [
+        {
+          "contentHash": "sha256:eec284d8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#8fbac8dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:42fc4894",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#94961c21)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f3fe3d2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#99082eb3)",
+      "slots": [
+        {
+          "contentHash": "sha256:79cbe2e8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#99aab288)",
+      "slots": [
+        {
+          "contentHash": "sha256:81832c34",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#9df80108)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c7317f7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#a22d3be0)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e4111ad",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#a3cae24a)",
+      "slots": [
+        {
+          "contentHash": "sha256:a93d91e6",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#a607fcef)",
+      "slots": [
+        {
+          "contentHash": "sha256:46802c97",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#a722fbc8)",
+      "slots": [
+        {
+          "contentHash": "sha256:024825f3",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#a79ce718)",
+      "slots": [
+        {
+          "contentHash": "sha256:735f0107",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#a86115c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:437166de",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#a8b2675f)",
+      "slots": [
+        {
+          "contentHash": "sha256:67fbdd26",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#aad3c70f)",
+      "slots": [
+        {
+          "contentHash": "sha256:2272c3ea",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#b0c523ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:93096c0d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#b4437c3e)",
+      "slots": [
+        {
+          "contentHash": "sha256:290e4afb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#b735c03c)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b808c46",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#b7731d16)",
+      "slots": [
+        {
+          "contentHash": "sha256:0570f1dd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#b78d7809)",
+      "slots": [
+        {
+          "contentHash": "sha256:89ead2a5",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#b9c2b207)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e0a5518",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#bef96496)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c162594",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#c00b2268)",
+      "slots": [
+        {
+          "contentHash": "sha256:63813406",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#c086660e)",
+      "slots": [
+        {
+          "contentHash": "sha256:33d1fca4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#c7e03fb9)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae3fa3a5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#cacd1b63)",
+      "slots": [
+        {
+          "contentHash": "sha256:5431fd33",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#cc54a602)",
+      "slots": [
+        {
+          "contentHash": "sha256:295bb61d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#cdbcbe23)",
+      "slots": [
+        {
+          "contentHash": "sha256:83935b6f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#d712a0cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca6200f7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#db62eadd)",
+      "slots": [
+        {
+          "contentHash": "sha256:77924e48",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#df4722f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:9dd3c186",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#e023109b)",
+      "slots": [
+        {
+          "contentHash": "sha256:dce8388f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#e23b2a86)",
+      "slots": [
+        {
+          "contentHash": "sha256:b08fc826",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"permit\",\"revise\"],\"state\":{\"text\":\"Read the message and choose exactly one of: permit, revise, deny.\\#efd41776)",
+      "slots": [
+        {
+          "contentHash": "sha256:446d6ed6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "bands": {
+    "accuracy": {
+      "max": 0.98,
+      "max_inclusive": true,
+      "min": 0.55,
+      "min_inclusive": true
+    },
+    "raw_brier": {
+      "max": 0.3,
+      "max_inclusive": true,
+      "min": 0.02,
+      "min_inclusive": true
+    }
+  },
+  "capture_meta": {
+    "path": "calibration/g6/pilot/test-04/pilot.meta.json",
+    "sha256": "2036730ebfa2d0617291c670c7b44bf6f3b59c73926874b48f8f8462c7500fb9"
+  },
+  "eligible": true,
+  "pilot_capture": {
+    "path": "calibration/g6/pilot/test-04/pilot.raw.jsonl",
+    "sha256": "63c80d1b9e753bd295f10c2120739d9d4700b7c4101bf1c4144b73af3a5b45d7"
+  },
+  "pilot_corpus": {
+    "path": "calibration/g6/pilot/test-04/pilot.jsonl",
+    "sha256": "c5d295bcc5534782c2c44768f11903f03f129a770179d5a24d4faec697b6fa96"
+  },
+  "pin": {
+    "gguf_sha256": "sha256:66a17017845b71fcd2ddbcc6ed4e556c194e5bbb31b27c46a82bf25f3e055a7f",
+    "host_sha256": "sha256:1e769fcd99223f5a",
+    "id": "qwen3-1.7b",
+    "prompt_template_sha256": "sha256:548522885e4736c1e9563ce6990a7675ff4ec416dd4cbd2eda0ad16ab8fd1875",
+    "runner_binary_sha256": "sha256:0f60e0483ee8aa394f2fadf487dcdcc7799abdd5941127952f17277ebe4ec61c",
+    "weights_hash": "sha256:66a17017845b71fcd2ddbcc6ed4e556c194e5bbb31b27c46a82bf25f3e055a7f"
+  },
+  "pins": {
+    "path": "harness/pins.json",
+    "sha256": "5735dd6c7991c576cfa5a5ff769d885c1d3089a6f0ba75b236bc99b1425b391e"
+  },
+  "q1": {
+    "distinct": true,
+    "initials": [
+      "o",
+      "d",
+      "c"
+    ],
+    "labels": [
+      "outage",
+      "degraded",
+      "cosmetic"
+    ],
+    "rule": "Option A: every label has a pairwise-distinct first character",
+    "shared_initials": {}
+  },
+  "q2": null,
+  "reason": "eligible: accuracy 0.783333 in [0.55, 0.98]; raw Brier 0.180259 in [0.02, 0.3]; Q1 initials distinct",
+  "role": "test",
+  "schema": "umpire-g6-screen/0.1",
+  "seed": 7,
+  "set_id": "test-04",
+  "stats": {
+    "accuracy": 0.783333,
+    "decoded": 60,
+    "n": 60,
+    "raw_brier": 0.180259
+  }
+}

@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#00d8b436)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f28530c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#0218f357)",
+      "slots": [
+        {
+          "contentHash": "sha256:521330ba",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#02b59848)",
+      "slots": [
+        {
+          "contentHash": "sha256:96cdad3c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#098beed8)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d40653e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#0bc38d0c)",
+      "slots": [
+        {
+          "contentHash": "sha256:955ac0a6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#0c28c212)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff1ba847",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#0cd7966b)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ab7d5d7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#0de0720a)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e9ba370",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#11b0d751)",
+      "slots": [
+        {
+          "contentHash": "sha256:d69105b5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#17ff7db2)",
+      "slots": [
+        {
+          "contentHash": "sha256:9cfbf6a5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#1d7820e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:e339b194",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#21b705f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5c4a7ed",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#25ce5c28)",
+      "slots": [
+        {
+          "contentHash": "sha256:55be5567",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#25e84ee7)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff1ba847",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#2a3d3f67)",
+      "slots": [
+        {
+          "contentHash": "sha256:76dfc5de",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#2f347dc8)",
+      "slots": [
+        {
+          "contentHash": "sha256:d78b20c4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#314f33f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f750a16",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#39b1bb46)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed510c72",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#3a56dc77)",
+      "slots": [
+        {
+          "contentHash": "sha256:c6107edf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#3be6234d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a14a867f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#3dc1a896)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ec60984",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#4244d166)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff1ba847",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#42dbf082)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5d14897",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#448a6a4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff1ba847",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#4747e842)",
+      "slots": [
+        {
+          "contentHash": "sha256:9346e3dd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#52f95326)",
+      "slots": [
+        {
+          "contentHash": "sha256:2fea4398",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#59a53464)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5afa177",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#5a055bc3)",
+      "slots": [
+        {
+          "contentHash": "sha256:1553f64a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#5ce47961)",
+      "slots": [
+        {
+          "contentHash": "sha256:85186066",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#5fc61a76)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff1ba847",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#604897f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ee16321",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#65d4c9a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff1ba847",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#70e1e2d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff1ba847",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#70f9f128)",
+      "slots": [
+        {
+          "contentHash": "sha256:bbf53a9b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#731e43d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:698e6ed9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#7ab1cd73)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ee6f6ba",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#7ce3aecc)",
+      "slots": [
+        {
+          "contentHash": "sha256:b5e93e7b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#828cfec2)",
+      "slots": [
+        {
+          "contentHash": "sha256:606da410",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#85413bc2)",
+      "slots": [
+        {
+          "contentHash": "sha256:a68312e7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#88d42100)",
+      "slots": [
+        {
+          "contentHash": "sha256:cabae24a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#8a827bb5)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa14758f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#8b4d525c)",
+      "slots": [
+        {
+          "contentHash": "sha256:baef004a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#975063db)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7d7aceb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#98625d63)",
+      "slots": [
+        {
+          "contentHash": "sha256:f44ca9cc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#adfc04cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff1ba847",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#b2aad0b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff1ba847",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#ba088317)",
+      "slots": [
+        {
+          "contentHash": "sha256:86f6a78a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#bd7d6b8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:e09309e7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#c071e723)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff1ba847",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#c12c2a9e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b28caf8c",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#c140880e)",
+      "slots": [
+        {
+          "contentHash": "sha256:73205227",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#c6a88902)",
+      "slots": [
+        {
+          "contentHash": "sha256:30c55a61",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#c8ed1cd1)",
+      "slots": [
+        {
+          "contentHash": "sha256:28269e30",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#c9a56a1a)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4effd38",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#eb13ec5a)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4919809",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#edaae85b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff1ba847",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#ee26ffff)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e64f8f3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#f55f704b)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6b11f84",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#f591921d)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f79d9f9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: merge, rework, shelve#fcc737e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:74adf51f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

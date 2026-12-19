@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#08044009)",
+      "slots": [
+        {
+          "contentHash": "sha256:690c58f8",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#0caec1d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:b482e048",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#0ffc91f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce0acdc6",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#11a4971b)",
+      "slots": [
+        {
+          "contentHash": "sha256:670ecba6",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#1448810d)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e9d7205",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#1b5f4204)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f7f98b6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#21f183d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:66165369",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#223647b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:a79089a9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#224dcac9)",
+      "slots": [
+        {
+          "contentHash": "sha256:488983e9",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#236a5c7f)",
+      "slots": [
+        {
+          "contentHash": "sha256:49898fbd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#28bdb861)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa1a085b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#2dae0729)",
+      "slots": [
+        {
+          "contentHash": "sha256:0d198518",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#32dc55ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5c1b45d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#36776903)",
+      "slots": [
+        {
+          "contentHash": "sha256:41a26bb3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#3ddf805f)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d2199ac",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#4168c9c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a6b338e",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#47733e4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa378117",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#48bd1dfe)",
+      "slots": [
+        {
+          "contentHash": "sha256:5bf45890",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#4c6d79f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1eb9503",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#4f1595f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:9992ceeb",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#4fffc8e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:f944bfa3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#527a3803)",
+      "slots": [
+        {
+          "contentHash": "sha256:d71d1fd4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#5a28ad08)",
+      "slots": [
+        {
+          "contentHash": "sha256:a59e62f4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#5a38dfa7)",
+      "slots": [
+        {
+          "contentHash": "sha256:fad60c26",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#5ef2b4b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:87f60060",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#6060f86b)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a3c78e9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#66f26b57)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0140667",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#6a99dcf0)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f1a10a5",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#6c595111)",
+      "slots": [
+        {
+          "contentHash": "sha256:18856302",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#6cc3cd6f)",
+      "slots": [
+        {
+          "contentHash": "sha256:722fbe3e",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#7bf47490)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce733bf8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#7cff5bee)",
+      "slots": [
+        {
+          "contentHash": "sha256:2585e9c6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#7d7e4148)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6941e07",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#7d83d661)",
+      "slots": [
+        {
+          "contentHash": "sha256:b365147f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#84c26177)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1d01e91",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#921ca9ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4a5a3cb",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#95537f38)",
+      "slots": [
+        {
+          "contentHash": "sha256:70186732",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#994aeb36)",
+      "slots": [
+        {
+          "contentHash": "sha256:78434f1c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#9c56996b)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9c015f5",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#a0169b4c)",
+      "slots": [
+        {
+          "contentHash": "sha256:934685e7",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#a158166a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3cf0501f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#a939ba98)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3c7c4d6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#b2aa062e)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4476036",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#b38c9aa0)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2d65822",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#b5d07fb3)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a295f16",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#b941d591)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9ab6716",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#b9d2ff07)",
+      "slots": [
+        {
+          "contentHash": "sha256:16d92774",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#bb6685b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:01347206",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#bde16128)",
+      "slots": [
+        {
+          "contentHash": "sha256:08023e5a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#c28603cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:243db1e4",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#c5905b03)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a961d4c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#c7518de8)",
+      "slots": [
+        {
+          "contentHash": "sha256:2af4ad69",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#d18f0d84)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4a5ccb5",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#da253a63)",
+      "slots": [
+        {
+          "contentHash": "sha256:859f3688",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#dbbab61a)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3db487a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#def8496b)",
+      "slots": [
+        {
+          "contentHash": "sha256:773aa2b3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#df733f51)",
+      "slots": [
+        {
+          "contentHash": "sha256:3110aeae",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#dfdb0357)",
+      "slots": [
+        {
+          "contentHash": "sha256:15d10572",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#e349fbf5)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b55e556",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"fix\",\"swap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fix, swap, defer.\\nExample#e82dd35f)",
+      "slots": [
+        {
+          "contentHash": "sha256:60c9786e",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#0771a912)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e9cf553",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#0b3bd0c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb553369",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#10dc86c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:9516681f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#156a3adf)",
+      "slots": [
+        {
+          "contentHash": "sha256:1bbef425",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#1ad772b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9ce9fce",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#1bb6b0d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:22874066",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#1de66fe1)",
+      "slots": [
+        {
+          "contentHash": "sha256:45ce32fc",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#20019471)",
+      "slots": [
+        {
+          "contentHash": "sha256:5c81a52d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#2355e686)",
+      "slots": [
+        {
+          "contentHash": "sha256:afa53824",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#24f3d1b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:7dc1131d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#3004078b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6987fb9d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#30e73214)",
+      "slots": [
+        {
+          "contentHash": "sha256:09456a6a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#342eecc7)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e90415d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#35a4d71f)",
+      "slots": [
+        {
+          "contentHash": "sha256:0589bf2e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#40774123)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e26c5a4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#48dc60cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:86e0e692",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#4d198b68)",
+      "slots": [
+        {
+          "contentHash": "sha256:c59a0589",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#509ee1b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:40ebfbfd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#56cbc584)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f3ec8d8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#6cf1a24a)",
+      "slots": [
+        {
+          "contentHash": "sha256:0bbfe8f3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#6cfc5973)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0e45feb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#6f1b1124)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f3257bc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#71e01b54)",
+      "slots": [
+        {
+          "contentHash": "sha256:c17bccb2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#7688e455)",
+      "slots": [
+        {
+          "contentHash": "sha256:929237d0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#7a002cec)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5bb2ec3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#7d09bea6)",
+      "slots": [
+        {
+          "contentHash": "sha256:82dc16b1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#8896c17f)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e0aebb3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#8a9d943e)",
+      "slots": [
+        {
+          "contentHash": "sha256:16a92565",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#8ae76d3d)",
+      "slots": [
+        {
+          "contentHash": "sha256:9dfb8ca8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#8b9599df)",
+      "slots": [
+        {
+          "contentHash": "sha256:33d37155",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#8db8c9f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:3dd5f835",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#8f1859bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:17328a6c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#90887f76)",
+      "slots": [
+        {
+          "contentHash": "sha256:730c2f56",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#91414b3f)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b779ba4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#9a1b7b7f)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b40ff9e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#a33d0863)",
+      "slots": [
+        {
+          "contentHash": "sha256:70b437b4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#a72dc916)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd56c5c1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#a7a2d8c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:a1b10923",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#aaf7cccc)",
+      "slots": [
+        {
+          "contentHash": "sha256:278888af",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#ac6f2c93)",
+      "slots": [
+        {
+          "contentHash": "sha256:eca5760e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#b09de789)",
+      "slots": [
+        {
+          "contentHash": "sha256:11310195",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#b45527df)",
+      "slots": [
+        {
+          "contentHash": "sha256:0675ae2f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#bc5905b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b9d8c29",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#c3d013ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:e56cb896",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#c4e01fdc)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3148a0c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#d123f712)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e10685d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#d30dc5e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca66f93d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#d37aaead)",
+      "slots": [
+        {
+          "contentHash": "sha256:c8e2c2b1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#d4831261)",
+      "slots": [
+        {
+          "contentHash": "sha256:bffaf227",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#da624ada)",
+      "slots": [
+        {
+          "contentHash": "sha256:140947c9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#dceee78f)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ee10d86",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#dd24bcbd)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4065064",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#ddbc0d34)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ad45d59",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#dff99f95)",
+      "slots": [
+        {
+          "contentHash": "sha256:777e2783",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#e0dbf109)",
+      "slots": [
+        {
+          "contentHash": "sha256:09522075",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#e8d472d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:02abb443",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#ee00b8df)",
+      "slots": [
+        {
+          "contentHash": "sha256:be2d8042",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#f1b93ce7)",
+      "slots": [
+        {
+          "contentHash": "sha256:e872bad6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#fa99f941)",
+      "slots": [
+        {
+          "contentHash": "sha256:86a4ce0d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cancel\",\"postpone\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, postpo#fb81e2bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:70d39344",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#020a1f5a)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a8c347e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#0504dc5b)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f773c9e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#0b25024c)",
+      "slots": [
+        {
+          "contentHash": "sha256:65c156ab",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#17d6bca6)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f60436a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#1af5aa4c)",
+      "slots": [
+        {
+          "contentHash": "sha256:2015a36b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#1d48c068)",
+      "slots": [
+        {
+          "contentHash": "sha256:e439e798",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#1d922c39)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d08a9e3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#20bd556d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a1bedc62",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#278583cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:c43853b0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#2c269781)",
+      "slots": [
+        {
+          "contentHash": "sha256:efdf9800",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#2cd3c71e)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed77ae51",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#3896a0d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:e48cd524",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#3e6bfccf)",
+      "slots": [
+        {
+          "contentHash": "sha256:06452c01",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#41674f6e)",
+      "slots": [
+        {
+          "contentHash": "sha256:db4d768b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#42d60965)",
+      "slots": [
+        {
+          "contentHash": "sha256:daf780e2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#430689e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca650583",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#4df5856a)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ea179fb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#5178f16c)",
+      "slots": [
+        {
+          "contentHash": "sha256:73138f3f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#5ccd90b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:d23a1e07",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#5e931511)",
+      "slots": [
+        {
+          "contentHash": "sha256:570da087",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#5eb05057)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4158cf1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#5f6e9c05)",
+      "slots": [
+        {
+          "contentHash": "sha256:41be9771",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#6da1dfa1)",
+      "slots": [
+        {
+          "contentHash": "sha256:c55feff3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#6e148298)",
+      "slots": [
+        {
+          "contentHash": "sha256:4fd1eb1e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#76253fd9)",
+      "slots": [
+        {
+          "contentHash": "sha256:95a113d4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#7e309602)",
+      "slots": [
+        {
+          "contentHash": "sha256:92d484cc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#82a6f2fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd28c0b0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#82d89c93)",
+      "slots": [
+        {
+          "contentHash": "sha256:eaf51271",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#88280b35)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe264b04",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#89b85dec)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb791b86",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#8b4bf2bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e802a69",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#8cc82af9)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0c4c67b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#933f7bf1)",
+      "slots": [
+        {
+          "contentHash": "sha256:79367a43",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#98d65cf7)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed44c230",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#9de4fa60)",
+      "slots": [
+        {
+          "contentHash": "sha256:63b51469",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#a484e1cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:93b68939",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#a8709ce1)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e608c81",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#a9ab2048)",
+      "slots": [
+        {
+          "contentHash": "sha256:41d723ab",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#b0051602)",
+      "slots": [
+        {
+          "contentHash": "sha256:08de1d00",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#b3c7a5a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca4e23cd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#b40ebeb5)",
+      "slots": [
+        {
+          "contentHash": "sha256:359c5981",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#b6fa9d9f)",
+      "slots": [
+        {
+          "contentHash": "sha256:992ae2b5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#b7acef6e)",
+      "slots": [
+        {
+          "contentHash": "sha256:95c46bb4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#bea2ab4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:dfafd5e4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#c37050de)",
+      "slots": [
+        {
+          "contentHash": "sha256:396e66da",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#c50a7c88)",
+      "slots": [
+        {
+          "contentHash": "sha256:4eacb87a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#c76c1a2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:74d00fca",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#c9d1ff0a)",
+      "slots": [
+        {
+          "contentHash": "sha256:01b8c07f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#ca557edb)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f554397",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#e06c8102)",
+      "slots": [
+        {
+          "contentHash": "sha256:59ea2437",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#e167b549)",
+      "slots": [
+        {
+          "contentHash": "sha256:68838a5b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#e30ae9e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:70a14763",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#e4ca6888)",
+      "slots": [
+        {
+          "contentHash": "sha256:4353a85e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#e91cd4be)",
+      "slots": [
+        {
+          "contentHash": "sha256:2564cb1a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#ebc94607)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e8cf8c4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#ec81cccf)",
+      "slots": [
+        {
+          "contentHash": "sha256:bcbe9112",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#f513ecd9)",
+      "slots": [
+        {
+          "contentHash": "sha256:64f1e1a4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#f5be2ca6)",
+      "slots": [
+        {
+          "contentHash": "sha256:814ec88f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#f5dc2945)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef848cbb",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"allow\",\"flag\",\"remove\"],\"state\":{\"text\":\"Read the message and choose exactly one of: allow, flag, remove.\\nE#ffd26648)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a94a947",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
