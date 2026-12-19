@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#038ee072)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b836eef",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#0cbb0950)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb07d5c3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#0d76d7f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:19e4fe9b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#10b62072)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a848825",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#128dd454)",
+      "slots": [
+        {
+          "contentHash": "sha256:85c958ff",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#13f0c5d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:f519be5c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#1726061a)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5cf9494",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#1951281d)",
+      "slots": [
+        {
+          "contentHash": "sha256:99fac435",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#1a5a2274)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b937a7c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#1d873614)",
+      "slots": [
+        {
+          "contentHash": "sha256:57cdc3b2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#1e12c361)",
+      "slots": [
+        {
+          "contentHash": "sha256:1dcd540f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#1f8da362)",
+      "slots": [
+        {
+          "contentHash": "sha256:b79cb3c0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#21ef0a99)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd629bf8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#246913a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:b5470677",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#273dadad)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f172f0e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#32bb103d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6a6053a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#3758da75)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc24bb3f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#3ca1b14d)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c179089",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#4064f37a)",
+      "slots": [
+        {
+          "contentHash": "sha256:33cfb51f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#4085ff48)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6e5126b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#42292464)",
+      "slots": [
+        {
+          "contentHash": "sha256:f1368eae",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#493c4c61)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3f08c0f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#49d85731)",
+      "slots": [
+        {
+          "contentHash": "sha256:e58622e9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#51b1136f)",
+      "slots": [
+        {
+          "contentHash": "sha256:17d8824e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#5a97d471)",
+      "slots": [
+        {
+          "contentHash": "sha256:344d5236",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#5af61a94)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2d90bae",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#5e87be16)",
+      "slots": [
+        {
+          "contentHash": "sha256:5c432fb0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#6283f1c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:1cb93107",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#6466a712)",
+      "slots": [
+        {
+          "contentHash": "sha256:c08dde0d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#68d13995)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b249045",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#72d82631)",
+      "slots": [
+        {
+          "contentHash": "sha256:73ab9ea4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#7303f240)",
+      "slots": [
+        {
+          "contentHash": "sha256:0553856e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#74b830cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd8089f5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#763ebfce)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d9baa7d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#7e697190)",
+      "slots": [
+        {
+          "contentHash": "sha256:8bd074c6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#81e08a54)",
+      "slots": [
+        {
+          "contentHash": "sha256:453bb78d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#84ae20ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:e428bf05",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#8543a725)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3e25e55",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#85546aa2)",
+      "slots": [
+        {
+          "contentHash": "sha256:81415c1f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#899abce7)",
+      "slots": [
+        {
+          "contentHash": "sha256:deddded5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#8c3cc2e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef6f48ab",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#909d9df7)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb98a762",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#948546b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff3ca3d2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#9771a8ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:9fa7b89c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#9a678ee3)",
+      "slots": [
+        {
+          "contentHash": "sha256:19958a32",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#a1b12a0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ba79f02b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#a4a7f330)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ab1a1b4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#acb43b1b)",
+      "slots": [
+        {
+          "contentHash": "sha256:8bf917ff",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#aef8af4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed5459a8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#b321eb61)",
+      "slots": [
+        {
+          "contentHash": "sha256:49974a31",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#bb2f6c89)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a756232",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#be885344)",
+      "slots": [
+        {
+          "contentHash": "sha256:bccac4cd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#bec142f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:c8cc83d9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#c6368391)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e89bd66",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#cb6290f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:7126a2d8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#e6091aa6)",
+      "slots": [
+        {
+          "contentHash": "sha256:3edea7e8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#eb3421cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:25ceea26",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#efd175db)",
+      "slots": [
+        {
+          "contentHash": "sha256:16f6ae39",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#f3abe834)",
+      "slots": [
+        {
+          "contentHash": "sha256:03b2eeec",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"admit\",\"discharge\",\"refer\"],\"state\":{\"text\":\"Read the message and choose exactly one of: admit, refer, disch#f8611e4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:cea3c982",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

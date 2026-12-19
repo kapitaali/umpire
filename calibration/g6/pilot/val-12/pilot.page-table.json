@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #01c25235)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3a769e2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #03586af8)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d641026",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #06095b6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:56f66593",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #0fa5fbd3)",
+      "slots": [
+        {
+          "contentHash": "sha256:984be9a9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #136dd578)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5e39233",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #177616ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e0a63d1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #1b58cb2c)",
+      "slots": [
+        {
+          "contentHash": "sha256:11c2a95e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #2065933e)",
+      "slots": [
+        {
+          "contentHash": "sha256:242c778e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #21def2ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e02ebd8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #2b898abd)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f6b5963",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #2d57e796)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a6d2891",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #3a0c1a96)",
+      "slots": [
+        {
+          "contentHash": "sha256:caea6ec4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #3e3a9340)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b94435d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #41d7b787)",
+      "slots": [
+        {
+          "contentHash": "sha256:54480699",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #47696f94)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b66955a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #49fe949d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3035b9ed",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #4ac059bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:15b8cb6f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #4ffcc164)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f191201",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #526b9fc9)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee5677bb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #5b862b37)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ac38222",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #5c146659)",
+      "slots": [
+        {
+          "contentHash": "sha256:bef75f65",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #5ef40925)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0645cd1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #61b7148b)",
+      "slots": [
+        {
+          "contentHash": "sha256:a53bc9c1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #6ac6509e)",
+      "slots": [
+        {
+          "contentHash": "sha256:dcc8b28d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #6c594822)",
+      "slots": [
+        {
+          "contentHash": "sha256:22447663",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #7af06e2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:135515ff",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #841e5383)",
+      "slots": [
+        {
+          "contentHash": "sha256:116f7034",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #86ec28f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:27756157",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #8a48355e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b22e5908",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #8c664bd4)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d19b87d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #8f5d7c4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:d97d6c1d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #932462c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:6881b547",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #994ed512)",
+      "slots": [
+        {
+          "contentHash": "sha256:ced902a3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #9976f0f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:3639288f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #99c13e16)",
+      "slots": [
+        {
+          "contentHash": "sha256:f8015426",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #9b043c18)",
+      "slots": [
+        {
+          "contentHash": "sha256:1dd16d2c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #a31d787b)",
+      "slots": [
+        {
+          "contentHash": "sha256:4463c5a5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #a9a3696f)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c128871",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #ac6da022)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ddb3197",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #ad4b27cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4dc73c3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #ad70ba21)",
+      "slots": [
+        {
+          "contentHash": "sha256:4090d68d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #b0cf42a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:897ebc1d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #b3dbeaad)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a90ae59",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #b6002919)",
+      "slots": [
+        {
+          "contentHash": "sha256:e27087b6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #b7d034f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c58bdd3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #bfd5aacd)",
+      "slots": [
+        {
+          "contentHash": "sha256:31c05079",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #c148116f)",
+      "slots": [
+        {
+          "contentHash": "sha256:13487aae",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #c306c416)",
+      "slots": [
+        {
+          "contentHash": "sha256:ebcdfd1c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #d3b596db)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee8dab6c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #d3ca6cf7)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc68d423",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #d5b4303d)",
+      "slots": [
+        {
+          "contentHash": "sha256:565cfa28",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #df18b414)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ca66eb8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #e2be8570)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0e4e13f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #e35a8faf)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e2e9c3a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #e4e68859)",
+      "slots": [
+        {
+          "contentHash": "sha256:57181db3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #e502f7eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e29a576",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #ecc288aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7b24ee2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #f033f454)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7330584",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #fc4c1b67)",
+      "slots": [
+        {
+          "contentHash": "sha256:1049c287",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"overturn\",\"remand\",\"uphold\"],\"state\":{\"text\":\"Read the message and choose exactly one of: uphold, overturn, #fd88d53a)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc605edd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

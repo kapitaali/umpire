@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #0db6282a)",
+      "slots": [
+        {
+          "contentHash": "sha256:e792a1a7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #0dbd0194)",
+      "slots": [
+        {
+          "contentHash": "sha256:936cfdcb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #0e7b271d)",
+      "slots": [
+        {
+          "contentHash": "sha256:412ab40f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #13de2e4c)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f6cd989",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #17348d89)",
+      "slots": [
+        {
+          "contentHash": "sha256:f178c5ab",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #17c6c442)",
+      "slots": [
+        {
+          "contentHash": "sha256:e35ed30a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #1f4a20bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:29e23470",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #23fadbd4)",
+      "slots": [
+        {
+          "contentHash": "sha256:63fdebba",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #26e0035c)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e02a210",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #278ac50e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f79d139",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #28c6100b)",
+      "slots": [
+        {
+          "contentHash": "sha256:80b97dc3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #298c19f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e72dd91",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #2c1622be)",
+      "slots": [
+        {
+          "contentHash": "sha256:127c853d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #2eeb5eb6)",
+      "slots": [
+        {
+          "contentHash": "sha256:9750973a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #30ab507c)",
+      "slots": [
+        {
+          "contentHash": "sha256:13045d44",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #30eef354)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6ec0ba8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #319762d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:979644b8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #338a0fa3)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d14b0d9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #36efbd5b)",
+      "slots": [
+        {
+          "contentHash": "sha256:598a3abe",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #3f1b8b2f)",
+      "slots": [
+        {
+          "contentHash": "sha256:7bef9cb3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #421a9fad)",
+      "slots": [
+        {
+          "contentHash": "sha256:421b5171",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #467e7afc)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b412ec5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #4b1b96cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f720be3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #4c1e6f6b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce919769",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #51dd9ecb)",
+      "slots": [
+        {
+          "contentHash": "sha256:41a5bf70",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #565d5ed3)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a001c59",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #5b604c92)",
+      "slots": [
+        {
+          "contentHash": "sha256:725ffbe1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #65f36ba8)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d77538d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #76e4c48a)",
+      "slots": [
+        {
+          "contentHash": "sha256:1724fdd9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #7f49bdbb)",
+      "slots": [
+        {
+          "contentHash": "sha256:11e34606",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #8008e181)",
+      "slots": [
+        {
+          "contentHash": "sha256:64fd1ced",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #82ac3108)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f5b9856",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #87b84bce)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d5a8ff6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #8c8805e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:b744550e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #8dd595d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:1adef7a5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #8e313d49)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7181bcd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #91bec5e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d6910a5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #95ccfabe)",
+      "slots": [
+        {
+          "contentHash": "sha256:86b99447",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #9cfd4d09)",
+      "slots": [
+        {
+          "contentHash": "sha256:953f0266",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #a43d94d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b278502",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #a8dceb78)",
+      "slots": [
+        {
+          "contentHash": "sha256:acda16b2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #b0ca503c)",
+      "slots": [
+        {
+          "contentHash": "sha256:0440abe2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #b0f5c283)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa7d4b29",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #b945aee3)",
+      "slots": [
+        {
+          "contentHash": "sha256:d759c975",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #ba770160)",
+      "slots": [
+        {
+          "contentHash": "sha256:6660fffa",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #bd9c5b42)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b89691e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #c74fbfce)",
+      "slots": [
+        {
+          "contentHash": "sha256:32c8b930",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #c9422e7a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3079a936",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #ca234f95)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1373177",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #da096081)",
+      "slots": [
+        {
+          "contentHash": "sha256:f87d6a81",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #e235a994)",
+      "slots": [
+        {
+          "contentHash": "sha256:48b24312",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #e3698f08)",
+      "slots": [
+        {
+          "contentHash": "sha256:d861f2d1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #e7e55dcb)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3e8d52d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #e85d1b58)",
+      "slots": [
+        {
+          "contentHash": "sha256:8bee3030",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #e9f3e4fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:255b30d0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #f011908d)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5c82e8f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #f192f376)",
+      "slots": [
+        {
+          "contentHash": "sha256:9914732a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #f917e83d)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5154261",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #fb95da6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:c982db70",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expedite\",\"reject\",\"verify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: expedite, verify, #fc88804a)",
+      "slots": [
+        {
+          "contentHash": "sha256:9172199c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

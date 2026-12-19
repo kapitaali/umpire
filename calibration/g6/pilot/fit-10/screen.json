@@ -1,0 +1,62 @@
+{
+  "bands": {
+    "accuracy": {
+      "max": 0.98,
+      "max_inclusive": false,
+      "min": 0.8,
+      "min_inclusive": false
+    }
+  },
+  "capture_meta": {
+    "path": "calibration/g6/pilot/fit-10/pilot.meta.json",
+    "sha256": "c81c882ddf3483378f487dc122499f47871ffafb631c961de2d599045df5511a"
+  },
+  "eligible": true,
+  "pilot_capture": {
+    "path": "calibration/g6/pilot/fit-10/pilot.raw.jsonl",
+    "sha256": "fa2fa42fc011728a19e7b2efc0a8002539aeec313daf3d99786f376d0bca9e5e"
+  },
+  "pilot_corpus": {
+    "path": "calibration/g6/pilot/fit-10/pilot.jsonl",
+    "sha256": "51c8a200828bb6e6e439775c4984bae0f8a3edea2260f0df1f09f92737a92847"
+  },
+  "pin": {
+    "gguf_sha256": "sha256:66a17017845b71fcd2ddbcc6ed4e556c194e5bbb31b27c46a82bf25f3e055a7f",
+    "host_sha256": "sha256:1e769fcd99223f5a",
+    "id": "qwen3-1.7b",
+    "prompt_template_sha256": "sha256:548522885e4736c1e9563ce6990a7675ff4ec416dd4cbd2eda0ad16ab8fd1875",
+    "runner_binary_sha256": "sha256:0f60e0483ee8aa394f2fadf487dcdcc7799abdd5941127952f17277ebe4ec61c",
+    "weights_hash": "sha256:66a17017845b71fcd2ddbcc6ed4e556c194e5bbb31b27c46a82bf25f3e055a7f"
+  },
+  "pins": {
+    "path": "harness/pins.json",
+    "sha256": "5735dd6c7991c576cfa5a5ff769d885c1d3089a6f0ba75b236bc99b1425b391e"
+  },
+  "q1": {
+    "distinct": true,
+    "initials": [
+      "p",
+      "i",
+      "v"
+    ],
+    "labels": [
+      "payout",
+      "investigate",
+      "void"
+    ],
+    "rule": "Option A: every label has a pairwise-distinct first character",
+    "shared_initials": {}
+  },
+  "q2": null,
+  "reason": "eligible: accuracy 0.966667 in (0.8, 0.98); Q1 initials distinct",
+  "role": "fit",
+  "schema": "umpire-g6-screen/0.1",
+  "seed": 7,
+  "set_id": "fit-10",
+  "stats": {
+    "accuracy": 0.966667,
+    "decoded": 60,
+    "n": 60,
+    "raw_brier": 0.031516
+  }
+}
