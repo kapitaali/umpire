@@ -1,0 +1,756 @@
+{
+  "dropped": [
+    {
+      "id": "fit-01",
+      "reason": "ineligible: accuracy 0.783333 outside (0.8, 0.98)",
+      "role": "fit",
+      "stats": {
+        "accuracy": 0.783333,
+        "raw_brier": 0.168886
+      }
+    },
+    {
+      "id": "fit-02",
+      "reason": "ineligible: accuracy 0.600000 outside (0.8, 0.98)",
+      "role": "fit",
+      "stats": {
+        "accuracy": 0.6,
+        "raw_brier": 0.399952
+      }
+    },
+    {
+      "id": "fit-03",
+      "reason": "ineligible: accuracy 0.766667 outside (0.8, 0.98)",
+      "role": "fit",
+      "stats": {
+        "accuracy": 0.766667,
+        "raw_brier": 0.195017
+      }
+    },
+    {
+      "id": "fit-06",
+      "reason": "ineligible: accuracy 0.800000 outside (0.8, 0.98)",
+      "role": "fit",
+      "stats": {
+        "accuracy": 0.8,
+        "raw_brier": 0.165801
+      }
+    },
+    {
+      "id": "fit-08",
+      "reason": "ineligible: accuracy 0.733333 outside (0.8, 0.98)",
+      "role": "fit",
+      "stats": {
+        "accuracy": 0.733333,
+        "raw_brier": 0.261701
+      }
+    },
+    {
+      "id": "fit-09",
+      "reason": "ineligible: accuracy 0.716667 outside (0.8, 0.98)",
+      "role": "fit",
+      "stats": {
+        "accuracy": 0.716667,
+        "raw_brier": 0.236126
+      }
+    },
+    {
+      "id": "fit-11",
+      "reason": "eligible but not selected: ascending set_id rule, fit slots full (4)",
+      "role": "fit",
+      "stats": {
+        "accuracy": 0.916667,
+        "raw_brier": 0.064818
+      }
+    },
+    {
+      "id": "test-09",
+      "reason": "eligible but not selected: ascending set_id rule, test slots full (8)",
+      "role": "test",
+      "stats": {
+        "accuracy": 0.95,
+        "raw_brier": 0.053411
+      }
+    },
+    {
+      "id": "test-10",
+      "reason": "eligible but not selected: ascending set_id rule, test slots full (8)",
+      "role": "test",
+      "stats": {
+        "accuracy": 0.733333,
+        "raw_brier": 0.227442
+      }
+    },
+    {
+      "id": "test-11",
+      "reason": "eligible but not selected: ascending set_id rule, test slots full (8)",
+      "role": "test",
+      "stats": {
+        "accuracy": 0.8,
+        "raw_brier": 0.167463
+      }
+    },
+    {
+      "id": "test-12",
+      "reason": "eligible but not selected: ascending set_id rule, test slots full (8)",
+      "role": "test",
+      "stats": {
+        "accuracy": 0.883333,
+        "raw_brier": 0.081705
+      }
+    },
+    {
+      "id": "val-01",
+      "reason": "eligible but not selected: validation coverage rule (confident+mixed first, then ascending set_id)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.85,
+        "q2_tag": "unclassified",
+        "raw_brier": 0.142479
+      }
+    },
+    {
+      "id": "val-02",
+      "reason": "eligible but not selected: validation coverage rule (confident+mixed first, then ascending set_id)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.9,
+        "q2_tag": "unclassified",
+        "raw_brier": 0.078895
+      }
+    },
+    {
+      "id": "val-03",
+      "reason": "eligible but not selected: validation coverage rule (confident+mixed first, then ascending set_id)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.85,
+        "q2_tag": "unclassified",
+        "raw_brier": 0.118784
+      }
+    },
+    {
+      "id": "val-05",
+      "reason": "eligible but not selected: validation coverage rule (confident+mixed first, then ascending set_id)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.783333,
+        "q2_tag": "confident",
+        "raw_brier": 0.211851
+      }
+    },
+    {
+      "id": "val-06",
+      "reason": "eligible but not selected: validation coverage rule (confident+mixed first, then ascending set_id)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.8,
+        "q2_tag": "confident",
+        "raw_brier": 0.18883
+      }
+    },
+    {
+      "id": "val-07",
+      "reason": "ineligible: accuracy 1.000000 outside (0.7, 0.98)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 1.0,
+        "q2_tag": "confident",
+        "raw_brier": 0.000194
+      }
+    },
+    {
+      "id": "val-08",
+      "reason": "ineligible: accuracy 0.516667 outside (0.7, 0.98)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.516667,
+        "q2_tag": "confident",
+        "raw_brier": 0.483255
+      }
+    },
+    {
+      "id": "val-09",
+      "reason": "ineligible: accuracy 1.000000 outside (0.7, 0.98)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 1.0,
+        "q2_tag": "confident",
+        "raw_brier": 0.0
+      }
+    },
+    {
+      "id": "val-10",
+      "reason": "eligible but not selected: validation coverage rule (confident+mixed first, then ascending set_id)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.833333,
+        "q2_tag": "confident",
+        "raw_brier": 0.155913
+      }
+    },
+    {
+      "id": "val-11",
+      "reason": "eligible but not selected: validation coverage rule (confident+mixed first, then ascending set_id)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.966667,
+        "q2_tag": "confident",
+        "raw_brier": 0.03368
+      }
+    },
+    {
+      "id": "val-12",
+      "reason": "eligible but not selected: validation coverage rule (confident+mixed first, then ascending set_id)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.916667,
+        "q2_tag": "unclassified",
+        "raw_brier": 0.052429
+      }
+    },
+    {
+      "id": "val-13",
+      "reason": "eligible but not selected: validation coverage rule (confident+mixed first, then ascending set_id)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.966667,
+        "q2_tag": "confident",
+        "raw_brier": 0.028422
+      }
+    },
+    {
+      "id": "val-14",
+      "reason": "ineligible: accuracy 0.983333 outside (0.7, 0.98)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.983333,
+        "q2_tag": "confident",
+        "raw_brier": 0.010926
+      }
+    },
+    {
+      "id": "val-15",
+      "reason": "eligible but not selected: validation coverage rule (confident+mixed first, then ascending set_id)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.833333,
+        "q2_tag": "confident",
+        "raw_brier": 0.16432
+      }
+    },
+    {
+      "id": "val-16",
+      "reason": "eligible but not selected: validation coverage rule (confident+mixed first, then ascending set_id)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.716667,
+        "q2_tag": "unclassified",
+        "raw_brier": 0.243026
+      }
+    },
+    {
+      "id": "val-17",
+      "reason": "eligible but not selected: validation coverage rule (confident+mixed first, then ascending set_id)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.833333,
+        "q2_tag": "unclassified",
+        "raw_brier": 0.114672
+      }
+    },
+    {
+      "id": "val-18",
+      "reason": "ineligible: accuracy 0.333333 outside (0.7, 0.98)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.333333,
+        "q2_tag": "confident",
+        "raw_brier": 0.661999
+      }
+    },
+    {
+      "id": "val-19",
+      "reason": "eligible but not selected: validation coverage rule (confident+mixed first, then ascending set_id)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.833333,
+        "q2_tag": "confident",
+        "raw_brier": 0.135881
+      }
+    },
+    {
+      "id": "val-20",
+      "reason": "ineligible: accuracy 1.000000 outside (0.7, 0.98)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 1.0,
+        "q2_tag": "confident",
+        "raw_brier": 0.007629
+      }
+    },
+    {
+      "id": "val-21",
+      "reason": "ineligible: accuracy 0.700000 outside (0.7, 0.98)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.7,
+        "q2_tag": "confident",
+        "raw_brier": 0.257235
+      }
+    },
+    {
+      "id": "val-22",
+      "reason": "eligible but not selected: validation coverage rule (confident+mixed first, then ascending set_id)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 0.966667,
+        "q2_tag": "confident",
+        "raw_brier": 0.019981
+      }
+    },
+    {
+      "id": "val-23",
+      "reason": "ineligible: accuracy 1.000000 outside (0.7, 0.98)",
+      "role": "validation",
+      "stats": {
+        "accuracy": 1.0,
+        "q2_tag": "confident",
+        "raw_brier": 0.0
+      }
+    }
+  ],
+  "fit": [
+    "fit-04",
+    "fit-05",
+    "fit-07",
+    "fit-10"
+  ],
+  "pilot_stats": {
+    "fit-01": {
+      "accuracy": 0.783333,
+      "eligible": false,
+      "n": 60,
+      "raw_brier": 0.168886,
+      "reason": "ineligible: accuracy 0.783333 outside (0.8, 0.98)",
+      "role": "fit"
+    },
+    "fit-02": {
+      "accuracy": 0.6,
+      "eligible": false,
+      "n": 60,
+      "raw_brier": 0.399952,
+      "reason": "ineligible: accuracy 0.600000 outside (0.8, 0.98)",
+      "role": "fit"
+    },
+    "fit-03": {
+      "accuracy": 0.766667,
+      "eligible": false,
+      "n": 60,
+      "raw_brier": 0.195017,
+      "reason": "ineligible: accuracy 0.766667 outside (0.8, 0.98)",
+      "role": "fit"
+    },
+    "fit-04": {
+      "accuracy": 0.883333,
+      "eligible": true,
+      "n": 60,
+      "raw_brier": 0.11559,
+      "reason": "eligible: accuracy 0.883333 in (0.8, 0.98); Q1 initials distinct",
+      "role": "fit"
+    },
+    "fit-05": {
+      "accuracy": 0.95,
+      "eligible": true,
+      "n": 60,
+      "raw_brier": 0.02338,
+      "reason": "eligible: accuracy 0.950000 in (0.8, 0.98); Q1 initials distinct",
+      "role": "fit"
+    },
+    "fit-06": {
+      "accuracy": 0.8,
+      "eligible": false,
+      "n": 60,
+      "raw_brier": 0.165801,
+      "reason": "ineligible: accuracy 0.800000 outside (0.8, 0.98)",
+      "role": "fit"
+    },
+    "fit-07": {
+      "accuracy": 0.866667,
+      "eligible": true,
+      "n": 60,
+      "raw_brier": 0.129827,
+      "reason": "eligible: accuracy 0.866667 in (0.8, 0.98); Q1 initials distinct",
+      "role": "fit"
+    },
+    "fit-08": {
+      "accuracy": 0.733333,
+      "eligible": false,
+      "n": 60,
+      "raw_brier": 0.261701,
+      "reason": "ineligible: accuracy 0.733333 outside (0.8, 0.98)",
+      "role": "fit"
+    },
+    "fit-09": {
+      "accuracy": 0.716667,
+      "eligible": false,
+      "n": 60,
+      "raw_brier": 0.236126,
+      "reason": "ineligible: accuracy 0.716667 outside (0.8, 0.98)",
+      "role": "fit"
+    },
+    "fit-10": {
+      "accuracy": 0.966667,
+      "eligible": true,
+      "n": 60,
+      "raw_brier": 0.031516,
+      "reason": "eligible: accuracy 0.966667 in (0.8, 0.98); Q1 initials distinct",
+      "role": "fit"
+    },
+    "fit-11": {
+      "accuracy": 0.916667,
+      "eligible": true,
+      "n": 60,
+      "raw_brier": 0.064818,
+      "reason": "eligible: accuracy 0.916667 in (0.8, 0.98); Q1 initials distinct",
+      "role": "fit"
+    },
+    "test-01": {
+      "accuracy": 0.916667,
+      "eligible": true,
+      "n": 60,
+      "raw_brier": 0.088235,
+      "reason": "eligible: accuracy 0.916667 in [0.55, 0.98]; raw Brier 0.088235 in [0.02, 0.3]; Q1 initials distinct",
+      "role": "test"
+    },
+    "test-02": {
+      "accuracy": 0.85,
+      "eligible": true,
+      "n": 60,
+      "raw_brier": 0.137637,
+      "reason": "eligible: accuracy 0.850000 in [0.55, 0.98]; raw Brier 0.137637 in [0.02, 0.3]; Q1 initials distinct",
+      "role": "test"
+    },
+    "test-03": {
+      "accuracy": 0.783333,
+      "eligible": true,
+      "n": 60,
+      "raw_brier": 0.179495,
+      "reason": "eligible: accuracy 0.783333 in [0.55, 0.98]; raw Brier 0.179495 in [0.02, 0.3]; Q1 initials distinct",
+      "role": "test"
+    },
+    "test-04": {
+      "accuracy": 0.783333,
+      "eligible": true,
+      "n": 60,
+      "raw_brier": 0.180259,
+      "reason": "eligible: accuracy 0.783333 in [0.55, 0.98]; raw Brier 0.180259 in [0.02, 0.3]; Q1 initials distinct",
+      "role": "test"
+    },
+    "test-05": {
+      "accuracy": 0.916667,
+      "eligible": true,
+      "n": 60,
+      "raw_brier": 0.065766,
+      "reason": "eligible: accuracy 0.916667 in [0.55, 0.98]; raw Brier 0.065766 in [0.02, 0.3]; Q1 initials distinct",
+      "role": "test"
+    },
+    "test-06": {
+      "accuracy": 0.933333,
+      "eligible": true,
+      "n": 60,
+      "raw_brier": 0.062504,
+      "reason": "eligible: accuracy 0.933333 in [0.55, 0.98]; raw Brier 0.062504 in [0.02, 0.3]; Q1 initials distinct",
+      "role": "test"
+    },
+    "test-07": {
+      "accuracy": 0.783333,
+      "eligible": true,
+      "n": 60,
+      "raw_brier": 0.205894,
+      "reason": "eligible: accuracy 0.783333 in [0.55, 0.98]; raw Brier 0.205894 in [0.02, 0.3]; Q1 initials distinct",
+      "role": "test"
+    },
+    "test-08": {
+      "accuracy": 0.8,
+      "eligible": true,
+      "n": 60,
+      "raw_brier": 0.175747,
+      "reason": "eligible: accuracy 0.800000 in [0.55, 0.98]; raw Brier 0.175747 in [0.02, 0.3]; Q1 initials distinct",
+      "role": "test"
+    },
+    "test-09": {
+      "accuracy": 0.95,
+      "eligible": true,
+      "n": 60,
+      "raw_brier": 0.053411,
+      "reason": "eligible: accuracy 0.950000 in [0.55, 0.98]; raw Brier 0.053411 in [0.02, 0.3]; Q1 initials distinct",
+      "role": "test"
+    },
+    "test-10": {
+      "accuracy": 0.733333,
+      "eligible": true,
+      "n": 60,
+      "raw_brier": 0.227442,
+      "reason": "eligible: accuracy 0.733333 in [0.55, 0.98]; raw Brier 0.227442 in [0.02, 0.3]; Q1 initials distinct",
+      "role": "test"
+    },
+    "test-11": {
+      "accuracy": 0.8,
+      "eligible": true,
+      "n": 60,
+      "raw_brier": 0.167463,
+      "reason": "eligible: accuracy 0.800000 in [0.55, 0.98]; raw Brier 0.167463 in [0.02, 0.3]; Q1 initials distinct",
+      "role": "test"
+    },
+    "test-12": {
+      "accuracy": 0.883333,
+      "eligible": true,
+      "n": 60,
+      "raw_brier": 0.081705,
+      "reason": "eligible: accuracy 0.883333 in [0.55, 0.98]; raw Brier 0.081705 in [0.02, 0.3]; Q1 initials distinct",
+      "role": "test"
+    },
+    "val-01": {
+      "accuracy": 0.85,
+      "eligible": true,
+      "n": 60,
+      "q2_tag": "unclassified",
+      "raw_brier": 0.142479,
+      "reason": "eligible: accuracy 0.850000 in (0.7, 0.98); Q1 initials distinct",
+      "role": "validation"
+    },
+    "val-02": {
+      "accuracy": 0.9,
+      "eligible": true,
+      "n": 60,
+      "q2_tag": "unclassified",
+      "raw_brier": 0.078895,
+      "reason": "eligible: accuracy 0.900000 in (0.7, 0.98); Q1 initials distinct",
+      "role": "validation"
+    },
+    "val-03": {
+      "accuracy": 0.85,
+      "eligible": true,
+      "n": 60,
+      "q2_tag": "unclassified",
+      "raw_brier": 0.118784,
+      "reason": "eligible: accuracy 0.850000 in (0.7, 0.98); Q1 initials distinct",
+      "role": "validation"
+    },
+    "val-04": {
+      "accuracy": 0.8,
+      "eligible": true,
+      "n": 60,
+      "q2_tag": "confident",
+      "raw_brier": 0.167853,
+      "reason": "eligible: accuracy 0.800000 in (0.7, 0.98); Q1 initials distinct",
+      "role": "validation"
+    },
+    "val-05": {
+      "accuracy": 0.783333,
+      "eligible": true,
+      "n": 60,
+      "q2_tag": "confident",
+      "raw_brier": 0.211851,
+      "reason": "eligible: accuracy 0.783333 in (0.7, 0.98); Q1 initials distinct",
+      "role": "validation"
+    },
+    "val-06": {
+      "accuracy": 0.8,
+      "eligible": true,
+      "n": 60,
+      "q2_tag": "confident",
+      "raw_brier": 0.18883,
+      "reason": "eligible: accuracy 0.800000 in (0.7, 0.98); Q1 initials distinct",
+      "role": "validation"
+    },
+    "val-07": {
+      "accuracy": 1.0,
+      "eligible": false,
+      "n": 60,
+      "q2_tag": "confident",
+      "raw_brier": 0.000194,
+      "reason": "ineligible: accuracy 1.000000 outside (0.7, 0.98)",
+      "role": "validation"
+    },
+    "val-08": {
+      "accuracy": 0.516667,
+      "eligible": false,
+      "n": 60,
+      "q2_tag": "confident",
+      "raw_brier": 0.483255,
+      "reason": "ineligible: accuracy 0.516667 outside (0.7, 0.98)",
+      "role": "validation"
+    },
+    "val-09": {
+      "accuracy": 1.0,
+      "eligible": false,
+      "n": 60,
+      "q2_tag": "confident",
+      "raw_brier": 0.0,
+      "reason": "ineligible: accuracy 1.000000 outside (0.7, 0.98)",
+      "role": "validation"
+    },
+    "val-10": {
+      "accuracy": 0.833333,
+      "eligible": true,
+      "n": 60,
+      "q2_tag": "confident",
+      "raw_brier": 0.155913,
+      "reason": "eligible: accuracy 0.833333 in (0.7, 0.98); Q1 initials distinct",
+      "role": "validation"
+    },
+    "val-11": {
+      "accuracy": 0.966667,
+      "eligible": true,
+      "n": 60,
+      "q2_tag": "confident",
+      "raw_brier": 0.03368,
+      "reason": "eligible: accuracy 0.966667 in (0.7, 0.98); Q1 initials distinct",
+      "role": "validation"
+    },
+    "val-12": {
+      "accuracy": 0.916667,
+      "eligible": true,
+      "n": 60,
+      "q2_tag": "unclassified",
+      "raw_brier": 0.052429,
+      "reason": "eligible: accuracy 0.916667 in (0.7, 0.98); Q1 initials distinct",
+      "role": "validation"
+    },
+    "val-13": {
+      "accuracy": 0.966667,
+      "eligible": true,
+      "n": 60,
+      "q2_tag": "confident",
+      "raw_brier": 0.028422,
+      "reason": "eligible: accuracy 0.966667 in (0.7, 0.98); Q1 initials distinct",
+      "role": "validation"
+    },
+    "val-14": {
+      "accuracy": 0.983333,
+      "eligible": false,
+      "n": 60,
+      "q2_tag": "confident",
+      "raw_brier": 0.010926,
+      "reason": "ineligible: accuracy 0.983333 outside (0.7, 0.98)",
+      "role": "validation"
+    },
+    "val-15": {
+      "accuracy": 0.833333,
+      "eligible": true,
+      "n": 60,
+      "q2_tag": "confident",
+      "raw_brier": 0.16432,
+      "reason": "eligible: accuracy 0.833333 in (0.7, 0.98); Q1 initials distinct",
+      "role": "validation"
+    },
+    "val-16": {
+      "accuracy": 0.716667,
+      "eligible": true,
+      "n": 60,
+      "q2_tag": "unclassified",
+      "raw_brier": 0.243026,
+      "reason": "eligible: accuracy 0.716667 in (0.7, 0.98); Q1 initials distinct",
+      "role": "validation"
+    },
+    "val-17": {
+      "accuracy": 0.833333,
+      "eligible": true,
+      "n": 60,
+      "q2_tag": "unclassified",
+      "raw_brier": 0.114672,
+      "reason": "eligible: accuracy 0.833333 in (0.7, 0.98); Q1 initials distinct",
+      "role": "validation"
+    },
+    "val-18": {
+      "accuracy": 0.333333,
+      "eligible": false,
+      "n": 60,
+      "q2_tag": "confident",
+      "raw_brier": 0.661999,
+      "reason": "ineligible: accuracy 0.333333 outside (0.7, 0.98)",
+      "role": "validation"
+    },
+    "val-19": {
+      "accuracy": 0.833333,
+      "eligible": true,
+      "n": 60,
+      "q2_tag": "confident",
+      "raw_brier": 0.135881,
+      "reason": "eligible: accuracy 0.833333 in (0.7, 0.98); Q1 initials distinct",
+      "role": "validation"
+    },
+    "val-20": {
+      "accuracy": 1.0,
+      "eligible": false,
+      "n": 60,
+      "q2_tag": "confident",
+      "raw_brier": 0.007629,
+      "reason": "ineligible: accuracy 1.000000 outside (0.7, 0.98)",
+      "role": "validation"
+    },
+    "val-21": {
+      "accuracy": 0.7,
+      "eligible": false,
+      "n": 60,
+      "q2_tag": "confident",
+      "raw_brier": 0.257235,
+      "reason": "ineligible: accuracy 0.700000 outside (0.7, 0.98)",
+      "role": "validation"
+    },
+    "val-22": {
+      "accuracy": 0.966667,
+      "eligible": true,
+      "n": 60,
+      "q2_tag": "confident",
+      "raw_brier": 0.019981,
+      "reason": "eligible: accuracy 0.966667 in (0.7, 0.98); Q1 initials distinct",
+      "role": "validation"
+    },
+    "val-23": {
+      "accuracy": 1.0,
+      "eligible": false,
+      "n": 60,
+      "q2_tag": "confident",
+      "raw_brier": 0.0,
+      "reason": "ineligible: accuracy 1.000000 outside (0.7, 0.98)",
+      "role": "validation"
+    },
+    "val-24": {
+      "accuracy": 0.8,
+      "eligible": true,
+      "n": 60,
+      "q2_tag": "mixed",
+      "raw_brier": 0.153587,
+      "reason": "eligible: accuracy 0.800000 in (0.7, 0.98); Q1 initials distinct",
+      "role": "validation"
+    }
+  },
+  "schema": "umpire-g6-roster/0.1",
+  "selection_rule": "eligible screen.json only (Q1 distinct initials + F-only bands); fit/test ascending set_id; validation coverage: lowest-id eligible confident + lowest-id eligible mixed first, then ascending set_id; all others recorded under dropped with F-only stats and reason (design/W9-G6-PREREG.md sections 3.2-3.3, RATIFIED 2026-12-19)",
+  "slots": {
+    "fit": 4,
+    "test": 8,
+    "validation": 2
+  },
+  "test": [
+    "test-01",
+    "test-02",
+    "test-03",
+    "test-04",
+    "test-05",
+    "test-06",
+    "test-07",
+    "test-08"
+  ],
+  "validation": [
+    "val-04",
+    "val-24"
+  ],
+  "validation_regimes": {
+    "val-04": "confident",
+    "val-24": "mixed"
+  }
+}
