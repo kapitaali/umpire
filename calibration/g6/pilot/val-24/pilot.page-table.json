@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#084a634a)",
+      "slots": [
+        {
+          "contentHash": "sha256:225caf63",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#0881ec2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:31f96d3f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#0b2c2345)",
+      "slots": [
+        {
+          "contentHash": "sha256:fcdd17f0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#0b481bb2)",
+      "slots": [
+        {
+          "contentHash": "sha256:3aace733",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#0c1a0bb8)",
+      "slots": [
+        {
+          "contentHash": "sha256:a297cc0e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#1816c52d)",
+      "slots": [
+        {
+          "contentHash": "sha256:225ab89e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#18f527d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc7bb1c0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#1e433f69)",
+      "slots": [
+        {
+          "contentHash": "sha256:501efb94",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#2087e145)",
+      "slots": [
+        {
+          "contentHash": "sha256:c859dae8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#20de414d)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5e1117c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#2518dc1e)",
+      "slots": [
+        {
+          "contentHash": "sha256:4edaca5f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#25771622)",
+      "slots": [
+        {
+          "contentHash": "sha256:e34fe195",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#25bcda23)",
+      "slots": [
+        {
+          "contentHash": "sha256:bff44be4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#269c0af3)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0184b77",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#2f8c6064)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c49abc6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#33039bcb)",
+      "slots": [
+        {
+          "contentHash": "sha256:9bfef93c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#3f56609d)",
+      "slots": [
+        {
+          "contentHash": "sha256:31f511cf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#4208a0ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:a7ba6e0f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#4860bf0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b13c0a8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#4c2a9c61)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f91f91b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#4db55c59)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a6b8267",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#5371db68)",
+      "slots": [
+        {
+          "contentHash": "sha256:08aaf1e3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#5829ecd5)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d5e0a5c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#5df4d58c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9e33139",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#60998982)",
+      "slots": [
+        {
+          "contentHash": "sha256:15eaccc4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#6ae253d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:c810ab8e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#6b8ff678)",
+      "slots": [
+        {
+          "contentHash": "sha256:af0596d3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#70d070f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:12ac6412",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#75918cb2)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea313020",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#76816067)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0127283",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#78012494)",
+      "slots": [
+        {
+          "contentHash": "sha256:086ed6e4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#7a497ce3)",
+      "slots": [
+        {
+          "contentHash": "sha256:c173a516",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#82dc35f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:05fe8731",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#82fb9173)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b475f82",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#85d120d2)",
+      "slots": [
+        {
+          "contentHash": "sha256:89c36535",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#94a56bc7)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc200b21",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#9b2dc112)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5877c0a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#9dbe460f)",
+      "slots": [
+        {
+          "contentHash": "sha256:56d1687e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#9e9f7d24)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4f24157",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#a055abe7)",
+      "slots": [
+        {
+          "contentHash": "sha256:0811025a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#a1ff40f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f56405c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#a7690ec0)",
+      "slots": [
+        {
+          "contentHash": "sha256:494910c6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#a77dcc0e)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c52c715",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#ad8c234b)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f77d762",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#ae7d64fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4d93221",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#bbc20db9)",
+      "slots": [
+        {
+          "contentHash": "sha256:c811380b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#c6919f8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3303bb6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#c7b77cd9)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2ef1e43",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#d3fbfb71)",
+      "slots": [
+        {
+          "contentHash": "sha256:59ec49d5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#da48f69c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f41b814e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#ddd4306e)",
+      "slots": [
+        {
+          "contentHash": "sha256:e01c0f73",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#e03ea077)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf12aa44",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#e6098756)",
+      "slots": [
+        {
+          "contentHash": "sha256:9fa163d9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#e95d7111)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b0ba786",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#ecf71eff)",
+      "slots": [
+        {
+          "contentHash": "sha256:f487be6f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#f2e70a1a)",
+      "slots": [
+        {
+          "contentHash": "sha256:63c7b960",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#f64d68a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:44b760ef",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#fa558f11)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e1aae9c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#fac620df)",
+      "slots": [
+        {
+          "contentHash": "sha256:993ff4d1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"charge\",\"refund\",\"waive\"],\"state\":{\"text\":\"Read the message and choose exactly one of: charge, waive, refund#fd60664a)",
+      "slots": [
+        {
+          "contentHash": "sha256:abd129f5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

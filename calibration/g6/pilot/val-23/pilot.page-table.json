@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#029df72e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f149ff2e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#03fea98b)",
+      "slots": [
+        {
+          "contentHash": "sha256:0af5dfb2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#08c98a8e)",
+      "slots": [
+        {
+          "contentHash": "sha256:14606c25",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#0a9cc82c)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4cae753",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#0f834028)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea9cf143",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#11b54af1)",
+      "slots": [
+        {
+          "contentHash": "sha256:e320b41e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#16a0ce00)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc6f5f04",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#175a9924)",
+      "slots": [
+        {
+          "contentHash": "sha256:90cb3194",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#181bce0c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5de766f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#19775694)",
+      "slots": [
+        {
+          "contentHash": "sha256:41e91deb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#2268cf5d)",
+      "slots": [
+        {
+          "contentHash": "sha256:8fba8cc6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#27c640c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c0837f8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#299f5055)",
+      "slots": [
+        {
+          "contentHash": "sha256:66cbd363",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#31e03929)",
+      "slots": [
+        {
+          "contentHash": "sha256:9716651e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#3201b395)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2d93877",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#34738bd5)",
+      "slots": [
+        {
+          "contentHash": "sha256:5947d9ca",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#3575858c)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f88819a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#3859517d)",
+      "slots": [
+        {
+          "contentHash": "sha256:69d979dd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#399a03af)",
+      "slots": [
+        {
+          "contentHash": "sha256:3811cc1a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#39f6b955)",
+      "slots": [
+        {
+          "contentHash": "sha256:b5aeed72",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#3f6b3d2a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8db12f01",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#425be552)",
+      "slots": [
+        {
+          "contentHash": "sha256:af429410",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#42b3a5a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a389bd1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#4634ab19)",
+      "slots": [
+        {
+          "contentHash": "sha256:667ffc72",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#47f310a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:d978d2e1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#50ca80ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:e79ef719",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#59fc1082)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e49446b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#5befe185)",
+      "slots": [
+        {
+          "contentHash": "sha256:89eee92b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#63265fa9)",
+      "slots": [
+        {
+          "contentHash": "sha256:d2e63e62",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#68d21abc)",
+      "slots": [
+        {
+          "contentHash": "sha256:1eb18b78",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#6f953618)",
+      "slots": [
+        {
+          "contentHash": "sha256:d55f791f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#79bd8caf)",
+      "slots": [
+        {
+          "contentHash": "sha256:f149ff2e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#7e26fd74)",
+      "slots": [
+        {
+          "contentHash": "sha256:be13e826",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#830106b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:2fe26730",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#8888aa6d)",
+      "slots": [
+        {
+          "contentHash": "sha256:4fe48e33",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#9156f938)",
+      "slots": [
+        {
+          "contentHash": "sha256:1adac790",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#969c1f32)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b609ba9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#9766f0ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:f635177f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#a0396bc3)",
+      "slots": [
+        {
+          "contentHash": "sha256:f149ff2e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#a2ff6d83)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d07f5da",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#a3ea2f9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:46355ee9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#b80fb996)",
+      "slots": [
+        {
+          "contentHash": "sha256:41e6d91a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#b827fd0a)",
+      "slots": [
+        {
+          "contentHash": "sha256:25afde81",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#b855a0b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:701433a5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#b869f2b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:f149ff2e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#b95923a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:476f7ff7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#b9ac57d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:6bc0f85d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#bfc93633)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d7f9e4c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#c37cd166)",
+      "slots": [
+        {
+          "contentHash": "sha256:b2c7c720",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#c4318624)",
+      "slots": [
+        {
+          "contentHash": "sha256:65278f6f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#c69ef149)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0e80a1c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#cd8c00c3)",
+      "slots": [
+        {
+          "contentHash": "sha256:e504a4ec",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#d180176f)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a5771ff",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#da984e20)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e398359",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#e03b94fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:4013e349",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#e865c23b)",
+      "slots": [
+        {
+          "contentHash": "sha256:784067d8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#f287df92)",
+      "slots": [
+        {
+          "contentHash": "sha256:7603265e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#f6d0ba86)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c51e7d2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#f7808374)",
+      "slots": [
+        {
+          "contentHash": "sha256:510dc8b0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"continue\",\"expire\",\"reprice\"],\"state\":{\"text\":\"Read the message and choose exactly one of: continue, reprice#f9e75c9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ec27536",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
