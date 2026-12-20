@@ -16,12 +16,13 @@ G6-specific rules implemented here (design/W9-G6-PREREG.md sections 3.2-3.3, RAT
     so the pre-freeze pilot can select fit domains and both Q2 validation regimes
     (confident <= 6/60 low-top rows, mixed >= 15/60 low-top rows);
   * candidate pools overfill the roster: 12 test for 8 slots, 11 fit for >= 4 slots
-    (8 original + 3 fresh replacement candidates), 21 validation for 2 slots
-    (6 original + 15 fresh mixed-indirect replacement candidates: 8 in the replacement
+    (8 original + 3 fresh replacement candidates), 24 validation for 2 slots
+    (6 original + 18 fresh mixed-indirect replacement candidates: 8 in the replacement
     round, 4 more after val-12 reached 14/60 low-top rows (one short of the 15/60 mixed
-    tag), and 3 more after val-17 also reached 14/60; the fresh candidates were appended
-    after pilot rounds left rosters short (they have fresh ids, vocabularies and rows;
-    screened candidates are never edited);
+    tag), 3 more after val-17 also reached 14/60, and 3 more after the third round still
+    lacked a mixed candidate; the fresh candidates were appended after pilot rounds left
+    rosters short (they have fresh ids, vocabularies and rows; screened candidates are
+    never edited);
 
 USAGE:
     python3 calibration/g6_authoring.py            # write the candidate pool
@@ -544,6 +545,14 @@ DOMAINS = [
     # use formal/abstract indirect cues in slots 2-3 (the pattern that produced low-top rows
     # in val-12/val-17) and the third label stays clear, with fresh ids/vocabularies/rows and
     # no edits to any screened candidate.
+    #
+    # Fourth replacement round (val-22..val-24): the authorized 180-decision round produced
+    # eligible val-19 (low 5) and ineligible val-20 (accuracy 1.0) and val-21 (accuracy 0.70
+    # exactly), so validation still lacked a mixed candidate. These three fresh candidates
+    # use the F-only evidence more strictly: risky cues have zero content-word overlap with
+    # any guide cue in the candidate and use abstract/formal status-quo or indirect wording
+    # (the val-12/val-17 low-top pattern), while the third label stays clear; fresh ids,
+    # vocabularies and rows and no edits to any screened candidate.
     d("fit", "fit-09", "training assignment request",
       ["assign", "complete", "skip"],
       {
@@ -966,6 +975,81 @@ DOMAINS = [
       },
       ["parcel", "crate", "shipment", "container", "consignment"],
       ["detain", "inspect", "release"], "mixed_indirect"),
+
+    d("validation", "val-22", "tribunal outcome review",
+      ["sustain", "reverse", "adjourn"],
+      {
+          "sustain": ["asks to let the ruling stand as issued",
+                      "wants the original decision left in force",
+                      "is ready to leave the holding untouched",
+                      "requires the order to remain as given",
+                      "might need the holding kept as it is",
+                      "could keep the determination as it was"],
+          "reverse": ["asks to cancel the earlier decision",
+                      "wants the judgment set aside",
+                      "is ready to have the finding vacated",
+                      "requires the verdict to be undone in full",
+                      "might need the finding set aside",
+                      "could be overturned completely"],
+          "adjourn": ["asks to postpone the hearing to a later date",
+                      "wants the session moved to next month",
+                      "is ready for the hearing to be put off until Friday",
+                      "requires the session to be rescheduled for next week",
+                      "might need the hearing moved later",
+                      "could be postponed until next month"],
+      },
+      ["appeal", "hearing", "tribunal", "petition", "case file"],
+      ["reverse", "sustain", "adjourn"], "mixed_indirect"),
+
+    d("validation", "val-23", "subscription cover renewal",
+      ["continue", "reprice", "expire"],
+      {
+          "continue": ["asks to keep the cover running as before",
+                       "wants the policy left active for another year",
+                       "is ready to leave the arrangement intact",
+                       "requires the arrangement to remain as it is",
+                       "might need the cover kept as it is",
+                       "could stay on the same terms"],
+          "reprice": ["asks to change the premium for next year",
+                      "wants the cost adjusted before renewal",
+                      "is ready for the terms to be recast after the review",
+                      "requires the charge to be recalculated before it falls due",
+                      "might need the figures revised",
+                      "could be recalculated next month"],
+          "expire": ["asks to let the cover end at expiry",
+                     "wants the policy cancelled at the next date",
+                     "is ready for the policy to come to an end",
+                     "requires the cover to be closed at the next date",
+                     "might need the policy cancelled",
+                     "could end at the next date"],
+      },
+      ["policy", "cover", "agreement", "membership", "account"],
+      ["expire", "reprice", "continue"], "mixed_indirect"),
+
+    d("validation", "val-24", "fee decision request",
+      ["charge", "waive", "refund"],
+      {
+          "charge": ["asks to bill the fee as usual",
+                     "wants the standard fee kept on the invoice",
+                     "is ready to leave the tariff intact",
+                     "requires the tariff to remain as written",
+                     "might need the amount left as it is",
+                     "could stay on the account as usual"],
+          "waive": ["asks for the fee to be forgiven",
+                    "wants the fee dropped for this case",
+                    "is ready to have the tariff struck out entirely",
+                    "requires the fee to be set at zero",
+                    "might need the fee cancelled",
+                    "could be dropped from the account"],
+          "refund": ["asks for the money already paid to be returned",
+                     "wants the payment sent back to the card",
+                     "is ready for the amount to go back to the payer",
+                     "requires the payment to be returned to the customer",
+                     "might need the payment sent back",
+                     "could be returned to the original payer"],
+      },
+      ["invoice", "fee", "membership", "account", "statement"],
+      ["refund", "waive", "charge"], "mixed_indirect"),
 ]
 
 
