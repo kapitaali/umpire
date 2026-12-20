@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#00ab212a)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d9a5101",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#014fc41a)",
+      "slots": [
+        {
+          "contentHash": "sha256:de623dc8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#0211842e)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8832c66",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#0243e777)",
+      "slots": [
+        {
+          "contentHash": "sha256:49f83047",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#0b131b2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:bafd6d08",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#13293cde)",
+      "slots": [
+        {
+          "contentHash": "sha256:433f83c5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#16ead699)",
+      "slots": [
+        {
+          "contentHash": "sha256:8108255c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#1df1dc67)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b975c84",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#272bf919)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ddcbd3d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#28122b4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c035250",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#2879a7ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:24f111fb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#2a964500)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c035250",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#314c29f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:799fb469",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#35550550)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a9a92d6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#39afe9c1)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c842e8c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#3d14b6c7)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9f5f4e0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#40b30264)",
+      "slots": [
+        {
+          "contentHash": "sha256:c087a490",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#40d8d6ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c035250",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#416cab6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:952392bd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#47f7e726)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c035250",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#538b3f97)",
+      "slots": [
+        {
+          "contentHash": "sha256:28aa738d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#53fcf121)",
+      "slots": [
+        {
+          "contentHash": "sha256:5eafeecb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#5500db2f)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec66f91a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#60d9a324)",
+      "slots": [
+        {
+          "contentHash": "sha256:a47a5665",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#6290b85b)",
+      "slots": [
+        {
+          "contentHash": "sha256:88973135",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#66a2d229)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c035250",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#69285686)",
+      "slots": [
+        {
+          "contentHash": "sha256:d92955c6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#6acff550)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed9e3080",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#7ec9706f)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca439a12",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#7efa69bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f5bf76f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#8135937b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac8dbf10",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#81a8f35b)",
+      "slots": [
+        {
+          "contentHash": "sha256:57e109e3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#8433e1f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a7448bf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#844b4e32)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c035250",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#86f1028c)",
+      "slots": [
+        {
+          "contentHash": "sha256:66559ea0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#8721cee6)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c035250",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#89bc1c5b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c035250",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#8b18f8f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:35a181e3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#901f62e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2755720",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#93b487b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea237823",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#980db1ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e82d48a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#98482fd0)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b698064",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#9b42ac2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:afad8cf1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#a9a2738b)",
+      "slots": [
+        {
+          "contentHash": "sha256:477c38db",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#ae420c87)",
+      "slots": [
+        {
+          "contentHash": "sha256:dce2a07e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#b094a2d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:56688a01",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#b4dcc485)",
+      "slots": [
+        {
+          "contentHash": "sha256:c149a73f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#c365f33d)",
+      "slots": [
+        {
+          "contentHash": "sha256:53b0ce4a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#c5256b04)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c035250",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#c5c221aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:428572d9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#ce1f2653)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa156d84",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#d04daad7)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad15c95f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#d2c2ea71)",
+      "slots": [
+        {
+          "contentHash": "sha256:2806f7c8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#d37bf559)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed648fbf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#d7521e00)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c035250",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#e0082612)",
+      "slots": [
+        {
+          "contentHash": "sha256:98b1581c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#e71ae311)",
+      "slots": [
+        {
+          "contentHash": "sha256:2cea1965",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#e8cd3b4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7e6c559",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#f0a3d192)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3a56730",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"amend\",\"carry\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: carry, table, amend.\\nE#f8b4a99e)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae85d7ee",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
