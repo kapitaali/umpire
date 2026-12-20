@@ -16,12 +16,12 @@ G6-specific rules implemented here (design/W9-G6-PREREG.md sections 3.2-3.3, RAT
     so the pre-freeze pilot can select fit domains and both Q2 validation regimes
     (confident <= 6/60 low-top rows, mixed >= 15/60 low-top rows);
   * candidate pools overfill the roster: 12 test for 8 slots, 11 fit for >= 4 slots
-    (8 original + 3 fresh replacement candidates), 18 validation for 2 slots
-    (6 original + 12 fresh mixed-indirect replacement candidates: 8 in the replacement
-    round, then 4 more after the closest replacement, val-12, reached 14/60 low-top rows,
-    one short of the 15/60 mixed tag); the fresh candidates were appended after pilot
-    rounds left rosters short (they have fresh ids, vocabularies and rows; screened
-    candidates are never edited);
+    (8 original + 3 fresh replacement candidates), 21 validation for 2 slots
+    (6 original + 15 fresh mixed-indirect replacement candidates: 8 in the replacement
+    round, 4 more after val-12 reached 14/60 low-top rows (one short of the 15/60 mixed
+    tag), and 3 more after val-17 also reached 14/60; the fresh candidates were appended
+    after pilot rounds left rosters short (they have fresh ids, vocabularies and rows;
+    screened candidates are never edited);
 
 USAGE:
     python3 calibration/g6_authoring.py            # write the candidate pool
@@ -536,6 +536,14 @@ DOMAINS = [
     # These four additional fresh validation candidates are authored after inspecting only
     # that F-only screen evidence: formal/abstract stored cues in slots 2-3, clear guide
     # examples, fresh vocabularies and rows, and no edits to any screened candidate.
+    #
+    # Third replacement round (val-19..val-21): the authorized 240-decision round produced
+    # eligible val-15 (low 0), val-16 (low 8) and val-17 (low 14, accuracy 0.8333) — val-17
+    # again missed the mixed tag by one row — while val-18 was ineligible. These three fresh
+    # validation candidates follow only the F-only screen evidence: two labels per candidate
+    # use formal/abstract indirect cues in slots 2-3 (the pattern that produced low-top rows
+    # in val-12/val-17) and the third label stays clear, with fresh ids/vocabularies/rows and
+    # no edits to any screened candidate.
     d("fit", "fit-09", "training assignment request",
       ["assign", "complete", "skip"],
       {
@@ -883,6 +891,81 @@ DOMAINS = [
       },
       ["quote", "estimate", "bid", "tender", "cost sheet"],
       ["rebuff", "clarify", "engage"], "mixed_indirect"),
+
+    d("validation", "val-19", "tribunal ruling review",
+      ["affirm", "quash", "remit"],
+      {
+          "affirm": ["asks to leave the tribunal ruling in force",
+                     "wants the earlier order confirmed",
+                     "is ready to leave the determination undisturbed",
+                     "requires the order to stand as it was entered",
+                     "might need the ruling kept as it stands",
+                     "could leave the earlier order in place"],
+          "quash": ["asks to set aside the tribunal ruling",
+                    "wants the penalty cancelled",
+                    "is ready to have the penalty struck from the record",
+                    "requires the finding to be overturned in full",
+                    "might need the penalty set aside",
+                    "could be cancelled entirely"],
+          "remit": ["asks to send the matter back to the tribunal",
+                    "wants a fresh hearing before another panel",
+                    "is ready for the file to return to the first panel",
+                    "requires the matter to go back for a fresh hearing",
+                    "might need another hearing",
+                    "could be sent back for a fresh hearing"],
+      },
+      ["appeal", "tribunal ruling", "order", "penalty", "determination"],
+      ["quash", "affirm", "remit"], "mixed_indirect"),
+
+    d("validation", "val-20", "seat plan change request",
+      ["renew", "expand", "shrink"],
+      {
+          "renew": ["asks to keep the plan on its current terms",
+                    "wants the subscription rolled over unchanged",
+                    "requires the plan to continue on its present footing",
+                    "is ready to let the current arrangement run on",
+                    "might need the plan kept as it is",
+                    "could continue on the same terms"],
+          "expand": ["asks to add more seats to the plan",
+                     "wants the subscription enlarged for the new team",
+                     "is ready for the seat count to be lifted",
+                     "requires the licence to be broadened in scope",
+                     "might need more seats",
+                     "could be widened to cover the whole team"],
+          "shrink": ["asks to cut the number of seats",
+                     "wants the plan reduced to a smaller tier",
+                     "is ready for the seat count to be trimmed",
+                     "requires the plan to be cut back to fewer seats",
+                     "might need fewer seats",
+                     "could be scaled back next month"],
+      },
+      ["account", "subscription", "licence", "seat bundle", "plan"],
+      ["shrink", "expand", "renew"], "mixed_indirect"),
+
+    d("validation", "val-21", "customs clearance request",
+      ["release", "inspect", "detain"],
+      {
+          "release": ["asks to clear the consignment through customs",
+                      "wants the goods handed to the courier",
+                      "is ready to let the consignment clear without a check",
+                      "requires the parcel to be given free passage at the border",
+                      "might need the goods cleared today",
+                      "could be handed over to the courier"],
+          "inspect": ["asks to open the crate for examination",
+                      "wants the goods checked before they move on",
+                      "requires the crate to be set down for a closer look",
+                      "is ready to have the consignment taken apart for checking",
+                      "might need the parcel opened and checked",
+                      "could be examined before it moves on"],
+          "detain": ["asks to seize the shipment for further checks",
+                     "wants the parcel held indefinitely at the frontier",
+                     "requires the container to stay at the port for now",
+                     "is ready to keep the consignment in storage until the review ends",
+                     "might need the goods held at the border",
+                     "could be kept back at the port"],
+      },
+      ["parcel", "crate", "shipment", "container", "consignment"],
+      ["detain", "inspect", "release"], "mixed_indirect"),
 ]
 
 
