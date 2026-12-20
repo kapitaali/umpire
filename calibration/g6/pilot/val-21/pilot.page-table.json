@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #0067935d)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0c20ada",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #00d7dfb0)",
+      "slots": [
+        {
+          "contentHash": "sha256:a1ba6cdb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #0550635a)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c60afcb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #096ba378)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a0ea362",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #113ba1af)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb298f02",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #1f02081c)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac4f35f2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #2058ac3b)",
+      "slots": [
+        {
+          "contentHash": "sha256:98e02668",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #25ed3fbd)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0bcc880",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #289e0a2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:b2b4808f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #2bd056a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:63e7324a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #2fbc7dc8)",
+      "slots": [
+        {
+          "contentHash": "sha256:48f5d603",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #41244069)",
+      "slots": [
+        {
+          "contentHash": "sha256:b28c76d1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #43ec2b53)",
+      "slots": [
+        {
+          "contentHash": "sha256:106293d5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #46e274f6)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8c42d68",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #4918892e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5bc133d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #4abbcbee)",
+      "slots": [
+        {
+          "contentHash": "sha256:d72205ce",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #4af3b9ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:34411e66",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #4dd736e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c503feb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #540cddde)",
+      "slots": [
+        {
+          "contentHash": "sha256:76be4743",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #541eb0e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ab79c66",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #59d33ef9)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ff848ff",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #5c29c2eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:0bf46583",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #606b9dac)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a4f5af1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #6cf16642)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0e33b9d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #6e0065af)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef155657",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #6e8b178b)",
+      "slots": [
+        {
+          "contentHash": "sha256:d73f871e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #752f7693)",
+      "slots": [
+        {
+          "contentHash": "sha256:41fffadb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #7883dd7b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a2b0c17",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #7e1de39c)",
+      "slots": [
+        {
+          "contentHash": "sha256:902f0e6e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #7eadc7eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:83bc20e0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #81b9ca4c)",
+      "slots": [
+        {
+          "contentHash": "sha256:123c9d49",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #85c07142)",
+      "slots": [
+        {
+          "contentHash": "sha256:edf91317",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #8d487363)",
+      "slots": [
+        {
+          "contentHash": "sha256:be918b3b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #8f27d082)",
+      "slots": [
+        {
+          "contentHash": "sha256:b121f39a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #8fc97669)",
+      "slots": [
+        {
+          "contentHash": "sha256:a02910ff",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #92f4c160)",
+      "slots": [
+        {
+          "contentHash": "sha256:6add5511",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #995c9647)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d6b983b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #99772448)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f9f4245",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #9ba19fea)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a2ec251",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #a1f3ffa0)",
+      "slots": [
+        {
+          "contentHash": "sha256:c37c2334",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #a226cf8e)",
+      "slots": [
+        {
+          "contentHash": "sha256:ecbb2d40",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #b06e40bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c5cea5e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #b0cec7b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:17247981",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #b0d79816)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ed87eb1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #b6261241)",
+      "slots": [
+        {
+          "contentHash": "sha256:81831135",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #b98e2b9c)",
+      "slots": [
+        {
+          "contentHash": "sha256:7620a30e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #bb1f7783)",
+      "slots": [
+        {
+          "contentHash": "sha256:3410bdc5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #c258efca)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c9d10a3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #c3cae3c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c4d4ee8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #c52de87f)",
+      "slots": [
+        {
+          "contentHash": "sha256:6d5d7f78",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #d2f0f8e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:a699944d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #d96681a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:707e7eed",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #de71ba79)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0fe4a07",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #e33103cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:62b850ac",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #e4067dd6)",
+      "slots": [
+        {
+          "contentHash": "sha256:8aaa71f6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #e9c45fd8)",
+      "slots": [
+        {
+          "contentHash": "sha256:4bfd0c6c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #ebc6ac2a)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a78aeb0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #f52b6add)",
+      "slots": [
+        {
+          "contentHash": "sha256:e40d7254",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #f6432af3)",
+      "slots": [
+        {
+          "contentHash": "sha256:db5a708b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"detain\",\"inspect\",\"release\"],\"state\":{\"text\":\"Read the message and choose exactly one of: release, inspect, #fb151216)",
+      "slots": [
+        {
+          "contentHash": "sha256:621c4109",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

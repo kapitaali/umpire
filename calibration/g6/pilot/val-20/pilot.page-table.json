@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#05c474d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d3c83ba",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#0e6cc65f)",
+      "slots": [
+        {
+          "contentHash": "sha256:24fdacb6",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#1121e094)",
+      "slots": [
+        {
+          "contentHash": "sha256:375f58d6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#16f65159)",
+      "slots": [
+        {
+          "contentHash": "sha256:bbd672d3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#17719696)",
+      "slots": [
+        {
+          "contentHash": "sha256:35202d44",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#177c4c90)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3b2b682",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#187e8758)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4400822",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#1b18b7ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e217699",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#1fa667dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa5d6b71",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#20a8f63c)",
+      "slots": [
+        {
+          "contentHash": "sha256:36a73b78",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#248a0c9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f8bbe41",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#2a7bcc29)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8f73d7c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#2af55f0e)",
+      "slots": [
+        {
+          "contentHash": "sha256:584ad948",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#2c6008ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:56001582",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#2f14e4b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:9284edb0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#33ab879f)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f7b2ea7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#35398390)",
+      "slots": [
+        {
+          "contentHash": "sha256:2dfca6cc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#37ca2260)",
+      "slots": [
+        {
+          "contentHash": "sha256:05a29e7a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#469e07a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:01010ad1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#499396a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7f7a6c1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#4b775cbc)",
+      "slots": [
+        {
+          "contentHash": "sha256:9131091e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#4ca838ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:fdd18618",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#4f3a8c93)",
+      "slots": [
+        {
+          "contentHash": "sha256:66fe4281",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#530e1e95)",
+      "slots": [
+        {
+          "contentHash": "sha256:c32dd197",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#5d2cc37f)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2f3cc22",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#656f1dd4)",
+      "slots": [
+        {
+          "contentHash": "sha256:e25ef15b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#6658739b)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b93d628",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#749357cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:f65852b8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#7b13786c)",
+      "slots": [
+        {
+          "contentHash": "sha256:6967d829",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#7b4afb8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:56b9cef2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#82ec476f)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e885faf",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#87135e38)",
+      "slots": [
+        {
+          "contentHash": "sha256:778d1f65",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#8743199a)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c590104",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#8838aee3)",
+      "slots": [
+        {
+          "contentHash": "sha256:02856c9a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#8b8ab070)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f734a0c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#8cb59cb3)",
+      "slots": [
+        {
+          "contentHash": "sha256:969dbd0e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#8d14d5f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:d736806f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#9a30c30b)",
+      "slots": [
+        {
+          "contentHash": "sha256:2060a48c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#9d79e8cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f278942",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#ac50dc25)",
+      "slots": [
+        {
+          "contentHash": "sha256:77c7b441",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#b7d88c28)",
+      "slots": [
+        {
+          "contentHash": "sha256:080bb8b3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#b8f856c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:62366386",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#bccbc182)",
+      "slots": [
+        {
+          "contentHash": "sha256:1cfd33c5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#bd01d2ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:2491e05f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#be35354b)",
+      "slots": [
+        {
+          "contentHash": "sha256:84bae4a4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#be47b0fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3fbfefe",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#c2967be2)",
+      "slots": [
+        {
+          "contentHash": "sha256:99821801",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#c4b54816)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f8c0e39",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#c761f197)",
+      "slots": [
+        {
+          "contentHash": "sha256:852b1531",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#c87d6b8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3c1be906",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#d18480d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ca672da",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#d23eced7)",
+      "slots": [
+        {
+          "contentHash": "sha256:871bd52a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#d83660a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:1621997e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#ded0ca6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:515d6b8e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#e03870f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c7fb7f4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#e519420c)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ed8a499",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#e983b527)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ce5c5ec",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#f23155ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff5b3fe5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#f62eba06)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b596ac0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expand\",\"renew\",\"shrink\"],\"state\":{\"text\":\"Read the message and choose exactly one of: renew, expand, shrink#f88259bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:49651492",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

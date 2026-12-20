@@ -1,0 +1,70 @@
+{
+  "bands": {
+    "accuracy": {
+      "max": 0.98,
+      "max_inclusive": false,
+      "min": 0.7,
+      "min_inclusive": false
+    }
+  },
+  "capture_meta": {
+    "path": "calibration/g6/pilot/val-21/pilot.meta.json",
+    "sha256": "a8e672adbcbe6bfab15b627513e58f7c97cfdbdfd276ae721a1e683869e5a4eb"
+  },
+  "eligible": false,
+  "pilot_capture": {
+    "path": "calibration/g6/pilot/val-21/pilot.raw.jsonl",
+    "sha256": "0d8d05c8bb9acfe0c29880e5ec698dab6cb695be4194e2de9f6a310b886566d4"
+  },
+  "pilot_corpus": {
+    "path": "calibration/g6/pilot/val-21/pilot.jsonl",
+    "sha256": "b81ad3474733ceff6f96d8eacee6d0e87f8b94ec87540578b02c099a9eb30228"
+  },
+  "pin": {
+    "gguf_sha256": "sha256:66a17017845b71fcd2ddbcc6ed4e556c194e5bbb31b27c46a82bf25f3e055a7f",
+    "host_sha256": "sha256:1e769fcd99223f5a",
+    "id": "qwen3-1.7b",
+    "prompt_template_sha256": "sha256:548522885e4736c1e9563ce6990a7675ff4ec416dd4cbd2eda0ad16ab8fd1875",
+    "runner_binary_sha256": "sha256:0f60e0483ee8aa394f2fadf487dcdcc7799abdd5941127952f17277ebe4ec61c",
+    "weights_hash": "sha256:66a17017845b71fcd2ddbcc6ed4e556c194e5bbb31b27c46a82bf25f3e055a7f"
+  },
+  "pins": {
+    "path": "harness/pins.json",
+    "sha256": "5735dd6c7991c576cfa5a5ff769d885c1d3089a6f0ba75b236bc99b1425b391e"
+  },
+  "q1": {
+    "distinct": true,
+    "initials": [
+      "r",
+      "i",
+      "d"
+    ],
+    "labels": [
+      "release",
+      "inspect",
+      "detain"
+    ],
+    "rule": "Option A: every label has a pairwise-distinct first character",
+    "shared_initials": {}
+  },
+  "q2": {
+    "confident_max": 6,
+    "low_confidence_rows": 6,
+    "mixed_min": 15,
+    "pilot_n": 60,
+    "rule": "pilot rows with raw top probability < 0.95: confident iff <= 6/60, mixed iff >= 15/60",
+    "tag": "confident",
+    "threshold": 0.95
+  },
+  "reason": "ineligible: accuracy 0.700000 outside (0.7, 0.98)",
+  "role": "validation",
+  "schema": "umpire-g6-screen/0.1",
+  "seed": 7,
+  "set_id": "val-21",
+  "stats": {
+    "accuracy": 0.7,
+    "decoded": 60,
+    "n": 60,
+    "raw_brier": 0.257235
+  }
+}
