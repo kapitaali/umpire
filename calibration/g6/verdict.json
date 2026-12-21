@@ -1,0 +1,2326 @@
+{
+  "aggregate": {
+    "brier": {
+      "ci95": [
+        -0.003932,
+        0.009035
+      ],
+      "delta": 0.002479,
+      "n_sets": 8
+    },
+    "ece": {
+      "ci95": [
+        -0.015525,
+        0.023249
+      ],
+      "delta": 0.003298,
+      "n_sets": 8
+    },
+    "logloss": {
+      "ci95": [
+        -0.139225,
+        0.088724
+      ],
+      "delta": -0.015143,
+      "n_sets": 8
+    }
+  },
+  "aggregates": {
+    "A": {
+      "brier": {
+        "ci95": [
+          -3e-05,
+          0.016129
+        ],
+        "delta": 0.007146,
+        "n_sets": 8
+      },
+      "ece": {
+        "ci95": [
+          -0.019696,
+          0.040918
+        ],
+        "delta": 0.008827,
+        "n_sets": 8
+      },
+      "logloss": {
+        "ci95": [
+          -0.115457,
+          0.094738
+        ],
+        "delta": -0.002817,
+        "n_sets": 8
+      }
+    },
+    "D": {
+      "brier": {
+        "ci95": [
+          -0.004498,
+          0.015334
+        ],
+        "delta": 0.005033,
+        "n_sets": 8
+      },
+      "ece": {
+        "ci95": [
+          -0.005763,
+          0.032252
+        ],
+        "delta": 0.011345,
+        "n_sets": 8
+      },
+      "logloss": {
+        "ci95": [
+          -0.167645,
+          0.02344
+        ],
+        "delta": -0.066316,
+        "n_sets": 8
+      }
+    },
+    "S": {
+      "brier": {
+        "ci95": [
+          -0.003932,
+          0.009035
+        ],
+        "delta": 0.002479,
+        "n_sets": 8
+      },
+      "ece": {
+        "ci95": [
+          -0.015525,
+          0.023249
+        ],
+        "delta": 0.003298,
+        "n_sets": 8
+      },
+      "logloss": {
+        "ci95": [
+          -0.139225,
+          0.088724
+        ],
+        "delta": -0.015143,
+        "n_sets": 8
+      }
+    }
+  },
+  "apply_path": "spec/calibration_tools.py",
+  "artifact": "cal-v1:057a5a35a9d4ec71",
+  "bootstrap": {
+    "across_sets": "percentile, clusters (sets)",
+    "n": 2000,
+    "seed": 42,
+    "within_set": "percentile, rows"
+  },
+  "candidate_verdicts": {
+    "A": {
+      "brier": "INCONCLUSIVE",
+      "ece": "INCONCLUSIVE",
+      "logloss": "INCONCLUSIVE"
+    },
+    "D": {
+      "brier": "PASS",
+      "ece": "INCONCLUSIVE",
+      "logloss": "INCONCLUSIVE"
+    },
+    "S": {
+      "brier": "INCONCLUSIVE",
+      "ece": "INCONCLUSIVE",
+      "logloss": "INCONCLUSIVE"
+    }
+  },
+  "claim_ceiling": "screened-regime claim only (card sections 2 and 8); Q1 Option A excludes shared-initial vocabularies; if lambda=0 the headline PASS is a raw-transfer claim (card section 1); nothing wider",
+  "co_primary": "logloss",
+  "co_primary_disagrees": false,
+  "constants": {
+    "cross_fit_folds": 5,
+    "ece_bins": 10,
+    "excluded_fraction_limit": 0.02,
+    "lambda_grid": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "lambda_shrunk": 0.8,
+    "lambda_tie_tolerance": 1e-12,
+    "log_loss_clip": 1e-06,
+    "margin": 0.02,
+    "margin_units": "absolute, in each metric's own units (E1)",
+    "min_sets": 5,
+    "min_validation_domains": 2,
+    "per_set_guard": 0.04,
+    "per_set_guard_note": "anti-masking guard, not a multiplicity correction",
+    "q1_rule": "Option A: every label has a pairwise-distinct first character",
+    "q2_rule": "pilot rows with raw top probability < 0.95: confident iff <= 6/60, mixed iff >= 15/60",
+    "screen_bands": {
+      "fit": {
+        "accuracy": {
+          "max": 0.98,
+          "max_inclusive": false,
+          "min": 0.8,
+          "min_inclusive": false
+        }
+      },
+      "test": {
+        "accuracy": {
+          "max": 0.98,
+          "max_inclusive": true,
+          "min": 0.55,
+          "min_inclusive": true
+        },
+        "raw_brier": {
+          "max": 0.3,
+          "max_inclusive": true,
+          "min": 0.02,
+          "min_inclusive": true
+        }
+      },
+      "validation": {
+        "accuracy": {
+          "max": 0.98,
+          "max_inclusive": false,
+          "min": 0.7,
+          "min_inclusive": false
+        }
+      }
+    }
+  },
+  "corpus_manifest_sha256": "1baf62fd5b706aafc58a0b2937429fcb1f6738f0329db234c7f5ba387b7fb6ff",
+  "design": "design/W9-G6-PREREG.md (RATIFIED 2026-12-19; Q1 Option A, Q2 6/60+15/60, Q3 minimax; Q4 run G6 now; separate capture authorization required); decision rule carried from W9-G3 section 6.1",
+  "headline_candidate": "S",
+  "k_declared": 8,
+  "k_evaluated": 8,
+  "k_fit_declared": 4,
+  "k_validation_declared": 2,
+  "lambda_selection": {
+    "domain_order": [
+      "val-04",
+      "val-24"
+    ],
+    "grid": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "max_brier_by_lambda": [
+      {
+        "brier": 0.166619,
+        "lambda": 0.0
+      },
+      {
+        "brier": 0.156826,
+        "lambda": 0.1
+      },
+      {
+        "brier": 0.148302,
+        "lambda": 0.2
+      },
+      {
+        "brier": 0.141047,
+        "lambda": 0.3
+      },
+      {
+        "brier": 0.135061,
+        "lambda": 0.4
+      },
+      {
+        "brier": 0.130345,
+        "lambda": 0.5
+      },
+      {
+        "brier": 0.126897,
+        "lambda": 0.6
+      },
+      {
+        "brier": 0.124718,
+        "lambda": 0.7
+      },
+      {
+        "brier": 0.123808,
+        "lambda": 0.8
+      },
+      {
+        "brier": 0.124168,
+        "lambda": 0.9
+      },
+      {
+        "brier": 0.125796,
+        "lambda": 1.0
+      }
+    ],
+    "per_domain_brier": {
+      "val-04": [
+        {
+          "brier": 0.162401,
+          "lambda": 0.0
+        },
+        {
+          "brier": 0.153903,
+          "lambda": 0.1
+        },
+        {
+          "brier": 0.146263,
+          "lambda": 0.2
+        },
+        {
+          "brier": 0.139478,
+          "lambda": 0.3
+        },
+        {
+          "brier": 0.13355,
+          "lambda": 0.4
+        },
+        {
+          "brier": 0.128478,
+          "lambda": 0.5
+        },
+        {
+          "brier": 0.124263,
+          "lambda": 0.6
+        },
+        {
+          "brier": 0.120904,
+          "lambda": 0.7
+        },
+        {
+          "brier": 0.118402,
+          "lambda": 0.8
+        },
+        {
+          "brier": 0.116756,
+          "lambda": 0.9
+        },
+        {
+          "brier": 0.115966,
+          "lambda": 1.0
+        }
+      ],
+      "val-24": [
+        {
+          "brier": 0.166619,
+          "lambda": 0.0
+        },
+        {
+          "brier": 0.156826,
+          "lambda": 0.1
+        },
+        {
+          "brier": 0.148302,
+          "lambda": 0.2
+        },
+        {
+          "brier": 0.141047,
+          "lambda": 0.3
+        },
+        {
+          "brier": 0.135061,
+          "lambda": 0.4
+        },
+        {
+          "brier": 0.130345,
+          "lambda": 0.5
+        },
+        {
+          "brier": 0.126897,
+          "lambda": 0.6
+        },
+        {
+          "brier": 0.124718,
+          "lambda": 0.7
+        },
+        {
+          "brier": 0.123808,
+          "lambda": 0.8
+        },
+        {
+          "brier": 0.124168,
+          "lambda": 0.9
+        },
+        {
+          "brier": 0.125796,
+          "lambda": 1.0
+        }
+      ]
+    },
+    "rule": "Q3 minimax: argmin over lambda grid of max validation-domain Brier; ties -> smallest lambda; tolerance 1e-12; validation domains in manifest id order",
+    "selected_lambda": 0.8,
+    "selected_max_brier": 0.123808,
+    "tolerance": 1e-12
+  },
+  "primary": "brier",
+  "schema": "umpire-g6-verdict/0.1",
+  "secondary": "ece",
+  "sets": [
+    {
+      "artifact": {
+        "accuracy": 0.944444,
+        "brier": 0.060674,
+        "ece": 0.084304,
+        "logloss": 0.198174
+      },
+      "attempted": 432,
+      "candidates": {
+        "A": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.014413,
+                0.031849
+              ],
+              "delta": 0.008659
+            },
+            "ece": {
+              "ci95": [
+                -0.033392,
+                0.08663
+              ],
+              "delta": 0.02569
+            },
+            "logloss": {
+              "ci95": [
+                -0.224399,
+                0.087127
+              ],
+              "delta": -0.049352
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                -0.028841,
+                0.013163
+              ],
+              "delta": -0.0069
+            },
+            "ece": {
+              "ci95": [
+                -0.021214,
+                0.046418
+              ],
+              "delta": 0.024879
+            },
+            "logloss": {
+              "ci95": [
+                -0.692744,
+                -0.032009
+              ],
+              "delta": -0.326195
+            }
+          }
+        },
+        "D": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.014134,
+                0.00911
+              ],
+              "delta": -0.002199
+            },
+            "ece": {
+              "ci95": [
+                -0.037331,
+                0.039019
+              ],
+              "delta": -0.003849
+            },
+            "logloss": {
+              "ci95": [
+                -0.222928,
+                0.023661
+              ],
+              "delta": -0.082832
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                -0.03852,
+                0.002073
+              ],
+              "delta": -0.017758
+            },
+            "ece": {
+              "ci95": [
+                -0.042078,
+                0.02074
+              ],
+              "delta": -0.00466
+            },
+            "logloss": {
+              "ci95": [
+                -0.723177,
+                -0.07045
+              ],
+              "delta": -0.359675
+            }
+          }
+        },
+        "S": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.017272,
+                0.019505
+              ],
+              "delta": 0.001284
+            },
+            "ece": {
+              "ci95": [
+                -0.039781,
+                0.062866
+              ],
+              "delta": 0.002092
+            },
+            "logloss": {
+              "ci95": [
+                -0.23715,
+                0.058019
+              ],
+              "delta": -0.069974
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                -0.0361,
+                0.005036
+              ],
+              "delta": -0.014275
+            },
+            "ece": {
+              "ci95": [
+                -0.035397,
+                0.032242
+              ],
+              "delta": 0.001281
+            },
+            "logloss": {
+              "ci95": [
+                -0.715602,
+                -0.056231
+              ],
+              "delta": -0.346817
+            }
+          }
+        }
+      },
+      "decoded": 432,
+      "delta_vs_raw": {
+        "brier": {
+          "ci95": [
+            -0.017272,
+            0.019505
+          ],
+          "delta": 0.001284
+        },
+        "ece": {
+          "ci95": [
+            -0.039781,
+            0.062866
+          ],
+          "delta": 0.002092
+        },
+        "logloss": {
+          "ci95": [
+            -0.23715,
+            0.058019
+          ],
+          "delta": -0.069974
+        }
+      },
+      "delta_vs_t_i": {
+        "brier": {
+          "ci95": [
+            -0.0361,
+            0.005036
+          ],
+          "delta": -0.014275
+        },
+        "ece": {
+          "ci95": [
+            -0.035397,
+            0.032242
+          ],
+          "delta": 0.001281
+        },
+        "logloss": {
+          "ci95": [
+            -0.715602,
+            -0.056231
+          ],
+          "delta": -0.346817
+        }
+      },
+      "diverse_fit": {
+        "accuracy": 0.944444,
+        "brier": 0.049815,
+        "ece": 0.054765,
+        "logloss": 0.164694
+      },
+      "excluded": 0,
+      "excluded_fraction": 0.0,
+      "id": "test-01",
+      "independence": "blind-single-author",
+      "labels": [
+        "collect",
+        "divert",
+        "refuse"
+      ],
+      "lambda_shrunk": 0.8,
+      "n_corpus_rows": 432,
+      "n_fit_rows": 288,
+      "n_heldout_rows": 144,
+      "per_set_seed": 20261223,
+      "population": "synthetic delivery-change request text (G6 candidate test-01)",
+      "raw_top_probability": {
+        "accuracy": 0.944444,
+        "brier": 0.052015,
+        "ece": 0.058614,
+        "logloss": 0.247526
+      },
+      "shrunk": {
+        "accuracy": 0.944444,
+        "brier": 0.053298,
+        "ece": 0.060706,
+        "logloss": 0.177552
+      },
+      "status": "evaluated",
+      "t_i_cross_fitted": {
+        "accuracy": 0.944444,
+        "brier": 0.067574,
+        "ece": 0.059425,
+        "logloss": 0.524369
+      },
+      "unexpected_rows": 0
+    },
+    {
+      "artifact": {
+        "accuracy": 0.847222,
+        "brier": 0.106749,
+        "ece": 0.03842,
+        "logloss": 0.30913
+      },
+      "attempted": 432,
+      "candidates": {
+        "A": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.068703,
+                0.007053
+              ],
+              "delta": -0.028934
+            },
+            "ece": {
+              "ci95": [
+                -0.141298,
+                0.004979
+              ],
+              "delta": -0.082698
+            },
+            "logloss": {
+              "ci95": [
+                -0.75434,
+                -0.167803
+              ],
+              "delta": -0.427246
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                -0.014792,
+                0.017222
+              ],
+              "delta": 0.002147
+            },
+            "ece": {
+              "ci95": [
+                -0.063056,
+                0.048155
+              ],
+              "delta": -0.023708
+            },
+            "logloss": {
+              "ci95": [
+                -0.066548,
+                0.045318
+              ],
+              "delta": -0.005024
+            }
+          }
+        },
+        "D": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.048214,
+                -0.007909
+              ],
+              "delta": -0.027193
+            },
+            "ece": {
+              "ci95": [
+                -0.086475,
+                -0.024077
+              ],
+              "delta": -0.062456
+            },
+            "logloss": {
+              "ci95": [
+                -0.68607,
+                -0.191883
+              ],
+              "delta": -0.407884
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                -0.004818,
+                0.012723
+              ],
+              "delta": 0.003889
+            },
+            "ece": {
+              "ci95": [
+                -0.030381,
+                0.031363
+              ],
+              "delta": -0.003467
+            },
+            "logloss": {
+              "ci95": [
+                -0.010032,
+                0.038388
+              ],
+              "delta": 0.014337
+            }
+          }
+        },
+        "S": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.063667,
+                -0.003216
+              ],
+              "delta": -0.031699
+            },
+            "ece": {
+              "ci95": [
+                -0.123935,
+                -0.013505
+              ],
+              "delta": -0.080412
+            },
+            "logloss": {
+              "ci95": [
+                -0.745819,
+                -0.185587
+              ],
+              "delta": -0.432779
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                -0.01145,
+                0.00889
+              ],
+              "delta": -0.000617
+            },
+            "ece": {
+              "ci95": [
+                -0.049736,
+                0.025125
+              ],
+              "delta": -0.021423
+            },
+            "logloss": {
+              "ci95": [
+                -0.060678,
+                0.028096
+              ],
+              "delta": -0.010557
+            }
+          }
+        }
+      },
+      "decoded": 432,
+      "delta_vs_raw": {
+        "brier": {
+          "ci95": [
+            -0.063667,
+            -0.003216
+          ],
+          "delta": -0.031699
+        },
+        "ece": {
+          "ci95": [
+            -0.123935,
+            -0.013505
+          ],
+          "delta": -0.080412
+        },
+        "logloss": {
+          "ci95": [
+            -0.745819,
+            -0.185587
+          ],
+          "delta": -0.432779
+        }
+      },
+      "delta_vs_t_i": {
+        "brier": {
+          "ci95": [
+            -0.01145,
+            0.00889
+          ],
+          "delta": -0.000617
+        },
+        "ece": {
+          "ci95": [
+            -0.049736,
+            0.025125
+          ],
+          "delta": -0.021423
+        },
+        "logloss": {
+          "ci95": [
+            -0.060678,
+            0.028096
+          ],
+          "delta": -0.010557
+        }
+      },
+      "diverse_fit": {
+        "accuracy": 0.847222,
+        "brier": 0.108491,
+        "ece": 0.058661,
+        "logloss": 0.328491
+      },
+      "excluded": 0,
+      "excluded_fraction": 0.0,
+      "id": "test-02",
+      "independence": "blind-single-author",
+      "labels": [
+        "merge",
+        "rework",
+        "shelve"
+      ],
+      "lambda_shrunk": 0.8,
+      "n_corpus_rows": 432,
+      "n_fit_rows": 288,
+      "n_heldout_rows": 144,
+      "per_set_seed": 20261224,
+      "population": "synthetic code-review decision text (G6 candidate test-02)",
+      "raw_top_probability": {
+        "accuracy": 0.847222,
+        "brier": 0.135684,
+        "ece": 0.121117,
+        "logloss": 0.736375
+      },
+      "shrunk": {
+        "accuracy": 0.847222,
+        "brier": 0.103985,
+        "ece": 0.040705,
+        "logloss": 0.303596
+      },
+      "status": "evaluated",
+      "t_i_cross_fitted": {
+        "accuracy": 0.847222,
+        "brier": 0.104602,
+        "ece": 0.062128,
+        "logloss": 0.314153
+      },
+      "unexpected_rows": 0
+    },
+    {
+      "artifact": {
+        "accuracy": 0.847222,
+        "brier": 0.123775,
+        "ece": 0.070585,
+        "logloss": 0.37913
+      },
+      "attempted": 432,
+      "candidates": {
+        "A": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.049712,
+                0.015894
+              ],
+              "delta": -0.01547
+            },
+            "ece": {
+              "ci95": [
+                -0.141483,
+                0.027778
+              ],
+              "delta": -0.065714
+            },
+            "logloss": {
+              "ci95": [
+                -1.170624,
+                -0.323248
+              ],
+              "delta": -0.711234
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                -0.012606,
+                0.007547
+              ],
+              "delta": -0.00141
+            },
+            "ece": {
+              "ci95": [
+                -0.040325,
+                0.035127
+              ],
+              "delta": -0.001805
+            },
+            "logloss": {
+              "ci95": [
+                -0.041045,
+                0.026311
+              ],
+              "delta": -0.003109
+            }
+          }
+        },
+        "D": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.034465,
+                -0.004615
+              ],
+              "delta": -0.019014
+            },
+            "ece": {
+              "ci95": [
+                -0.089955,
+                -0.013907
+              ],
+              "delta": -0.073416
+            },
+            "logloss": {
+              "ci95": [
+                -1.075704,
+                -0.354653
+              ],
+              "delta": -0.683572
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                -0.023027,
+                0.01235
+              ],
+              "delta": -0.004954
+            },
+            "ece": {
+              "ci95": [
+                -0.054689,
+                0.047164
+              ],
+              "delta": -0.009506
+            },
+            "logloss": {
+              "ci95": [
+                -0.039896,
+                0.086148
+              ],
+              "delta": 0.024553
+            }
+          }
+        },
+        "S": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.048108,
+                0.004019
+              ],
+              "delta": -0.02113
+            },
+            "ece": {
+              "ci95": [
+                -0.13763,
+                0.009014
+              ],
+              "delta": -0.078521
+            },
+            "logloss": {
+              "ci95": [
+                -1.166909,
+                -0.345236
+              ],
+              "delta": -0.722156
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                -0.018411,
+                0.001859
+              ],
+              "delta": -0.00707
+            },
+            "ece": {
+              "ci95": [
+                -0.053303,
+                0.028288
+              ],
+              "delta": -0.014612
+            },
+            "logloss": {
+              "ci95": [
+                -0.049701,
+                0.013717
+              ],
+              "delta": -0.014031
+            }
+          }
+        }
+      },
+      "decoded": 432,
+      "delta_vs_raw": {
+        "brier": {
+          "ci95": [
+            -0.048108,
+            0.004019
+          ],
+          "delta": -0.02113
+        },
+        "ece": {
+          "ci95": [
+            -0.13763,
+            0.009014
+          ],
+          "delta": -0.078521
+        },
+        "logloss": {
+          "ci95": [
+            -1.166909,
+            -0.345236
+          ],
+          "delta": -0.722156
+        }
+      },
+      "delta_vs_t_i": {
+        "brier": {
+          "ci95": [
+            -0.018411,
+            0.001859
+          ],
+          "delta": -0.00707
+        },
+        "ece": {
+          "ci95": [
+            -0.053303,
+            0.028288
+          ],
+          "delta": -0.014612
+        },
+        "logloss": {
+          "ci95": [
+            -0.049701,
+            0.013717
+          ],
+          "delta": -0.014031
+        }
+      },
+      "diverse_fit": {
+        "accuracy": 0.847222,
+        "brier": 0.120231,
+        "ece": 0.062883,
+        "logloss": 0.406793
+      },
+      "excluded": 0,
+      "excluded_fraction": 0.0,
+      "id": "test-03",
+      "independence": "blind-single-author",
+      "labels": [
+        "schedule",
+        "postpone",
+        "cancel"
+      ],
+      "lambda_shrunk": 0.8,
+      "n_corpus_rows": 432,
+      "n_fit_rows": 288,
+      "n_heldout_rows": 144,
+      "per_set_seed": 20261225,
+      "population": "synthetic calendar-email intent text (G6 candidate test-03)",
+      "raw_top_probability": {
+        "accuracy": 0.847222,
+        "brier": 0.139245,
+        "ece": 0.136299,
+        "logloss": 1.090364
+      },
+      "shrunk": {
+        "accuracy": 0.847222,
+        "brier": 0.118115,
+        "ece": 0.057778,
+        "logloss": 0.368208
+      },
+      "status": "evaluated",
+      "t_i_cross_fitted": {
+        "accuracy": 0.847222,
+        "brier": 0.125185,
+        "ece": 0.07239,
+        "logloss": 0.38224
+      },
+      "unexpected_rows": 0
+    },
+    {
+      "artifact": {
+        "accuracy": 0.770833,
+        "brier": 0.137038,
+        "ece": 0.034804,
+        "logloss": 0.56504
+      },
+      "attempted": 432,
+      "candidates": {
+        "A": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.096416,
+                -0.013118
+              ],
+              "delta": -0.0549
+            },
+            "ece": {
+              "ci95": [
+                -0.203199,
+                -0.041876
+              ],
+              "delta": -0.155462
+            },
+            "logloss": {
+              "ci95": [
+                -0.880572,
+                -0.282478
+              ],
+              "delta": -0.562507
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                -0.004433,
+                0.011634
+              ],
+              "delta": 0.00361
+            },
+            "ece": {
+              "ci95": [
+                -0.099631,
+                0.015473
+              ],
+              "delta": -0.056266
+            },
+            "logloss": {
+              "ci95": [
+                -0.007818,
+                0.378778
+              ],
+              "delta": 0.147581
+            }
+          }
+        },
+        "D": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.063918,
+                -0.020671
+              ],
+              "delta": -0.042218
+            },
+            "ece": {
+              "ci95": [
+                -0.106272,
+                -0.045054
+              ],
+              "delta": -0.084095
+            },
+            "logloss": {
+              "ci95": [
+                -0.992228,
+                -0.387508
+              ],
+              "delta": -0.667424
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                0.000173,
+                0.032632
+              ],
+              "delta": 0.016293
+            },
+            "ece": {
+              "ci95": [
+                -0.038649,
+                0.046987
+              ],
+              "delta": 0.015101
+            },
+            "logloss": {
+              "ci95": [
+                -0.007469,
+                0.095668
+              ],
+              "delta": 0.042664
+            }
+          }
+        },
+        "S": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.088663,
+                -0.021561
+              ],
+              "delta": -0.054898
+            },
+            "ece": {
+              "ci95": [
+                -0.169329,
+                -0.061646
+              ],
+              "delta": -0.136444
+            },
+            "logloss": {
+              "ci95": [
+                -0.871756,
+                -0.296495
+              ],
+              "delta": -0.564246
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                -0.001796,
+                0.00957
+              ],
+              "delta": 0.003612
+            },
+            "ece": {
+              "ci95": [
+                -0.079099,
+                0.004067
+              ],
+              "delta": -0.037248
+            },
+            "logloss": {
+              "ci95": [
+                -0.007557,
+                0.375676
+              ],
+              "delta": 0.145842
+            }
+          }
+        }
+      },
+      "decoded": 432,
+      "delta_vs_raw": {
+        "brier": {
+          "ci95": [
+            -0.088663,
+            -0.021561
+          ],
+          "delta": -0.054898
+        },
+        "ece": {
+          "ci95": [
+            -0.169329,
+            -0.061646
+          ],
+          "delta": -0.136444
+        },
+        "logloss": {
+          "ci95": [
+            -0.871756,
+            -0.296495
+          ],
+          "delta": -0.564246
+        }
+      },
+      "delta_vs_t_i": {
+        "brier": {
+          "ci95": [
+            -0.001796,
+            0.00957
+          ],
+          "delta": 0.003612
+        },
+        "ece": {
+          "ci95": [
+            -0.079099,
+            0.004067
+          ],
+          "delta": -0.037248
+        },
+        "logloss": {
+          "ci95": [
+            -0.007557,
+            0.375676
+          ],
+          "delta": 0.145842
+        }
+      },
+      "diverse_fit": {
+        "accuracy": 0.770833,
+        "brier": 0.14972,
+        "ece": 0.106171,
+        "logloss": 0.460123
+      },
+      "excluded": 0,
+      "excluded_fraction": 0.0,
+      "id": "test-04",
+      "independence": "blind-single-author",
+      "labels": [
+        "outage",
+        "degraded",
+        "cosmetic"
+      ],
+      "lambda_shrunk": 0.8,
+      "n_corpus_rows": 432,
+      "n_fit_rows": 288,
+      "n_heldout_rows": 144,
+      "per_set_seed": 20261226,
+      "population": "synthetic incident severity text (G6 candidate test-04)",
+      "raw_top_probability": {
+        "accuracy": 0.770833,
+        "brier": 0.191938,
+        "ece": 0.190266,
+        "logloss": 1.127547
+      },
+      "shrunk": {
+        "accuracy": 0.770833,
+        "brier": 0.13704,
+        "ece": 0.053822,
+        "logloss": 0.563301
+      },
+      "status": "evaluated",
+      "t_i_cross_fitted": {
+        "accuracy": 0.770833,
+        "brier": 0.133428,
+        "ece": 0.09107,
+        "logloss": 0.417459
+      },
+      "unexpected_rows": 0
+    },
+    {
+      "artifact": {
+        "accuracy": 0.930556,
+        "brier": 0.076516,
+        "ece": 0.078255,
+        "logloss": 0.404881
+      },
+      "attempted": 432,
+      "candidates": {
+        "A": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.007168,
+                0.038676
+              ],
+              "delta": 0.0175
+            },
+            "ece": {
+              "ci95": [
+                -0.044514,
+                0.082485
+              ],
+              "delta": 0.015195
+            },
+            "logloss": {
+              "ci95": [
+                -0.292381,
+                0.109758
+              ],
+              "delta": -0.063844
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                0.006793,
+                0.032079
+              ],
+              "delta": 0.019969
+            },
+            "ece": {
+              "ci95": [
+                -0.013428,
+                0.055496
+              ],
+              "delta": 0.028532
+            },
+            "logloss": {
+              "ci95": [
+                0.023876,
+                0.288295
+              ],
+              "delta": 0.120693
+            }
+          }
+        },
+        "D": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.016779,
+                0.005683
+              ],
+              "delta": -0.004352
+            },
+            "ece": {
+              "ci95": [
+                -0.035412,
+                0.01561
+              ],
+              "delta": -0.024463
+            },
+            "logloss": {
+              "ci95": [
+                -0.531255,
+                -0.040177
+              ],
+              "delta": -0.254004
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                -0.004872,
+                0.001928
+              ],
+              "delta": -0.001883
+            },
+            "ece": {
+              "ci95": [
+                -0.042235,
+                0.027629
+              ],
+              "delta": -0.011126
+            },
+            "logloss": {
+              "ci95": [
+                -0.210224,
+                0.01208
+              ],
+              "delta": -0.069466
+            }
+          }
+        },
+        "S": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.011879,
+                0.024186
+              ],
+              "delta": 0.007862
+            },
+            "ece": {
+              "ci95": [
+                -0.047933,
+                0.062114
+              ],
+              "delta": -0.003684
+            },
+            "logloss": {
+              "ci95": [
+                -0.311828,
+                0.078108
+              ],
+              "delta": -0.088448
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                0.001851,
+                0.018412
+              ],
+              "delta": 0.010331
+            },
+            "ece": {
+              "ci95": [
+                -0.024835,
+                0.042479
+              ],
+              "delta": 0.009653
+            },
+            "logloss": {
+              "ci95": [
+                0.005842,
+                0.255942
+              ],
+              "delta": 0.09609
+            }
+          }
+        }
+      },
+      "decoded": 432,
+      "delta_vs_raw": {
+        "brier": {
+          "ci95": [
+            -0.011879,
+            0.024186
+          ],
+          "delta": 0.007862
+        },
+        "ece": {
+          "ci95": [
+            -0.047933,
+            0.062114
+          ],
+          "delta": -0.003684
+        },
+        "logloss": {
+          "ci95": [
+            -0.311828,
+            0.078108
+          ],
+          "delta": -0.088448
+        }
+      },
+      "delta_vs_t_i": {
+        "brier": {
+          "ci95": [
+            0.001851,
+            0.018412
+          ],
+          "delta": 0.010331
+        },
+        "ece": {
+          "ci95": [
+            -0.024835,
+            0.042479
+          ],
+          "delta": 0.009653
+        },
+        "logloss": {
+          "ci95": [
+            0.005842,
+            0.255942
+          ],
+          "delta": 0.09609
+        }
+      },
+      "diverse_fit": {
+        "accuracy": 0.930556,
+        "brier": 0.054663,
+        "ece": 0.038597,
+        "logloss": 0.214722
+      },
+      "excluded": 0,
+      "excluded_fraction": 0.0,
+      "id": "test-05",
+      "independence": "blind-single-author",
+      "labels": [
+        "buy",
+        "compare",
+        "return"
+      ],
+      "lambda_shrunk": 0.8,
+      "n_corpus_rows": 432,
+      "n_fit_rows": 288,
+      "n_heldout_rows": 144,
+      "per_set_seed": 20261227,
+      "population": "synthetic shopping intent text (G6 candidate test-05)",
+      "raw_top_probability": {
+        "accuracy": 0.930556,
+        "brier": 0.059016,
+        "ece": 0.06306,
+        "logloss": 0.468726
+      },
+      "shrunk": {
+        "accuracy": 0.930556,
+        "brier": 0.066877,
+        "ece": 0.059376,
+        "logloss": 0.380278
+      },
+      "status": "evaluated",
+      "t_i_cross_fitted": {
+        "accuracy": 0.930556,
+        "brier": 0.056547,
+        "ece": 0.049723,
+        "logloss": 0.284189
+      },
+      "unexpected_rows": 0
+    },
+    {
+      "artifact": {
+        "accuracy": 0.916667,
+        "brier": 0.101781,
+        "ece": 0.161494,
+        "logloss": 0.326837
+      },
+      "attempted": 432,
+      "candidates": {
+        "A": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.00309,
+                0.060172
+              ],
+              "delta": 0.030266
+            },
+            "ece": {
+              "ci95": [
+                0.005135,
+                0.163758
+              ],
+              "delta": 0.091484
+            },
+            "logloss": {
+              "ci95": [
+                -0.25976,
+                0.144181
+              ],
+              "delta": -0.031683
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                0.009383,
+                0.049893
+              ],
+              "delta": 0.0315
+            },
+            "ece": {
+              "ci95": [
+                0.033815,
+                0.147405
+              ],
+              "delta": 0.105193
+            },
+            "logloss": {
+              "ci95": [
+                -0.554805,
+                0.104817
+              ],
+              "delta": -0.178809
+            }
+          }
+        },
+        "D": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.015274,
+                0.011527
+              ],
+              "delta": -0.000845
+            },
+            "ece": {
+              "ci95": [
+                -0.07009,
+                0.045682
+              ],
+              "delta": -0.020888
+            },
+            "logloss": {
+              "ci95": [
+                -0.275362,
+                0.014696
+              ],
+              "delta": -0.110811
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                -0.010008,
+                0.010776
+              ],
+              "delta": 0.00039
+            },
+            "ece": {
+              "ci95": [
+                -0.046222,
+                0.042241
+              ],
+              "delta": -0.00718
+            },
+            "logloss": {
+              "ci95": [
+                -0.580806,
+                -0.010522
+              ],
+              "delta": -0.257937
+            }
+          }
+        },
+        "S": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.014487,
+                0.035824
+              ],
+              "delta": 0.012172
+            },
+            "ece": {
+              "ci95": [
+                -0.035284,
+                0.119402
+              ],
+              "delta": 0.047742
+            },
+            "logloss": {
+              "ci95": [
+                -0.290306,
+                0.086113
+              ],
+              "delta": -0.076308
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                -0.004328,
+                0.026962
+              ],
+              "delta": 0.013407
+            },
+            "ece": {
+              "ci95": [
+                -0.00656,
+                0.103531
+              ],
+              "delta": 0.061451
+            },
+            "logloss": {
+              "ci95": [
+                -0.587945,
+                0.05123
+              ],
+              "delta": -0.223434
+            }
+          }
+        }
+      },
+      "decoded": 432,
+      "delta_vs_raw": {
+        "brier": {
+          "ci95": [
+            -0.014487,
+            0.035824
+          ],
+          "delta": 0.012172
+        },
+        "ece": {
+          "ci95": [
+            -0.035284,
+            0.119402
+          ],
+          "delta": 0.047742
+        },
+        "logloss": {
+          "ci95": [
+            -0.290306,
+            0.086113
+          ],
+          "delta": -0.076308
+        }
+      },
+      "delta_vs_t_i": {
+        "brier": {
+          "ci95": [
+            -0.004328,
+            0.026962
+          ],
+          "delta": 0.013407
+        },
+        "ece": {
+          "ci95": [
+            -0.00656,
+            0.103531
+          ],
+          "delta": 0.061451
+        },
+        "logloss": {
+          "ci95": [
+            -0.587945,
+            0.05123
+          ],
+          "delta": -0.223434
+        }
+      },
+      "diverse_fit": {
+        "accuracy": 0.916667,
+        "brier": 0.07067,
+        "ece": 0.049121,
+        "logloss": 0.24771
+      },
+      "excluded": 0,
+      "excluded_fraction": 0.0,
+      "id": "test-06",
+      "independence": "blind-single-author",
+      "labels": [
+        "book",
+        "modify",
+        "compensate"
+      ],
+      "lambda_shrunk": 0.8,
+      "n_corpus_rows": 432,
+      "n_fit_rows": 288,
+      "n_heldout_rows": 144,
+      "per_set_seed": 20261228,
+      "population": "synthetic travel-request intent text (G6 candidate test-06)",
+      "raw_top_probability": {
+        "accuracy": 0.916667,
+        "brier": 0.071515,
+        "ece": 0.070009,
+        "logloss": 0.35852
+      },
+      "shrunk": {
+        "accuracy": 0.916667,
+        "brier": 0.083687,
+        "ece": 0.117751,
+        "logloss": 0.282213
+      },
+      "status": "evaluated",
+      "t_i_cross_fitted": {
+        "accuracy": 0.916667,
+        "brier": 0.07028,
+        "ece": 0.056301,
+        "logloss": 0.505647
+      },
+      "unexpected_rows": 0
+    },
+    {
+      "artifact": {
+        "accuracy": 0.826389,
+        "brier": 0.116326,
+        "ece": 0.021601,
+        "logloss": 0.576352
+      },
+      "attempted": 432,
+      "candidates": {
+        "A": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.078069,
+                -0.006429
+              ],
+              "delta": -0.039506
+            },
+            "ece": {
+              "ci95": [
+                -0.159107,
+                -0.034297
+              ],
+              "delta": -0.125434
+            },
+            "logloss": {
+              "ci95": [
+                -0.771089,
+                -0.194457
+              ],
+              "delta": -0.462625
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                -0.007735,
+                0.00726
+              ],
+              "delta": -0.000697
+            },
+            "ece": {
+              "ci95": [
+                -0.044787,
+                0.028842
+              ],
+              "delta": -0.010796
+            },
+            "logloss": {
+              "ci95": [
+                -0.018603,
+                0.226544
+              ],
+              "delta": 0.070206
+            }
+          }
+        },
+        "D": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.046881,
+                -0.01304
+              ],
+              "delta": -0.028298
+            },
+            "ece": {
+              "ci95": [
+                -0.075555,
+                -0.036065
+              ],
+              "delta": -0.058467
+            },
+            "logloss": {
+              "ci95": [
+                -0.784962,
+                -0.255225
+              ],
+              "delta": -0.494428
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                -0.006523,
+                0.030485
+              ],
+              "delta": 0.010511
+            },
+            "ece": {
+              "ci95": [
+                -0.021211,
+                0.080177
+              ],
+              "delta": 0.05617
+            },
+            "logloss": {
+              "ci95": [
+                -0.020868,
+                0.104596
+              ],
+              "delta": 0.038403
+            }
+          }
+        },
+        "S": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.071502,
+                -0.012597
+              ],
+              "delta": -0.039589
+            },
+            "ece": {
+              "ci95": [
+                -0.131668,
+                -0.043569
+              ],
+              "delta": -0.11094
+            },
+            "logloss": {
+              "ci95": [
+                -0.764334,
+                -0.208781
+              ],
+              "delta": -0.465672
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                -0.007853,
+                0.006655
+              ],
+              "delta": -0.00078
+            },
+            "ece": {
+              "ci95": [
+                -0.035062,
+                0.031491
+              ],
+              "delta": 0.003698
+            },
+            "logloss": {
+              "ci95": [
+                -0.020941,
+                0.225867
+              ],
+              "delta": 0.067159
+            }
+          }
+        }
+      },
+      "decoded": 432,
+      "delta_vs_raw": {
+        "brier": {
+          "ci95": [
+            -0.071502,
+            -0.012597
+          ],
+          "delta": -0.039589
+        },
+        "ece": {
+          "ci95": [
+            -0.131668,
+            -0.043569
+          ],
+          "delta": -0.11094
+        },
+        "logloss": {
+          "ci95": [
+            -0.764334,
+            -0.208781
+          ],
+          "delta": -0.465672
+        }
+      },
+      "delta_vs_t_i": {
+        "brier": {
+          "ci95": [
+            -0.007853,
+            0.006655
+          ],
+          "delta": -0.00078
+        },
+        "ece": {
+          "ci95": [
+            -0.035062,
+            0.031491
+          ],
+          "delta": 0.003698
+        },
+        "logloss": {
+          "ci95": [
+            -0.020941,
+            0.225867
+          ],
+          "delta": 0.067159
+        }
+      },
+      "diverse_fit": {
+        "accuracy": 0.826389,
+        "brier": 0.127535,
+        "ece": 0.088568,
+        "logloss": 0.544549
+      },
+      "excluded": 0,
+      "excluded_fraction": 0.0,
+      "id": "test-07",
+      "independence": "blind-single-author",
+      "labels": [
+        "retain",
+        "audit",
+        "publish"
+      ],
+      "lambda_shrunk": 0.8,
+      "n_corpus_rows": 432,
+      "n_fit_rows": 288,
+      "n_heldout_rows": 144,
+      "per_set_seed": 20261229,
+      "population": "synthetic document-workflow routing text (G6 candidate test-07)",
+      "raw_top_probability": {
+        "accuracy": 0.826389,
+        "brier": 0.155833,
+        "ece": 0.147035,
+        "logloss": 1.038977
+      },
+      "shrunk": {
+        "accuracy": 0.826389,
+        "brier": 0.116244,
+        "ece": 0.036095,
+        "logloss": 0.573306
+      },
+      "status": "evaluated",
+      "t_i_cross_fitted": {
+        "accuracy": 0.826389,
+        "brier": 0.117024,
+        "ece": 0.032398,
+        "logloss": 0.506146
+      },
+      "unexpected_rows": 0
+    },
+    {
+      "artifact": {
+        "accuracy": 0.833333,
+        "brier": 0.094465,
+        "ece": 0.050306,
+        "logloss": 0.503652
+      },
+      "attempted": 432,
+      "candidates": {
+        "A": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.095205,
+                -0.025953
+              ],
+              "delta": -0.057817
+            },
+            "ece": {
+              "ci95": [
+                -0.122195,
+                -0.034976
+              ],
+              "delta": -0.102598
+            },
+            "logloss": {
+              "ci95": [
+                -0.858723,
+                -0.270303
+              ],
+              "delta": -0.539776
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                0.000999,
+                0.017924
+              ],
+              "delta": 0.008946
+            },
+            "ece": {
+              "ci95": [
+                -0.013383,
+                0.056989
+              ],
+              "delta": 0.004587
+            },
+            "logloss": {
+              "ci95": [
+                -0.006559,
+                0.381553
+              ],
+              "delta": 0.15212
+            }
+          }
+        },
+        "D": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.051789,
+                -0.0167
+              ],
+              "delta": -0.032989
+            },
+            "ece": {
+              "ci95": [
+                -0.063514,
+                -0.037118
+              ],
+              "delta": -0.051756
+            },
+            "logloss": {
+              "ci95": [
+                -1.002584,
+                -0.356161
+              ],
+              "delta": -0.655304
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                0.010686,
+                0.059306
+              ],
+              "delta": 0.033774
+            },
+            "ece": {
+              "ci95": [
+                7.5e-05,
+                0.090888
+              ],
+              "delta": 0.055428
+            },
+            "logloss": {
+              "ci95": [
+                -0.14148,
+                0.161339
+              ],
+              "delta": 0.036593
+            }
+          }
+        },
+        "S": {
+          "delta_vs_raw": {
+            "brier": {
+              "ci95": [
+                -0.082498,
+                -0.025406
+              ],
+              "delta": -0.051541
+            },
+            "ece": {
+              "ci95": [
+                -0.100987,
+                -0.032278
+              ],
+              "delta": -0.083598
+            },
+            "logloss": {
+              "ci95": [
+                -0.837656,
+                -0.26839
+              ],
+              "delta": -0.527296
+            }
+          },
+          "delta_vs_t_i": {
+            "brier": {
+              "ci95": [
+                0.002861,
+                0.028986
+              ],
+              "delta": 0.015222
+            },
+            "ece": {
+              "ci95": [
+                -0.003208,
+                0.065944
+              ],
+              "delta": 0.023587
+            },
+            "logloss": {
+              "ci95": [
+                0.000871,
+                0.397896
+              ],
+              "delta": 0.164601
+            }
+          }
+        }
+      },
+      "decoded": 432,
+      "delta_vs_raw": {
+        "brier": {
+          "ci95": [
+            -0.082498,
+            -0.025406
+          ],
+          "delta": -0.051541
+        },
+        "ece": {
+          "ci95": [
+            -0.100987,
+            -0.032278
+          ],
+          "delta": -0.083598
+        },
+        "logloss": {
+          "ci95": [
+            -0.837656,
+            -0.26839
+          ],
+          "delta": -0.527296
+        }
+      },
+      "delta_vs_t_i": {
+        "brier": {
+          "ci95": [
+            0.002861,
+            0.028986
+          ],
+          "delta": 0.015222
+        },
+        "ece": {
+          "ci95": [
+            -0.003208,
+            0.065944
+          ],
+          "delta": 0.023587
+        },
+        "logloss": {
+          "ci95": [
+            0.000871,
+            0.397896
+          ],
+          "delta": 0.164601
+        }
+      },
+      "diverse_fit": {
+        "accuracy": 0.833333,
+        "brier": 0.119293,
+        "ece": 0.101147,
+        "logloss": 0.388124
+      },
+      "excluded": 0,
+      "excluded_fraction": 0.0,
+      "id": "test-08",
+      "independence": "blind-single-author",
+      "labels": [
+        "attend",
+        "decline",
+        "tentative"
+      ],
+      "lambda_shrunk": 0.8,
+      "n_corpus_rows": 432,
+      "n_fit_rows": 288,
+      "n_heldout_rows": 144,
+      "per_set_seed": 20261230,
+      "population": "synthetic meeting-response intent text (G6 candidate test-08)",
+      "raw_top_probability": {
+        "accuracy": 0.833333,
+        "brier": 0.152282,
+        "ece": 0.152904,
+        "logloss": 1.043428
+      },
+      "shrunk": {
+        "accuracy": 0.833333,
+        "brier": 0.100741,
+        "ece": 0.069306,
+        "logloss": 0.516132
+      },
+      "status": "evaluated",
+      "t_i_cross_fitted": {
+        "accuracy": 0.833333,
+        "brier": 0.085519,
+        "ece": 0.045719,
+        "logloss": 0.351532
+      },
+      "unexpected_rows": 0
+    }
+  ],
+  "validation_regimes": {
+    "val-04": "confident",
+    "val-24": "mixed"
+  },
+  "verdict": "INCONCLUSIVE",
+  "verdicts": {
+    "brier": "INCONCLUSIVE",
+    "ece": "INCONCLUSIVE",
+    "logloss": "INCONCLUSIVE"
+  }
+}
