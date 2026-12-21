@@ -1,0 +1,4337 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0037b645)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6b210d0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#00b93fa7)",
+      "slots": [
+        {
+          "contentHash": "sha256:798a4ba0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#01333b26)",
+      "slots": [
+        {
+          "contentHash": "sha256:db5e4b94",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#016e8cab)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2b6613a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#01bac65d)",
+      "slots": [
+        {
+          "contentHash": "sha256:51dea307",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#01d641e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:433d8f27",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#02e12d6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:597e50f1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#035d5ce9)",
+      "slots": [
+        {
+          "contentHash": "sha256:139da1f8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#04b73288)",
+      "slots": [
+        {
+          "contentHash": "sha256:7d93c857",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#051f29fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:244b6eed",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#053ba3f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:1dac8f8a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0541f804)",
+      "slots": [
+        {
+          "contentHash": "sha256:b95b9326",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0551facb)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0a9c100",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#068a4463)",
+      "slots": [
+        {
+          "contentHash": "sha256:27d6c66c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#06fd55fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5123bcc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#08581e6b)",
+      "slots": [
+        {
+          "contentHash": "sha256:e61d1abd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#08f6c567)",
+      "slots": [
+        {
+          "contentHash": "sha256:5eff4217",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0b5cc654)",
+      "slots": [
+        {
+          "contentHash": "sha256:04868af4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0b752563)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e5e92d6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0bb206db)",
+      "slots": [
+        {
+          "contentHash": "sha256:935a1d87",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0bf124d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:ccc968cf",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0c45bf56)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6793dab",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0c80233a)",
+      "slots": [
+        {
+          "contentHash": "sha256:690bb9b4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0c9d218a)",
+      "slots": [
+        {
+          "contentHash": "sha256:d8332fd0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0c9f6a8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:94bf638b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0d613da7)",
+      "slots": [
+        {
+          "contentHash": "sha256:6223d486",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0e075694)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b2d1427",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0e227bc9)",
+      "slots": [
+        {
+          "contentHash": "sha256:d52bd56f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0e5b58dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:46124c2b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0e9a4153)",
+      "slots": [
+        {
+          "contentHash": "sha256:369dc655",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0ebccabb)",
+      "slots": [
+        {
+          "contentHash": "sha256:28d6eb6c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0ee3478e)",
+      "slots": [
+        {
+          "contentHash": "sha256:c10788a5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#0f7a5a03)",
+      "slots": [
+        {
+          "contentHash": "sha256:e973ad61",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#114329a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:35404860",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#119f364e)",
+      "slots": [
+        {
+          "contentHash": "sha256:d72805bd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#11ee9a38)",
+      "slots": [
+        {
+          "contentHash": "sha256:34547943",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#1248847c)",
+      "slots": [
+        {
+          "contentHash": "sha256:6011702b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#1266188d)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ce7d144",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#12978734)",
+      "slots": [
+        {
+          "contentHash": "sha256:535d69bb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#12f90df1)",
+      "slots": [
+        {
+          "contentHash": "sha256:53fff771",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#1343258c)",
+      "slots": [
+        {
+          "contentHash": "sha256:0eb84727",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#134c1286)",
+      "slots": [
+        {
+          "contentHash": "sha256:1da24da9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#14da4bfe)",
+      "slots": [
+        {
+          "contentHash": "sha256:38172c5f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#14e791f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7a3a6c7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#151d830d)",
+      "slots": [
+        {
+          "contentHash": "sha256:cee9d1b5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#1662ca6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8633460d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#16fa454b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ffbb301c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#185e7e74)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9b5d0c6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#188af026)",
+      "slots": [
+        {
+          "contentHash": "sha256:2bc7cf27",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#18ba0f49)",
+      "slots": [
+        {
+          "contentHash": "sha256:8df41d2a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#19af7822)",
+      "slots": [
+        {
+          "contentHash": "sha256:95d78c4d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#1d6f1c24)",
+      "slots": [
+        {
+          "contentHash": "sha256:33f8afc2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#1e023df0)",
+      "slots": [
+        {
+          "contentHash": "sha256:e1be5614",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#1e3e16bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9ae9d76",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#1e723bc7)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef88058e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#1ed33ed1)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a589e7b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#1f06f3a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:4fe56a4f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#1f5a0ede)",
+      "slots": [
+        {
+          "contentHash": "sha256:e065c911",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#1facbb3d)",
+      "slots": [
+        {
+          "contentHash": "sha256:c665b1ec",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2015bdd5)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f0c52f6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#207b8000)",
+      "slots": [
+        {
+          "contentHash": "sha256:14b8185a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#20a1fcad)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b650e4a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#20e50169)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee07a562",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#20f488ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:d8c457d6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#21315d00)",
+      "slots": [
+        {
+          "contentHash": "sha256:41c55662",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2159444c)",
+      "slots": [
+        {
+          "contentHash": "sha256:934f0356",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2170eb8e)",
+      "slots": [
+        {
+          "contentHash": "sha256:06d19d46",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#21ffed2c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2c3a300",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2325542d)",
+      "slots": [
+        {
+          "contentHash": "sha256:9aa195ca",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#24090bea)",
+      "slots": [
+        {
+          "contentHash": "sha256:42dfe823",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2494a18e)",
+      "slots": [
+        {
+          "contentHash": "sha256:25103eff",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#24f69171)",
+      "slots": [
+        {
+          "contentHash": "sha256:22f43b67",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#253e3a23)",
+      "slots": [
+        {
+          "contentHash": "sha256:1aa2b459",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#256adb42)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f3d57b1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#261faec0)",
+      "slots": [
+        {
+          "contentHash": "sha256:e632259d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#263eabfe)",
+      "slots": [
+        {
+          "contentHash": "sha256:5c60ed5c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#27b00d80)",
+      "slots": [
+        {
+          "contentHash": "sha256:163c4b03",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#27ead612)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5b64dd8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#283d5903)",
+      "slots": [
+        {
+          "contentHash": "sha256:88e95934",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#290e2e31)",
+      "slots": [
+        {
+          "contentHash": "sha256:12f569f1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2949e410)",
+      "slots": [
+        {
+          "contentHash": "sha256:f179a9f8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#294e3f98)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc0c0382",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2a4040a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:a60d3ec0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2a58ee7a)",
+      "slots": [
+        {
+          "contentHash": "sha256:99267c18",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2badb8ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:338bee61",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2c01a39d)",
+      "slots": [
+        {
+          "contentHash": "sha256:46a11157",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2c92e6df)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b24f9a2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2d0d3fe8)",
+      "slots": [
+        {
+          "contentHash": "sha256:64c1cfa3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2d6b20ea)",
+      "slots": [
+        {
+          "contentHash": "sha256:c531c5f0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2dd06c91)",
+      "slots": [
+        {
+          "contentHash": "sha256:a32021be",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2dd93960)",
+      "slots": [
+        {
+          "contentHash": "sha256:a068aefd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2e4fef4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:f527de3a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2f4e6a2a)",
+      "slots": [
+        {
+          "contentHash": "sha256:9054504e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#2fcb4af8)",
+      "slots": [
+        {
+          "contentHash": "sha256:7df2c5c8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#3044bfdc)",
+      "slots": [
+        {
+          "contentHash": "sha256:38b88d83",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#307b349d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce5e8413",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#309814fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c65a1ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#30d4ca6d)",
+      "slots": [
+        {
+          "contentHash": "sha256:830eb2fd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#30f1a63c)",
+      "slots": [
+        {
+          "contentHash": "sha256:2aaa4ed1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#31344744)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5b430aa",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#3136ce01)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc3f6a3d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#31a08cfb)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3d15678",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#31ee8de0)",
+      "slots": [
+        {
+          "contentHash": "sha256:4292cba1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#3233837f)",
+      "slots": [
+        {
+          "contentHash": "sha256:996068e8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#32417ae9)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e811296",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#32dd3fb0)",
+      "slots": [
+        {
+          "contentHash": "sha256:e15f761c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#3362de94)",
+      "slots": [
+        {
+          "contentHash": "sha256:e32ff668",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#33f086ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:82154d7c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#34e974d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:023225e5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#36916591)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6b6bfd2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#37adf2cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff6a17c8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#387b97d2)",
+      "slots": [
+        {
+          "contentHash": "sha256:761b39d9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#38dbf905)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b9037d3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#39d25cb3)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f2cb21b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#3bccdc7f)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b2c8483",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#3bf9a953)",
+      "slots": [
+        {
+          "contentHash": "sha256:126bcddb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#3c667314)",
+      "slots": [
+        {
+          "contentHash": "sha256:9cf2900c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#3d223aa0)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e6d1bc0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#3d30c370)",
+      "slots": [
+        {
+          "contentHash": "sha256:c16bf416",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#3de80b8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:54106b69",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#3dfdfa1c)",
+      "slots": [
+        {
+          "contentHash": "sha256:188f95b3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#3e794881)",
+      "slots": [
+        {
+          "contentHash": "sha256:59604017",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#3ed3ae21)",
+      "slots": [
+        {
+          "contentHash": "sha256:cce41268",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#3ef97caf)",
+      "slots": [
+        {
+          "contentHash": "sha256:887ef319",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#3f788f75)",
+      "slots": [
+        {
+          "contentHash": "sha256:f584376f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#3fdb7c5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b3c1d44",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#406208c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a0ae20a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#4147c1be)",
+      "slots": [
+        {
+          "contentHash": "sha256:b5f65548",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#41de4d58)",
+      "slots": [
+        {
+          "contentHash": "sha256:b2e31088",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#41f7795a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e14ce7e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#42697df8)",
+      "slots": [
+        {
+          "contentHash": "sha256:add67747",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#42fe787e)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f9ddffc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#4300da4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:000f89ce",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#4330dc88)",
+      "slots": [
+        {
+          "contentHash": "sha256:b88b6431",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#4363f985)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a8ced6b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#44b485d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3cb9c7a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#44b9d97f)",
+      "slots": [
+        {
+          "contentHash": "sha256:05feb6ec",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#4659801c)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6e97e91",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#47a658f6)",
+      "slots": [
+        {
+          "contentHash": "sha256:e361dea2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#47bf0080)",
+      "slots": [
+        {
+          "contentHash": "sha256:772217da",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#484b9574)",
+      "slots": [
+        {
+          "contentHash": "sha256:d06fc14a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#4862eef3)",
+      "slots": [
+        {
+          "contentHash": "sha256:18c581a3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#48c4d974)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c5f980f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#48c60dff)",
+      "slots": [
+        {
+          "contentHash": "sha256:0381245d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#49e77b69)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5477154",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#49f0e2ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:4736554e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#4a33e84f)",
+      "slots": [
+        {
+          "contentHash": "sha256:8fc2d787",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#4be33fc9)",
+      "slots": [
+        {
+          "contentHash": "sha256:7893e775",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#4c2b66b1)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d90deeb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#4cf5dbbd)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb47be72",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#4d5ce0f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:921a2f33",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#4d8208f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f2eca3b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#4d90dcf0)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f6cb609",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#4dcb6a31)",
+      "slots": [
+        {
+          "contentHash": "sha256:47d35901",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#4deaff2f)",
+      "slots": [
+        {
+          "contentHash": "sha256:52fdfd6a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#50bbf700)",
+      "slots": [
+        {
+          "contentHash": "sha256:030c9374",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#516fd89e)",
+      "slots": [
+        {
+          "contentHash": "sha256:83011a8c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#51b77e20)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf27ee32",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#52e258e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:387b0b87",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#5463b525)",
+      "slots": [
+        {
+          "contentHash": "sha256:5edf257d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#55b59ab7)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd13ae2a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#5793feda)",
+      "slots": [
+        {
+          "contentHash": "sha256:55ce3676",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#588c91f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:0cb2a8f6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#58f9ff3b)",
+      "slots": [
+        {
+          "contentHash": "sha256:14610c5e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#5a6ccfce)",
+      "slots": [
+        {
+          "contentHash": "sha256:3df419b4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#5b4a2c63)",
+      "slots": [
+        {
+          "contentHash": "sha256:871f3d4c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#5b6f3d20)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6089802",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#5c1d8e70)",
+      "slots": [
+        {
+          "contentHash": "sha256:2109926b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#5c214dd1)",
+      "slots": [
+        {
+          "contentHash": "sha256:397ad3f5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#5c4e4b0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f267a1a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#5c9e8b08)",
+      "slots": [
+        {
+          "contentHash": "sha256:c63a3222",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#5ca49ab7)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a1761ff",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#5d2ce208)",
+      "slots": [
+        {
+          "contentHash": "sha256:55ba42c0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#5e711c36)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a423ea3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#5f9253a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:f48b409f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#60e8b313)",
+      "slots": [
+        {
+          "contentHash": "sha256:295b2416",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#624c5667)",
+      "slots": [
+        {
+          "contentHash": "sha256:698674ad",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#627af725)",
+      "slots": [
+        {
+          "contentHash": "sha256:960cd002",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#62fa5092)",
+      "slots": [
+        {
+          "contentHash": "sha256:57378796",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#6312db8f)",
+      "slots": [
+        {
+          "contentHash": "sha256:075805b4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#640df663)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ec044f2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#64790f75)",
+      "slots": [
+        {
+          "contentHash": "sha256:702d892f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#64a7afb9)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e39ec65",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#6513c4aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:5cc59bbb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#656eba7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:449997bb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#666f38d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:978a0935",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#6758c798)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a16c639",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#6836de61)",
+      "slots": [
+        {
+          "contentHash": "sha256:0924960a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#69c9a559)",
+      "slots": [
+        {
+          "contentHash": "sha256:29a1293a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#6a2c1fdb)",
+      "slots": [
+        {
+          "contentHash": "sha256:f44277af",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#6ad6f85a)",
+      "slots": [
+        {
+          "contentHash": "sha256:c45b6d2c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#6b5068bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:85ce18c3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#6c55e4cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:e54980ed",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#6df61e4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:1331e3d9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#6e2c4453)",
+      "slots": [
+        {
+          "contentHash": "sha256:43d3520b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#6f08ed9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:c2d6b0fd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#6fc0e88d)",
+      "slots": [
+        {
+          "contentHash": "sha256:c2ad13fc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#7198b51d)",
+      "slots": [
+        {
+          "contentHash": "sha256:752f3995",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#72036873)",
+      "slots": [
+        {
+          "contentHash": "sha256:29126971",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#7342fa5b)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0677ed3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#746cb657)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8039bbc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#752519ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:13a44c1e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#757469ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:5759b4be",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#77cb7ca0)",
+      "slots": [
+        {
+          "contentHash": "sha256:e93195a1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#787d1625)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4a1af33",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#7978a456)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3ceba93",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#7a01ec72)",
+      "slots": [
+        {
+          "contentHash": "sha256:6aedb16e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#7b264a4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:aca25bd1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#7e63a6e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:d6465f2d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#7eae400c)",
+      "slots": [
+        {
+          "contentHash": "sha256:80351679",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#7f00d024)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f17f849",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#7f0736ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:82f1d952",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#7ffe97f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:19629d73",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#80ecdf23)",
+      "slots": [
+        {
+          "contentHash": "sha256:059e45be",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#8158d2ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac9dafeb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#81a60e1c)",
+      "slots": [
+        {
+          "contentHash": "sha256:c97742a8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#81f201c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f8de02e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#82409f9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0e03509",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#824f8f4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c1d4680",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#826efb96)",
+      "slots": [
+        {
+          "contentHash": "sha256:310fa8db",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#82d029cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:998441e2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#82d3d3f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a62f385",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#83186ed7)",
+      "slots": [
+        {
+          "contentHash": "sha256:6dba5fba",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#84e6df27)",
+      "slots": [
+        {
+          "contentHash": "sha256:dab71e28",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#862e622a)",
+      "slots": [
+        {
+          "contentHash": "sha256:5633f1e8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#86ac4af0)",
+      "slots": [
+        {
+          "contentHash": "sha256:d767ce51",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#86fb0a98)",
+      "slots": [
+        {
+          "contentHash": "sha256:32f6f5c0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#87000f89)",
+      "slots": [
+        {
+          "contentHash": "sha256:44aef567",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#88f3af29)",
+      "slots": [
+        {
+          "contentHash": "sha256:533825ad",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#8a735449)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5509082",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#8b06757c)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b4d8426",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#8beb70dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:3907c9c6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#8bed2831)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b7c62d8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#8c8dad3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:a1fd9dc0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#8cb1be5b)",
+      "slots": [
+        {
+          "contentHash": "sha256:bcb1c306",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#8cf74aeb)",
+      "slots": [
+        {
+          "contentHash": "sha256:732df01d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#8d2912dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:179b4abd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#8d6ff83b)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb656353",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#8e2a0783)",
+      "slots": [
+        {
+          "contentHash": "sha256:3404c53f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#8f325efd)",
+      "slots": [
+        {
+          "contentHash": "sha256:16493415",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#90c6dc68)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ae38978",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#91365a2f)",
+      "slots": [
+        {
+          "contentHash": "sha256:5cd41eb7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9146c730)",
+      "slots": [
+        {
+          "contentHash": "sha256:dbdee474",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#91f58355)",
+      "slots": [
+        {
+          "contentHash": "sha256:aaa49206",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#922bda03)",
+      "slots": [
+        {
+          "contentHash": "sha256:861e103d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#92b44a02)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab1976d9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9357b703)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b07d06a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#944d646b)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a9ac7fb",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#95a9b265)",
+      "slots": [
+        {
+          "contentHash": "sha256:2052fe9f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#95c411cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa90a271",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#965c0a02)",
+      "slots": [
+        {
+          "contentHash": "sha256:19a4851b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#96983994)",
+      "slots": [
+        {
+          "contentHash": "sha256:afbb84be",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#96cac13c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0398549",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#97505258)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa9767d7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9785d853)",
+      "slots": [
+        {
+          "contentHash": "sha256:7801b219",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#97b7eccd)",
+      "slots": [
+        {
+          "contentHash": "sha256:3348c4b2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#97e06b67)",
+      "slots": [
+        {
+          "contentHash": "sha256:231fab20",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#99c3952b)",
+      "slots": [
+        {
+          "contentHash": "sha256:8719f7ba",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#99e377e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:66e9a50a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9ab642e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:66e859bd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9ac4fa6d)",
+      "slots": [
+        {
+          "contentHash": "sha256:902c7b78",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9bdb4721)",
+      "slots": [
+        {
+          "contentHash": "sha256:c48f2143",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9c03c974)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a343c6c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9c58acab)",
+      "slots": [
+        {
+          "contentHash": "sha256:4906990d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9dbd05ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:f6022cd8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9df9db79)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd5986d4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9e5655f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:3be3abe5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9e63dd38)",
+      "slots": [
+        {
+          "contentHash": "sha256:e071afa8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9e83f7a3)",
+      "slots": [
+        {
+          "contentHash": "sha256:2574eaa4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9ea9c05f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4df7f32",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9eb9719e)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e496e1f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9eda78f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:367f32a5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9f553b3d)",
+      "slots": [
+        {
+          "contentHash": "sha256:10bd4bbc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#9f959a55)",
+      "slots": [
+        {
+          "contentHash": "sha256:0911cde1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#a1500522)",
+      "slots": [
+        {
+          "contentHash": "sha256:507eabd2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#a1724635)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0b7a508",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#a1f7eedc)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f3b52ec",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#a2f78324)",
+      "slots": [
+        {
+          "contentHash": "sha256:e596c690",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#a3051fc7)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e21a4b9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#a4f1c5e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4ccaae6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#a5eb7be7)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d26c1ea",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#a62a1362)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb582f78",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#a642c8d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5ca700c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#a6fe3059)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e6bb0a7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#a86cddff)",
+      "slots": [
+        {
+          "contentHash": "sha256:46b7788d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#a8eed1b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:44f9a3d2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#a8f713e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:e227f692",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#a90219b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:19ff56bb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#aaa16e89)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1e205d1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#aab48e31)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f899ea8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ac0ee40b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee214ff1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ac704655)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c9385e1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ad19c51b)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb48d680",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ad7d4310)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8fd6d9c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ad955738)",
+      "slots": [
+        {
+          "contentHash": "sha256:d34c795e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ae141119)",
+      "slots": [
+        {
+          "contentHash": "sha256:9fa2438b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ae923b5e)",
+      "slots": [
+        {
+          "contentHash": "sha256:edeb85db",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#aed30ebc)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7cb409a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#aedbd46c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e2ddaa4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#af0323ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:e99257ef",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#af109299)",
+      "slots": [
+        {
+          "contentHash": "sha256:afa0f09d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#af125a2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8a6c610",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#af40c3ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:28298bbd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#b04ce6fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2750844",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#b1be9c6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:919a2532",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#b22a6692)",
+      "slots": [
+        {
+          "contentHash": "sha256:be2e4594",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#b22cc047)",
+      "slots": [
+        {
+          "contentHash": "sha256:9cfbc93c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#b2d2123d)",
+      "slots": [
+        {
+          "contentHash": "sha256:544dc49a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#b405febe)",
+      "slots": [
+        {
+          "contentHash": "sha256:32982efd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#b40c49e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:541fa9dd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#b4558ad6)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2d34e15",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#b4ddee77)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b305d33",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#b515cf72)",
+      "slots": [
+        {
+          "contentHash": "sha256:08bbf99c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#b62457c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:52a0aeb4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#b676a7ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8bcc15a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#b6f57869)",
+      "slots": [
+        {
+          "contentHash": "sha256:117a9cdf",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#b6ff3fd5)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1646acd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#b9785823)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2e0fc41",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#bad89e19)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad053584",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#bb369d66)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e5a7e3c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#bbfa2d39)",
+      "slots": [
+        {
+          "contentHash": "sha256:0cb9cc74",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#bbfc82b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d1f0e4a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#bdab74fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:ebb237eb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#bdae2695)",
+      "slots": [
+        {
+          "contentHash": "sha256:5052faab",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#be3cb9cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:dba0cb5b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#be5a644e)",
+      "slots": [
+        {
+          "contentHash": "sha256:fdd04571",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#be5b5acb)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7bde441",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#bee3b400)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a286ff7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#beeb337f)",
+      "slots": [
+        {
+          "contentHash": "sha256:72530277",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#bf1b84fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c2b8096",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#bf6e7985)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec920d9d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#c0350b49)",
+      "slots": [
+        {
+          "contentHash": "sha256:31a4d142",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#c12a22db)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b1a7f6a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#c155425b)",
+      "slots": [
+        {
+          "contentHash": "sha256:62c38954",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#c19eaaa5)",
+      "slots": [
+        {
+          "contentHash": "sha256:9edbf970",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#c20c25ea)",
+      "slots": [
+        {
+          "contentHash": "sha256:6699d0e7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#c23ccfba)",
+      "slots": [
+        {
+          "contentHash": "sha256:d132a9cf",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#c48591dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:a689e764",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#c51a3e7b)",
+      "slots": [
+        {
+          "contentHash": "sha256:23b62974",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#c62168d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd636f95",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#c6cf96f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9273549",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#c7a4957c)",
+      "slots": [
+        {
+          "contentHash": "sha256:22f7ec5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#c955175f)",
+      "slots": [
+        {
+          "contentHash": "sha256:50e13982",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ca05b556)",
+      "slots": [
+        {
+          "contentHash": "sha256:16c20d85",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ca71ac3f)",
+      "slots": [
+        {
+          "contentHash": "sha256:c570cf7b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ca99169e)",
+      "slots": [
+        {
+          "contentHash": "sha256:271d2500",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#caa43bef)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f825efb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#cb523fd2)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc0b0a4d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#cb539b5e)",
+      "slots": [
+        {
+          "contentHash": "sha256:0db169d4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#cb7834cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:acca4a69",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#cc4930eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:c64391ef",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#cc98d4ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:29bdce13",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#cd1c6d7b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac320ea2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#cd5fc598)",
+      "slots": [
+        {
+          "contentHash": "sha256:e21047d2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ce6d1b1b)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ea06115",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#cea46d9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:b5bba4ef",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#cef504da)",
+      "slots": [
+        {
+          "contentHash": "sha256:25e95aba",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#cf0ea0c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:35684a23",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#d08731a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b560b35",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#d0b8b38f)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b5c1c07",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#d0c312b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:63a48f32",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#d15f2518)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e6f48db",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#d1889893)",
+      "slots": [
+        {
+          "contentHash": "sha256:343922cf",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#d1c1b6d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:aec75b8d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#d235e0e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e877d78",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#d25fc440)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f38285a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#d2e0ac92)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8271d44",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#d3a2e95f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e98f0290",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#d4db4f9f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3344ce7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#d55a7132)",
+      "slots": [
+        {
+          "contentHash": "sha256:cfdb5994",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#d6a73e5b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b0aa905",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#d6fee3e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a85937b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#d835e0fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5981ea6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#db2127db)",
+      "slots": [
+        {
+          "contentHash": "sha256:f25a9420",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#db85e838)",
+      "slots": [
+        {
+          "contentHash": "sha256:43f1547b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#dbbad147)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab249c15",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#dbd4dee5)",
+      "slots": [
+        {
+          "contentHash": "sha256:abd53c9b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#dc0757e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:db2b2f78",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#dc2389e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae0a86ef",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#dc6d35b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:5380f8d1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#dcb9cd48)",
+      "slots": [
+        {
+          "contentHash": "sha256:636db7fa",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#dd0cf417)",
+      "slots": [
+        {
+          "contentHash": "sha256:1371d6e1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#dd2b0b3b)",
+      "slots": [
+        {
+          "contentHash": "sha256:99b2f502",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#dd579514)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f7d34d9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#df629635)",
+      "slots": [
+        {
+          "contentHash": "sha256:28aedceb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#df65839d)",
+      "slots": [
+        {
+          "contentHash": "sha256:08e2b3ea",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#df9d5281)",
+      "slots": [
+        {
+          "contentHash": "sha256:0176baab",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#dff44d41)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e093512",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e019f7e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:92acaea1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e0714d89)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f9f0802",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e08fa22e)",
+      "slots": [
+        {
+          "contentHash": "sha256:659b117f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e192341b)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c255452",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e1d349ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:ecd91922",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e1e686bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0905643",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e23f2fe5)",
+      "slots": [
+        {
+          "contentHash": "sha256:cbcc6244",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e24d8841)",
+      "slots": [
+        {
+          "contentHash": "sha256:db9a8d6c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e31f9e2a)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f8b36c7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e321c8b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed135a5e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e3cf39cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:005166ba",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e438836a)",
+      "slots": [
+        {
+          "contentHash": "sha256:74001b8f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e4765427)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f3c35b6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e5827bf3)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f27a853",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e59e478b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab766c53",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e8c7467b)",
+      "slots": [
+        {
+          "contentHash": "sha256:67cc9ece",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e8fefcd9)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b5fba9f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e94dc854)",
+      "slots": [
+        {
+          "contentHash": "sha256:6db1ad6f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#e9e6bf4c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d835e64b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ea70e971)",
+      "slots": [
+        {
+          "contentHash": "sha256:161899f0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ebd3f493)",
+      "slots": [
+        {
+          "contentHash": "sha256:5901976b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ec182cba)",
+      "slots": [
+        {
+          "contentHash": "sha256:5c3b195d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ec435170)",
+      "slots": [
+        {
+          "contentHash": "sha256:4746ba0c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ede6ce72)",
+      "slots": [
+        {
+          "contentHash": "sha256:5019762c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ede87f15)",
+      "slots": [
+        {
+          "contentHash": "sha256:14ef098f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ee5b0d55)",
+      "slots": [
+        {
+          "contentHash": "sha256:c49504de",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#efbff65f)",
+      "slots": [
+        {
+          "contentHash": "sha256:30348e29",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#f019ae34)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e81953c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#f2736c7d)",
+      "slots": [
+        {
+          "contentHash": "sha256:9bed57bb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#f2767899)",
+      "slots": [
+        {
+          "contentHash": "sha256:c2ff8b09",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#f3c18d23)",
+      "slots": [
+        {
+          "contentHash": "sha256:13581f1c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#f5c31321)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c3ed4ad",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#f6beee00)",
+      "slots": [
+        {
+          "contentHash": "sha256:b16e198c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#f8e24f1f)",
+      "slots": [
+        {
+          "contentHash": "sha256:daf2e405",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#f90712fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:71d015cc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#f974c3d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:f940c97e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#fac013ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0e1bd93",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#fb26ebf5)",
+      "slots": [
+        {
+          "contentHash": "sha256:19f566af",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#fb70f3f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:50e26ea3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#fb8037e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:5c91f96c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#fbabccd2)",
+      "slots": [
+        {
+          "contentHash": "sha256:79136951",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#fefaf411)",
+      "slots": [
+        {
+          "contentHash": "sha256:2815bcc9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ff86dc92)",
+      "slots": [
+        {
+          "contentHash": "sha256:5bfcd896",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"move\",\"withdraw\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, move, with#ffa8ac9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:44677bd7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 432,
+    "declared_slots": 432,
+    "re_decides": 0
+  }
+}

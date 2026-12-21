@@ -1,0 +1,4337 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#01488e3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb0433c3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#02512975)",
+      "slots": [
+        {
+          "contentHash": "sha256:4cac9f86",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#03107911)",
+      "slots": [
+        {
+          "contentHash": "sha256:6da73fec",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#03ef9aec)",
+      "slots": [
+        {
+          "contentHash": "sha256:62b81e2f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#068a2751)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1012cae",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#07f4af96)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8cec645",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#08594b15)",
+      "slots": [
+        {
+          "contentHash": "sha256:06f04c2b",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#0a4033bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:914a6571",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#0acb7e6b)",
+      "slots": [
+        {
+          "contentHash": "sha256:febd5812",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#0b1c3753)",
+      "slots": [
+        {
+          "contentHash": "sha256:35550984",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#0d4cccbd)",
+      "slots": [
+        {
+          "contentHash": "sha256:771c6512",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#0debc0ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:0185600f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#0dfe80e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e3630e9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#0e8342ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:f8d5a158",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#0e8719b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:24aa3196",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#0f29661e)",
+      "slots": [
+        {
+          "contentHash": "sha256:396dfc66",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#0f3ad002)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b5b6fca",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#1092d542)",
+      "slots": [
+        {
+          "contentHash": "sha256:03681a38",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#10c52c35)",
+      "slots": [
+        {
+          "contentHash": "sha256:2bf0b4e4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#10efdc5a)",
+      "slots": [
+        {
+          "contentHash": "sha256:426787d7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#1199faaa)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ed4bd3c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#11ddd9fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ae293b2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#12466155)",
+      "slots": [
+        {
+          "contentHash": "sha256:a40734b0",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#12c9f7fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:447c853a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#12eb7a46)",
+      "slots": [
+        {
+          "contentHash": "sha256:55851fc6",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#1366d6e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:d00ffceb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#14469da7)",
+      "slots": [
+        {
+          "contentHash": "sha256:a26ada90",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#151a3705)",
+      "slots": [
+        {
+          "contentHash": "sha256:787f9bd8",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#1536a4a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e6d0411",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#16136166)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ce00114",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#1619b353)",
+      "slots": [
+        {
+          "contentHash": "sha256:4bb2fa3d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#165f6a7a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b62e44f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#16e1c06e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f38e743e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#1918e078)",
+      "slots": [
+        {
+          "contentHash": "sha256:a13ad5e6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#199add1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:8bd12509",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#199c6c88)",
+      "slots": [
+        {
+          "contentHash": "sha256:787c721e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#19cbbe51)",
+      "slots": [
+        {
+          "contentHash": "sha256:d70a5d1f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#1ab4a60e)",
+      "slots": [
+        {
+          "contentHash": "sha256:4d61c034",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#1aed2cb7)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe7c8756",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#1b43790a)",
+      "slots": [
+        {
+          "contentHash": "sha256:91004cd8",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#1e58198d)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#1fd08e4c)",
+      "slots": [
+        {
+          "contentHash": "sha256:6215f158",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#20991692)",
+      "slots": [
+        {
+          "contentHash": "sha256:601d0f0a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#2127fed3)",
+      "slots": [
+        {
+          "contentHash": "sha256:6862086a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#218815f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d2c1fbd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#220a5244)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e93f9f1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#22b73b1a)",
+      "slots": [
+        {
+          "contentHash": "sha256:182d7901",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#231d655e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f0d4424",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#2345af94)",
+      "slots": [
+        {
+          "contentHash": "sha256:e1f5d3cb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#243b3d4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:43b5e458",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#2533af72)",
+      "slots": [
+        {
+          "contentHash": "sha256:55b1d208",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#257869f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#257e69b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:db5a72b0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#25d706fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:b86c8184",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#26a90be7)",
+      "slots": [
+        {
+          "contentHash": "sha256:447c853a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#26cb0e7b)",
+      "slots": [
+        {
+          "contentHash": "sha256:b762f407",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#28211ddc)",
+      "slots": [
+        {
+          "contentHash": "sha256:49d1536d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#285f30f6)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d7e8186",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#288c4c5a)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ca6255f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#295917c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:06975bdd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#2a6f9e4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:55a2cc36",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#2abd80ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:9cfecbdc",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#2b92020e)",
+      "slots": [
+        {
+          "contentHash": "sha256:0d6bc5af",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#2c65a1dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:68d07e17",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#2dc3bec1)",
+      "slots": [
+        {
+          "contentHash": "sha256:36bc8ede",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#2e583794)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a3bcfa6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#2e8c97b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4de8726",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#2ef5661a)",
+      "slots": [
+        {
+          "contentHash": "sha256:da50862f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#2f0af2c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:b52e7534",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#2f15492a)",
+      "slots": [
+        {
+          "contentHash": "sha256:91ae2805",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#2f24c3de)",
+      "slots": [
+        {
+          "contentHash": "sha256:adc5446d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#2f98c4bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:b53d88c2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#31c6da29)",
+      "slots": [
+        {
+          "contentHash": "sha256:db762ce0",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#32110b9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#3229933b)",
+      "slots": [
+        {
+          "contentHash": "sha256:bdaf965a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#329fc2d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:845f38f6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#33210f30)",
+      "slots": [
+        {
+          "contentHash": "sha256:2cfafd71",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#3382f13f)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#348c1f58)",
+      "slots": [
+        {
+          "contentHash": "sha256:57ad5b2f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#3497e7d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:564b4279",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#34aa5675)",
+      "slots": [
+        {
+          "contentHash": "sha256:17dabe8f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#354d16d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7018ec8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#35c8014f)",
+      "slots": [
+        {
+          "contentHash": "sha256:26a8b37a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#35fa00fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:14782262",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#36ad5e01)",
+      "slots": [
+        {
+          "contentHash": "sha256:8efdd9d7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#36e0455b)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b7a2d9f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#378f2505)",
+      "slots": [
+        {
+          "contentHash": "sha256:90f91376",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#37ecf3e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:d65fee8a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#385137df)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#3939f78d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac08fbef",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#393a48d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:0417e7c1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#3951a24e)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab3daaa6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#39b4781e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#39c7b1af)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e52af8e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#3aa7eb49)",
+      "slots": [
+        {
+          "contentHash": "sha256:39e28507",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#3ab05618)",
+      "slots": [
+        {
+          "contentHash": "sha256:357b880e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#3b19c679)",
+      "slots": [
+        {
+          "contentHash": "sha256:de34826b",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#3b68653c)",
+      "slots": [
+        {
+          "contentHash": "sha256:59dd1b25",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#3c82a689)",
+      "slots": [
+        {
+          "contentHash": "sha256:083842f5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#3eaff482)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a43d900",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#3efe7673)",
+      "slots": [
+        {
+          "contentHash": "sha256:941b1b7b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#3f057b14)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f72b9f7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#3fad7b8e)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad83f7ad",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#3fe47c40)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7334562",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#405083ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:70b3e279",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#40f0f8bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4f664e1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#4297d312)",
+      "slots": [
+        {
+          "contentHash": "sha256:7542a368",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#42c3739a)",
+      "slots": [
+        {
+          "contentHash": "sha256:428692e9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#4315664a)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9738e4b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#433a42c3)",
+      "slots": [
+        {
+          "contentHash": "sha256:441121d0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#44942dbf)",
+      "slots": [
+        {
+          "contentHash": "sha256:52d66d56",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#452e02ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c95d29c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#457b6ce1)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#460decbb)",
+      "slots": [
+        {
+          "contentHash": "sha256:4dc3f568",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#46d6cbbf)",
+      "slots": [
+        {
+          "contentHash": "sha256:d365e507",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#47e77326)",
+      "slots": [
+        {
+          "contentHash": "sha256:447c853a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#485bd07f)",
+      "slots": [
+        {
+          "contentHash": "sha256:96904b46",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#48905f28)",
+      "slots": [
+        {
+          "contentHash": "sha256:2acc9d43",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#4913f706)",
+      "slots": [
+        {
+          "contentHash": "sha256:ddb3491b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#49af7848)",
+      "slots": [
+        {
+          "contentHash": "sha256:c11916ec",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#49d896bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c1f8526",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#49e09f2c)",
+      "slots": [
+        {
+          "contentHash": "sha256:90687334",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#4afa52e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:c6022544",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#4d4ba19f)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b032035",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#4e73bddd)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3c901b2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#5020b6bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#502377d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:45f0096f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#507dedf9)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#50b4d4c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#5143f87a)",
+      "slots": [
+        {
+          "contentHash": "sha256:36201a6e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#51c62e71)",
+      "slots": [
+        {
+          "contentHash": "sha256:3793d3dc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#5238aa28)",
+      "slots": [
+        {
+          "contentHash": "sha256:61240700",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#52beede3)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf4cf557",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#52ce30c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:00226d4c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#53553db8)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8294f3f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#54841e2a)",
+      "slots": [
+        {
+          "contentHash": "sha256:b2c5e032",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#58777206)",
+      "slots": [
+        {
+          "contentHash": "sha256:b29e93e4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#59157159)",
+      "slots": [
+        {
+          "contentHash": "sha256:c85d046f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#594c7964)",
+      "slots": [
+        {
+          "contentHash": "sha256:8352e3bb",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#5a67c850)",
+      "slots": [
+        {
+          "contentHash": "sha256:a7ad89bb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#5b90b6f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:fefeb8b4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#5bef9f81)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c46c3a8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#5c7042d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:82f5592f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#5db247ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#5e2ebc53)",
+      "slots": [
+        {
+          "contentHash": "sha256:789f1ab6",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#5e40c825)",
+      "slots": [
+        {
+          "contentHash": "sha256:70d99985",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#5eadaa2a)",
+      "slots": [
+        {
+          "contentHash": "sha256:19a5608c",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#606e8699)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#61d283a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d712b3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#62ac78bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f9e2a24",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#63426e9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:965df6e6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#6413beca)",
+      "slots": [
+        {
+          "contentHash": "sha256:01930afb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#645f07ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc673008",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#659c3551)",
+      "slots": [
+        {
+          "contentHash": "sha256:36aa4f14",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#663d08f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:681128bb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#678b50b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ede3c75",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#698f14f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#6a1b5abe)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ce4d26c",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#6a47ce80)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce61bfa5",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#6a57c179)",
+      "slots": [
+        {
+          "contentHash": "sha256:74a8f6d7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#6b47ea24)",
+      "slots": [
+        {
+          "contentHash": "sha256:9adea739",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#6b874af3)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b6e00f7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#6ba54664)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2aba954",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#6c9b8cf5)",
+      "slots": [
+        {
+          "contentHash": "sha256:47fe8a87",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#6c9cd06e)",
+      "slots": [
+        {
+          "contentHash": "sha256:1123cc37",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#6daf754f)",
+      "slots": [
+        {
+          "contentHash": "sha256:848f105f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#6e1eb6a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:321fce0d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#6e5ca2c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:904d22ac",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#6e9302a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#6f071304)",
+      "slots": [
+        {
+          "contentHash": "sha256:035b2e0c",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#70249502)",
+      "slots": [
+        {
+          "contentHash": "sha256:f09639b3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#7059601d)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b771167",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#708ec6c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:008a2464",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#721f0133)",
+      "slots": [
+        {
+          "contentHash": "sha256:63e1dceb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#7229c548)",
+      "slots": [
+        {
+          "contentHash": "sha256:914ce7c9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#7231f8b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:60c83e83",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#725cc2a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:246df888",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#727cc290)",
+      "slots": [
+        {
+          "contentHash": "sha256:c8d18157",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#72a6ae6b)",
+      "slots": [
+        {
+          "contentHash": "sha256:659bdf49",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#72b19427)",
+      "slots": [
+        {
+          "contentHash": "sha256:67c9e875",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#73c1f0a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#73dc105c)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8b96901",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#751489aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:011011de",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#7565ab6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:bcff76fa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#7582bf85)",
+      "slots": [
+        {
+          "contentHash": "sha256:56eafdb2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#759ef798)",
+      "slots": [
+        {
+          "contentHash": "sha256:01c0b694",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#7664d76f)",
+      "slots": [
+        {
+          "contentHash": "sha256:55c6e452",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#76f17510)",
+      "slots": [
+        {
+          "contentHash": "sha256:24da4a03",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#7732aef6)",
+      "slots": [
+        {
+          "contentHash": "sha256:b45b7c4b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#77874aee)",
+      "slots": [
+        {
+          "contentHash": "sha256:7aa772a6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#77b9bc8f)",
+      "slots": [
+        {
+          "contentHash": "sha256:554dc429",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#793f3d91)",
+      "slots": [
+        {
+          "contentHash": "sha256:815287b3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#7a0eb63a)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c782ccd",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#7afa0a0b)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b7b11cc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#7b8f2d15)",
+      "slots": [
+        {
+          "contentHash": "sha256:3dcecf31",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#7c0768c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:b19c1832",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#7c5b3fa1)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#7db7c686)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0bc1cdc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#7e7d74e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ceb5824",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#7f09d39b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f760aeac",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#8076f382)",
+      "slots": [
+        {
+          "contentHash": "sha256:7976b499",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#82772ec9)",
+      "slots": [
+        {
+          "contentHash": "sha256:870e82a4",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#827b47c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb6513e9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#82d125f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:203c90e4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#82db8cc2)",
+      "slots": [
+        {
+          "contentHash": "sha256:279497ce",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#83063d85)",
+      "slots": [
+        {
+          "contentHash": "sha256:e94c028f",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#831e1d4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:29f86aee",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#83f70fab)",
+      "slots": [
+        {
+          "contentHash": "sha256:48644ec2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#85b9c399)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d6155a9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#85e03438)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc287f6b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#87bbdb54)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#87dcf960)",
+      "slots": [
+        {
+          "contentHash": "sha256:4781d57e",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#88088439)",
+      "slots": [
+        {
+          "contentHash": "sha256:44fdaf38",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#89dc5bf0)",
+      "slots": [
+        {
+          "contentHash": "sha256:4498a132",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#8a2feadb)",
+      "slots": [
+        {
+          "contentHash": "sha256:7021ab90",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#8a469984)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1710fe0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#8b79646a)",
+      "slots": [
+        {
+          "contentHash": "sha256:262120e5",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#8bccf1b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:c10f2395",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#8cc585a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:323f0393",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#8d8b9486)",
+      "slots": [
+        {
+          "contentHash": "sha256:430d40f6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#8dddb11e)",
+      "slots": [
+        {
+          "contentHash": "sha256:e791f169",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#8e20dd88)",
+      "slots": [
+        {
+          "contentHash": "sha256:db14eb36",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#8e2966ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6f7b5c1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#8e5524df)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c8669fb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#8e6a21b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:0cca8c19",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#8ee568fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:b46b07ee",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#8f520d3e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a4199eb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#8ff2cfb6)",
+      "slots": [
+        {
+          "contentHash": "sha256:ada08eea",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#90a32f1e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f753fc51",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#910d71e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:447c853a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#919c1ee6)",
+      "slots": [
+        {
+          "contentHash": "sha256:d2b71847",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#9348faa9)",
+      "slots": [
+        {
+          "contentHash": "sha256:fbf9e737",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#93f6a4d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#9461c03f)",
+      "slots": [
+        {
+          "contentHash": "sha256:1cc942ab",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#94c3182a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#952a4aab)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a5be30a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#95677704)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb7b2fda",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#966ab5f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#966b8cbe)",
+      "slots": [
+        {
+          "contentHash": "sha256:24f4bf5c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#96aea8bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:3dbbe6a0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#97de06f6)",
+      "slots": [
+        {
+          "contentHash": "sha256:74439abb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#9814f00c)",
+      "slots": [
+        {
+          "contentHash": "sha256:126173b4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#98f13cc3)",
+      "slots": [
+        {
+          "contentHash": "sha256:881c86d3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#99c73a76)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f4552d4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#9b2f913d)",
+      "slots": [
+        {
+          "contentHash": "sha256:adc70fa7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#9b63255b)",
+      "slots": [
+        {
+          "contentHash": "sha256:30d6d137",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#9b7eea38)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0351f95",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#9bbe09ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3472337",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#9ccf3644)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c2d619f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#9d2461bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e2bd8ae",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#9deec08c)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e411e69",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#9e58c12c)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a4584ca",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#9e7264d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#9ea495da)",
+      "slots": [
+        {
+          "contentHash": "sha256:04f23a1b",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#a050960d)",
+      "slots": [
+        {
+          "contentHash": "sha256:0bda1854",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#a112680e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3139f1d1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#a3a3edd8)",
+      "slots": [
+        {
+          "contentHash": "sha256:e66eaa17",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#a3f46be3)",
+      "slots": [
+        {
+          "contentHash": "sha256:99542fd7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#a3f92ea5)",
+      "slots": [
+        {
+          "contentHash": "sha256:771e2439",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#a5741339)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0c6ffbd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#a5f8d325)",
+      "slots": [
+        {
+          "contentHash": "sha256:40852b80",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#a60252eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:07e25688",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#a6319ef3)",
+      "slots": [
+        {
+          "contentHash": "sha256:a1a2229c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#a6b2316c)",
+      "slots": [
+        {
+          "contentHash": "sha256:56ddfd37",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#a6ce6550)",
+      "slots": [
+        {
+          "contentHash": "sha256:447c853a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#a747ca9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:912fda68",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#a79d9c31)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#aa2595ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:00354c3e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#aa719313)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5200051",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#aad268a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#aaff380e)",
+      "slots": [
+        {
+          "contentHash": "sha256:447c853a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#abc1845c)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f2a3479",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ac3faefa)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc2d11ca",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ac5e796c)",
+      "slots": [
+        {
+          "contentHash": "sha256:21854919",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ac806dcb)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff85afcb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#adac400c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b74b902",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ae1ccc45)",
+      "slots": [
+        {
+          "contentHash": "sha256:da121d64",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ae6bde3f)",
+      "slots": [
+        {
+          "contentHash": "sha256:73a80965",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ae8e07c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1ba884e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#aec38d15)",
+      "slots": [
+        {
+          "contentHash": "sha256:4bc205ad",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#aeee6202)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa2e390f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#af18fcfa)",
+      "slots": [
+        {
+          "contentHash": "sha256:af15ac4f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#af20b6aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef5098cd",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#af381ae7)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf557929",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#afdd50e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4aec439",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b03a6b04)",
+      "slots": [
+        {
+          "contentHash": "sha256:8cc36bac",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b085452f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7c000e3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b0d91886)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c7c2ade",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b0e3e1e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:ba56899a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b0e9a568)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c8b22a0",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b0fcddf3)",
+      "slots": [
+        {
+          "contentHash": "sha256:347d2fc4",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b11e49d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac8167de",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b1486522)",
+      "slots": [
+        {
+          "contentHash": "sha256:26b4d1e4",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b32e47f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:5315a78a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b3cddabc)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d0d6f26",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b425136e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b46ac9b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:70bcbcdc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b4b6b7fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:38294a81",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b4d8909a)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ceecf24",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b4e2acc6)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4b8ec09",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b535cff9)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b590eac1)",
+      "slots": [
+        {
+          "contentHash": "sha256:1782864f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b5fc8975)",
+      "slots": [
+        {
+          "contentHash": "sha256:03a3b7ae",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b6506f1c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b6e3c893)",
+      "slots": [
+        {
+          "contentHash": "sha256:30f8b6b4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b745a4ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd741b2f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b7f0327c)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee5a69bc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b85144a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1e9e50d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b89d57fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:5fbb98e9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#b92ef55a)",
+      "slots": [
+        {
+          "contentHash": "sha256:7d66ec1f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#baa2093e)",
+      "slots": [
+        {
+          "contentHash": "sha256:89f96c2f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#bb342807)",
+      "slots": [
+        {
+          "contentHash": "sha256:e99648ce",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#bb73ad60)",
+      "slots": [
+        {
+          "contentHash": "sha256:6d5dc242",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#bbb4ed73)",
+      "slots": [
+        {
+          "contentHash": "sha256:edf49783",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#bc0dcb52)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f843eb1",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#bc7c45b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b1d7e0c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#bc7faafa)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d8b148e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#bcf8a522)",
+      "slots": [
+        {
+          "contentHash": "sha256:dafb1593",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#bcfe2279)",
+      "slots": [
+        {
+          "contentHash": "sha256:2353667f",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#bdb8654b)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b51ea45",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#bf58d623)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4c87a54",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#bfc35d90)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#c151d8ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:6562827e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#c30d84d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:447c853a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#c3309ab5)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa569937",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#c39211e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:0cf53bd7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#c3ea670f)",
+      "slots": [
+        {
+          "contentHash": "sha256:27a07d6f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#c46f3adc)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#c5760466)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9bfcca6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#c58ed817)",
+      "slots": [
+        {
+          "contentHash": "sha256:4094ba42",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#c6fe0073)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0d05012",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#c7356f72)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#c73979bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:111b04fd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#c7500b32)",
+      "slots": [
+        {
+          "contentHash": "sha256:92db5b11",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#c76fda8e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4238c75",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#c7a1b147)",
+      "slots": [
+        {
+          "contentHash": "sha256:32480c8d",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#c8bc2d0c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#c977018b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6eaebc40",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#caa173ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8889b0d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#cad098aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:4653082a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#cb216fc0)",
+      "slots": [
+        {
+          "contentHash": "sha256:95700350",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#cc77cf34)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a6856b5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#cc9dfa87)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ce0de7c1)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6c3b9e7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ce2a0619)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e47fe7f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ce3d6c25)",
+      "slots": [
+        {
+          "contentHash": "sha256:4dd311e1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#d03625e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:66db7928",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#d0c6547d)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6c00970",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#d14ae92d)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#d38e7146)",
+      "slots": [
+        {
+          "contentHash": "sha256:a75ef593",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#d3ceac62)",
+      "slots": [
+        {
+          "contentHash": "sha256:90822e19",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#d3e7760e)",
+      "slots": [
+        {
+          "contentHash": "sha256:bebb2472",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#d4c082fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:643a44ef",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#d4f92aca)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ce83537",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#d5125863)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3e3ed67",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#d5c2edf1)",
+      "slots": [
+        {
+          "contentHash": "sha256:447c853a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#d5fbc8d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:f6740986",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#d653a5ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce32a391",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#d6973aa9)",
+      "slots": [
+        {
+          "contentHash": "sha256:c8a9b563",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#d6cf07b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:6263025a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#d701d652)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3ae25e1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#d80ffa15)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b9737e2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#d9906f8b)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e3bd8c9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#da5b8e0a)",
+      "slots": [
+        {
+          "contentHash": "sha256:6818e416",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#daa81921)",
+      "slots": [
+        {
+          "contentHash": "sha256:447c853a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#db66b531)",
+      "slots": [
+        {
+          "contentHash": "sha256:13f9adbb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#db8522f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c9e261a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#dbae11ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:25582054",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#dcb0907d)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c372ea7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#dcb9dd5e)",
+      "slots": [
+        {
+          "contentHash": "sha256:aed76da6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#dce4e89c)",
+      "slots": [
+        {
+          "contentHash": "sha256:df09c225",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#dd4c4119)",
+      "slots": [
+        {
+          "contentHash": "sha256:663bd8f0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#de57eb74)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa78254c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#deb01ce5)",
+      "slots": [
+        {
+          "contentHash": "sha256:270c6521",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#df5641d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd57c77b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#df60bf75)",
+      "slots": [
+        {
+          "contentHash": "sha256:d56aa814",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e05c80e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:9926c9ef",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e0abb47a)",
+      "slots": [
+        {
+          "contentHash": "sha256:712e0f27",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e0f30b8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d371bd88",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e215b9c0)",
+      "slots": [
+        {
+          "contentHash": "sha256:d23b3ec5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e22fd8a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e29a7ebc)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce550a5d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e2ade3fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b370e91",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e2c310bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ec5d545",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e2fb8277)",
+      "slots": [
+        {
+          "contentHash": "sha256:b328f434",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e487f677)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0a4fa7c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e49509a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:487d6ec9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e4c0e0fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:da71a3a4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e5339087)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5a17b34",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e5f22822)",
+      "slots": [
+        {
+          "contentHash": "sha256:791ac0e6",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e67377e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:bccc9a59",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e8001d66)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e819d5c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7d46fc4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#e81e1406)",
+      "slots": [
+        {
+          "contentHash": "sha256:bff4072c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ea895bfd)",
+      "slots": [
+        {
+          "contentHash": "sha256:f689e758",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#eb6ff07c)",
+      "slots": [
+        {
+          "contentHash": "sha256:fcfbfd4d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ec4709e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:f640b468",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ecc169a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:52cd5603",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ed64b017)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c2e0dbd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#eedc091e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ef320352)",
+      "slots": [
+        {
+          "contentHash": "sha256:6df8710b",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ef761f71)",
+      "slots": [
+        {
+          "contentHash": "sha256:352080e0",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f0297f35)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0c4ae45",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f031319c)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e0cab2f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f1991c6b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f0b16ab",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f1cc1375)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ffde8e0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f200a444)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f200d9eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:0df00971",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f24208a3)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b79bb01",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f250bc3f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b099726d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f4666789)",
+      "slots": [
+        {
+          "contentHash": "sha256:015f4a63",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f5232c33)",
+      "slots": [
+        {
+          "contentHash": "sha256:dea59d57",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f552d63e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f5c075f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:092a7ec1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f5e2fce0)",
+      "slots": [
+        {
+          "contentHash": "sha256:eceaf0cb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f5f8fa44)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b06bdc4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f630202a)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c131480",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f65e5b65)",
+      "slots": [
+        {
+          "contentHash": "sha256:43ea6d60",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f7b04fa0)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2a6a912",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f7caf4e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:7188a2c8",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f7cc4df8)",
+      "slots": [
+        {
+          "contentHash": "sha256:9da446ec",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f9431abb)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#f94e9f00)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b30f10c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#fa32dfa0)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ba5954c",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#fa490634)",
+      "slots": [
+        {
+          "contentHash": "sha256:49b0b78d",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#fc447b21)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5923ecd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#fca2b65e)",
+      "slots": [
+        {
+          "contentHash": "sha256:99831f05",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#fdf71634)",
+      "slots": [
+        {
+          "contentHash": "sha256:06d4d612",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ff6f7ccb)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f6d0154",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ffd9587b)",
+      "slots": [
+        {
+          "contentHash": "sha256:8329d800",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#ffe6c018)",
+      "slots": [
+        {
+          "contentHash": "sha256:96a6fd2c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"disqualify\",\"renegotiate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, reneg#fff0d529)",
+      "slots": [
+        {
+          "contentHash": "sha256:79705ecc",
+          "tokens": 40
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 432,
+    "declared_slots": 432,
+    "re_decides": 0
+  }
+}
