@@ -1,0 +1,4337 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#003d4137)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b0cb9a4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#00602958)",
+      "slots": [
+        {
+          "contentHash": "sha256:599790fc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#00ba49af)",
+      "slots": [
+        {
+          "contentHash": "sha256:d05a3b47",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#00d34be2)",
+      "slots": [
+        {
+          "contentHash": "sha256:0948b63e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#01c439d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0fe7fd0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#0217bc15)",
+      "slots": [
+        {
+          "contentHash": "sha256:983b2a39",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#02182a0e)",
+      "slots": [
+        {
+          "contentHash": "sha256:335bdc56",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#023cbc21)",
+      "slots": [
+        {
+          "contentHash": "sha256:318a1a8a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#0252f8fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:23c2bf7b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#03c55706)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3211494",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#050f144e)",
+      "slots": [
+        {
+          "contentHash": "sha256:203ad2ad",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#05b497bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ad77c42",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#060fb9e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f13c390",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#06c47476)",
+      "slots": [
+        {
+          "contentHash": "sha256:58509639",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#0707e10f)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc4ae81d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#078f771c)",
+      "slots": [
+        {
+          "contentHash": "sha256:447be655",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#088188f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:645b9972",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#0a8bef47)",
+      "slots": [
+        {
+          "contentHash": "sha256:fae39723",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#0ac9a7e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:89c2fde8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#0bb01bdf)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7cb7a75",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#0c23eeb2)",
+      "slots": [
+        {
+          "contentHash": "sha256:572995a4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#0c3c4b8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a38f52a5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#0c7ae900)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b400268",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#0d1911ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd1532e2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#0dba1e8f)",
+      "slots": [
+        {
+          "contentHash": "sha256:0745f0fd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#0ec3f933)",
+      "slots": [
+        {
+          "contentHash": "sha256:19c48cb1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#0fcc9da5)",
+      "slots": [
+        {
+          "contentHash": "sha256:749fae88",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#10002c6f)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b0a7c5f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#108406df)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ebab2e0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#12219384)",
+      "slots": [
+        {
+          "contentHash": "sha256:d8fbaa0c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#1223a10a)",
+      "slots": [
+        {
+          "contentHash": "sha256:41e29843",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#12824d84)",
+      "slots": [
+        {
+          "contentHash": "sha256:d78c803c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#128d0193)",
+      "slots": [
+        {
+          "contentHash": "sha256:5493f911",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#12b3697d)",
+      "slots": [
+        {
+          "contentHash": "sha256:c8653ae1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#1467b85a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f8fbd90",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#1468988e)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c5b5877",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#14854c9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:b41405ac",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#14e243f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:e90a8913",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#154c7570)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a4afccc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#166ac326)",
+      "slots": [
+        {
+          "contentHash": "sha256:b82e1d88",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#1683a8bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:056fc8fc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#173f4626)",
+      "slots": [
+        {
+          "contentHash": "sha256:83e46931",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#1762985f)",
+      "slots": [
+        {
+          "contentHash": "sha256:00fd9ba9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#17e29ef5)",
+      "slots": [
+        {
+          "contentHash": "sha256:08b7ce41",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#184330da)",
+      "slots": [
+        {
+          "contentHash": "sha256:001ce5ff",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#18fd120a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8cf90afb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#190d68fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:35cf25fc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#192d7218)",
+      "slots": [
+        {
+          "contentHash": "sha256:6703c02f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#195a84df)",
+      "slots": [
+        {
+          "contentHash": "sha256:94a5ccab",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#1a0fc9e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:953df924",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#1a2edeef)",
+      "slots": [
+        {
+          "contentHash": "sha256:b78e81c0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#1b406f4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:e71fb314",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#1beab1cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:26b1c6c5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#1bec4c47)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b064490",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#1c87c723)",
+      "slots": [
+        {
+          "contentHash": "sha256:56f189be",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#1cee4db1)",
+      "slots": [
+        {
+          "contentHash": "sha256:53969d13",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#1cef68d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:10f1ac5f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#1e5ee0c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:d101fe53",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#204c1b1f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4a766b1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#2116ef53)",
+      "slots": [
+        {
+          "contentHash": "sha256:73145a0c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#22851134)",
+      "slots": [
+        {
+          "contentHash": "sha256:8333af82",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#242c5100)",
+      "slots": [
+        {
+          "contentHash": "sha256:adaafcee",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#24da0988)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8277fad",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#267e084d)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f78c936",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#26801ab9)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ea418fb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#28806d10)",
+      "slots": [
+        {
+          "contentHash": "sha256:becedf41",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#2ae085d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0274112",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#2b1d493c)",
+      "slots": [
+        {
+          "contentHash": "sha256:e193b788",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#2b50fd68)",
+      "slots": [
+        {
+          "contentHash": "sha256:846608cf",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#2b9f54b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae9845e1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#2ce9cc82)",
+      "slots": [
+        {
+          "contentHash": "sha256:bbb9b164",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#2d31cb69)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae89f884",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#2d43e928)",
+      "slots": [
+        {
+          "contentHash": "sha256:08adb329",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#2d62271e)",
+      "slots": [
+        {
+          "contentHash": "sha256:7440e603",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#304a4cd4)",
+      "slots": [
+        {
+          "contentHash": "sha256:c2a60a97",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#314fec45)",
+      "slots": [
+        {
+          "contentHash": "sha256:12e2dd71",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#316357fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:e710b8f1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#317df508)",
+      "slots": [
+        {
+          "contentHash": "sha256:f286cb02",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#319e9807)",
+      "slots": [
+        {
+          "contentHash": "sha256:66c671f7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#31df44d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c679abf",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#322d15cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:811ef84b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#338905dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:a9e5d042",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#34650165)",
+      "slots": [
+        {
+          "contentHash": "sha256:c639b5cd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#349adc71)",
+      "slots": [
+        {
+          "contentHash": "sha256:5c66d3d3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#352c8959)",
+      "slots": [
+        {
+          "contentHash": "sha256:903eb941",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#354f6e76)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4d618ef",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#35e1b433)",
+      "slots": [
+        {
+          "contentHash": "sha256:9fd5eb93",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#361f7837)",
+      "slots": [
+        {
+          "contentHash": "sha256:202d2da7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#36c99117)",
+      "slots": [
+        {
+          "contentHash": "sha256:10375d80",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#377cf659)",
+      "slots": [
+        {
+          "contentHash": "sha256:8adfc46b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#37802203)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b824617",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#37b08eb7)",
+      "slots": [
+        {
+          "contentHash": "sha256:441bc8a9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#38c31c97)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e903670",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#3938177d)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b4502a4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#39977f23)",
+      "slots": [
+        {
+          "contentHash": "sha256:e853b655",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#39e74089)",
+      "slots": [
+        {
+          "contentHash": "sha256:f372c167",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#3a4de8a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b73de65",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#3a8cf58a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8af8a72b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#3abfbd64)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e44c35e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#3b56ed1f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6c0a06a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#3baa8495)",
+      "slots": [
+        {
+          "contentHash": "sha256:c861fb90",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#3bae090f)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd682002",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#3cdff5a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab42ff14",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#3d41fc9e)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e48f085",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#3e91a3c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f8ee436",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#3ec45a3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:badfa6b1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#40cc5809)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee77b514",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#40e10024)",
+      "slots": [
+        {
+          "contentHash": "sha256:acd0c4c8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#42534cb3)",
+      "slots": [
+        {
+          "contentHash": "sha256:22cbb6bb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#43a589ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:b78d1953",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#43c0e9c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc98b734",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#4514eeb1)",
+      "slots": [
+        {
+          "contentHash": "sha256:46e30a2c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#4680db6f)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c5e575b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#469b4b62)",
+      "slots": [
+        {
+          "contentHash": "sha256:68b1306e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#48bb19a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:602d884a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#48e2184e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b3183a8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#49113a4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:423e9e86",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#49b35a9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:633362ed",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#49e429aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb44ae61",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#4a45e4a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:38be4a2d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#4a75a4aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:751a6854",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#4aaad990)",
+      "slots": [
+        {
+          "contentHash": "sha256:39519bbb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#4c328493)",
+      "slots": [
+        {
+          "contentHash": "sha256:01f32724",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#4ca1fb9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:26f856b9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#4ccb72e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:07ec1717",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#4d55bec7)",
+      "slots": [
+        {
+          "contentHash": "sha256:774367a2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#4d7b444a)",
+      "slots": [
+        {
+          "contentHash": "sha256:019b7e4d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#4d8b358f)",
+      "slots": [
+        {
+          "contentHash": "sha256:14bdf2f0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#4e0dce39)",
+      "slots": [
+        {
+          "contentHash": "sha256:085bce12",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#4e9b5c8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e8dd4d2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#4e9fa16a)",
+      "slots": [
+        {
+          "contentHash": "sha256:bffd5d1a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#4fbc7f07)",
+      "slots": [
+        {
+          "contentHash": "sha256:d122ab6f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#4fc69064)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4b2ede9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#501d530b)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b5d3931",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#50427f48)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f3ea619",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#504cc17e)",
+      "slots": [
+        {
+          "contentHash": "sha256:beea2b91",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#5056bb34)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ecde556",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#50dade5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:712b1af5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#51fba893)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad06d448",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#535b651d)",
+      "slots": [
+        {
+          "contentHash": "sha256:c28c6682",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#54e0da1c)",
+      "slots": [
+        {
+          "contentHash": "sha256:a14be793",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#55abae82)",
+      "slots": [
+        {
+          "contentHash": "sha256:e830a092",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#565b85af)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b33a591",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#575e6d8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c132ce6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#57e370d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:45d58aee",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#585f11c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb2ce361",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#58936db6)",
+      "slots": [
+        {
+          "contentHash": "sha256:490e8df2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#58960697)",
+      "slots": [
+        {
+          "contentHash": "sha256:a37051cd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#597f1c4b)",
+      "slots": [
+        {
+          "contentHash": "sha256:dbbfada8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#5a38a6d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:742da0f1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#5ab26168)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0cba5b7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#5af125dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:13c6a81e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#5bd3f99e)",
+      "slots": [
+        {
+          "contentHash": "sha256:97f70497",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#5cb89c46)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c023b3b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#5ce32d38)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd3b934e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#5d665a3d)",
+      "slots": [
+        {
+          "contentHash": "sha256:85d796a9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#5dc722df)",
+      "slots": [
+        {
+          "contentHash": "sha256:37b16f85",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#5de082fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd1b8264",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#5e46ef79)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ce9a111",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#5eaf93cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b1cf884",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#5f6548f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0a63efe",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#5f8a0c3b)",
+      "slots": [
+        {
+          "contentHash": "sha256:27944136",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#5fda9e01)",
+      "slots": [
+        {
+          "contentHash": "sha256:1bf75d2b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#6081a1ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:69291c88",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#60e207a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7bbf642",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#60f99a97)",
+      "slots": [
+        {
+          "contentHash": "sha256:12d2c21d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#610161d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e7ab960",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#62651b2c)",
+      "slots": [
+        {
+          "contentHash": "sha256:45fee285",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#6270ccd1)",
+      "slots": [
+        {
+          "contentHash": "sha256:bfac13bc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#62a467ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:442b656c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#62c20251)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d16e4c5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#62c2f797)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0461813",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#62fcacb1)",
+      "slots": [
+        {
+          "contentHash": "sha256:59eaf509",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#6475ab0b)",
+      "slots": [
+        {
+          "contentHash": "sha256:98a2a834",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#657f73bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:e76d2a08",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#65f289cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea1ba091",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#68ea79db)",
+      "slots": [
+        {
+          "contentHash": "sha256:496fd770",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#6978cb50)",
+      "slots": [
+        {
+          "contentHash": "sha256:a7d0eb7a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#69adc084)",
+      "slots": [
+        {
+          "contentHash": "sha256:351d807a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#6bf7c71f)",
+      "slots": [
+        {
+          "contentHash": "sha256:cabeb9ee",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#6c2a632d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff0ebf05",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#6c2f514c)",
+      "slots": [
+        {
+          "contentHash": "sha256:514026b6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#6d72d2ea)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e5288c4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#6dc24718)",
+      "slots": [
+        {
+          "contentHash": "sha256:aca524b3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#6efa5af3)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9dc165b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#6f75ff09)",
+      "slots": [
+        {
+          "contentHash": "sha256:c8a61640",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#70e53adf)",
+      "slots": [
+        {
+          "contentHash": "sha256:c83dc5c0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#717845eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb71f989",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#71e154c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3545409",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#73f54a31)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6fabf61",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7448fb00)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c09591e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#748c7bc7)",
+      "slots": [
+        {
+          "contentHash": "sha256:f63c7fc8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#74d8bbf8)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f39b0c3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7677cfad)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad89120a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#77dcd01f)",
+      "slots": [
+        {
+          "contentHash": "sha256:34d91b44",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7898676d)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c76cac8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7a29d1df)",
+      "slots": [
+        {
+          "contentHash": "sha256:69b5df20",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7a47d8b1)",
+      "slots": [
+        {
+          "contentHash": "sha256:912f96f1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7ae5df32)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf5540cd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7b45ec23)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0047d59",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7b5c04f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:bde89151",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7b796fca)",
+      "slots": [
+        {
+          "contentHash": "sha256:efb24996",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7ba1ddf1)",
+      "slots": [
+        {
+          "contentHash": "sha256:8aff56d9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7bc84db0)",
+      "slots": [
+        {
+          "contentHash": "sha256:28691e32",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7cd3e452)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1b85954",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7cdbbdd4)",
+      "slots": [
+        {
+          "contentHash": "sha256:06d4a410",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7d5c6cd1)",
+      "slots": [
+        {
+          "contentHash": "sha256:39ac9433",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7d9348d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:956eaf5c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7dc25e59)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e2867d3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7df5f6b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9717db3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7e0ff849)",
+      "slots": [
+        {
+          "contentHash": "sha256:e158c289",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7f818711)",
+      "slots": [
+        {
+          "contentHash": "sha256:367f80c4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#7fc1888c)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1544b3a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#80106b28)",
+      "slots": [
+        {
+          "contentHash": "sha256:553cdd7b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#804cfe82)",
+      "slots": [
+        {
+          "contentHash": "sha256:09bc2a81",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#81082f11)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed272951",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#81471c0e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7102cbc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#822b07ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:0cd0f588",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#839b8106)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ff6ebac",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#8872d7fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf3a96db",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#889ba84c)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa4522ae",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#897a2c73)",
+      "slots": [
+        {
+          "contentHash": "sha256:ba7b09f5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#8b9b1977)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8f90e20",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#8da19e7f)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ff8eec0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#8de19f90)",
+      "slots": [
+        {
+          "contentHash": "sha256:e346aa55",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#8ef0e43f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9ba22d6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#8f50cf7d)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e10b64f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#8fae0545)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb0e6df2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#905362e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7a4d7e3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#906f02a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:59e9ebba",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#90a0c89c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3430453",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#90aef353)",
+      "slots": [
+        {
+          "contentHash": "sha256:95240d10",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#90cccfd2)",
+      "slots": [
+        {
+          "contentHash": "sha256:0295e622",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#9111371b)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f2d399f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#916d5495)",
+      "slots": [
+        {
+          "contentHash": "sha256:73b255ed",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#9174bbb2)",
+      "slots": [
+        {
+          "contentHash": "sha256:870d7067",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#921b0ab6)",
+      "slots": [
+        {
+          "contentHash": "sha256:08ea2c3b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#92fc1458)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad545323",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#9321f20a)",
+      "slots": [
+        {
+          "contentHash": "sha256:34d66d52",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#93ef060d)",
+      "slots": [
+        {
+          "contentHash": "sha256:63c42053",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#94871d07)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ad967be",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#949a452e)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a156b20",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#957db069)",
+      "slots": [
+        {
+          "contentHash": "sha256:364fd46b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#95af376b)",
+      "slots": [
+        {
+          "contentHash": "sha256:cfbc45fe",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#963af5b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:35e1138a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#97216dd7)",
+      "slots": [
+        {
+          "contentHash": "sha256:6dface7b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#977a9cb9)",
+      "slots": [
+        {
+          "contentHash": "sha256:410b7601",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#97d0f2fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:0cc00e8e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#98d59fe2)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e0f6328",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#9a017f31)",
+      "slots": [
+        {
+          "contentHash": "sha256:51d275ad",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#9a97a682)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad9fd6dd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#9ad6364c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d937834",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#9b087530)",
+      "slots": [
+        {
+          "contentHash": "sha256:21f0c255",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#9b60eb8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:81172396",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#9b7aa604)",
+      "slots": [
+        {
+          "contentHash": "sha256:ebb477c9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#9bf6caaf)",
+      "slots": [
+        {
+          "contentHash": "sha256:74c97be7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#9cc18e78)",
+      "slots": [
+        {
+          "contentHash": "sha256:df7f2bf0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#9f265a83)",
+      "slots": [
+        {
+          "contentHash": "sha256:40a49cfa",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#9ff63d82)",
+      "slots": [
+        {
+          "contentHash": "sha256:35789ec4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#9ff91b7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0fca10a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a03334bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:591ecba0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a06497e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:dfd17c7d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a0c97a27)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c646284",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a0eb0599)",
+      "slots": [
+        {
+          "contentHash": "sha256:175bcbe8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a1e99024)",
+      "slots": [
+        {
+          "contentHash": "sha256:0db375ca",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a29e1ec5)",
+      "slots": [
+        {
+          "contentHash": "sha256:3fc786d1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a3a54def)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf802553",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a4083e8b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e8468b5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a4e4b890)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc797a72",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a5023111)",
+      "slots": [
+        {
+          "contentHash": "sha256:ace239e7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a5e6c5ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7850e34",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a5f40b66)",
+      "slots": [
+        {
+          "contentHash": "sha256:f67fb0f0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a61ad603)",
+      "slots": [
+        {
+          "contentHash": "sha256:4bcad2a6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a633cc72)",
+      "slots": [
+        {
+          "contentHash": "sha256:9315c7cc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a6711a23)",
+      "slots": [
+        {
+          "contentHash": "sha256:48a54398",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a6b3b742)",
+      "slots": [
+        {
+          "contentHash": "sha256:84004825",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a6ceca28)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5e70624",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a6db4301)",
+      "slots": [
+        {
+          "contentHash": "sha256:4201a20b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a6fade26)",
+      "slots": [
+        {
+          "contentHash": "sha256:1431d833",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a76edbb3)",
+      "slots": [
+        {
+          "contentHash": "sha256:2fdd2f50",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a76f8ee9)",
+      "slots": [
+        {
+          "contentHash": "sha256:dbe75eff",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a83491bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:99928b18",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a8615d3a)",
+      "slots": [
+        {
+          "contentHash": "sha256:60874d2d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a92fc081)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a406837",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a97471d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b649406",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a9babd20)",
+      "slots": [
+        {
+          "contentHash": "sha256:8531064b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#a9fb2609)",
+      "slots": [
+        {
+          "contentHash": "sha256:e68e31d7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#aa11c417)",
+      "slots": [
+        {
+          "contentHash": "sha256:1699160b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#aa293886)",
+      "slots": [
+        {
+          "contentHash": "sha256:69f9905a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#aaba813c)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4591daa",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#aae20ba7)",
+      "slots": [
+        {
+          "contentHash": "sha256:1fa0d96e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#ab02dc5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa704399",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#acb717b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:5958fd10",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#ad0c1b10)",
+      "slots": [
+        {
+          "contentHash": "sha256:98766fd7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#ae237b0b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f91cca47",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#ae45e17b)",
+      "slots": [
+        {
+          "contentHash": "sha256:222a11b4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#ae6f1a3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:28a9486e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#af810fee)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ad2bc81",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b0a45070)",
+      "slots": [
+        {
+          "contentHash": "sha256:17a1641b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b1687ac4)",
+      "slots": [
+        {
+          "contentHash": "sha256:1bcbd1e4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b19037d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b91b479",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b1f3f3fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8385668",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b20c3b10)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a4c6052",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b3866b57)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf37174a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b3eb1e89)",
+      "slots": [
+        {
+          "contentHash": "sha256:8463b5f1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b428693b)",
+      "slots": [
+        {
+          "contentHash": "sha256:901b122a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b577545b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f6d48298",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b58885b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:3962793c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b62dce8e)",
+      "slots": [
+        {
+          "contentHash": "sha256:317799ed",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b6f2b566)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a504432",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b72c9233)",
+      "slots": [
+        {
+          "contentHash": "sha256:03a449c6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b73054fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:4136519f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b7376fb5)",
+      "slots": [
+        {
+          "contentHash": "sha256:7d3c7681",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b7bdbb39)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9d99f61",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b86f2661)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd9bda9a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#b92330f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:dfc7186c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#ba710680)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae797125",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#bb06686e)",
+      "slots": [
+        {
+          "contentHash": "sha256:38598ccc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#bb173c92)",
+      "slots": [
+        {
+          "contentHash": "sha256:87132bde",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#bb35f487)",
+      "slots": [
+        {
+          "contentHash": "sha256:65278b7a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#bb9f924c)",
+      "slots": [
+        {
+          "contentHash": "sha256:53f299de",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#bc38bde4)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0d5b11e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#bc9f5fe2)",
+      "slots": [
+        {
+          "contentHash": "sha256:95ae4d0f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#bd36fc39)",
+      "slots": [
+        {
+          "contentHash": "sha256:b170a29b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#bd384bc6)",
+      "slots": [
+        {
+          "contentHash": "sha256:02956459",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#bd4e9f4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:554d88ff",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#be9de42e)",
+      "slots": [
+        {
+          "contentHash": "sha256:e89a3ed0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#beb73d9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f7c73ff",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#beefdaae)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf37c4b1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#bf15c8a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:e57e598a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#bf33d3b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:8cf17c2c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#bf4bf3b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:56449328",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#bfa2a502)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c12c396",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#c0d0386c)",
+      "slots": [
+        {
+          "contentHash": "sha256:50e5f29e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#c0e0f7aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:14fc4cdb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#c1dcb2be)",
+      "slots": [
+        {
+          "contentHash": "sha256:9bed836b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#c2ec4b43)",
+      "slots": [
+        {
+          "contentHash": "sha256:0fbc30b6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#c5ec189d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee94bb2a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#c6c184bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:8bd393ed",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#c7d494aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:ecae929a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#c866f969)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c64b96e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#c8d47877)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3e0e2ab",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#c8f03572)",
+      "slots": [
+        {
+          "contentHash": "sha256:594b5b19",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#c9017602)",
+      "slots": [
+        {
+          "contentHash": "sha256:128da759",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#c903bcb4)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ea80e50",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#ca93fd36)",
+      "slots": [
+        {
+          "contentHash": "sha256:4000253f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#cb0209a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:96abf403",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#cc4a7186)",
+      "slots": [
+        {
+          "contentHash": "sha256:c80dc25d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#cc584be3)",
+      "slots": [
+        {
+          "contentHash": "sha256:e89d742b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#cf1ed777)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1284036",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#cf541815)",
+      "slots": [
+        {
+          "contentHash": "sha256:6477d6a4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#cf95df40)",
+      "slots": [
+        {
+          "contentHash": "sha256:3fbf385e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d02a6a88)",
+      "slots": [
+        {
+          "contentHash": "sha256:efe77ffa",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d06be8e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:a7544880",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d07fa3fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ca1300a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d136153c)",
+      "slots": [
+        {
+          "contentHash": "sha256:de69f056",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d14cb9f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:de2022ed",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d1dc8922)",
+      "slots": [
+        {
+          "contentHash": "sha256:984f5e6c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d1f202a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:f30838ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d2e5f62f)",
+      "slots": [
+        {
+          "contentHash": "sha256:1adaddb0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d307360c)",
+      "slots": [
+        {
+          "contentHash": "sha256:65cf6025",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d394c764)",
+      "slots": [
+        {
+          "contentHash": "sha256:f723f535",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d3992831)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe9aae36",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d3e19bce)",
+      "slots": [
+        {
+          "contentHash": "sha256:74728131",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d4c7a673)",
+      "slots": [
+        {
+          "contentHash": "sha256:8336f20e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d5422f1f)",
+      "slots": [
+        {
+          "contentHash": "sha256:c2f94bb0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d5fac82b)",
+      "slots": [
+        {
+          "contentHash": "sha256:a58b6f9a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d6da5d65)",
+      "slots": [
+        {
+          "contentHash": "sha256:8cfc1199",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d76df9f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:487c5c02",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d7d4a12d)",
+      "slots": [
+        {
+          "contentHash": "sha256:984c31cd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d7fcdf03)",
+      "slots": [
+        {
+          "contentHash": "sha256:0754c032",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d8415df8)",
+      "slots": [
+        {
+          "contentHash": "sha256:b28aa4df",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d984e4f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:dff42adb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d99ae0cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ead2b6e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#d9bdd409)",
+      "slots": [
+        {
+          "contentHash": "sha256:0508f53f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#da6ca6bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:fdc76ac3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#da8a9117)",
+      "slots": [
+        {
+          "contentHash": "sha256:e70020ea",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#dbfeb303)",
+      "slots": [
+        {
+          "contentHash": "sha256:ece06262",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#dc27280b)",
+      "slots": [
+        {
+          "contentHash": "sha256:eab3b0e9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#dc561896)",
+      "slots": [
+        {
+          "contentHash": "sha256:149f58fd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#dd68b4a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:00427d1b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#dd7e0d13)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e9636fc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#df927cc5)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe886eb7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#dfcc2f5b)",
+      "slots": [
+        {
+          "contentHash": "sha256:071ea070",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#e033191f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e76bb121",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#e2000572)",
+      "slots": [
+        {
+          "contentHash": "sha256:86e0af22",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#e2594d52)",
+      "slots": [
+        {
+          "contentHash": "sha256:4463a88a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#e2f1837a)",
+      "slots": [
+        {
+          "contentHash": "sha256:77556a09",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#e3ba2861)",
+      "slots": [
+        {
+          "contentHash": "sha256:41d18964",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#e58ad07f)",
+      "slots": [
+        {
+          "contentHash": "sha256:c61f05c7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#e7630654)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3142078",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#e763dc34)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e286a87",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#e7aada91)",
+      "slots": [
+        {
+          "contentHash": "sha256:68f8b355",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#e8ab7746)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef47f602",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#e8dd9217)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7d4228e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#e93dcfe8)",
+      "slots": [
+        {
+          "contentHash": "sha256:7fcfd57e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#e94d6d7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f63cded",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#e9ff0846)",
+      "slots": [
+        {
+          "contentHash": "sha256:acef474e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#eabd9b0b)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ad59b20",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#eb90b7d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf48547e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#eca3165e)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5775300",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#ecd1228b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6aa6cb5c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#ed376bf8)",
+      "slots": [
+        {
+          "contentHash": "sha256:34404478",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#ed58dc2a)",
+      "slots": [
+        {
+          "contentHash": "sha256:839651d9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#ef9dcd2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:db03cb43",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#efa9d92a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8029eaa0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f0551e50)",
+      "slots": [
+        {
+          "contentHash": "sha256:ba949b87",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f0db36e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e0385b4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f16d558e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9688574",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f22d4e37)",
+      "slots": [
+        {
+          "contentHash": "sha256:03f31a4c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f2f43665)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ee1bbae",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f2f44646)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef55d0c2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f377b86e)",
+      "slots": [
+        {
+          "contentHash": "sha256:af9a1433",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f38bbaac)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d138459",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f4cfb08c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7af16f9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f58b93e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:3848afdc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f5fef31e)",
+      "slots": [
+        {
+          "contentHash": "sha256:66295640",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f7277891)",
+      "slots": [
+        {
+          "contentHash": "sha256:4709b5b3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f7ec6d04)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1f08915",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f7fba17a)",
+      "slots": [
+        {
+          "contentHash": "sha256:a22f3150",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f8bfd1e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:31b6da0c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f9313776)",
+      "slots": [
+        {
+          "contentHash": "sha256:274138cd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f9848e48)",
+      "slots": [
+        {
+          "contentHash": "sha256:e1319d10",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#f9f6ac37)",
+      "slots": [
+        {
+          "contentHash": "sha256:24123dcb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#fa35bf5d)",
+      "slots": [
+        {
+          "contentHash": "sha256:367abd0e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#facb59c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:7675095b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#fd4d9cc3)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac26f8c4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#fd5e5aeb)",
+      "slots": [
+        {
+          "contentHash": "sha256:6af98106",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#fdb663ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:baf717ea",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#fe21dc06)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4f05da1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#fe6782e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:75d0b895",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"publish\",\"retain\"],\"state\":{\"text\":\"Read the message and choose exactly one of: retain, audit, publi#fff31683)",
+      "slots": [
+        {
+          "contentHash": "sha256:93f43bba",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 432,
+    "declared_slots": 432,
+    "re_decides": 0
+  }
+}

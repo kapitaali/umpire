@@ -1,0 +1,4337 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#00805266)",
+      "slots": [
+        {
+          "contentHash": "sha256:a145d9d7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#011a351f)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#0163904c)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf41e6ca",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#0180faa9)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#027edc35)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5b7100e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#03c76dbd)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a308ee5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#03fb09ea)",
+      "slots": [
+        {
+          "contentHash": "sha256:8bc20ac2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#04b7c5c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b91aa74",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#053dea89)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0b55618",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#064419d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:527da487",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#0702a0b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:8bd66704",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#074e12c7)",
+      "slots": [
+        {
+          "contentHash": "sha256:6afe1408",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#083a2d89)",
+      "slots": [
+        {
+          "contentHash": "sha256:485f0d1d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#08c7b368)",
+      "slots": [
+        {
+          "contentHash": "sha256:81adb01a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#08f24e7a)",
+      "slots": [
+        {
+          "contentHash": "sha256:237e23dd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#0a085436)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#0a222440)",
+      "slots": [
+        {
+          "contentHash": "sha256:77db1eb3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#0cf465e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:3727cd68",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#0d5aa6f6)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#0f58bfe2)",
+      "slots": [
+        {
+          "contentHash": "sha256:75b8fe66",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#10a04ec2)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a660ccd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#10c1e93b)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b837be9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#123872d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:baf86460",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#123a0a45)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c81f4a9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#12621f4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9b003e8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#1369944e)",
+      "slots": [
+        {
+          "contentHash": "sha256:eebcb084",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#13a26470)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#1403b2cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca44147d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#144ea089)",
+      "slots": [
+        {
+          "contentHash": "sha256:7924a9c2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#148a908a)",
+      "slots": [
+        {
+          "contentHash": "sha256:16157f3a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#15652449)",
+      "slots": [
+        {
+          "contentHash": "sha256:33ee3bbf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#15ad77ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:49f27583",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#15d2df2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5f416aa",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#1842ad7a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#18984188)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4ce4515",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#18a7888c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#194718e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:c015afb4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#1965e0b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:bec643c2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#1a18c66e)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf0b613d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#1bcdc3c3)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb3d3ab9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#1bd5ae70)",
+      "slots": [
+        {
+          "contentHash": "sha256:d908caef",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#1c152ac8)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1338389",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#1d359900)",
+      "slots": [
+        {
+          "contentHash": "sha256:be059307",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#1d5aaa44)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4fb58d1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#1ec24c31)",
+      "slots": [
+        {
+          "contentHash": "sha256:749cc357",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#1f51b30f)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e9695b5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#1f691b9f)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e716e1c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#1f846875)",
+      "slots": [
+        {
+          "contentHash": "sha256:1fcdf087",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#217fcc9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:df561478",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#21c2080b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#2226d6d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd5dc5a8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#22e51d29)",
+      "slots": [
+        {
+          "contentHash": "sha256:051bf8c7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#235f5674)",
+      "slots": [
+        {
+          "contentHash": "sha256:2664fd1a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#2482f712)",
+      "slots": [
+        {
+          "contentHash": "sha256:020ee960",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#24d9c018)",
+      "slots": [
+        {
+          "contentHash": "sha256:05cfedfc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#26643f4b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee617756",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#267e5619)",
+      "slots": [
+        {
+          "contentHash": "sha256:fef6e9b4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#270e987b)",
+      "slots": [
+        {
+          "contentHash": "sha256:757e5cbb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#27321c98)",
+      "slots": [
+        {
+          "contentHash": "sha256:212e8a05",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#27fae98d)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf5376fd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#28179585)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5cfd505",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#2913a8cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a6719e5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#296e970f)",
+      "slots": [
+        {
+          "contentHash": "sha256:7172edf6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#296f0f84)",
+      "slots": [
+        {
+          "contentHash": "sha256:8bbaa546",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#2a74d4b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5f31f01",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#2c1946c7)",
+      "slots": [
+        {
+          "contentHash": "sha256:a465c1fa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#2c2f26e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b8f454f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#2da46984)",
+      "slots": [
+        {
+          "contentHash": "sha256:af3050f4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#2e60a7d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:470d34d5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#2e67515e)",
+      "slots": [
+        {
+          "contentHash": "sha256:7cca5884",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#2e8c3632)",
+      "slots": [
+        {
+          "contentHash": "sha256:3337a645",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#2eb5f5fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#2f84225d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3fdc8cff",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3020eb7d)",
+      "slots": [
+        {
+          "contentHash": "sha256:5c53da6c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#303f48a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#31609943)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3264f561)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3291d3d2)",
+      "slots": [
+        {
+          "contentHash": "sha256:66c97415",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#32ea608b)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8c77fd1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#32f29276)",
+      "slots": [
+        {
+          "contentHash": "sha256:352342f6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#333dd534)",
+      "slots": [
+        {
+          "contentHash": "sha256:5252c97e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3361cbb7)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9f0881d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#33920e13)",
+      "slots": [
+        {
+          "contentHash": "sha256:504afe97",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3450bf4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#34840247)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f60a96c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#34d24063)",
+      "slots": [
+        {
+          "contentHash": "sha256:879efcd8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#35869a33)",
+      "slots": [
+        {
+          "contentHash": "sha256:34a6fd6b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3588849e)",
+      "slots": [
+        {
+          "contentHash": "sha256:5254c9ba",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#35f8c49f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3de62da",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3600045e)",
+      "slots": [
+        {
+          "contentHash": "sha256:c213929d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3696173c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#36fbd6e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed75b5a8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3781771f)",
+      "slots": [
+        {
+          "contentHash": "sha256:7961b2ab",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#37f76958)",
+      "slots": [
+        {
+          "contentHash": "sha256:d25a2d1d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#38075f8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ffa2827",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#38faf615)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4608931",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3926e87b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#39283eab)",
+      "slots": [
+        {
+          "contentHash": "sha256:c898fdb2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#39f6f3ea)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ca2dbed",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3a05c923)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3a5aca3b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ade97b90",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3aa8e376)",
+      "slots": [
+        {
+          "contentHash": "sha256:43aad5f9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3adc15ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0fb2a4a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3c00350e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3c3f50fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:44d61aa3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3cc081ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee41d706",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3d22708a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3d917d17)",
+      "slots": [
+        {
+          "contentHash": "sha256:05591e6e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3def5dd7)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a9aa9c5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#3f25f1c1)",
+      "slots": [
+        {
+          "contentHash": "sha256:930f41e7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#41408a0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:eae49624",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#4165dcce)",
+      "slots": [
+        {
+          "contentHash": "sha256:f805173a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#41681126)",
+      "slots": [
+        {
+          "contentHash": "sha256:94469af6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#43111372)",
+      "slots": [
+        {
+          "contentHash": "sha256:afd94bc1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#43437c5a)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5fc2d26",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#43bc122e)",
+      "slots": [
+        {
+          "contentHash": "sha256:d994ab9d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#442e544c)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ca6245f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#44479a48)",
+      "slots": [
+        {
+          "contentHash": "sha256:602b5b88",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#44c2138a)",
+      "slots": [
+        {
+          "contentHash": "sha256:7bf5f60b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#44e7d8f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:64f573fe",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#45a943ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc9b6621",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#477103ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:90a4a0ea",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#47baccf8)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f29af68",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#48563259)",
+      "slots": [
+        {
+          "contentHash": "sha256:064fb0d9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#48b85095)",
+      "slots": [
+        {
+          "contentHash": "sha256:28637c84",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#48cb2b4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:18fc1f9e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#4b4ae6f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:35bc0d69",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#4b98452d)",
+      "slots": [
+        {
+          "contentHash": "sha256:acfbd359",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#4d2b7237)",
+      "slots": [
+        {
+          "contentHash": "sha256:bbaa9e4b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#4de34981)",
+      "slots": [
+        {
+          "contentHash": "sha256:a26e1418",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#4e3c959c)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e184e64",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#4eebef63)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b59ac51",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#4f67f522)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a0e6449",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#4f82fef4)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5bd5f8f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#508dbdc4)",
+      "slots": [
+        {
+          "contentHash": "sha256:d217a633",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#50d84fa1)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#50ed7972)",
+      "slots": [
+        {
+          "contentHash": "sha256:0fca32d6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#518f4743)",
+      "slots": [
+        {
+          "contentHash": "sha256:92ac4408",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#53c2f397)",
+      "slots": [
+        {
+          "contentHash": "sha256:24476f11",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#53f459f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:7298e859",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#543609ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:3c601dc3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#5456fd39)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2cb23b5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#55bccf0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd77a810",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#55ec1484)",
+      "slots": [
+        {
+          "contentHash": "sha256:9920c5b8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#56945a22)",
+      "slots": [
+        {
+          "contentHash": "sha256:baa84748",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#56e0fbf7)",
+      "slots": [
+        {
+          "contentHash": "sha256:99992a0a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#5721045f)",
+      "slots": [
+        {
+          "contentHash": "sha256:1bc8ad38",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#57296669)",
+      "slots": [
+        {
+          "contentHash": "sha256:700ca61b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#57eecd39)",
+      "slots": [
+        {
+          "contentHash": "sha256:ffb3ed4e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#586dee33)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1fba056",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#58788c48)",
+      "slots": [
+        {
+          "contentHash": "sha256:cff6f483",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#59aa9254)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#59fd7bab)",
+      "slots": [
+        {
+          "contentHash": "sha256:467f624d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#5a90f302)",
+      "slots": [
+        {
+          "contentHash": "sha256:fdc2a0aa",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#5aab6691)",
+      "slots": [
+        {
+          "contentHash": "sha256:5bc8940b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#5b9cbe6d)",
+      "slots": [
+        {
+          "contentHash": "sha256:6925cbe0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#5c49add8)",
+      "slots": [
+        {
+          "contentHash": "sha256:4d7bf6ce",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#5dda3a75)",
+      "slots": [
+        {
+          "contentHash": "sha256:2904c06d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#5fb7ddb1)",
+      "slots": [
+        {
+          "contentHash": "sha256:42889c7f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#600e9aff)",
+      "slots": [
+        {
+          "contentHash": "sha256:d19963c5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#60114ce2)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f43ac00",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#60a47c53)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9965870",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#60d694d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:0718d470",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#61c87bd1)",
+      "slots": [
+        {
+          "contentHash": "sha256:198dc44e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#620b11c1)",
+      "slots": [
+        {
+          "contentHash": "sha256:e946ef3e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#628c45e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#62dce4b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5057453",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#64007dc3)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b012d42",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#6597e621)",
+      "slots": [
+        {
+          "contentHash": "sha256:d412392e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#66385f98)",
+      "slots": [
+        {
+          "contentHash": "sha256:5224e09f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#66f06ac5)",
+      "slots": [
+        {
+          "contentHash": "sha256:deb2e7a3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#66fbd321)",
+      "slots": [
+        {
+          "contentHash": "sha256:7643b6b6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#6802c7b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c4c28df",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#6858b39a)",
+      "slots": [
+        {
+          "contentHash": "sha256:b2fcea64",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#69392b69)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ac208dc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#6997cd2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:13a80454",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#6a13a744)",
+      "slots": [
+        {
+          "contentHash": "sha256:63eaf40a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#6b64faa1)",
+      "slots": [
+        {
+          "contentHash": "sha256:390e9e9f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#6b945e41)",
+      "slots": [
+        {
+          "contentHash": "sha256:e780c857",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#6b9e4183)",
+      "slots": [
+        {
+          "contentHash": "sha256:66c0b9c0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#6ba17a27)",
+      "slots": [
+        {
+          "contentHash": "sha256:918acf69",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#6bb32989)",
+      "slots": [
+        {
+          "contentHash": "sha256:c604fc90",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#6bff9c1e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#6d50d009)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed0ae33a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#6df210db)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#6e69823a)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca5c0515",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#6e700c3d)",
+      "slots": [
+        {
+          "contentHash": "sha256:66998e99",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#6eb81b3b)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9882a65",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#7047cda5)",
+      "slots": [
+        {
+          "contentHash": "sha256:b201b86e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#70ff7885)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#72520adc)",
+      "slots": [
+        {
+          "contentHash": "sha256:3cc90cc3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#735c8c32)",
+      "slots": [
+        {
+          "contentHash": "sha256:16e7c4be",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#735c9cc6)",
+      "slots": [
+        {
+          "contentHash": "sha256:1882c0a1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#73f3fda9)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a3e747b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#73f6a37b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#73fc4c49)",
+      "slots": [
+        {
+          "contentHash": "sha256:33163014",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#756e7d91)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe422086",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#75c9c82b)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#7602f5f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:b87315a3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#7841a19e)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e011ca1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#78688c7b)",
+      "slots": [
+        {
+          "contentHash": "sha256:58c47f8e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#792ff365)",
+      "slots": [
+        {
+          "contentHash": "sha256:af787cd5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#795c1e12)",
+      "slots": [
+        {
+          "contentHash": "sha256:87a76f15",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#7a5f558c)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c69a23b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#7add0f9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:4dd714dd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#7aea362d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#7d8fc42a)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d7c3e73",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#7da01bdd)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b6f3851",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#7e0b8563)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ddd7b25",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#7e4c4527)",
+      "slots": [
+        {
+          "contentHash": "sha256:822c67ac",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#7ef195ea)",
+      "slots": [
+        {
+          "contentHash": "sha256:0d8de6df",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#7f54161c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#80286223)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#80829073)",
+      "slots": [
+        {
+          "contentHash": "sha256:d6815675",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#81beb31d)",
+      "slots": [
+        {
+          "contentHash": "sha256:15a2f3a3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#8230bc82)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#825c2c44)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ce57462",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#82c34d17)",
+      "slots": [
+        {
+          "contentHash": "sha256:c337855a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#8344c1aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:db75719d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#8344e028)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a0670ab",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#835eef60)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c35e7ab",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#844774e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#847fdab9)",
+      "slots": [
+        {
+          "contentHash": "sha256:007330fb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#84b82485)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0707fbb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#85b7ef11)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e457733",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#863f109c)",
+      "slots": [
+        {
+          "contentHash": "sha256:24ed8355",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#8648cd76)",
+      "slots": [
+        {
+          "contentHash": "sha256:7cbc1820",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#86a18f60)",
+      "slots": [
+        {
+          "contentHash": "sha256:283f92ae",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#878674c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:42027c77",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#87a3b8a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c5a5f99",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#87fd70d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:65f546cb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#894739bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:8855c1a2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#89540470)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4a1f34e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#89addbc7)",
+      "slots": [
+        {
+          "contentHash": "sha256:3283b90d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#8a10787b)",
+      "slots": [
+        {
+          "contentHash": "sha256:643c0d9c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#8a273966)",
+      "slots": [
+        {
+          "contentHash": "sha256:30e32327",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#8a539b50)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#8a9d5353)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c63bc34",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#8b93c8c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:34766343",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#8c261310)",
+      "slots": [
+        {
+          "contentHash": "sha256:72e96db3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#8c38d9a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:0fe7530c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#8d99c684)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae96f442",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#8dd630b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:28fd1698",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#8e7b8474)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#8f55effb)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ce87656",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#90498a52)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#9122a1f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:823b5f8b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#9140e52f)",
+      "slots": [
+        {
+          "contentHash": "sha256:921f5c4b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#91795662)",
+      "slots": [
+        {
+          "contentHash": "sha256:a084638d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#9199fa1f)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#930cf15a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8bef805b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#946d0682)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad8f22af",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#95514906)",
+      "slots": [
+        {
+          "contentHash": "sha256:e211c852",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#958382e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:55090471",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#95e36eec)",
+      "slots": [
+        {
+          "contentHash": "sha256:d99c7b2d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#96107f1b)",
+      "slots": [
+        {
+          "contentHash": "sha256:2106dc4b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#964be36b)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0c70f35",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#969659d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e097ca1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#974f41c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:f7ea94ba",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#97ad21e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:56536fc2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#985f37cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:2834b2f4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#98e5ef17)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec5d9c1e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#9931a13e)",
+      "slots": [
+        {
+          "contentHash": "sha256:39399c87",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#9b515b73)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#9be6068a)",
+      "slots": [
+        {
+          "contentHash": "sha256:43592257",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#9beb3257)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b852da8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#9e1f586c)",
+      "slots": [
+        {
+          "contentHash": "sha256:21b52914",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#9ed64d5f)",
+      "slots": [
+        {
+          "contentHash": "sha256:92df6059",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#9eda1a5e)",
+      "slots": [
+        {
+          "contentHash": "sha256:98e6cf5a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a0279d49)",
+      "slots": [
+        {
+          "contentHash": "sha256:34606c81",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a04c4ceb)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa3295bf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a05d0201)",
+      "slots": [
+        {
+          "contentHash": "sha256:29442f5e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a076a1fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:16147355",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a13231e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a22225e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a22ead93)",
+      "slots": [
+        {
+          "contentHash": "sha256:855bf755",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a2643283)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a08184b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a35b1c21)",
+      "slots": [
+        {
+          "contentHash": "sha256:e1eda0fb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a381398f)",
+      "slots": [
+        {
+          "contentHash": "sha256:2815ae6b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a3ae051c)",
+      "slots": [
+        {
+          "contentHash": "sha256:7366c7de",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a3bab3a3)",
+      "slots": [
+        {
+          "contentHash": "sha256:1069891b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a43b6849)",
+      "slots": [
+        {
+          "contentHash": "sha256:b955bd9a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a4dbb3d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:133e5fc6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a56095d2)",
+      "slots": [
+        {
+          "contentHash": "sha256:d8e19b9e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a5b0edc6)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b49b378",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a64cbd07)",
+      "slots": [
+        {
+          "contentHash": "sha256:c6c0d156",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a7eaf7cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:4436ca0e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a8b6c68e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a900a42e)",
+      "slots": [
+        {
+          "contentHash": "sha256:df99cd81",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a90c1b91)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8a6f604",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#a9cbeb14)",
+      "slots": [
+        {
+          "contentHash": "sha256:05d4c128",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#aa50d232)",
+      "slots": [
+        {
+          "contentHash": "sha256:25cd7f1b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#ab18885f)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b3da75a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#ab293058)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#ab489479)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9124723",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#ab4f2ee9)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff16d76a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#ac21efab)",
+      "slots": [
+        {
+          "contentHash": "sha256:ba2455bb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#ac7513f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a6d2a72",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#ac9a75c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee52f2c0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#ad3bc6cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d7b14c9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#ae228fbf)",
+      "slots": [
+        {
+          "contentHash": "sha256:31adf890",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#aefb7423)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf964a55",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#af1ba071)",
+      "slots": [
+        {
+          "contentHash": "sha256:0cd46202",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#b14d8c94)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f09eaee",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#b32fe92e)",
+      "slots": [
+        {
+          "contentHash": "sha256:70ca60b6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#b3929be5)",
+      "slots": [
+        {
+          "contentHash": "sha256:431e0e56",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#b52afb31)",
+      "slots": [
+        {
+          "contentHash": "sha256:56300c6d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#b612d604)",
+      "slots": [
+        {
+          "contentHash": "sha256:292158cc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#b69fa4f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa55c5ca",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#b6e30b28)",
+      "slots": [
+        {
+          "contentHash": "sha256:c169447a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#b71777c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:af344d20",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#b78a9853)",
+      "slots": [
+        {
+          "contentHash": "sha256:19cd1a1c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#b86a6fb3)",
+      "slots": [
+        {
+          "contentHash": "sha256:5da8112d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#b8d1d1eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:04dfb708",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#b8f6b442)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#b912ffaa)",
+      "slots": [
+        {
+          "contentHash": "sha256:fce1ecab",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#b979067a)",
+      "slots": [
+        {
+          "contentHash": "sha256:18bb806f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#b9b4e0f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:23ddccd1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#ba2ceebe)",
+      "slots": [
+        {
+          "contentHash": "sha256:7bc70e4f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#baac6224)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f5ee1f9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#bab19877)",
+      "slots": [
+        {
+          "contentHash": "sha256:900884be",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#bb287f3e)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad65ee1f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#bb8f6a55)",
+      "slots": [
+        {
+          "contentHash": "sha256:4257e83a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#bbb7dbb2)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f6e7b36",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#bd3f754e)",
+      "slots": [
+        {
+          "contentHash": "sha256:354a3aa3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#beec270c)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#bf0547af)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ca3a578",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#bfbf69c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:61ffb8fb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#bffbf5d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:9051c5b6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c073f0ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c9e3d72",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c084f9ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:895f117b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c1041613)",
+      "slots": [
+        {
+          "contentHash": "sha256:5056a799",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c16e5941)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f1d249c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c182c959)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4d330c1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c1d7183e)",
+      "slots": [
+        {
+          "contentHash": "sha256:bda4a522",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c26b9b63)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3fa7ec5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c2df9673)",
+      "slots": [
+        {
+          "contentHash": "sha256:29b39aab",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c32d1ef7)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe4fad80",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c344624a)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c47ce963)",
+      "slots": [
+        {
+          "contentHash": "sha256:7d0d9609",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c4b99809)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f021eba",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c4fd896e)",
+      "slots": [
+        {
+          "contentHash": "sha256:51c480ed",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c5242474)",
+      "slots": [
+        {
+          "contentHash": "sha256:d11e65b8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c5ae2e38)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b00032b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c5f6b76e)",
+      "slots": [
+        {
+          "contentHash": "sha256:7efe258f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c76f342d)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9c70de4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c977c0c7)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#c9bb6f8e)",
+      "slots": [
+        {
+          "contentHash": "sha256:33f13c47",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#cb75ea93)",
+      "slots": [
+        {
+          "contentHash": "sha256:f12281d8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#cbca03cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:a766bb53",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#cc92af3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f5187fa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#ccb8d3ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#cda7af7b)",
+      "slots": [
+        {
+          "contentHash": "sha256:346c9989",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#cdf7d49f)",
+      "slots": [
+        {
+          "contentHash": "sha256:912c79bc",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#cdf9d4a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:004d29e2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#ce4f18b1)",
+      "slots": [
+        {
+          "contentHash": "sha256:53845d4d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#cf595f41)",
+      "slots": [
+        {
+          "contentHash": "sha256:b2b6aa62",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#cfbf8df7)",
+      "slots": [
+        {
+          "contentHash": "sha256:f61fa797",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#d136aaeb)",
+      "slots": [
+        {
+          "contentHash": "sha256:97c7b35d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#d21772ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e3bc3f9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#d224b57d)",
+      "slots": [
+        {
+          "contentHash": "sha256:4d253eb9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#d2d2e50d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#d3b320c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b38c7b9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#d51e7e0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:f91da451",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#d62df61b)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#d653272a)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#d663bf57)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f1626ad",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#d6769c74)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#d6e0a87c)",
+      "slots": [
+        {
+          "contentHash": "sha256:829be424",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#d79ba80a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#d7a8dc81)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2462ba2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#d846e2d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:c22a5ec4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#d858eb4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#d8f0d1c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:84a7921f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#da8960a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:87376662",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#dd0341c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:0214411a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#dd1d2ea0)",
+      "slots": [
+        {
+          "contentHash": "sha256:709c096f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#de238809)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e0d1ec96)",
+      "slots": [
+        {
+          "contentHash": "sha256:9282055e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e0ddd585)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f73a6e1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e1d1c5a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:3fe674de",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e22af212)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1c9e053",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e2b5f5e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:89a3e777",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e38657cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:82c38d42",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e3d2f811)",
+      "slots": [
+        {
+          "contentHash": "sha256:88ba2e20",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e457eeff)",
+      "slots": [
+        {
+          "contentHash": "sha256:c43a6c91",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e4656a62)",
+      "slots": [
+        {
+          "contentHash": "sha256:15ae38f8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e465aaeb)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc70d48f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e47774bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:cae497c3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e4ce6ce6)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e51b6364)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e5681f00)",
+      "slots": [
+        {
+          "contentHash": "sha256:3406a256",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e67f7187)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ab975a3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e753164b)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d93b1e1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e7ead75e)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0902a30",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e81d1a68)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e8acc68f)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e92872a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:78bcf8cb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e9318f23)",
+      "slots": [
+        {
+          "contentHash": "sha256:d335e988",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e98bc838)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f3c23d8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#e9e30720)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8ae002e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#ea005b21)",
+      "slots": [
+        {
+          "contentHash": "sha256:1573e8f4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#eb69fe89)",
+      "slots": [
+        {
+          "contentHash": "sha256:baac9f53",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#ef293001)",
+      "slots": [
+        {
+          "contentHash": "sha256:ccf3840c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#efa44d63)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b66fb5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#efccfd1a)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0320d94",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#f2041a5e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f69fcbed",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#f2734fd0)",
+      "slots": [
+        {
+          "contentHash": "sha256:5343c4a8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#f37e451b)",
+      "slots": [
+        {
+          "contentHash": "sha256:bede32e0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#f3a2a199)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3df748e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#f411900c)",
+      "slots": [
+        {
+          "contentHash": "sha256:98852a01",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#f41928a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:400ffa36",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#f51cf413)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3dc77bf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#f5f0957f)",
+      "slots": [
+        {
+          "contentHash": "sha256:8539a35e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#f63ac2df)",
+      "slots": [
+        {
+          "contentHash": "sha256:aaa92e62",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#f7a9beb1)",
+      "slots": [
+        {
+          "contentHash": "sha256:00472878",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#f818d1be)",
+      "slots": [
+        {
+          "contentHash": "sha256:33e60114",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#f8358036)",
+      "slots": [
+        {
+          "contentHash": "sha256:d63c559a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#f86d95fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f7ce299",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#f9292344)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee82be3d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#fa97eed3)",
+      "slots": [
+        {
+          "contentHash": "sha256:763e9e5b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#faa8a8e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:f52a4d77",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#fae0fc2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a021172",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#fba82cb3)",
+      "slots": [
+        {
+          "contentHash": "sha256:831acf07",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#fbca2707)",
+      "slots": [
+        {
+          "contentHash": "sha256:104cd149",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#fbe0deb0)",
+      "slots": [
+        {
+          "contentHash": "sha256:99912752",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#fbf73d59)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c8d6caa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#fc1031bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:8094e2a8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#fc3038ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf1dbe79",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#fcb315b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:6788989f",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#fe6f2b0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd2f8a0c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attend\",\"decline\",\"tentative\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attend, decline,#fee9c6e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:a1a04ebd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 432,
+    "declared_slots": 432,
+    "re_decides": 0
+  }
+}
