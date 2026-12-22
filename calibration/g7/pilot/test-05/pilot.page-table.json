@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#0206953b)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f7a01d9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#04bf7865)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d8edb50",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#1a8a61e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:a41c5b9d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#1ffa73bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:00f5acb6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#20f8c567)",
+      "slots": [
+        {
+          "contentHash": "sha256:f77c7ab2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#2a8e0a85)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf65b4ac",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#2bce0cdd)",
+      "slots": [
+        {
+          "contentHash": "sha256:cbf9dc9b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#2fe91861)",
+      "slots": [
+        {
+          "contentHash": "sha256:0aa35c38",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#30171934)",
+      "slots": [
+        {
+          "contentHash": "sha256:6daf4459",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#316beb01)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea0a2f32",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#31970ddf)",
+      "slots": [
+        {
+          "contentHash": "sha256:e77ee17f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#3542afab)",
+      "slots": [
+        {
+          "contentHash": "sha256:6315f093",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#369a88a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b36b19f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#3b8947de)",
+      "slots": [
+        {
+          "contentHash": "sha256:a1f0bb30",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#3d10bdb1)",
+      "slots": [
+        {
+          "contentHash": "sha256:d27d33d1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#3e38ed8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:7d5ab333",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#4270aca5)",
+      "slots": [
+        {
+          "contentHash": "sha256:db41097d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#45b188d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:649d8533",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#4785fd04)",
+      "slots": [
+        {
+          "contentHash": "sha256:0bca08e8",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#47dea055)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b1f0236",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#47f06e13)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d596f29",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#4fcc72b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:3113800f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#4fd756c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ce9b4c9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#511c6cc7)",
+      "slots": [
+        {
+          "contentHash": "sha256:2784bba1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#57763d87)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ffee425",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#63b952bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:82699c04",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#6649d6b1)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ab0e62d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#67f08d0c)",
+      "slots": [
+        {
+          "contentHash": "sha256:593facef",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#6b1427b1)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c9c7b69",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#7073ac5a)",
+      "slots": [
+        {
+          "contentHash": "sha256:b38a7b19",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#80b87278)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce225fca",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#8466b074)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c0a5b12",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#8fc50578)",
+      "slots": [
+        {
+          "contentHash": "sha256:45c98994",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#9a5e45f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d30a4ee",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#9acf94eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:36e69d38",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#9b4f4bcb)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ef86020",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#aa7265b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce541c95",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#abd7ff32)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe92a0f4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#ad771595)",
+      "slots": [
+        {
+          "contentHash": "sha256:1bf10a61",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#ae98e42e)",
+      "slots": [
+        {
+          "contentHash": "sha256:baeff057",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#b527616b)",
+      "slots": [
+        {
+          "contentHash": "sha256:a04be88c",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#b7aef43c)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6904f05",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#b81a63ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:fbb8b608",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#bec39d7d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad27c97c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#c08c7deb)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c78d008",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#c7b45856)",
+      "slots": [
+        {
+          "contentHash": "sha256:9776f5d2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#cc7ca84f)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c98645f",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#cc88bbf6)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c6456e2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#d0b686c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:1829821a",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#d1d34238)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d6e1516",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#d4131b95)",
+      "slots": [
+        {
+          "contentHash": "sha256:30d61bc8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#de584478)",
+      "slots": [
+        {
+          "contentHash": "sha256:49da91f1",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#e088c789)",
+      "slots": [
+        {
+          "contentHash": "sha256:29c0b614",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#e48b8906)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f7fde0d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#ea6cf743)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e0ed0bd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#f0a06519)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7c69ad1",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#f3dc27eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:312bed60",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#fc378fa9)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f603aee",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#fdda2d4c)",
+      "slots": [
+        {
+          "contentHash": "sha256:678d0fcd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"audit\",\"grant\",\"revoke\"],\"state\":{\"text\":\"Read the message and choose exactly one of: grant, revoke, audit.\\#ff0661f6)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ea874a2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
