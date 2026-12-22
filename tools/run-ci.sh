@@ -54,6 +54,7 @@ log "gate 2/3: unit suites"
 "$PY" -m unittest calibration/test_g6_roster.py 2>&1 | tail -3
 "$PY" -m unittest calibration/test_g6_authoring.py 2>&1 | tail -3
 "$PY" -m unittest calibration/test_make_corpus_g6.py 2>&1 | tail -3
+"$PY" -m unittest calibration/test_g7_offline_bakeoff.py 2>&1 | tail -3
 "$PY" -m unittest discover -s spec -p 'test_g3_eval.py' 2>&1 | tail -3
 "$PY" -m unittest discover -s spec -p 'test_g4_eval.py' 2>&1 | tail -3
 "$PY" -m unittest discover -s spec -p 'test_g5_eval.py' 2>&1 | tail -3
