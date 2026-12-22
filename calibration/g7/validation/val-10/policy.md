@@ -10,13 +10,13 @@ Gold is the action the sender most directly requests. Priority when signals over
 
 ## Population and limitations
 
-synthetic asset review text (G7 candidate val-10); fresh replacement: indirect cues throughout with sparse conflicts (V-mixed target); agent-assisted authored under owner ratification; single-author ceiling declared
+synthetic asset review text (G7 candidate val-10); mixed target: indirect cue slots 2-3 with frequent hedged fallbacks; agent-assisted authored under owner ratification; single-author ceiling declared
 
 - synthetic template-generated text; not a sample of any real deployment population
 - three-label vocabulary, uniform arity, Q1 pairwise-distinct first-character initials
 - single-author, agent-assisted authoring; A4 provenance is visible, not verified
 - English-only, ASCII rows
-- candidate may be screened out before the freeze (indirect_mixed_mid regime)
+- candidate may be screened out before the freeze (mixed_hedged regime)
 
 ## Authorship and independence
 

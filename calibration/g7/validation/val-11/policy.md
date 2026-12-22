@@ -2,21 +2,21 @@
 
 ## Label vocabulary
 
-`seal`, `rent`, `mail`
+`cool`, `heat`, `warm`
 
 ## Gold-label policy
 
-Gold is the action the sender most directly requests. Priority when signals overlap: seal > rent > mail. Neutral context clauses do not change the gold label.
+Gold is the action the sender most directly requests. Priority when signals overlap: cool > heat > warm. Neutral context clauses do not change the gold label.
 
 ## Population and limitations
 
-synthetic shipment handling text (G7 candidate val-11); fresh replacement: hedged indirect cues with sparse conflicts (V-mixed target); agent-assisted authored under owner ratification; single-author ceiling declared
+synthetic temperature adjustment text (G7 candidate val-11); fresh replacement: indirect cues throughout with sparse conflicts (V-mixed target); agent-assisted authored under owner ratification; single-author ceiling declared
 
 - synthetic template-generated text; not a sample of any real deployment population
 - three-label vocabulary, uniform arity, Q1 pairwise-distinct first-character initials
 - single-author, agent-assisted authoring; A4 provenance is visible, not verified
 - English-only, ASCII rows
-- candidate may be screened out before the freeze (hedged_mixed_mid regime)
+- candidate may be screened out before the freeze (indirect_mixed_mid regime)
 
 ## Authorship and independence
 
@@ -35,6 +35,6 @@ Blind to the artifact's calibrated output: `True`
 - Role: `validation`
 - Split ratio: 2:1 fit:held-out
 - Counts: `{"test": 144, "train": 288}`
-- Per label: `{"mail": {"test": 48, "train": 96}, "rent": {"test": 48, "train": 96}, "seal": {"test": 48, "train": 96}}`
+- Per label: `{"cool": {"test": 48, "train": 96}, "heat": {"test": 48, "train": 96}, "warm": {"test": 48, "train": 96}}`
 - Per-set seed: `20261638` (root seed `20261222`)
 - Check subset: 36 rows (12 per label) from the fit partition, frozen in check.json
