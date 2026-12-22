@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#0454765f)",
+      "slots": [
+        {
+          "contentHash": "sha256:06a2ba56",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#05dda377)",
+      "slots": [
+        {
+          "contentHash": "sha256:56376185",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#08dca609)",
+      "slots": [
+        {
+          "contentHash": "sha256:1524d01d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#0cf20f27)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c2f5009",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#10750530)",
+      "slots": [
+        {
+          "contentHash": "sha256:5aa0c526",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#11c2f7f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa214f71",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#12853554)",
+      "slots": [
+        {
+          "contentHash": "sha256:c701ae7d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#140abacc)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab694ad4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#16ff3ce8)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c7ac149",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#172c9686)",
+      "slots": [
+        {
+          "contentHash": "sha256:69c0aae6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#186eed89)",
+      "slots": [
+        {
+          "contentHash": "sha256:2fc65b41",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#18bb9c32)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b40e470",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#1b4e06cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:fff11999",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#1ed445b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f9adc58",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#2166a745)",
+      "slots": [
+        {
+          "contentHash": "sha256:92dcbc4d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#25139cc6)",
+      "slots": [
+        {
+          "contentHash": "sha256:08968df9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#26c261a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:624ac67c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#2818a8fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:565f5499",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#2d54fd35)",
+      "slots": [
+        {
+          "contentHash": "sha256:145a35c2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#2d7dbe4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd61f0ae",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#2df2f226)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb38d597",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#2e59b492)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f23b67a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#3469f8ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f37494d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#374fd32a)",
+      "slots": [
+        {
+          "contentHash": "sha256:41c22011",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#3802bd85)",
+      "slots": [
+        {
+          "contentHash": "sha256:83c050c2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#44a58bf8)",
+      "slots": [
+        {
+          "contentHash": "sha256:9bd6d8bf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#461e3801)",
+      "slots": [
+        {
+          "contentHash": "sha256:7100b58b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#4645c812)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4b13bab",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#502ed7b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:c8561508",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#521fce94)",
+      "slots": [
+        {
+          "contentHash": "sha256:3fb70658",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#5a565f78)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1f55a46",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#5d5cac18)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ffbcb6f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#62ba41e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:b19ce8b1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#655ac226)",
+      "slots": [
+        {
+          "contentHash": "sha256:66ff35bf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#65b662c1)",
+      "slots": [
+        {
+          "contentHash": "sha256:3fbae131",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#6d9d8bfe)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4a06c6f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#700aa1a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4ab50a4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#73dd420a)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d7edf9c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#79e24cfe)",
+      "slots": [
+        {
+          "contentHash": "sha256:811bca8e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#7ae54b9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c94ca9a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#7bd54ed6)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e867f24",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#7f8e10a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3640f19",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#839e3ce2)",
+      "slots": [
+        {
+          "contentHash": "sha256:94b523b0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#8dbc9531)",
+      "slots": [
+        {
+          "contentHash": "sha256:37bf44a9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#a262fe82)",
+      "slots": [
+        {
+          "contentHash": "sha256:6849c093",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#a90ced9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb0da84b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#aba2732a)",
+      "slots": [
+        {
+          "contentHash": "sha256:17b61828",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#b01be9ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:04efab1f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#b8152d21)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ed84854",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#bbc5a081)",
+      "slots": [
+        {
+          "contentHash": "sha256:ced456fc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#c1bb58b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:b2a9fe5d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#c6e4d5ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:baffc7e1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#c9f4c518)",
+      "slots": [
+        {
+          "contentHash": "sha256:f888da66",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#cef02e5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d60a0900",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#d3b233e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4f47a9d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#d4310c4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:556d8323",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#d7c82ec3)",
+      "slots": [
+        {
+          "contentHash": "sha256:830faaad",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#dad9746d)",
+      "slots": [
+        {
+          "contentHash": "sha256:bef0ae7f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#ec1a888a)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f13cdaf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mop\",\"replace\",\"sweep\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mop, sweep, replace.\\nE#f437a615)",
+      "slots": [
+        {
+          "contentHash": "sha256:f76d90cb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

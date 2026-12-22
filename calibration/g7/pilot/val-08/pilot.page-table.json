@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#014e8f31)",
+      "slots": [
+        {
+          "contentHash": "sha256:0913c032",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#03025108)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#042191ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5123cd9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#06c581ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#07c9144d)",
+      "slots": [
+        {
+          "contentHash": "sha256:59dcb5bd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#0954057f)",
+      "slots": [
+        {
+          "contentHash": "sha256:f65c1a80",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#0a3ceae4)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0680675",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#0ec29a4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:80adec73",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#1248ebbb)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5123cd9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#15da9e8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#16759d3d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ee03811",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#24aab215)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#29b96369)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5123cd9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#3a72ea4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:35d1e326",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#3d27d50c)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5123cd9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#3dfed899)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c3003f3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#41ae8088)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5123cd9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#43c4b6bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5123cd9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#4482b1e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:32e7fba1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#455ae062)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5123cd9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#533b701d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#5c20b5c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:09b6f6bb",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#5f8ff6fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5a1f20f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#61976021)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#648453a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4a84340",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#6fd651e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#701a56db)",
+      "slots": [
+        {
+          "contentHash": "sha256:32e7fba1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#73e15693)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5123cd9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#79fb836b)",
+      "slots": [
+        {
+          "contentHash": "sha256:22cbf9d0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#7e6e794d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#803a0627)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8504f8d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#9383f3a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:582227a9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#958052fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:32e7fba1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#9ac7610b)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b29a053",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#9b75ce2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:903d0567",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#9d68902b)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8b83030",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#a12f54e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#a5183c51)",
+      "slots": [
+        {
+          "contentHash": "sha256:85c4ca5f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#a896a599)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5123cd9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#a8a33d8e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e1caa2a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#aacac199)",
+      "slots": [
+        {
+          "contentHash": "sha256:32e7fba1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#b0997a66)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf3a4b57",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#b4e04b8f)",
+      "slots": [
+        {
+          "contentHash": "sha256:32e7fba1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#bf96aa3f)",
+      "slots": [
+        {
+          "contentHash": "sha256:2fc25271",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#c45dac68)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#c66e0e52)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#c7483643)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#c9ad9e36)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#ca3cac2c)",
+      "slots": [
+        {
+          "contentHash": "sha256:6dcc9687",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#d5244db5)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#d7a74c5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:c6e21248",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#d846cc1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#e182e16d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#e6c667ea)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5123cd9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#e9a3d3c0)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c497332",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#eccbf32b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#f06dc3b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5123cd9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#f0f3de17)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#f41d93e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"adopt\",\"rework\",\"shelve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: adopt, rework, shelve#f4a95f59)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d545ac7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

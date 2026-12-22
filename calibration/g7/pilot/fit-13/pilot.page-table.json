@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#0082c283)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8996172",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#0528a39e)",
+      "slots": [
+        {
+          "contentHash": "sha256:08c675c7",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#0dc344ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2d41574",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#1fd065a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:5dda3227",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#209ce459)",
+      "slots": [
+        {
+          "contentHash": "sha256:44201210",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#225181fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:477706f9",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#25a2b2b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d8f4851",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#25f0f9cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:fcc9373c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#275c6efd)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d96dffd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#2e9204d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:44201210",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#3548b983)",
+      "slots": [
+        {
+          "contentHash": "sha256:44201210",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#453004b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:be0dac57",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#484fe260)",
+      "slots": [
+        {
+          "contentHash": "sha256:265068f7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#4cc03808)",
+      "slots": [
+        {
+          "contentHash": "sha256:f93a0862",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#4e9d25d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:390ea858",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#56bb599a)",
+      "slots": [
+        {
+          "contentHash": "sha256:6196fd4b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#6cfd4ee8)",
+      "slots": [
+        {
+          "contentHash": "sha256:75307ad8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#71a8d42c)",
+      "slots": [
+        {
+          "contentHash": "sha256:a35792b4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#71f90503)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb7507df",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#729ff508)",
+      "slots": [
+        {
+          "contentHash": "sha256:44201210",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#73560f0b)",
+      "slots": [
+        {
+          "contentHash": "sha256:71092fb6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#7480e4ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:658b02d9",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#759fe2db)",
+      "slots": [
+        {
+          "contentHash": "sha256:33a8d476",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#7c39b044)",
+      "slots": [
+        {
+          "contentHash": "sha256:44201210",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#7cb68c0c)",
+      "slots": [
+        {
+          "contentHash": "sha256:855ad512",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#7e01f21e)",
+      "slots": [
+        {
+          "contentHash": "sha256:e1189597",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#80075bc3)",
+      "slots": [
+        {
+          "contentHash": "sha256:f04dc363",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#829c0ef9)",
+      "slots": [
+        {
+          "contentHash": "sha256:10f624cb",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#8a553bec)",
+      "slots": [
+        {
+          "contentHash": "sha256:18edadc9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#8d7c066b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a465777",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#9028e975)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a5a7900",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#9955be3e)",
+      "slots": [
+        {
+          "contentHash": "sha256:7180760e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#9b7af58a)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc194cb7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#9d8282f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:44201210",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#a185294a)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc955184",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#a3e5d1e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ef9ff99",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#b68dc435)",
+      "slots": [
+        {
+          "contentHash": "sha256:a70d9bba",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#bc0cc233)",
+      "slots": [
+        {
+          "contentHash": "sha256:13238f6c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#bcca5b2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:44201210",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#c0da418f)",
+      "slots": [
+        {
+          "contentHash": "sha256:44201210",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#c4d93989)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0cc02c8",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#c5d3763e)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb4ce1af",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#c908c281)",
+      "slots": [
+        {
+          "contentHash": "sha256:467ef573",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#cf512b24)",
+      "slots": [
+        {
+          "contentHash": "sha256:76c456d1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#d3a77dda)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb945ad4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#d6e863ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd3a6222",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#df1cc664)",
+      "slots": [
+        {
+          "contentHash": "sha256:93113c6e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#e2cf0344)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9e5a96c",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#e350816d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a920e37f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#e564737d)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f773523",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#e5f9ff9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:41c7e9f0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#e81f0b97)",
+      "slots": [
+        {
+          "contentHash": "sha256:a1279bc6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#ea861577)",
+      "slots": [
+        {
+          "contentHash": "sha256:3449bda6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#ef289369)",
+      "slots": [
+        {
+          "contentHash": "sha256:57ad6bee",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#efe959ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:b34cb046",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#f078b44d)",
+      "slots": [
+        {
+          "contentHash": "sha256:9200e2d4",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#f55b8320)",
+      "slots": [
+        {
+          "contentHash": "sha256:22b0b605",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#f63c74a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:120b357d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#fc3739df)",
+      "slots": [
+        {
+          "contentHash": "sha256:66a99f45",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mow\",\"plant\",\"water\"],\"state\":{\"text\":\"Read the message and choose exactly one of: plant, water, mow.\\nExamp#feb4410e)",
+      "slots": [
+        {
+          "contentHash": "sha256:0077bfe5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
