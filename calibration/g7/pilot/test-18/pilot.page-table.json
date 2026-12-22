@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#00f5748c)",
+      "slots": [
+        {
+          "contentHash": "sha256:c318a454",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#01df4a44)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c6fae92",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#0799fca9)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a37b953",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#07e4fc9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9df809d",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#0d183897)",
+      "slots": [
+        {
+          "contentHash": "sha256:7d1eee62",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#0d84b922)",
+      "slots": [
+        {
+          "contentHash": "sha256:14e639bf",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#123ba22e)",
+      "slots": [
+        {
+          "contentHash": "sha256:2db571ec",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#17a82306)",
+      "slots": [
+        {
+          "contentHash": "sha256:259243c9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#1a316e51)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0413496",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#1c3ed707)",
+      "slots": [
+        {
+          "contentHash": "sha256:75e8ba77",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#206e16a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:10f2c4fd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#258bd8b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9a8157a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#27f76e98)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ff96d19",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#2e54b5a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:ddfa5240",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#3a64fd91)",
+      "slots": [
+        {
+          "contentHash": "sha256:da21f64b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#3ac4ea28)",
+      "slots": [
+        {
+          "contentHash": "sha256:80d452fb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#40c00339)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8b145c3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#482e5e18)",
+      "slots": [
+        {
+          "contentHash": "sha256:16c4b3d2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#49ff1b16)",
+      "slots": [
+        {
+          "contentHash": "sha256:d30fc8aa",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#4eb860ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:34c2c86b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#599102ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:bad6aff7",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#5f4cb8ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:13ced12c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#6189a4e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:39cd7559",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#647b77ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ae97212",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#71062aa7)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e186a44",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#74879c10)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a36b237",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#7621c32f)",
+      "slots": [
+        {
+          "contentHash": "sha256:8703771b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#78fa1564)",
+      "slots": [
+        {
+          "contentHash": "sha256:62835ebe",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#7bd53750)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ffc189f",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#7c56032a)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a15fcbe",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#8562094e)",
+      "slots": [
+        {
+          "contentHash": "sha256:70d03162",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#8633ff8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:48021384",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#8c9d572b)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc90824e",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#94ca4944)",
+      "slots": [
+        {
+          "contentHash": "sha256:75e1ea81",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#95045a26)",
+      "slots": [
+        {
+          "contentHash": "sha256:e58b0ea8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#99b4a334)",
+      "slots": [
+        {
+          "contentHash": "sha256:a36b671c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#9a4d8433)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6aeb78f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#9da51868)",
+      "slots": [
+        {
+          "contentHash": "sha256:955b6317",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#9e2f56f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:44e52f17",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#a275d0f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:91d8c07a",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#a7b113c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:de2de751",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#ad92905c)",
+      "slots": [
+        {
+          "contentHash": "sha256:67b97473",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#b3206ef5)",
+      "slots": [
+        {
+          "contentHash": "sha256:56acc181",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#b5a874e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:483f8f4d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#b7308dc7)",
+      "slots": [
+        {
+          "contentHash": "sha256:1353f5d8",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#bae48224)",
+      "slots": [
+        {
+          "contentHash": "sha256:3161bfa4",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#baf2a197)",
+      "slots": [
+        {
+          "contentHash": "sha256:a96916ff",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#bb2ae58b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae3891a9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#c04aad61)",
+      "slots": [
+        {
+          "contentHash": "sha256:a185957e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#c2c14d6c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f5efe57",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#c3d77ded)",
+      "slots": [
+        {
+          "contentHash": "sha256:04b65775",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#c6ec05f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b151057",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#c84c8300)",
+      "slots": [
+        {
+          "contentHash": "sha256:88b1a336",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#d13d5756)",
+      "slots": [
+        {
+          "contentHash": "sha256:d51c71b1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#db5b36e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc1390bc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#e71e0a35)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7074cf4",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#f0d33871)",
+      "slots": [
+        {
+          "contentHash": "sha256:45c013a9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#f6749e13)",
+      "slots": [
+        {
+          "contentHash": "sha256:64b377f2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#f7e2dc59)",
+      "slots": [
+        {
+          "contentHash": "sha256:80ad6a36",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"ban\",\"compile\",\"examine\"],\"state\":{\"text\":\"Read the message and choose exactly one of: compile, examine, ban#fc55d72a)",
+      "slots": [
+        {
+          "contentHash": "sha256:68c847a7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
