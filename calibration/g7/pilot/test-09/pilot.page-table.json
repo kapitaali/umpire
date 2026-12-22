@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#05b11767)",
+      "slots": [
+        {
+          "contentHash": "sha256:2bcb3442",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#07a96e94)",
+      "slots": [
+        {
+          "contentHash": "sha256:d637eb1a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#09611cab)",
+      "slots": [
+        {
+          "contentHash": "sha256:4bad0f7e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#0a2cf58f)",
+      "slots": [
+        {
+          "contentHash": "sha256:fae9073d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#0d22b81c)",
+      "slots": [
+        {
+          "contentHash": "sha256:a589f64a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#1447383a)",
+      "slots": [
+        {
+          "contentHash": "sha256:9bfe094e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#1c1a1194)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c9c0d00",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#1c3350f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:502c0c01",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#21d9749d)",
+      "slots": [
+        {
+          "contentHash": "sha256:115427ab",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#2821a14f)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb74d27d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#2c9d4af0)",
+      "slots": [
+        {
+          "contentHash": "sha256:e41e7f44",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#3788d4d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:52a79742",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#3b4f1e9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:5fceacb8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#3f5f2f9c)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b4a48c2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#3f916944)",
+      "slots": [
+        {
+          "contentHash": "sha256:710c5767",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#3fd0a75a)",
+      "slots": [
+        {
+          "contentHash": "sha256:f66678b1",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#432e51c7)",
+      "slots": [
+        {
+          "contentHash": "sha256:1428fa1c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#4ddc047f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4105257",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#5519ae05)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5d1e99c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#557998d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:16182f49",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#576c2cb5)",
+      "slots": [
+        {
+          "contentHash": "sha256:37bb4639",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#5cbc329f)",
+      "slots": [
+        {
+          "contentHash": "sha256:fcc3f89b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#62b9a1a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce33e0bf",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#669cb48f)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ebe4199",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#69f3d067)",
+      "slots": [
+        {
+          "contentHash": "sha256:41f56e97",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#6a852607)",
+      "slots": [
+        {
+          "contentHash": "sha256:3c9a0133",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#76b32ea2)",
+      "slots": [
+        {
+          "contentHash": "sha256:79e0e413",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#78f0f1d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:6380bbe5",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#7a6bfd9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:879ced5b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#85ed0e38)",
+      "slots": [
+        {
+          "contentHash": "sha256:b10d9b93",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#88c9953e)",
+      "slots": [
+        {
+          "contentHash": "sha256:101c8220",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#899b8591)",
+      "slots": [
+        {
+          "contentHash": "sha256:df746eb5",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#8cac0bbb)",
+      "slots": [
+        {
+          "contentHash": "sha256:13e9761d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#8ea5507e)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4a68acd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#93ba1c9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:d58f80f3",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#960e54e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:88dd3a42",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#99b2286b)",
+      "slots": [
+        {
+          "contentHash": "sha256:06559598",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#9aa4bea4)",
+      "slots": [
+        {
+          "contentHash": "sha256:37c77ce2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#9aad7c96)",
+      "slots": [
+        {
+          "contentHash": "sha256:afb292c1",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#a32606c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c5f128f",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#babd85e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab58e0f9",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#c10685c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6a87d86",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#c141b753)",
+      "slots": [
+        {
+          "contentHash": "sha256:caf56fce",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#c4006fa7)",
+      "slots": [
+        {
+          "contentHash": "sha256:7d3cab14",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#c479fba5)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e5d44f9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#c4cc0689)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e8cdeb8",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#c57b9070)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6f710d2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#c77431d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3e58f3b",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#c9a4e5e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4d3d398",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#d04d35cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ebc0800",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#d2a3a908)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1a61f5e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#d3c5649a)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd09d511",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#d46bb714)",
+      "slots": [
+        {
+          "contentHash": "sha256:c8e27c41",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#d53506c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:8204a67c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#e0b6dd68)",
+      "slots": [
+        {
+          "contentHash": "sha256:1763ed78",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#e576692d)",
+      "slots": [
+        {
+          "contentHash": "sha256:e23e7067",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#eab8207e)",
+      "slots": [
+        {
+          "contentHash": "sha256:5498fb5b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#ec4ffbe4)",
+      "slots": [
+        {
+          "contentHash": "sha256:2fdcd9b2",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#f47398b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:3970befe",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"deny\",\"lend\",\"reserve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: lend, reserve, deny.\\nE#fb020040)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe666833",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

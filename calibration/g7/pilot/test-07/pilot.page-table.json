@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#0461a726)",
+      "slots": [
+        {
+          "contentHash": "sha256:af54daac",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#0621e603)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f1c6381",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#0671c466)",
+      "slots": [
+        {
+          "contentHash": "sha256:860a4d25",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#0b0fa6d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3b2aa60",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#154e0f61)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc0a0b24",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#28935bd4)",
+      "slots": [
+        {
+          "contentHash": "sha256:aab72947",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#2e678772)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a97d21a",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#32f36fb8)",
+      "slots": [
+        {
+          "contentHash": "sha256:b71dc688",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#3e9d93d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:014107af",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#417ff829)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f1d2caf",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#467e86cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:535abbdc",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#4a6a7e80)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac0ef0f7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#5382b1ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4a804ef",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#554e1c45)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e4aea7d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#59312b78)",
+      "slots": [
+        {
+          "contentHash": "sha256:108a5ad4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#5bfa90cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:c42191c5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#5c850e5b)",
+      "slots": [
+        {
+          "contentHash": "sha256:8594ad8c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#5cfebb05)",
+      "slots": [
+        {
+          "contentHash": "sha256:49fe129d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#62ddac90)",
+      "slots": [
+        {
+          "contentHash": "sha256:92fa0779",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#6b0b7743)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea4ecc8a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#6b2e313c)",
+      "slots": [
+        {
+          "contentHash": "sha256:eaf9e3e3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#7429ccc2)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc92b310",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#7734dc89)",
+      "slots": [
+        {
+          "contentHash": "sha256:abc8aca0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#80aafce5)",
+      "slots": [
+        {
+          "contentHash": "sha256:2acd71fc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#86f35ad9)",
+      "slots": [
+        {
+          "contentHash": "sha256:03460d88",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#87298cc8)",
+      "slots": [
+        {
+          "contentHash": "sha256:a19f3c94",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#877e2afd)",
+      "slots": [
+        {
+          "contentHash": "sha256:34d0c903",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#8c06d64b)",
+      "slots": [
+        {
+          "contentHash": "sha256:c11b5758",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#8f8aaebf)",
+      "slots": [
+        {
+          "contentHash": "sha256:e83cb0f8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#9282e7d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3a582dc",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#97921a5d)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c636b7d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#9e208c17)",
+      "slots": [
+        {
+          "contentHash": "sha256:f68c723e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#9f29585d)",
+      "slots": [
+        {
+          "contentHash": "sha256:886d9c32",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#9f29f733)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e360788",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#a0809739)",
+      "slots": [
+        {
+          "contentHash": "sha256:5cf92d35",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#a12eb0d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:25925ea8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#acf6c36b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5c0b81d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#b11e5390)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1a02f59",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#b2892db8)",
+      "slots": [
+        {
+          "contentHash": "sha256:24893905",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#b676027a)",
+      "slots": [
+        {
+          "contentHash": "sha256:19fc04c7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#bb2af3dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:d69b78f8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#c1cc2f99)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf66dc7c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#c7955fd6)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd39a27b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#cfd81dee)",
+      "slots": [
+        {
+          "contentHash": "sha256:8bf5a24e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#d07976f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:f8bacee3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#d6b2f15e)",
+      "slots": [
+        {
+          "contentHash": "sha256:d556fb9b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#dd4b9838)",
+      "slots": [
+        {
+          "contentHash": "sha256:47f59fcf",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#df6818cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:d2e96f7b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#e3fdeb09)",
+      "slots": [
+        {
+          "contentHash": "sha256:1aa98f88",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#e6111dfb)",
+      "slots": [
+        {
+          "contentHash": "sha256:e37ca58a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#e6e819c0)",
+      "slots": [
+        {
+          "contentHash": "sha256:309372e1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#e9089278)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3e386f9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#eaca36ea)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c19c4c3",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#ec3ea748)",
+      "slots": [
+        {
+          "contentHash": "sha256:26f51e58",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#ecac8491)",
+      "slots": [
+        {
+          "contentHash": "sha256:86dddec3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#eef3c34d)",
+      "slots": [
+        {
+          "contentHash": "sha256:66a3964c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#f3122929)",
+      "slots": [
+        {
+          "contentHash": "sha256:8026f561",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#f8dd6cee)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c9e4755",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#fa4d544e)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f768205",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"confirm\",\"decline\",\"reschedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: confirm, resch#fcc9dcc8)",
+      "slots": [
+        {
+          "contentHash": "sha256:b226c947",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

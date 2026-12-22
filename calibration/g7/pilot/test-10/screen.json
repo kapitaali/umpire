@@ -1,0 +1,79 @@
+{
+  "bands": {
+    "accuracy": {
+      "max": 0.97,
+      "max_inclusive": true,
+      "min": 0.65,
+      "min_inclusive": true
+    },
+    "raw_brier": {
+      "max": 0.28,
+      "max_inclusive": true,
+      "min": 0.02,
+      "min_inclusive": true
+    }
+  },
+  "capture_meta": {
+    "path": "calibration/g7/pilot/test-10/pilot.meta.json",
+    "sha256": "43a0364b40a9aad093e3b6d79f00395b01d9d427213d9dbcabf2e461e324bdca"
+  },
+  "eligible": true,
+  "fit_stratum": null,
+  "overconfidence": {
+    "accuracy": 0.85,
+    "applied_as_floor": false,
+    "mean_top": 0.978767,
+    "mean_top_minus_accuracy": 0.128767,
+    "pilot_n": 60,
+    "rule": "F-only descriptive tag: mean raw top probability - pilot accuracy >= +0.03 (not an eligibility floor for M_platt36)",
+    "tag": "overconfident",
+    "threshold": 0.03
+  },
+  "pilot_capture": {
+    "path": "calibration/g7/pilot/test-10/pilot.raw.jsonl",
+    "sha256": "138301c1a9bf2ae859be4d55f956e2965ffc5b2dc220bbe533380b300299d75b"
+  },
+  "pilot_corpus": {
+    "path": "calibration/g7/pilot/test-10/pilot.jsonl",
+    "sha256": "a45d2625991d862ff6732f6ddbf64cef153aed7e753020af7d84e6ac59eec23e"
+  },
+  "pin": {
+    "gguf_sha256": "sha256:66a17017845b71fcd2ddbcc6ed4e556c194e5bbb31b27c46a82bf25f3e055a7f",
+    "host_sha256": "sha256:1e769fcd99223f5a",
+    "id": "qwen3-1.7b",
+    "prompt_template_sha256": "sha256:548522885e4736c1e9563ce6990a7675ff4ec416dd4cbd2eda0ad16ab8fd1875",
+    "runner_binary_sha256": "sha256:0f60e0483ee8aa394f2fadf487dcdcc7799abdd5941127952f17277ebe4ec61c",
+    "weights_hash": "sha256:66a17017845b71fcd2ddbcc6ed4e556c194e5bbb31b27c46a82bf25f3e055a7f"
+  },
+  "pins": {
+    "path": "harness/pins.json",
+    "sha256": "5735dd6c7991c576cfa5a5ff769d885c1d3089a6f0ba75b236bc99b1425b391e"
+  },
+  "q1": {
+    "distinct": true,
+    "initials": [
+      "f",
+      "s",
+      "i"
+    ],
+    "labels": [
+      "fix",
+      "swap",
+      "ignore"
+    ],
+    "rule": "Option A: every label has a pairwise-distinct first character",
+    "shared_initials": {}
+  },
+  "reason": "eligible: accuracy 0.850000 in [0.65, 0.97]; raw Brier 0.131057 in [0.02, 0.28]; Q1 initials distinct",
+  "role": "test",
+  "schema": "umpire-g7-screen/0.1",
+  "seed": 7,
+  "set_id": "test-10",
+  "stats": {
+    "accuracy": 0.85,
+    "decoded": 60,
+    "n": 60,
+    "raw_brier": 0.131057
+  },
+  "validation_regime": null
+}

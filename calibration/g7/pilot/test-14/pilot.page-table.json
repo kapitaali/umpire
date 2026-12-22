@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#07c57cad)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#1203c172)",
+      "slots": [
+        {
+          "contentHash": "sha256:7da28595",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#14bd2821)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#19a88fca)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#21bb87e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:d82b2c0a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#24524b30)",
+      "slots": [
+        {
+          "contentHash": "sha256:21e5f71b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#2467b1c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:7972602b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#25c67e93)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ba470d3",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#2e830d77)",
+      "slots": [
+        {
+          "contentHash": "sha256:7972602b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#38882e12)",
+      "slots": [
+        {
+          "contentHash": "sha256:7972602b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#3cd26b8b)",
+      "slots": [
+        {
+          "contentHash": "sha256:7972602b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#3f809625)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#413f03a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#4d7bbb3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#4dee3017)",
+      "slots": [
+        {
+          "contentHash": "sha256:b41f96d1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#4ea3fefa)",
+      "slots": [
+        {
+          "contentHash": "sha256:b924b77b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#50d9af0c)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#5406b27f)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#56d1d297)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#65a99113)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#670fa51e)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1f0d380",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#6842f84a)",
+      "slots": [
+        {
+          "contentHash": "sha256:7972602b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#6a4f57a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#6e2ab752)",
+      "slots": [
+        {
+          "contentHash": "sha256:7972602b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#70a64b34)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#73332df9)",
+      "slots": [
+        {
+          "contentHash": "sha256:bcb3e4ff",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#760c4b69)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#76aa416f)",
+      "slots": [
+        {
+          "contentHash": "sha256:f6a8ac9c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#76cb97f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a930319",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#7deca0db)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f481b6a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#7fbbd1aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#813fa89c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a106d4b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#86218496)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#87894723)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9b03ace",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#88691cd6)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#9112408c)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ff7b56e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#94ae72d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0be7bf6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#a4fa6dc3)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#a7da634d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad337ef5",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#a9e7e43d)",
+      "slots": [
+        {
+          "contentHash": "sha256:43f81d4d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#b428e0ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5e56777",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#b71e2094)",
+      "slots": [
+        {
+          "contentHash": "sha256:7972602b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#bc16f9e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#c880eb81)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc84feb9",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#c9fddd59)",
+      "slots": [
+        {
+          "contentHash": "sha256:7972602b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#cdaf5ac1)",
+      "slots": [
+        {
+          "contentHash": "sha256:c884158a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#d3f17de8)",
+      "slots": [
+        {
+          "contentHash": "sha256:7972602b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#d4694062)",
+      "slots": [
+        {
+          "contentHash": "sha256:7972602b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#de8bc2e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:7972602b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#dec913d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:7972602b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#e3c58895)",
+      "slots": [
+        {
+          "contentHash": "sha256:8aca7ad8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#ecaddf9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:5926f516",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#ef961ef1)",
+      "slots": [
+        {
+          "contentHash": "sha256:53ce9857",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#efaf3ea5)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc45648f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#f3fb19cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:7972602b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#f4c6c348)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#f6852534)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d0e32e7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#f9a55d78)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ce58cf8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#f9a6a9e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:231c7831",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"anonymize\",\"export\",\"refuse\"],\"state\":{\"text\":\"Read the message and choose exactly one of: export, anonymize#fb9237d2)",
+      "slots": [
+        {
+          "contentHash": "sha256:7972602b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

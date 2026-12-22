@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#015c8d0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:842b715d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#0672b45c)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c9c84fe",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#0d3650e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:8270951b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#0fc41727)",
+      "slots": [
+        {
+          "contentHash": "sha256:b962e420",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#13669003)",
+      "slots": [
+        {
+          "contentHash": "sha256:b2edd73b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#231f7085)",
+      "slots": [
+        {
+          "contentHash": "sha256:b65d563d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#25317720)",
+      "slots": [
+        {
+          "contentHash": "sha256:0941591e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#27d89dc6)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf2e6038",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#28dd91be)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce65e0e5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#2a419c63)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3494bf5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#2d2caac6)",
+      "slots": [
+        {
+          "contentHash": "sha256:23c9b88c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#2dc2a3df)",
+      "slots": [
+        {
+          "contentHash": "sha256:af94fb5d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#30ff6ae0)",
+      "slots": [
+        {
+          "contentHash": "sha256:450a7594",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#316ce3a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad8492d2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#3231f790)",
+      "slots": [
+        {
+          "contentHash": "sha256:45b1e96d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#34466e51)",
+      "slots": [
+        {
+          "contentHash": "sha256:eda52fa0",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#36d4fc29)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5ce9438",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#3847858d)",
+      "slots": [
+        {
+          "contentHash": "sha256:59489499",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#3b3c817c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d06deed4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#3cf6321c)",
+      "slots": [
+        {
+          "contentHash": "sha256:dba2ab2b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#47749ae2)",
+      "slots": [
+        {
+          "contentHash": "sha256:49ca45c2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#49ad459b)",
+      "slots": [
+        {
+          "contentHash": "sha256:48143d3d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#4eea4c48)",
+      "slots": [
+        {
+          "contentHash": "sha256:529248c2",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#5148a4eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:f513410a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#55685edd)",
+      "slots": [
+        {
+          "contentHash": "sha256:9723d024",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#59b37c27)",
+      "slots": [
+        {
+          "contentHash": "sha256:242d1fb0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#5abe1267)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc206d02",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#6b5c02b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:a895c135",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#6c1f80db)",
+      "slots": [
+        {
+          "contentHash": "sha256:1326f87a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#764dfc0b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6638c581",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#7f291963)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5184800",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#814d0848)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c5b5bc6",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#862bc83e)",
+      "slots": [
+        {
+          "contentHash": "sha256:1037d86b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#8d1ad990)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9ace7af",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#8dd7d379)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3024582",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#90cb62c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:152ec2a6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#91a4536d)",
+      "slots": [
+        {
+          "contentHash": "sha256:dfd34fcf",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#92defa40)",
+      "slots": [
+        {
+          "contentHash": "sha256:3fbfbede",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#9c048b6c)",
+      "slots": [
+        {
+          "contentHash": "sha256:fdf4b518",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#a512d194)",
+      "slots": [
+        {
+          "contentHash": "sha256:465d23fe",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#a5af0768)",
+      "slots": [
+        {
+          "contentHash": "sha256:69a062f0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#a5e5ff0a)",
+      "slots": [
+        {
+          "contentHash": "sha256:386dfbb4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#aa1b4e1c)",
+      "slots": [
+        {
+          "contentHash": "sha256:6944fc0e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#afb79e49)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a47a035",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#b0153266)",
+      "slots": [
+        {
+          "contentHash": "sha256:277e6038",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#b025ccbb)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0faae67",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#bb806b2f)",
+      "slots": [
+        {
+          "contentHash": "sha256:82e9a8f1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#bd9885b1)",
+      "slots": [
+        {
+          "contentHash": "sha256:545d3b82",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#c179f748)",
+      "slots": [
+        {
+          "contentHash": "sha256:25e9dc9d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#c34c1228)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5c0a00a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#c6c6befe)",
+      "slots": [
+        {
+          "contentHash": "sha256:7d7feae6",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#cd0ae2b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e3e548d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#d025b2fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:776e1b9d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#e1d6b307)",
+      "slots": [
+        {
+          "contentHash": "sha256:e57d0ea4",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#ea3f0af7)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c45e20b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#ecc04a2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:352d2d46",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#fb313c35)",
+      "slots": [
+        {
+          "contentHash": "sha256:e51f0093",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#fc991868)",
+      "slots": [
+        {
+          "contentHash": "sha256:29af68c2",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#fe51252f)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a5acd5f",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"negotiate\",\"sign\",\"terminate\"],\"state\":{\"text\":\"Read the message and choose exactly one of: sign, negotiate,#fec0ea60)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e55fe81",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
