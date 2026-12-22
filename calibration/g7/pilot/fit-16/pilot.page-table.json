@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#01b10b3f)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd8919b5",
+          "tokens": 31
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#03581648)",
+      "slots": [
+        {
+          "contentHash": "sha256:98eabb78",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#0c965b55)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c48103b",
+          "tokens": 31
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#0e0b472c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3bfa7cbb",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#178990d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ae60f31",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#180a0fea)",
+      "slots": [
+        {
+          "contentHash": "sha256:392ddb33",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#1ee625c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:923d8df2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#28b10e95)",
+      "slots": [
+        {
+          "contentHash": "sha256:694d5f5f",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#2949580a)",
+      "slots": [
+        {
+          "contentHash": "sha256:9370bbee",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#2cb5a276)",
+      "slots": [
+        {
+          "contentHash": "sha256:490cdb4c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#2d74d7d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:c80cd956",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#2e904883)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4d3a6c0",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#3629cb11)",
+      "slots": [
+        {
+          "contentHash": "sha256:101b2bce",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#424298ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:a11b4e03",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#43daa958)",
+      "slots": [
+        {
+          "contentHash": "sha256:d192f4ee",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#46410136)",
+      "slots": [
+        {
+          "contentHash": "sha256:7751bd9b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#52d28f70)",
+      "slots": [
+        {
+          "contentHash": "sha256:cbb4af89",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#5f173472)",
+      "slots": [
+        {
+          "contentHash": "sha256:b30696a5",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#6ace2b4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:52f66810",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#6e0539fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:770c8349",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#756baa9c)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a63bb70",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#767b71e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:4d362230",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#7737bc15)",
+      "slots": [
+        {
+          "contentHash": "sha256:edc70eca",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#77b558b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:226fc85c",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#798c0229)",
+      "slots": [
+        {
+          "contentHash": "sha256:adfd7b23",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#7b3466c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c6a2c62",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#7ee59125)",
+      "slots": [
+        {
+          "contentHash": "sha256:0d566484",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#7f92e233)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe023bc8",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#896f1c47)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ddf0cfe",
+          "tokens": 31
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#8c07d1d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:6584fd51",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#8f28e148)",
+      "slots": [
+        {
+          "contentHash": "sha256:407b80dc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#9529c115)",
+      "slots": [
+        {
+          "contentHash": "sha256:5806ffcb",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#96a8e986)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e257df0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#98944513)",
+      "slots": [
+        {
+          "contentHash": "sha256:3382e397",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#a5bdfe63)",
+      "slots": [
+        {
+          "contentHash": "sha256:39d919e6",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#a91187bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:3942a7af",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#aba5eeff)",
+      "slots": [
+        {
+          "contentHash": "sha256:210b8294",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#ad54be47)",
+      "slots": [
+        {
+          "contentHash": "sha256:02388779",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#af921c09)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c5fbaee",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#b2594ddc)",
+      "slots": [
+        {
+          "contentHash": "sha256:cca8dfa2",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#b59483fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:85436f81",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#b8815329)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e5938e2",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#b8a4fa15)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad8d7db8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#b906edc3)",
+      "slots": [
+        {
+          "contentHash": "sha256:a1b47a70",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#bd1108b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:81bacb4d",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#be717f2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:42c519c8",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#c6033365)",
+      "slots": [
+        {
+          "contentHash": "sha256:4741276c",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#cf221e8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:1885736a",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#d1cd8918)",
+      "slots": [
+        {
+          "contentHash": "sha256:50bc48f6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#d6d3cdfe)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a3254ad",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#d6e1c050)",
+      "slots": [
+        {
+          "contentHash": "sha256:700c1e63",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#d95ba481)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5e0d002",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#e49ae417)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d177350",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#e8069b80)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc122e07",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#ebea419c)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4be31ac",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#f14c013f)",
+      "slots": [
+        {
+          "contentHash": "sha256:55126656",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#f362d83b)",
+      "slots": [
+        {
+          "contentHash": "sha256:83f410d1",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#f41fb48a)",
+      "slots": [
+        {
+          "contentHash": "sha256:05f910ff",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#f7492c1f)",
+      "slots": [
+        {
+          "contentHash": "sha256:77fa7e8f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"award\",\"bid\",\"vet\"],\"state\":{\"text\":\"Read the message and choose exactly one of: award, bid, vet.\\nExamples:#f7d385f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:7fd17994",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

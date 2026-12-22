@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#02a7cecd)",
+      "slots": [
+        {
+          "contentHash": "sha256:97b93f4d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#06e13a0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:098bc03f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#09563c3f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d611f4f5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#0e4cc2c1)",
+      "slots": [
+        {
+          "contentHash": "sha256:4286136c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#15333472)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a83561c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#196bafa2)",
+      "slots": [
+        {
+          "contentHash": "sha256:2634efd7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#1a9a66b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:1be1431a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#1b5d8f54)",
+      "slots": [
+        {
+          "contentHash": "sha256:19280edf",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#3081c5e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:09f9f7c5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#312a24cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:021e94b7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#336419da)",
+      "slots": [
+        {
+          "contentHash": "sha256:9858d9cb",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#372a733f)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d4fc746",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#39cd4f5b)",
+      "slots": [
+        {
+          "contentHash": "sha256:8da62ebd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#400bab68)",
+      "slots": [
+        {
+          "contentHash": "sha256:a69881b0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#484af20b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a45641d",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#4bced150)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b999635",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#4d0d0ce8)",
+      "slots": [
+        {
+          "contentHash": "sha256:c77d0f6c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#4eeb8c54)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f9536be",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#55c4178b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0a72429",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#586b4867)",
+      "slots": [
+        {
+          "contentHash": "sha256:378055a5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#5ab6ebf0)",
+      "slots": [
+        {
+          "contentHash": "sha256:d17aff3d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#5cfb9d6b)",
+      "slots": [
+        {
+          "contentHash": "sha256:26ebf351",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#640ac279)",
+      "slots": [
+        {
+          "contentHash": "sha256:79744298",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#642d7ac5)",
+      "slots": [
+        {
+          "contentHash": "sha256:8962295d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#66231478)",
+      "slots": [
+        {
+          "contentHash": "sha256:8287d43d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#6f676c9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:848c4ff3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#73a38a8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f16f462",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#7f2d080a)",
+      "slots": [
+        {
+          "contentHash": "sha256:58e88be7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#856ee34e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b23fa71",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#8fe4aadf)",
+      "slots": [
+        {
+          "contentHash": "sha256:79ff3fd6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#93c24232)",
+      "slots": [
+        {
+          "contentHash": "sha256:c014c403",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#97d86853)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac15f280",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#98246228)",
+      "slots": [
+        {
+          "contentHash": "sha256:e89265c4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#98baf170)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb90a24b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#9b195c29)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad5003ab",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#9cd18d28)",
+      "slots": [
+        {
+          "contentHash": "sha256:313bab51",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#9d64c370)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec47502b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#9ddd2105)",
+      "slots": [
+        {
+          "contentHash": "sha256:c11330d9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#9eeca84f)",
+      "slots": [
+        {
+          "contentHash": "sha256:60464e81",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#a19a455b)",
+      "slots": [
+        {
+          "contentHash": "sha256:c208b673",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#a281cdc4)",
+      "slots": [
+        {
+          "contentHash": "sha256:de4f8b84",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#a332ea55)",
+      "slots": [
+        {
+          "contentHash": "sha256:82ec9360",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#ab4a8af4)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a4c7d78",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#ae73a582)",
+      "slots": [
+        {
+          "contentHash": "sha256:21d20582",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#b2d57297)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b22b05b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#b50a7e66)",
+      "slots": [
+        {
+          "contentHash": "sha256:f21ab746",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#bf1c9b96)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a663763",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#c00e9a3e)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc13239e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#c1190115)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9e8940a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#ce1e6fc7)",
+      "slots": [
+        {
+          "contentHash": "sha256:8fd69b15",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#d934e0ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:7d4ebce8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#dfb989ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a348533",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#e2a52de4)",
+      "slots": [
+        {
+          "contentHash": "sha256:b409d685",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#e737694c)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c7bc269",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#ea8c6688)",
+      "slots": [
+        {
+          "contentHash": "sha256:d095de5b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#eb689ab7)",
+      "slots": [
+        {
+          "contentHash": "sha256:1961363c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#ed68348f)",
+      "slots": [
+        {
+          "contentHash": "sha256:62f437e2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#ef7da82d)",
+      "slots": [
+        {
+          "contentHash": "sha256:53a50ea2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#f6b3f759)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b96e239",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fund\",\"kill\",\"table\"],\"state\":{\"text\":\"Read the message and choose exactly one of: fund, table, kill.\\nExamp#fe15f5d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:87cc8933",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

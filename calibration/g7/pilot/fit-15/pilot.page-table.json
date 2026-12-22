@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#0067f0a3)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e0bb261",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#0f9a3563)",
+      "slots": [
+        {
+          "contentHash": "sha256:63cf908f",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#1a3b2aeb)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c8b4b8a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#21cfb162)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d1c0651",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#25da1910)",
+      "slots": [
+        {
+          "contentHash": "sha256:747840b4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#2e8f9a36)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f07a95b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#32e726a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:f48bd1fc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#371c090c)",
+      "slots": [
+        {
+          "contentHash": "sha256:5877fb75",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#39ab1c3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:10dffd4f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#417ff074)",
+      "slots": [
+        {
+          "contentHash": "sha256:3297a995",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#47966acd)",
+      "slots": [
+        {
+          "contentHash": "sha256:48ecc4ce",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#497ced7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff23497a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#4ca0bf17)",
+      "slots": [
+        {
+          "contentHash": "sha256:25d354de",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#4d2e7b5d)",
+      "slots": [
+        {
+          "contentHash": "sha256:701f80c8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#4e3f247a)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae9632d3",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#53691294)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0adbf6e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#59212e31)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0f1c6eb",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#5f2e3a5e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a1ece76",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#64d68111)",
+      "slots": [
+        {
+          "contentHash": "sha256:2afc87ad",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#65260adf)",
+      "slots": [
+        {
+          "contentHash": "sha256:431568fc",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#68207fb7)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c54c232",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#6b489fe9)",
+      "slots": [
+        {
+          "contentHash": "sha256:f50391f3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#6d1242cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:65ee9046",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#6d6e5fe3)",
+      "slots": [
+        {
+          "contentHash": "sha256:39e163f0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#6e84ed44)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c1bd573",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#76d61984)",
+      "slots": [
+        {
+          "contentHash": "sha256:0367b224",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#86170489)",
+      "slots": [
+        {
+          "contentHash": "sha256:6521a83e",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#8a6250f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:d441a0e1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#94259833)",
+      "slots": [
+        {
+          "contentHash": "sha256:f89e527d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#9bf9c06c)",
+      "slots": [
+        {
+          "contentHash": "sha256:689d64a9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#9efbc4f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:46e58eb5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#9f3936f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:28a67e3b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#a83032eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:d420f211",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#b043ab94)",
+      "slots": [
+        {
+          "contentHash": "sha256:1112f208",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#b13d8df1)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9e5a0fc",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#b3b15b32)",
+      "slots": [
+        {
+          "contentHash": "sha256:60a52ddc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#b43b9821)",
+      "slots": [
+        {
+          "contentHash": "sha256:454bf90a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#b9a20ee7)",
+      "slots": [
+        {
+          "contentHash": "sha256:7cb98a6f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#bdde30c0)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7d22811",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#bdfbf8e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:b92c76d5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#c55d2600)",
+      "slots": [
+        {
+          "contentHash": "sha256:a99b9272",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#c872a8c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:534a7f7c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#cd5401da)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ab39fd1",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#d21a71f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:255e6993",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#d48da8a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:71b1eb7f",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#d77fb5d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd5ac95b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#e19c315b)",
+      "slots": [
+        {
+          "contentHash": "sha256:4cb33af6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#e27218b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:f220b92e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#e4722f05)",
+      "slots": [
+        {
+          "contentHash": "sha256:8fc274d3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#e59c0446)",
+      "slots": [
+        {
+          "contentHash": "sha256:b765c0c2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#ead39011)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5440dcd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#eb695234)",
+      "slots": [
+        {
+          "contentHash": "sha256:10c02129",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#edb5eba2)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9da203d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#eee4de67)",
+      "slots": [
+        {
+          "contentHash": "sha256:10b6c217",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#f02143a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:3c7b2183",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#f2e2e75d)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb2865fb",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#f6785954)",
+      "slots": [
+        {
+          "contentHash": "sha256:22f7ea4e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#f78eef91)",
+      "slots": [
+        {
+          "contentHash": "sha256:dfebd298",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#fa0b20f6)",
+      "slots": [
+        {
+          "contentHash": "sha256:49da95b2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"file\",\"loan\",\"scan\"],\"state\":{\"text\":\"Read the message and choose exactly one of: file, loan, scan.\\nExample#ff422b56)",
+      "slots": [
+        {
+          "contentHash": "sha256:03800013",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
