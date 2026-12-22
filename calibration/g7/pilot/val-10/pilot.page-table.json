@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#00919efd)",
+      "slots": [
+        {
+          "contentHash": "sha256:77eb34c4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#0181fb27)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae699801",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#06d7ba23)",
+      "slots": [
+        {
+          "contentHash": "sha256:2cee505a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#08aad925)",
+      "slots": [
+        {
+          "contentHash": "sha256:5801f330",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#0c2a7726)",
+      "slots": [
+        {
+          "contentHash": "sha256:74143ef2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#14a43551)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f7987ca",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#1645420b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f35a114d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#16a189d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:79cc49c0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#173931d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:bca92906",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#1a7b80ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e36eebf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#1fc89228)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2dbb69a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#20c7517f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e97a151a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#20d3d3c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:91776673",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#229d1c96)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ee8912f",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#25038476)",
+      "slots": [
+        {
+          "contentHash": "sha256:5599302b",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#320b1c70)",
+      "slots": [
+        {
+          "contentHash": "sha256:c45941a8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#37a1800c)",
+      "slots": [
+        {
+          "contentHash": "sha256:febd7570",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#387b4740)",
+      "slots": [
+        {
+          "contentHash": "sha256:9221df56",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#39d78f7b)",
+      "slots": [
+        {
+          "contentHash": "sha256:052acfb3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#3a2d3e45)",
+      "slots": [
+        {
+          "contentHash": "sha256:a467c467",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#3e85409f)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f4f4ebc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#4b893c51)",
+      "slots": [
+        {
+          "contentHash": "sha256:326d2dcd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#4c775abd)",
+      "slots": [
+        {
+          "contentHash": "sha256:74df585e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#4dec93dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:26bcc4fb",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#4f4a46c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:49ddf977",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#58767c40)",
+      "slots": [
+        {
+          "contentHash": "sha256:aeb587c0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#5ae989e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f6d262b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#6effba8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:39cc0eea",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#7244f1e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:223e3a49",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#74bb2b02)",
+      "slots": [
+        {
+          "contentHash": "sha256:fbcf4bde",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#76a27863)",
+      "slots": [
+        {
+          "contentHash": "sha256:c780038b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#8377f460)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3fcb235",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#9197f3e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:712309c6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#93ad239b)",
+      "slots": [
+        {
+          "contentHash": "sha256:2730ea42",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#97ae5111)",
+      "slots": [
+        {
+          "contentHash": "sha256:c75383b1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#9d6b81c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:f66d23a8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#a3f57778)",
+      "slots": [
+        {
+          "contentHash": "sha256:ba5bcd62",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#a5e87bda)",
+      "slots": [
+        {
+          "contentHash": "sha256:1622afff",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#a94e8784)",
+      "slots": [
+        {
+          "contentHash": "sha256:92e6ee5c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#aa02cb8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:fefbecec",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#b29403da)",
+      "slots": [
+        {
+          "contentHash": "sha256:200a3f76",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#b644f86c)",
+      "slots": [
+        {
+          "contentHash": "sha256:03de010b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#b6d2734c)",
+      "slots": [
+        {
+          "contentHash": "sha256:339df258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#b7417e7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3a8f521c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#b88589a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9f69774",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#c1eefb0c)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a9f2170",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#c30be440)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4659d0b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#c489dea4)",
+      "slots": [
+        {
+          "contentHash": "sha256:e033353f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#c8ab6907)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4efb218",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#cff6a6ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e6bbabc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#d02e98f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:9aa0cfb9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#d240190b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ebf4ead8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#d756002f)",
+      "slots": [
+        {
+          "contentHash": "sha256:89d16f8e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#d9b2a639)",
+      "slots": [
+        {
+          "contentHash": "sha256:7527ad7e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#db809f66)",
+      "slots": [
+        {
+          "contentHash": "sha256:feea7c4f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#de4a7062)",
+      "slots": [
+        {
+          "contentHash": "sha256:6edff83c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#e480a7bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:9878c8d0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#fc683016)",
+      "slots": [
+        {
+          "contentHash": "sha256:d59e8ee9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#fc99c629)",
+      "slots": [
+        {
+          "contentHash": "sha256:b1b09a57",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"merge\",\"sell\",\"trim\"],\"state\":{\"text\":\"Read the message and choose exactly one of: trim, merge, sell.\\nExamp#fe110490)",
+      "slots": [
+        {
+          "contentHash": "sha256:edc437c6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
