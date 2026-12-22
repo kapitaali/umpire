@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#061b0da8)",
+      "slots": [
+        {
+          "contentHash": "sha256:df375853",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#06b4742f)",
+      "slots": [
+        {
+          "contentHash": "sha256:277b261e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#08e4117f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d29ca889",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#0b111844)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5ddafd8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#10691e8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:2fecbaa7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#1e5f1afc)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d205076",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#1ed96562)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e1f6b68",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#2019b0a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:f8d42742",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#29bddc65)",
+      "slots": [
+        {
+          "contentHash": "sha256:c04e07e4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#2d3cb3e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ebb956d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#2e519916)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d08c63a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#3387ba8f)",
+      "slots": [
+        {
+          "contentHash": "sha256:985918a4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#37a09dec)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8de7139",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#4150bc6c)",
+      "slots": [
+        {
+          "contentHash": "sha256:5dca5d49",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#448971f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:37e9c949",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#49fa45cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:793af01f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#4d00a976)",
+      "slots": [
+        {
+          "contentHash": "sha256:b12622df",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#4e7ee7df)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a7b33b8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#537efaf4)",
+      "slots": [
+        {
+          "contentHash": "sha256:47e8bbf1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#53fe21fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:24f1d05d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#5947df80)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6f2b249",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#5b2e6af3)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a03ee35",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#5f93ddd4)",
+      "slots": [
+        {
+          "contentHash": "sha256:2dfd71e3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#69427bf2)",
+      "slots": [
+        {
+          "contentHash": "sha256:5430802e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#6b4baf98)",
+      "slots": [
+        {
+          "contentHash": "sha256:729722e7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#71d3ebfb)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6a7ff53",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#7ac66b96)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8ba8281",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#7d93baa7)",
+      "slots": [
+        {
+          "contentHash": "sha256:18c0cb06",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#7ed03939)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae58a354",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#7f0a5dc5)",
+      "slots": [
+        {
+          "contentHash": "sha256:a8a5eba4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#80d45d30)",
+      "slots": [
+        {
+          "contentHash": "sha256:57cab5ea",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#819b733e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b5c74acd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#88030fbf)",
+      "slots": [
+        {
+          "contentHash": "sha256:f700c539",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#89037fe0)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b114e14",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#8c92029b)",
+      "slots": [
+        {
+          "contentHash": "sha256:651bca93",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#8cdadba5)",
+      "slots": [
+        {
+          "contentHash": "sha256:8890f000",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#94c9ed32)",
+      "slots": [
+        {
+          "contentHash": "sha256:fcb11347",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#952faf5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:34d03dcd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#971147ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:03c4a1af",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#9ed274a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:f834a2df",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#a3864b11)",
+      "slots": [
+        {
+          "contentHash": "sha256:b201e7d0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#b2d3bf88)",
+      "slots": [
+        {
+          "contentHash": "sha256:13ca3e89",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#b47da19e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f53d46e5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#b86857d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c3355c9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#b89c29e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:fadc92ee",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#b9125aec)",
+      "slots": [
+        {
+          "contentHash": "sha256:fdd9aa5e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#ba6f6e27)",
+      "slots": [
+        {
+          "contentHash": "sha256:012ab4be",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#bfb750f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e131eff",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#ca6aeb25)",
+      "slots": [
+        {
+          "contentHash": "sha256:71249b74",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#cc197f6b)",
+      "slots": [
+        {
+          "contentHash": "sha256:7d2a80ba",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#cd3a71d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3a38974",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#d976cc36)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e44802a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#def6ae19)",
+      "slots": [
+        {
+          "contentHash": "sha256:30ec3bb4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#ed879f74)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7b01bb4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#ef9797ec)",
+      "slots": [
+        {
+          "contentHash": "sha256:21f1f2e1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#f1eefbb9)",
+      "slots": [
+        {
+          "contentHash": "sha256:d74cd3b8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#f4d1462b)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf0e1d1e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#f51a82ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:07a21f3a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#f8c9b0dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:61ca60c8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"endorse\",\"revise\",\"veto\"],\"state\":{\"text\":\"Read the message and choose exactly one of: endorse, revise, veto#f9f42576)",
+      "slots": [
+        {
+          "contentHash": "sha256:e91af616",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

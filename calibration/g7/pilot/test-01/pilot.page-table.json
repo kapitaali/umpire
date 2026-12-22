@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#007961fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:86304e05",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#05037de1)",
+      "slots": [
+        {
+          "contentHash": "sha256:2926e1ab",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#0c10a402)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7df930c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#0f3a7664)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ed0ea0a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#125f4a54)",
+      "slots": [
+        {
+          "contentHash": "sha256:1813e26e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#164db34c)",
+      "slots": [
+        {
+          "contentHash": "sha256:918a2dc1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#1904c9f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b782f8f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#25872312)",
+      "slots": [
+        {
+          "contentHash": "sha256:f8abdbfd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#263bfd00)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f711c6a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#28bb41e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:f81f3fac",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#2b3b08b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:3227f04b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#2cda11c0)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1505b2a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#2dbdc361)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d071496",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#3ba71aa2)",
+      "slots": [
+        {
+          "contentHash": "sha256:908793b6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#3f82749f)",
+      "slots": [
+        {
+          "contentHash": "sha256:30bf570c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#404cb8ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:d33f33d2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#45f14867)",
+      "slots": [
+        {
+          "contentHash": "sha256:2bbcca10",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#49b98424)",
+      "slots": [
+        {
+          "contentHash": "sha256:94d7c5bc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#4b4cc80f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d25afada",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#4eb02efa)",
+      "slots": [
+        {
+          "contentHash": "sha256:19f69ac5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#4ef3561a)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a300302",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#530b064c)",
+      "slots": [
+        {
+          "contentHash": "sha256:da4742b1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#5888675f)",
+      "slots": [
+        {
+          "contentHash": "sha256:a256fb13",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#63045f6c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f6c6c8e7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#6e7ed688)",
+      "slots": [
+        {
+          "contentHash": "sha256:1976ecb4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#6f91f7c0)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4c609b0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#6fca4640)",
+      "slots": [
+        {
+          "contentHash": "sha256:80e6383a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#759b07c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:57f24098",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#76139c5f)",
+      "slots": [
+        {
+          "contentHash": "sha256:a955c86e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#787fc368)",
+      "slots": [
+        {
+          "contentHash": "sha256:85ad0e59",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#799528a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1ff1368",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#873462c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:43ef1ee2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#87c689ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f7ae232",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#8b8ad461)",
+      "slots": [
+        {
+          "contentHash": "sha256:3108f7af",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#8d4c215a)",
+      "slots": [
+        {
+          "contentHash": "sha256:0876abe1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#95d2ebbd)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e163d74",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#96f083f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:f39a6ad2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#9ea7d086)",
+      "slots": [
+        {
+          "contentHash": "sha256:4808cb37",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#a22f57cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:f53d08e5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#a531f49a)",
+      "slots": [
+        {
+          "contentHash": "sha256:361bfaf1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#ad16a455)",
+      "slots": [
+        {
+          "contentHash": "sha256:fde78ee2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#adc1cfa7)",
+      "slots": [
+        {
+          "contentHash": "sha256:758953e2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#b61777f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:0524e793",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#b8b7a3cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe0ae282",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#bd166e86)",
+      "slots": [
+        {
+          "contentHash": "sha256:36720e5c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#c5c0552f)",
+      "slots": [
+        {
+          "contentHash": "sha256:c251b787",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#d3d6b5ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:d720bdff",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#d7c4f849)",
+      "slots": [
+        {
+          "contentHash": "sha256:488f239d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#da2c625e)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd589aae",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#e20eecd2)",
+      "slots": [
+        {
+          "contentHash": "sha256:f86fdc29",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#e6e4ca3a)",
+      "slots": [
+        {
+          "contentHash": "sha256:d355d0f1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#ea4c13a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:355eeb73",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#eb69a31f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9178d9d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#f08a3d52)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9b11524",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#f383511a)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae64c424",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#f4e41f07)",
+      "slots": [
+        {
+          "contentHash": "sha256:1636bf4e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#f60a8875)",
+      "slots": [
+        {
+          "contentHash": "sha256:a48cca99",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#fa160384)",
+      "slots": [
+        {
+          "contentHash": "sha256:34da61f7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#fc9ef831)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f9b1243",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"forward\",\"hold\",\"return\"],\"state\":{\"text\":\"Read the message and choose exactly one of: forward, hold, return#fe268415)",
+      "slots": [
+        {
+          "contentHash": "sha256:993c240a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

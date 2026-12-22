@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#023f84db)",
+      "slots": [
+        {
+          "contentHash": "sha256:436bf67e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#036d6fcd)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b7a0b35",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#03ab9c25)",
+      "slots": [
+        {
+          "contentHash": "sha256:e57d5860",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#0594092f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3d002cd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#07fe8a5e)",
+      "slots": [
+        {
+          "contentHash": "sha256:6eae0484",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#0ca3562c)",
+      "slots": [
+        {
+          "contentHash": "sha256:17323606",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#0d1c9c9f)",
+      "slots": [
+        {
+          "contentHash": "sha256:9271094a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#10f3e121)",
+      "slots": [
+        {
+          "contentHash": "sha256:85c394ea",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#12d41640)",
+      "slots": [
+        {
+          "contentHash": "sha256:f71cbf32",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#164bbffd)",
+      "slots": [
+        {
+          "contentHash": "sha256:0aff632f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#18005495)",
+      "slots": [
+        {
+          "contentHash": "sha256:34ac1397",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#1b6d548e)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ff2ea86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#1fedbf58)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c298d8d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#25e9bd45)",
+      "slots": [
+        {
+          "contentHash": "sha256:03f5f65d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#28ae52ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:f48dab16",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#291f4013)",
+      "slots": [
+        {
+          "contentHash": "sha256:76936195",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#32373c76)",
+      "slots": [
+        {
+          "contentHash": "sha256:24cc7487",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#37d71110)",
+      "slots": [
+        {
+          "contentHash": "sha256:c696eb4b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#380dcb6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:0829e197",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#3c197c6c)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa23ab1a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#3f816d2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:58b3459d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#414d5e53)",
+      "slots": [
+        {
+          "contentHash": "sha256:5254770d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#41a286dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3a71c35",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#4358e961)",
+      "slots": [
+        {
+          "contentHash": "sha256:51abe95b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#4f107a87)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc202ab0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#56493e4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:442f0edb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#56c2373c)",
+      "slots": [
+        {
+          "contentHash": "sha256:e32e7110",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#5aff5e4c)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0842ad1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#602ee881)",
+      "slots": [
+        {
+          "contentHash": "sha256:8cebbcf1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#63859868)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e0781a9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#647f96b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:73607c83",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#6b645330)",
+      "slots": [
+        {
+          "contentHash": "sha256:cada366a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#6ce1cab7)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d6ef0d6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#6d1741a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ebbb752",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#747bcfa6)",
+      "slots": [
+        {
+          "contentHash": "sha256:c93d858c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#77d8b269)",
+      "slots": [
+        {
+          "contentHash": "sha256:2cb30f4c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#79ec9d8c)",
+      "slots": [
+        {
+          "contentHash": "sha256:2da22833",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#84f76ecf)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e605f49",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#8bce296c)",
+      "slots": [
+        {
+          "contentHash": "sha256:b787c98a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#8e3b0f13)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ef69918",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#913a34a3)",
+      "slots": [
+        {
+          "contentHash": "sha256:e890d795",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#9a091ed4)",
+      "slots": [
+        {
+          "contentHash": "sha256:cabac4e6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#9d4e786b)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a7a431a",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#9dd4274b)",
+      "slots": [
+        {
+          "contentHash": "sha256:07a45045",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#a0cd2198)",
+      "slots": [
+        {
+          "contentHash": "sha256:0d3a0f40",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#a687ddfc)",
+      "slots": [
+        {
+          "contentHash": "sha256:79706ea4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#a6d0ef54)",
+      "slots": [
+        {
+          "contentHash": "sha256:503d71d1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#ab4b1208)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5ff82e7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#ac181894)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e58cad2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#ac307784)",
+      "slots": [
+        {
+          "contentHash": "sha256:c00f95c1",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#b39c24ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:d50c3805",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#b525c612)",
+      "slots": [
+        {
+          "contentHash": "sha256:813853ac",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#b9459f8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3fcac37a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#c7e6e330)",
+      "slots": [
+        {
+          "contentHash": "sha256:44ed2bad",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#c9cd0b18)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f25762e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#d24c5ff5)",
+      "slots": [
+        {
+          "contentHash": "sha256:935e994c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#d2d76ef5)",
+      "slots": [
+        {
+          "contentHash": "sha256:48f8a69e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#d9ce80ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0ec9b5e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#fc5436ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:432bf9e4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"defer\",\"escalate\",\"resolve\"],\"state\":{\"text\":\"Read the message and choose exactly one of: escalate, resolve,#fdca3378)",
+      "slots": [
+        {
+          "contentHash": "sha256:e431aaee",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

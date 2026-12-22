@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#0411f06b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#050ecc9e)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca0f3ca5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#0606f965)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#06080632)",
+      "slots": [
+        {
+          "contentHash": "sha256:62af45ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#07f503dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:686d203d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#0c44181b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#13f555e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ad184db",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#16f3562a)",
+      "slots": [
+        {
+          "contentHash": "sha256:62af45ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#21efbbc3)",
+      "slots": [
+        {
+          "contentHash": "sha256:62af45ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#2f44800e)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#303fe2fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8eac40d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#3ee664f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:62a73295",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#3fd358b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:75ed05b6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#414bd919)",
+      "slots": [
+        {
+          "contentHash": "sha256:62af45ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#42287af8)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#43366ffe)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0430dbe",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#4573f356)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#48c84a6e)",
+      "slots": [
+        {
+          "contentHash": "sha256:62af45ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#4ed03a63)",
+      "slots": [
+        {
+          "contentHash": "sha256:62af45ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#51242f99)",
+      "slots": [
+        {
+          "contentHash": "sha256:758f6c31",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#54d6e5b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#54fc1018)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#597c3f81)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e3be98e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#5fa9bf6b)",
+      "slots": [
+        {
+          "contentHash": "sha256:86549943",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#60d76bc6)",
+      "slots": [
+        {
+          "contentHash": "sha256:a489a0f4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#63372b39)",
+      "slots": [
+        {
+          "contentHash": "sha256:62af45ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#6b4b2d22)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#6d0fc45f)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#6d2977a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:458e5554",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#704d84fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:62af45ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#7d8a4499)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#84f46d64)",
+      "slots": [
+        {
+          "contentHash": "sha256:10c2d746",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#85c4cbac)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b60d7e9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#864caeb7)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#89402945)",
+      "slots": [
+        {
+          "contentHash": "sha256:61a0da26",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#89653bf9)",
+      "slots": [
+        {
+          "contentHash": "sha256:62af45ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#8e0484a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:51dba3a6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#9e2b9567)",
+      "slots": [
+        {
+          "contentHash": "sha256:90fc0418",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#9fce7880)",
+      "slots": [
+        {
+          "contentHash": "sha256:62af45ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#a146ed71)",
+      "slots": [
+        {
+          "contentHash": "sha256:447306bb",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#a2bf1cb2)",
+      "slots": [
+        {
+          "contentHash": "sha256:62af45ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#a5e31e92)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#a6771f0c)",
+      "slots": [
+        {
+          "contentHash": "sha256:62af45ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#a67f4080)",
+      "slots": [
+        {
+          "contentHash": "sha256:755e7e0b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#a76c3ad9)",
+      "slots": [
+        {
+          "contentHash": "sha256:58910c74",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#a821423f)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf24d969",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#aae00001)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#b5ddd55d)",
+      "slots": [
+        {
+          "contentHash": "sha256:7d72e2ee",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#c64a8997)",
+      "slots": [
+        {
+          "contentHash": "sha256:62af45ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#c8783b79)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4b1a903",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#ca15ae7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:62af45ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#cb7efdfe)",
+      "slots": [
+        {
+          "contentHash": "sha256:f54ac0b0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#d2f1f538)",
+      "slots": [
+        {
+          "contentHash": "sha256:12c34a4e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#d5d3d2f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#d6041d16)",
+      "slots": [
+        {
+          "contentHash": "sha256:f8d5d6b4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#db66a6a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#dc6114e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#e205336b)",
+      "slots": [
+        {
+          "contentHash": "sha256:62af45ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#f1971245)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"keep\",\"move\",\"scrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: keep, move, scrap.\\nExamp#fa76af42)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b890691",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
