@@ -119,6 +119,44 @@ class TestAuthoring(unittest.TestCase):
             self.assertTrue(spec["population"])
             self.assertTrue(spec["known_limitations"])
 
+    def test_fresh_replacements_are_new_and_globally_disjoint(self):
+        replacements = authoring.build_replacements()
+        self.assertGreaterEqual(len(replacements), 7)
+        initial = authoring.build_all()
+        all_specs = initial + replacements
+        labels, texts, ids, indices = {}, {}, set(), set()
+        for spec in all_specs:
+            self.assertNotIn(spec["set_id"], ids)
+            ids.add(spec["set_id"])
+            self.assertNotIn(spec["set_index"], indices)
+            indices.add(spec["set_index"])
+            for lab in spec["labels"]:
+                self.assertNotIn(lab, labels,
+                                 f"{lab} in {labels.get(lab)} and {spec['set_id']}")
+                self.assertNotIn(lab, authoring.SUPPORT_LABELS)
+                labels[lab] = spec["set_id"]
+            for row in spec["rows"] + spec["pilot_rows"]:
+                n = _norm(row["text"])
+                self.assertNotIn(n, texts,
+                                 f"{spec['set_id']} {row['id']} collides with {texts.get(n)}")
+                texts[n] = f"{spec['set_id']} {row['id']}"
+        for spec in replacements:
+            self.assertTrue(spec["set_id"].startswith(("fit-", "val-", "test-")))
+            self.assertEqual(spec["independence"], "blind-single-author")
+            self.assertIs(spec["blind_to_artifact_output"], True)
+            self.assertTrue(spec["authored_by"])
+            self.assertTrue(spec["reviewed_by"])
+            self.assertTrue(spec["attested_on"])
+            self.assertTrue(spec["authored_on"])
+            self.assertEqual(len(spec["labels"]), 3)
+            self.assertEqual(len({x[0] for x in spec["labels"]}), 3)
+
+    def test_fresh_replacements_include_target_difficulty_profiles(self):
+        modes = {d["difficulty"] for d in authoring.REPLACEMENT_DOMAINS}
+        for needed in ("mixed4_sparse11", "mixed4_sparse10", "mixed4_mid5",
+                       "mixed3_hard", "mixed_hedged_dense"):
+            self.assertIn(needed, modes)
+
     def test_build_candidate_rejects_shared_initial_or_wrong_arity(self):
         base = dict(authoring.DOMAINS[0])
         bad_initial = dict(base, labels=["book", "buy", "cancel"],

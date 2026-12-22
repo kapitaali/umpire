@@ -90,6 +90,20 @@ DIFFICULTY = {
                      "mixed_all": False, "cue_slots": [2, 3]},
     "mixed_hedged_light": {"distractor_mod": 19, "weak_mod": 5, "mixed_mod": 997,
                            "mixed_all": False, "cue_slots": [2, 3]},
+    # Fresh replacement difficulty profiles (G7 pilot-cap amendment 2026-12-22).
+    # The initial pool's clear/moderate/hard templates landed at 98-100% on qwen3-1.7b;
+    # these profiles use sparse or dense conflict/hedge rows to target the missing F-only
+    # screen bands without touching any screened initial candidate.
+    "mixed4_sparse11": {"distractor_mod": 11, "weak_mod": 7, "mixed_mod": 11,
+                        "mixed_all": True},
+    "mixed4_sparse10": {"distractor_mod": 11, "weak_mod": 7, "mixed_mod": 10,
+                        "mixed_all": True},
+    "mixed4_mid5": {"distractor_mod": 11, "weak_mod": 7, "mixed_mod": 5,
+                    "mixed_all": True},
+    "mixed3_hard": {"distractor_mod": 11, "weak_mod": 7, "mixed_mod": 3,
+                    "mixed_all": True},
+    "mixed_hedged_dense": {"distractor_mod": 11, "weak_mod": 2, "mixed_mod": 997,
+                           "mixed_all": False, "cue_slots": [2, 3]},
 }
 DIFFICULTY_NOTES = {
     "easy": "clear single-register cues from guide slots 0-1 (fit-easy target)",
@@ -101,6 +115,11 @@ DIFFICULTY_NOTES = {
     "mixed_indirect": "mixed-regime candidate using indirect cue slots 2-3 with rare hedged fallbacks",
     "mixed_hedged": "mixed target: indirect cue slots 2-3 with frequent hedged fallbacks",
     "mixed_hedged_light": "mixed target: indirect cue slots 2-3 with lighter hedged fallbacks",
+    "mixed4_sparse11": "fresh replacement: sparse conflict rows (1 per label in pilot; F-easy/V-easy target)",
+    "mixed4_sparse10": "fresh replacement: sparse conflict rows (2 per label in pilot; F-easy/V-easy target)",
+    "mixed4_mid5": "fresh replacement: midpoint conflict density (4 per label in pilot; F-mid target)",
+    "mixed3_hard": "fresh replacement: dense conflict rows (7 per label in pilot; F-hard/mixed target)",
+    "mixed_hedged_dense": "fresh replacement: dense hedged/indirect cues (V-mixed target)",
 }
 
 
@@ -438,6 +457,89 @@ DOMAINS = [
       cues=MIXED_CUES["val-06"]),
 ]
 
+# Fresh replacement candidates (pilot-cap amendment 2026-12-22). These are authored only after
+# the initial screens left roster gaps; they use new ids, new globally-disjoint 3-label
+# vocabularies and new row texts, and never edit or re-pilot a screened candidate.
+REPLACEMENT_CUES = {
+    "val-08": {
+        "adopt": [
+            "should be accepted for release",
+            "needs to be approved as submitted",
+            "looks likely to be accepted",
+            "seems to have a fair case for moving ahead",
+            "might be ready to carry forward",
+            "could be accepted after another look",
+        ],
+        "rework": [
+            "should be sent back for changes",
+            "needs another editing pass",
+            "looks like it needs a rewrite",
+            "seems to need a second pass first",
+            "might need some rework before release",
+            "could be tightened in a few places",
+        ],
+        "shelve": [
+            "should be set aside for now",
+            "needs to be taken off the agenda",
+            "looks likely to be dropped",
+            "seems to have run out of steam",
+            "might be shelved for a later cycle",
+            "could be laid aside without a date",
+        ],
+    },
+}
+
+REPLACEMENT_DOMAINS = [
+    d("fit", "fit-10", "correspondence handling",
+      ["answer", "redirect", "shred"],
+      {"answer": "answered with a direct reply",
+       "redirect": "passed to the right team",
+       "shred": "destroyed as confidential waste"},
+      ["envelope", "postcard", "fax", "missive", "printout"],
+      ["shred", "redirect", "answer"], "mixed4_sparse11"),
+    d("fit", "fit-11", "floor maintenance",
+      ["mop", "sweep", "replace"],
+      {"mop": "cleaned with a wet mop",
+       "sweep": "cleared with a broom",
+       "replace": "fitted with a new panel"},
+      ["floor", "hallway", "tile", "landing", "corridor"],
+      ["replace", "sweep", "mop"], "mixed4_sparse10"),
+    d("fit", "fit-12", "library collection",
+      ["borrow", "catalog", "withdraw"],
+      {"borrow": "checked out to a member",
+       "catalog": "added to the shelf list",
+       "withdraw": "removed from the collection"},
+      ["volume", "journal", "manual", "atlas", "directory"],
+      ["withdraw", "catalog", "borrow"], "mixed4_mid5"),
+    d("fit", "fit-13", "garden bed care",
+      ["plant", "water", "mow"],
+      {"plant": "placed into the soil",
+       "water": "given a full soaking",
+       "mow": "cut down to a short height"},
+      ["bed", "lawn", "verge", "turf", "planter"],
+      ["mow", "water", "plant"], "mixed3_hard"),
+    d("fit", "fit-14", "food storage",
+      ["store", "reheat", "consume"],
+      {"store": "placed in the cold room",
+       "reheat": "warmed before serving",
+       "consume": "used for today's meal"},
+      ["soup", "stew", "meal", "portion", "dish"],
+      ["consume", "reheat", "store"], "mixed3_hard"),
+    d("validation", "val-07", "container pickup",
+      ["collect", "donate", "recycle"],
+      {"collect": "gathered from the depot",
+       "donate": "given to the charity bin",
+       "recycle": "sent to the sorting plant"},
+      ["bag", "bundle", "sack", "tote", "container"],
+      ["recycle", "donate", "collect"], "mixed4_sparse11"),
+    d("validation", "val-08", "proposal review",
+      ["adopt", "rework", "shelve"],
+      None,
+      ["briefing", "outline", "dossier", "deck", "submission"],
+      ["shelve", "rework", "adopt"], "mixed_hedged_dense",
+      cues=REPLACEMENT_CUES["val-08"]),
+]
+
 
 def _norm_text(text: str) -> str:
     n = re.sub(r"[^a-z0-9 ]+", " ", text.lower())
@@ -533,7 +635,10 @@ def build_candidate(domain: dict) -> dict:
     if len(rows) != 3 * corpus_per_label or len(pilot) != PILOT_ROWS:
         raise SystemExit(f"{domain['id']}: expected {3 * corpus_per_label} corpus + {PILOT_ROWS} pilot rows")
     difficulty_note = DIFFICULTY_NOTES[domain["difficulty"]]
-    index = [x["id"] for x in DOMAINS].index(domain["id"])
+    if "set_index" in domain:
+        index = domain["set_index"] - 300
+    else:
+        index = [x["id"] for x in DOMAINS].index(domain["id"])
     return {
         "set_id": domain["id"],
         "set_index": 300 + index,
@@ -567,11 +672,10 @@ def build_candidate(domain: dict) -> dict:
     }
 
 
-def build_all() -> list:
-    candidates = [build_candidate(domain) for domain in DOMAINS]
+def _validate_pool(specs: list, domains: list, *, initial: bool) -> None:
     labels, seen_text = {}, {}
     by_section = {}
-    for spec, domain in zip(candidates, DOMAINS):
+    for spec, domain in zip(specs, domains):
         by_section.setdefault(domain["section"], []).append(domain)
         for lab in spec["labels"]:
             if lab in labels:
@@ -588,43 +692,77 @@ def build_all() -> list:
                 raise SystemExit(f"normalized row collision between {seen_text[n]} and "
                                  f"{spec['set_id']} {row['id']}")
             seen_text[n] = f"{spec['set_id']} {row['id']}"
-    if len(by_section.get("test", [])) < 14:
-        raise SystemExit("G7 test candidate pool must have at least 14 candidates for 10 slots")
-    if len(by_section.get("fit", [])) < 9:
-        raise SystemExit("G7 fit candidate pool must have at least 9 candidates for 6 slots")
-    if len(by_section.get("validation", [])) < 6:
-        raise SystemExit("G7 validation candidate pool must have at least 6 candidates for 3 slots")
-    fit_modes = {d["difficulty"] for d in by_section.get("fit", [])}
-    for needed in ("easy", "clear", "moderate", "hard"):
-        if needed not in fit_modes:
-            raise SystemExit(f"G7 fit pool lacks a {needed!r} candidate")
-    val_modes = {d["difficulty"] for d in by_section.get("validation", [])}
-    if "clear" not in val_modes:
-        raise SystemExit("G7 validation pool needs at least one V-easy target (clear)")
-    if not any(m.startswith("mixed4") or m.startswith("mixed3") for m in val_modes):
-        raise SystemExit("G7 validation pool needs at least one V-confident-mid target")
-    if not any(m.startswith("mixed_hedged") or m == "mixed_indirect" for m in val_modes):
-        raise SystemExit("G7 validation pool needs at least one V-mixed target")
+    if initial:
+        if len(by_section.get("test", [])) < 14:
+            raise SystemExit("G7 test candidate pool must have at least 14 candidates for 10 slots")
+        if len(by_section.get("fit", [])) < 9:
+            raise SystemExit("G7 fit candidate pool must have at least 9 candidates for 6 slots")
+        if len(by_section.get("validation", [])) < 6:
+            raise SystemExit("G7 validation candidate pool needs at least 6 candidates for 3 slots")
+        fit_modes = {d["difficulty"] for d in by_section.get("fit", [])}
+        for needed in ("easy", "clear", "moderate", "hard"):
+            if needed not in fit_modes:
+                raise SystemExit(f"G7 fit pool lacks a {needed!r} candidate")
+        val_modes = {d["difficulty"] for d in by_section.get("validation", [])}
+        if "clear" not in val_modes:
+            raise SystemExit("G7 validation pool needs at least one V-easy target (clear)")
+        if not any(m.startswith("mixed4") or m.startswith("mixed3") for m in val_modes):
+            raise SystemExit("G7 validation pool needs at least one V-confident-mid target")
+        if not any(m.startswith("mixed_hedged") or m == "mixed_indirect" for m in val_modes):
+            raise SystemExit("G7 validation pool needs at least one V-mixed target")
+
+
+def build_all() -> list:
+    candidates = [build_candidate(domain) for domain in DOMAINS]
+    _validate_pool(candidates, DOMAINS, initial=True)
+    return candidates
+
+
+def build_replacements() -> list:
+    """Fresh replacement candidates, globally disjoint from the initial pool and each other."""
+    fresh_domains = []
+    for i, domain in enumerate(REPLACEMENT_DOMAINS):
+        enriched = dict(domain, set_index=400 + i)
+        fresh_domains.append(enriched)
+    candidates = [build_candidate(domain) for domain in fresh_domains]
+    initial = build_all()
+    for spec in initial + candidates:
+        for lab in spec["labels"]:
+            if lab in SUPPORT_LABELS:
+                raise SystemExit(f"label {lab!r} collides with the support corpus vocabulary")
+    all_specs = initial + candidates
+    all_domains = list(DOMAINS) + fresh_domains
+    _validate_pool(all_specs, all_domains, initial=False)
     return candidates
 
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="G7 candidate authoring generator (RATIFIED)")
     ap.add_argument("--check", action="store_true", help="verify only, write nothing")
+    ap.add_argument("--replacements", action="store_true",
+                    help="write/verify fresh replacement candidates instead of the initial pool")
     args = ap.parse_args(argv)
-    candidates = build_all()
+    if args.replacements:
+        candidates = build_replacements()
+        domains = [dict(domain, set_index=400 + i)
+                   for i, domain in enumerate(REPLACEMENT_DOMAINS)]
+        label = "replacements"
+    else:
+        candidates = build_all()
+        domains = list(DOMAINS)
+        label = "initial"
     if args.check:
-        print(f"g7-authoring: OK -- {len(candidates)} candidates, "
+        print(f"g7-authoring: OK -- {len(candidates)} {label} candidates, "
               f"{sum(len(c['rows']) for c in candidates)} corpus rows + "
               f"{sum(len(c['pilot_rows']) for c in candidates)} pilot rows")
         return 0
-    for spec, domain in zip(candidates, DOMAINS):
+    for spec, domain in zip(candidates, domains):
         out_dir = G7 / domain["section"] / spec["set_id"]
         out_dir.mkdir(parents=True, exist_ok=True)
         out = out_dir / "authoring.json"
         out.write_text(json.dumps(spec, indent=2, sort_keys=True) + "\n", encoding="utf-8")
         print(f"wrote {out.relative_to(ROOT)}")
-    print(f"candidates: {len(candidates)} | corpus rows: "
+    print(f"{label} candidates: {len(candidates)} | corpus rows: "
           f"{sum(len(c['rows']) for c in candidates)} | pilot rows: "
           f"{sum(len(c['pilot_rows']) for c in candidates)}")
     return 0
