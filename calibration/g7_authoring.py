@@ -1,0 +1,634 @@
+#!/usr/bin/env python3
+"""G7 candidate authoring -- deterministic synthetic rows for the RATIFIED G7 card.
+
+This is the authoring generator behind ``calibration/g7/<section>/<candidate>/authoring.json``.
+It writes only text and gold labels; it never calls a model and never reads any artifact output
+on these rows. The single-author, agent-assisted ceiling is declared in every candidate's
+``independence`` / ``known_limitations`` fields.
+
+G7-specific rules implemented here (design/W9-G7-PREREG.md, RATIFIED 2026-12-22):
+  * each candidate has exactly 60 dedicated pilot rows, disjoint from its corpus rows;
+  * test sets have 864 corpus rows (288 fit + 576 held-out at 1:2), fit/validation sets 432;
+  * 3-label vocabularies, globally disjoint across all G7 candidates and from the support
+    corpus labels {billing, other, sales, technical};
+  * Q1 Option A: every candidate vocabulary has pairwise-distinct first-character initials;
+  * rows are normalised-unique across the whole candidate pool (the builder re-checks);
+  * difficulty regimes are varied so the F-only pilot can fill the six fit strata
+    (2 fit-easy, 2 fit-mid, 2 fit-hard/mixed) and the three validation regimes
+    (V-easy, V-confident-mid, V-mixed);
+  * initial pool: 14 test + 9 fit + 6 validation = 29 candidates; fresh replacements are
+    authored separately if a stratum is short, never edited and re-piloted.
+
+USAGE:
+    python3 calibration/g7_authoring.py            # write the candidate pool
+    python3 calibration/g7_authoring.py --check    # verify only, write nothing
+"""
+
+import argparse
+import json
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+G7 = ROOT / "calibration" / "g7"
+SUPPORT_LABELS = {"billing", "other", "sales", "technical"}
+PILOT_PER_LABEL = 20
+PILOT_ROWS = 60
+CORPUS_PER_LABEL = {"fit": 144, "validation": 144, "test": 288}
+ROOT_SEED = 20261222
+
+MODIFIERS = ["new", "current", "small", "urgent", "old", "pending",
+            "late", "draft", "weekly", "recent", "open", "final"]
+PATTERNS = [
+    "{subject} {cue}",
+    "Note: {subject} {cue}",
+    "Hello team, {subject} {cue}",
+    "Flagging that {subject} {cue}",
+    "Update: {subject} {cue}",
+    "Please note - {subject} {cue}",
+    "I believe {subject} {cue}",
+    "It appears {subject} {cue}",
+    "Quick note: {subject} {cue}",
+    "For review: {subject} {cue}",
+    "Just so you know, {subject} {cue}",
+    "Sharing that {subject} {cue}",
+]
+DISTRACTORS = [
+    "this came up during the morning review",
+    "the ticket is still sitting in the queue",
+    "the sender mentioned it on the call",
+    "we covered it in the weekly sync",
+    "the requester followed up earlier",
+    "it was raised at the planning meeting",
+    "the team is waiting on an answer",
+    "this is the only open item for today",
+    "the details were shared in the thread",
+    "someone asked about it again yesterday",
+    "it is listed on the current board",
+    "the owner has not replied yet",
+]
+CUES = [
+    "should be {p}",
+    "needs to be {p}",
+    "is set to be {p}",
+    "must be {p}",
+    "might need to be {p}",
+    "could be {p}",
+]
+DIFFICULTY = {
+    "easy": {"distractor_mod": 23, "weak_mod": 29, "mixed_mod": 997,
+             "mixed_all": False, "cue_slots": [0, 1]},
+    "clear": {"distractor_mod": 19, "weak_mod": 17, "mixed_mod": 23, "mixed_all": False},
+    "moderate": {"distractor_mod": 13, "weak_mod": 11, "mixed_mod": 13, "mixed_all": False},
+    "hard": {"distractor_mod": 7, "weak_mod": 7, "mixed_mod": 7, "mixed_all": False},
+    "mixed4": {"distractor_mod": 11, "weak_mod": 7, "mixed_mod": 4, "mixed_all": True},
+    "mixed3": {"distractor_mod": 11, "weak_mod": 7, "mixed_mod": 3, "mixed_all": True},
+    "mixed_indirect": {"distractor_mod": 19, "weak_mod": 17, "mixed_mod": 997,
+                       "mixed_all": False, "cue_slots": [2, 3]},
+    "mixed_hedged": {"distractor_mod": 19, "weak_mod": 3, "mixed_mod": 997,
+                     "mixed_all": False, "cue_slots": [2, 3]},
+    "mixed_hedged_light": {"distractor_mod": 19, "weak_mod": 5, "mixed_mod": 997,
+                           "mixed_all": False, "cue_slots": [2, 3]},
+}
+DIFFICULTY_NOTES = {
+    "easy": "clear single-register cues from guide slots 0-1 (fit-easy target)",
+    "clear": "clear cues with occasional neutral context and hedged variants",
+    "moderate": "moderate regime with neutral context, hedged cues and some mixed rows",
+    "hard": "harder regime with frequent neutral context, hedged cues and higher-priority mixed rows",
+    "mixed4": "mixed regime with conflicting cues on a quarter of rows (V-confident-mid target)",
+    "mixed3": "mixed regime with conflicting cues on a third of rows (V-confident-mid target)",
+    "mixed_indirect": "mixed-regime candidate using indirect cue slots 2-3 with rare hedged fallbacks",
+    "mixed_hedged": "mixed target: indirect cue slots 2-3 with frequent hedged fallbacks",
+    "mixed_hedged_light": "mixed target: indirect cue slots 2-3 with lighter hedged fallbacks",
+}
+
+
+def _gen_cues(actions: dict) -> dict:
+    return {lab: [tpl.format(p=phrase) for tpl in CUES] for lab, phrase in actions.items()}
+
+
+def d(section, sid, topic, labels, actions, objects, priority, difficulty, cues=None):
+    return {
+        "section": section,
+        "id": sid,
+        "topic": topic,
+        "labels": labels,
+        "cues": cues if cues is not None else _gen_cues(actions),
+        "objects": objects,
+        "priority": priority,
+        "difficulty": difficulty,
+    }
+
+
+# Explicit ambiguous cues for the mixed-target validation/fit candidates. Cue slots 0-1 are
+# the guide examples; slots 2-3 indirect; slots 4-5 hedged (weak_mod selects 4-5).
+MIXED_CUES = {
+    "fit-09": {
+        "feature": [
+            "should be promoted to the front page",
+            "needs to be highlighted for readers",
+            "looks ready to lead the issue",
+            "seems strong enough to showcase",
+            "might be worth featuring prominently",
+            "could be given the top slot",
+        ],
+        "polish": [
+            "should get a final language pass",
+            "needs light editing before publication",
+            "looks close but could use cleanup",
+            "seems fine after a quick rewrite",
+            "might need a small polish first",
+            "could use a tidy-up before it runs",
+        ],
+        "retire": [
+            "should be removed from the list",
+            "needs to be taken out of circulation",
+            "looks past its useful life",
+            "seems ready to be retired",
+            "might be time to drop it",
+            "could be set aside for good",
+        ],
+    },
+    "val-03": {
+        "endorse": [
+            "should be accepted as written",
+            "needs to be signed off without changes",
+            "looks like it could go ahead as it stands",
+            "seems to have enough support to stand as is",
+            "might be fine to leave as it is",
+            "could perhaps stay unchanged",
+        ],
+        "revise": [
+            "should be sent back for a rewrite",
+            "needs another pass before it is final",
+            "looks like some parts need reworking",
+            "seems to have a few points to adjust",
+            "might need a small edit first",
+            "could be changed in a couple of places",
+        ],
+        "veto": [
+            "should be turned down outright",
+            "needs to be stopped before it goes further",
+            "looks like it should not proceed at all",
+            "seems to have no path to approval",
+            "might need to be rejected entirely",
+            "could be dropped without further review",
+        ],
+    },
+    "val-06": {
+        "broadcast": [
+            "should go out to the full audience",
+            "needs to be released to everyone",
+            "looks ready to share widely",
+            "seems fine to send to all readers",
+            "might be ready to go public",
+            "could be circulated to the whole list",
+        ],
+        "amend": [
+            "should be reworked before release",
+            "needs corrections in a few places",
+            "looks like it needs another edit",
+            "seems to have passages to fix first",
+            "might need some changes before it goes out",
+            "could use a quick revision",
+        ],
+        "trash": [
+            "should be thrown away entirely",
+            "needs to be discarded without publishing",
+            "looks like it is not worth keeping",
+            "seems better to abandon the draft",
+            "might need to be deleted for good",
+            "could be scrapped without notice",
+        ],
+    },
+}
+
+DOMAINS = [
+    # --- test candidates (14 for 10 slots) ---------------------------------------------------
+    d("test", "test-01", "shipment routing",
+      ["forward", "hold", "return"],
+      {"forward": "sent onward to the next hub",
+       "hold": "kept at the depot for now",
+       "return": "sent back to the original sender"},
+      ["parcel", "shipment", "carton", "package", "consignment"],
+      ["return", "hold", "forward"], "moderate"),
+
+    d("test", "test-02", "ticket triage",
+      ["escalate", "resolve", "defer"],
+      {"escalate": "passed to the senior queue",
+       "resolve": "closed with a direct answer",
+       "defer": "left open for a later shift"},
+      ["ticket", "issue", "request", "case", "report"],
+      ["escalate", "resolve", "defer"], "clear"),
+
+    d("test", "test-03", "expense review",
+      ["approve", "query", "reject"],
+      {"approve": "cleared for reimbursement",
+       "query": "sent back with a question",
+       "reject": "turned down as ineligible"},
+      ["invoice", "receipt", "claim", "expense", "voucher"],
+      ["reject", "query", "approve"], "moderate"),
+
+    d("test", "test-04", "document action",
+      ["publish", "edit", "archive"],
+      {"publish": "released to the public channel",
+       "edit": "returned for a wording pass",
+       "archive": "moved to the closed store"},
+      ["document", "memo", "notice", "file", "brief"],
+      ["archive", "edit", "publish"], "hard"),
+
+    d("test", "test-05", "access request",
+      ["grant", "revoke", "audit"],
+      {"grant": "approved with the requested scope",
+       "revoke": "removed from the active directory",
+       "audit": "queued for a security check"},
+      ["account", "login", "badge", "credential", "session"],
+      ["revoke", "audit", "grant"], "clear"),
+
+    d("test", "test-06", "inventory move",
+      ["restock", "transfer", "discard"],
+      {"restock": "returned to the active shelf",
+       "transfer": "moved to another warehouse",
+       "discard": "written off as damaged"},
+      ["stock", "item", "crate", "pallet", "bin"],
+      ["discard", "transfer", "restock"], "moderate"),
+
+    d("test", "test-07", "meeting decision",
+      ["confirm", "reschedule", "decline"],
+      {"confirm": "kept on the original calendar",
+       "reschedule": "moved to a later date",
+       "decline": "cancelled from the invite list"},
+      ["meeting", "invite", "agenda", "calendar", "call"],
+      ["decline", "reschedule", "confirm"], "hard"),
+
+    d("test", "test-08", "contract step",
+      ["sign", "negotiate", "terminate"],
+      {"sign": "approved for signature",
+       "negotiate": "opened for further terms",
+       "terminate": "ended before the effective date"},
+      ["contract", "agreement", "clause", "proposal", "deal"],
+      ["terminate", "negotiate", "sign"], "clear"),
+
+    d("test", "test-09", "loan request",
+      ["lend", "reserve", "deny"],
+      {"lend": "released as an approved advance",
+       "reserve": "held for a future draw",
+       "deny": "refused for insufficient cover"},
+      ["loan", "advance", "credit", "installment", "bond"],
+      ["deny", "reserve", "lend"], "moderate"),
+
+    d("test", "test-10", "maintenance job",
+      ["fix", "swap", "ignore"],
+      {"fix": "repaired on site today",
+       "swap": "replaced with a spare unit",
+       "ignore": "logged without further action"},
+      ["machine", "motor", "valve", "pump", "compressor"],
+      ["ignore", "swap", "fix"], "hard"),
+
+    d("test", "test-11", "moderation post",
+      ["allow", "flag", "remove"],
+      {"allow": "left visible to readers",
+       "flag": "marked for moderator review",
+       "remove": "taken down from the feed"},
+      ["post", "thread", "comment", "reply", "message"],
+      ["remove", "flag", "allow"], "moderate"),
+
+    d("test", "test-12", "delivery slot",
+      ["dispatch", "pause", "cancel"],
+      {"dispatch": "sent out on the current route",
+       "pause": "held until the next window",
+       "cancel": "dropped from today's schedule"},
+      ["van", "driver", "courier", "shift", "run"],
+      ["cancel", "pause", "dispatch"], "clear"),
+
+    d("test", "test-13", "application screen",
+      ["shortlist", "waitlist", "dismiss"],
+      {"shortlist": "advanced to the interview stage",
+       "waitlist": "kept in reserve for later",
+       "dismiss": "closed without progression"},
+      ["candidate", "application", "profile", "submission", "portfolio"],
+      ["dismiss", "waitlist", "shortlist"], "hard"),
+
+    d("test", "test-14", "data request",
+      ["export", "anonymize", "refuse"],
+      {"export": "copied to the requester's folder",
+       "anonymize": "stripped of identifying fields",
+       "refuse": "declined under the access policy"},
+      ["dataset", "table", "record", "feed", "dump"],
+      ["refuse", "anonymize", "export"], "moderate"),
+
+    # --- fit candidates (9 for 6 slots: 3 per stratum) -------------------------------------
+    d("fit", "fit-01", "membership tier",
+      ["upgrade", "renew", "downgrade"],
+      {"upgrade": "moved to a higher tier",
+       "renew": "extended for another term",
+       "downgrade": "moved to a lower tier"},
+      ["membership", "plan", "subscription", "tier", "pass"],
+      ["downgrade", "renew", "upgrade"], "clear"),
+
+    d("fit", "fit-02", "service window",
+      ["schedule", "extend", "close"],
+      {"schedule": "placed in the next free window",
+       "extend": "stretched by another hour",
+       "close": "ended at the current cutoff"},
+      ["appointment", "booking", "visit", "timeslot", "reservation"],
+      ["close", "extend", "schedule"], "easy"),
+
+    d("fit", "fit-03", "warranty claim",
+      ["honor", "inspect", "void"],
+      {"honor": "accepted for repair or replacement",
+       "inspect": "sent to a technician first",
+       "void": "declined as out of coverage"},
+      ["warranty", "device", "appliance", "gadget", "unit"],
+      ["void", "inspect", "honor"], "clear"),
+
+    d("fit", "fit-04", "newsletter action",
+      ["send", "draft", "omit"],
+      {"send": "queued for the morning mailing",
+       "draft": "saved for an editor to finish",
+       "omit": "left out of this issue"},
+      ["bulletin", "update", "digest", "circular", "note"],
+      ["omit", "draft", "send"], "moderate"),
+
+    d("fit", "fit-05", "invoice routing",
+      ["pay", "dispute", "withhold"],
+      {"pay": "settled in the next run",
+       "dispute": "challenged with the vendor",
+       "withhold": "frozen until the review ends"},
+      ["bill", "statement", "balance", "ledger", "fee"],
+      ["withhold", "dispute", "pay"], "moderate"),
+
+    d("fit", "fit-06", "project task",
+      ["start", "halt", "finish"],
+      {"start": "moved into active work",
+       "halt": "paused pending a decision",
+       "finish": "marked complete for this sprint"},
+      ["task", "assignment", "milestone", "deliverable", "action"],
+      ["halt", "finish", "start"], "moderate"),
+
+    d("fit", "fit-07", "account alert",
+      ["notify", "mute", "expire"],
+      {"notify": "sent to the on-call contact",
+       "mute": "silenced for the next hour",
+       "expire": "cleared after the timeout"},
+      ["alert", "warning", "ping", "signal", "event"],
+      ["expire", "mute", "notify"], "hard"),
+
+    d("fit", "fit-08", "supplier offer",
+      ["accept", "counter", "drop"],
+      {"accept": "confirmed at the stated price",
+       "counter": "answered with a lower figure",
+       "drop": "set aside without a reply"},
+      ["quote", "bid", "tender", "estimate", "offer"],
+      ["drop", "counter", "accept"], "hard"),
+
+    d("fit", "fit-09", "content review",
+      ["feature", "polish", "retire"],
+      None,
+      ["article", "essay", "chapter", "manuscript", "paper"],
+      ["retire", "polish", "feature"], "mixed_hedged_light",
+      cues=MIXED_CUES["fit-09"]),
+
+    # --- validation candidates (6 for 3 slots: 2 per regime) -------------------------------
+    d("validation", "val-01", "fee treatment",
+      ["charge", "waive", "refund"],
+      {"charge": "billed at the standard rate",
+       "waive": "removed from the invoice",
+       "refund": "paid back to the customer"},
+      ["surcharge", "penalty", "tariff", "levy", "assessment"],
+      ["refund", "waive", "charge"], "clear"),
+
+    d("validation", "val-02", "schedule change",
+      ["keep", "move", "scrap"],
+      {"keep": "left on the agreed date",
+       "move": "shifted to a new time",
+       "scrap": "dropped from the plan"},
+      ["date", "timing", "window", "period", "deadline"],
+      ["scrap", "move", "keep"], "mixed4"),
+
+    d("validation", "val-03", "quote response",
+      ["endorse", "revise", "veto"],
+      None,
+      ["quotation", "pitch", "budget", "figure", "price"],
+      ["veto", "revise", "endorse"], "mixed_hedged",
+      cues=MIXED_CUES["val-03"]),
+
+    d("validation", "val-04", "seat request",
+      ["book", "slot", "release"],
+      {"book": "reserved under the requester's name",
+       "slot": "assigned to a specific time",
+       "release": "given back to the pool"},
+      ["seat", "chair", "spot", "place", "position"],
+      ["release", "slot", "book"], "clear"),
+
+    d("validation", "val-05", "alert handling",
+      ["acknowledge", "snooze", "delete"],
+      {"acknowledge": "marked as seen by the operator",
+       "snooze": "postponed for fifteen minutes",
+       "delete": "erased from the inbox"},
+      ["notification", "alarm", "siren", "buzz", "nudge"],
+      ["delete", "snooze", "acknowledge"], "mixed3"),
+
+    d("validation", "val-06", "draft decision",
+      ["broadcast", "amend", "trash"],
+      None,
+      ["text", "paragraph", "copy", "section", "passage"],
+      ["trash", "amend", "broadcast"], "mixed_hedged_light",
+      cues=MIXED_CUES["val-06"]),
+]
+
+
+def _norm_text(text: str) -> str:
+    n = re.sub(r"[^a-z0-9 ]+", " ", text.lower())
+    n = re.sub(r"\s+", " ", n).strip()
+    return re.sub(r"\s*case \d+\s*$", "", n).strip()
+
+
+def _subjects(domain: dict) -> list:
+    out = [f"the {mod} {obj}" for mod in MODIFIERS for obj in domain["objects"]]
+    if len(out) != len(MODIFIERS) * len(domain["objects"]) or len(set(out)) != len(out):
+        raise SystemExit(f"{domain['id']}: subject phrases are not distinct")
+    return out
+
+
+def _texts(domain: dict) -> dict:
+    """Return {label: [corpus_per_label + pilot_per_label distinct row texts]}."""
+    labels = domain["labels"]
+    priority = domain["priority"]
+    cues = domain["cues"]
+    subjects = _subjects(domain)
+    cfg = DIFFICULTY[domain["difficulty"]]
+    corpus_per_label = CORPUS_PER_LABEL[domain["section"]]
+    total = corpus_per_label + PILOT_PER_LABEL
+    out = {lab: [] for lab in labels}
+    for lab in labels:
+        rank = priority.index(lab)
+        for i in range(total):
+            subject = subjects[i % len(subjects)]
+            obj = domain["objects"][i % len(domain["objects"])]
+            pattern = PATTERNS[(i // len(subjects)) % len(PATTERNS)]
+            if i % cfg["weak_mod"] == 0:
+                cue = cues[lab][4 + (i % 2)]
+            elif "cue_slots" in cfg:
+                slots = cfg["cue_slots"]
+                cue = cues[lab][slots[(i // len(subjects) + i) % len(slots)]]
+            else:
+                cue = cues[lab][(i // len(subjects) + i) % 4]
+            text = pattern.format(subject=subject, cue=cue)
+            mixed = (i % cfg["mixed_mod"] == 0) and (cfg["mixed_all"] or rank < 2)
+            if mixed:
+                if cfg["mixed_all"]:
+                    others = [x for x in priority if x != lab]
+                    secondary = others[(i // cfg["mixed_mod"]) % len(others)]
+                elif rank == 1:
+                    secondary = priority[rank + 1]
+                else:
+                    secondary = priority[1 + (i // len(subjects)) % 2]
+                secondary_cue = cues[secondary][(i + 1) % 4]
+                joiner = ", although the same {obj} also " if cfg["mixed_all"] else ", but the same {obj} "
+                text += joiner.format(obj=obj) + secondary_cue
+            if i % cfg["distractor_mod"] == 0:
+                text += ", and " + DISTRACTORS[(i // 2) % len(DISTRACTORS)]
+            text = text[0].upper() + text[1:]
+            out[lab].append(text + ".")
+    return out
+
+
+def _guide_examples(domain: dict) -> list:
+    """Two examples per label: a clear one, plus a mixed one for the higher-priority labels."""
+    labels = domain["labels"]
+    priority = domain["priority"]
+    cues = domain["cues"]
+    obj = domain["objects"][0]
+    examples = []
+    for lab in labels:
+        examples.append({"text": f"The {obj} {cues[lab][0]}.", "label": lab})
+        rank = priority.index(lab)
+        if rank < 2:
+            secondary = priority[rank + 1]
+            examples.append({
+                "text": f"The {obj} {cues[lab][1]}, but the same {obj} {cues[secondary][0]}.",
+                "label": lab,
+            })
+        else:
+            examples.append({"text": f"The {obj} {cues[lab][1]}.", "label": lab})
+    return examples
+
+
+def build_candidate(domain: dict) -> dict:
+    labels = domain["labels"]
+    if len(labels) != 3 or len(set(labels)) != 3:
+        raise SystemExit(f"{domain['id']}: G7 requires exactly 3 distinct labels")
+    if len({lab[0] for lab in labels}) != 3:
+        raise SystemExit(f"{domain['id']}: Q1 Option A requires pairwise-distinct first characters")
+    texts = _texts(domain)
+    corpus_per_label = CORPUS_PER_LABEL[domain["section"]]
+    rows, pilot = [], []
+    for lab in labels:
+        for i, text in enumerate(texts[lab][:corpus_per_label], start=1):
+            rows.append({"id": f"{lab}-r{i:03d}", "text": text, "gold": lab})
+        for i, text in enumerate(texts[lab][corpus_per_label:corpus_per_label + PILOT_PER_LABEL], start=1):
+            pilot.append({"id": f"{lab}-p{i:03d}", "text": text, "gold": lab})
+    if len(rows) != 3 * corpus_per_label or len(pilot) != PILOT_ROWS:
+        raise SystemExit(f"{domain['id']}: expected {3 * corpus_per_label} corpus + {PILOT_ROWS} pilot rows")
+    difficulty_note = DIFFICULTY_NOTES[domain["difficulty"]]
+    index = [x["id"] for x in DOMAINS].index(domain["id"])
+    return {
+        "set_id": domain["id"],
+        "set_index": 300 + index,
+        "labels": labels,
+        "rows": rows,
+        "pilot_rows": pilot,
+        "guide_examples": _guide_examples(domain),
+        "policy_text": ("Gold is the action the sender most directly requests. Priority when signals "
+                        "overlap: " + " > ".join(domain["priority"]) + ". Neutral context clauses "
+                        "do not change the gold label."),
+        "population": f"synthetic {domain['topic']} text (G7 candidate {domain['id']})",
+        "population_note": (f"synthetic {domain['topic']} text (G7 candidate {domain['id']}); "
+                            f"{difficulty_note}; agent-assisted authored under owner ratification; "
+                            "single-author ceiling declared"),
+        "known_limitations": [
+            "synthetic template-generated text; not a sample of any real deployment population",
+            "three-label vocabulary, uniform arity, Q1 pairwise-distinct first-character initials",
+            "single-author, agent-assisted authoring; A4 provenance is visible, not verified",
+            "English-only, ASCII rows",
+            f"candidate may be screened out before the freeze ({domain['difficulty']} regime)",
+        ],
+        "independence": "blind-single-author",
+        "blind_to_artifact_output": True,
+        "authored_by": "kapitaali <teppo@kapitaali.com>",
+        "reviewed_by": "none (no second reviewer; blind-single-author)",
+        "attested_on": "2026-12-22",
+        "authored_on": "2026-12-22",
+        "_note": ("Agent-assisted authored rows under the ratified G7 card; synthetic single-author "
+                  "ceiling declared. Generated by calibration/g7_authoring.py; no model output "
+                  "was consulted for these rows."),
+    }
+
+
+def build_all() -> list:
+    candidates = [build_candidate(domain) for domain in DOMAINS]
+    labels, seen_text = {}, {}
+    by_section = {}
+    for spec, domain in zip(candidates, DOMAINS):
+        by_section.setdefault(domain["section"], []).append(domain)
+        for lab in spec["labels"]:
+            if lab in labels:
+                raise SystemExit(f"label {lab!r} appears in {labels[lab]} and {spec['set_id']}")
+            if lab in SUPPORT_LABELS:
+                raise SystemExit(f"label {lab!r} collides with the support corpus vocabulary")
+            labels[lab] = spec["set_id"]
+        for row in spec["rows"] + spec["pilot_rows"]:
+            text = row["text"]
+            if not text.isascii() or "\n" in text or "\r" in text:
+                raise SystemExit(f"{spec['set_id']}: non-ASCII or multiline row")
+            n = _norm_text(text)
+            if n in seen_text:
+                raise SystemExit(f"normalized row collision between {seen_text[n]} and "
+                                 f"{spec['set_id']} {row['id']}")
+            seen_text[n] = f"{spec['set_id']} {row['id']}"
+    if len(by_section.get("test", [])) < 14:
+        raise SystemExit("G7 test candidate pool must have at least 14 candidates for 10 slots")
+    if len(by_section.get("fit", [])) < 9:
+        raise SystemExit("G7 fit candidate pool must have at least 9 candidates for 6 slots")
+    if len(by_section.get("validation", [])) < 6:
+        raise SystemExit("G7 validation candidate pool must have at least 6 candidates for 3 slots")
+    fit_modes = {d["difficulty"] for d in by_section.get("fit", [])}
+    for needed in ("easy", "clear", "moderate", "hard"):
+        if needed not in fit_modes:
+            raise SystemExit(f"G7 fit pool lacks a {needed!r} candidate")
+    val_modes = {d["difficulty"] for d in by_section.get("validation", [])}
+    if "clear" not in val_modes:
+        raise SystemExit("G7 validation pool needs at least one V-easy target (clear)")
+    if not any(m.startswith("mixed4") or m.startswith("mixed3") for m in val_modes):
+        raise SystemExit("G7 validation pool needs at least one V-confident-mid target")
+    if not any(m.startswith("mixed_hedged") or m == "mixed_indirect" for m in val_modes):
+        raise SystemExit("G7 validation pool needs at least one V-mixed target")
+    return candidates
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description="G7 candidate authoring generator (RATIFIED)")
+    ap.add_argument("--check", action="store_true", help="verify only, write nothing")
+    args = ap.parse_args(argv)
+    candidates = build_all()
+    if args.check:
+        print(f"g7-authoring: OK -- {len(candidates)} candidates, "
+              f"{sum(len(c['rows']) for c in candidates)} corpus rows + "
+              f"{sum(len(c['pilot_rows']) for c in candidates)} pilot rows")
+        return 0
+    for spec, domain in zip(candidates, DOMAINS):
+        out_dir = G7 / domain["section"] / spec["set_id"]
+        out_dir.mkdir(parents=True, exist_ok=True)
+        out = out_dir / "authoring.json"
+        out.write_text(json.dumps(spec, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        print(f"wrote {out.relative_to(ROOT)}")
+    print(f"candidates: {len(candidates)} | corpus rows: "
+          f"{sum(len(c['rows']) for c in candidates)} | pilot rows: "
+          f"{sum(len(c['pilot_rows']) for c in candidates)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

@@ -92,6 +92,9 @@ reported beside it and can never produce the G7 headline.
   - **F-mid:** accuracy `∈ [0.80, 0.90)`;
   - **F-hard/mixed:** accuracy `∈ [0.65, 0.80)` or (`accuracy ∈ [0.72, 0.88)` and `≥ 12/60`
     rows with raw top `< 0.95`).
+  - **Overlap priority (pre-capture amendment, 2026-12-22):** if a pilot matches more than one
+    fit stratum, the deterministic priority is **`easy` > `hard_mixed` > `mid`**; the first
+    matching stratum is recorded in the screen record and used by the roster.
 - **Validation regimes** (one selected per regime):
   - **V-easy:** accuracy `∈ [0.90, 0.98)` and raw Brier `∈ [0.02, 0.08]`;
   - **V-confident-mid:** accuracy `∈ (0.75, 0.90)` and `≤ 6/60` low-top rows;
@@ -127,9 +130,10 @@ are forbidden; a changed set needs a new set id and new authorization.
 
 ### 5.1 Fit roster
 
-For each stratum, select the lowest-id eligible candidate; if a stratum has fewer than 2 eligible
-candidates, author fresh candidates and re-pilot (new ids, disjoint labels/rows). Record every
-non-selected candidate under `dropped` with its F-only stats and reason.
+For each stratum, select the **two lowest-id eligible candidates in ascending `set_id` order**
+(pre-capture clarification, 2026-12-22); if a stratum has fewer than 2 eligible candidates, author
+fresh candidates and re-pilot (new ids, disjoint labels/rows). Record every non-selected candidate
+under `dropped` with its F-only stats and reason.
 
 ### 5.2 Validation roster
 
@@ -246,3 +250,8 @@ plus per-set raw point guard `≤ +0.04`; Q3 `K = 10` test sets × `864` rows (`
 held-out`, `1:2` split); Q4 6 fit domains + 3 validation domains with excess-Brier regret
 minimax; Q5 Q1 Option A pairwise-distinct label initials. This record closes the design /
 governance gate only; the §7 cap gates remain separate.
+
+**Pre-capture amendment (2026-12-22, before any pilot or corpus decode):** §4.1 pins the fit
+stratum overlap priority `easy > hard_mixed > mid` and §5.1 clarifies that the fit roster takes
+the two lowest-id eligible candidates per stratum in ascending `set_id` order. No eligibility band,
+margin, grid, decision rule, roster size or cap changed.
