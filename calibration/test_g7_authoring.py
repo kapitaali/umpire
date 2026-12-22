@@ -154,8 +154,21 @@ class TestAuthoring(unittest.TestCase):
     def test_fresh_replacements_include_target_difficulty_profiles(self):
         modes = {d["difficulty"] for d in authoring.REPLACEMENT_DOMAINS}
         for needed in ("mixed4_sparse11", "mixed4_sparse10", "mixed4_mid5",
-                       "mixed3_hard", "mixed_hedged_dense"):
+                       "mixed3_hard", "mixed_hedged_dense", "hard_rank2_all",
+                       "hedged_mixed_mid", "indirect_mixed_mid"):
             self.assertIn(needed, modes)
+
+    def test_rank_restricted_mixed_profile_mixes_only_lowest_priority(self):
+        spec = next(s for s in authoring.build_replacements()
+                    if s["set_id"] == "fit-15")
+        priority = ["file", "loan", "scan"]
+        rank2 = priority[-1]
+        for row in spec["pilot_rows"]:
+            mixed = ", although the same " in row["text"]
+            if row["gold"] == rank2:
+                self.assertTrue(mixed, row["id"])
+            else:
+                self.assertFalse(mixed, row["id"])
 
     def test_build_candidate_rejects_shared_initial_or_wrong_arity(self):
         base = dict(authoring.DOMAINS[0])
