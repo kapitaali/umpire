@@ -104,6 +104,18 @@ DIFFICULTY = {
                     "mixed_all": True},
     "mixed_hedged_dense": {"distractor_mod": 11, "weak_mod": 2, "mixed_mod": 997,
                            "mixed_all": False, "cue_slots": [2, 3]},
+    # Second fresh-replacement profiles (2026-12-22, still within the owner-amended 3,000 cap).
+    # Pilot band gaps after the first replacement round: fit hard_mixed (none eligible) and
+    # validation mixed (val-08 1.0000 ineligible). These profiles target those missing bands
+    # without editing or re-piloting any screened candidate.
+    "hard_rank2_all": {"distractor_mod": 11, "weak_mod": 7, "mixed_mod": 1,
+                       "mixed_all": True, "mixed_rank_only": [2]},
+    "hedged_mixed_mid": {"distractor_mod": 19, "weak_mod": 2, "mixed_mod": 5,
+                         "mixed_all": True, "cue_slots": [2, 3]},
+    "indirect_all": {"distractor_mod": 19, "weak_mod": 997, "mixed_mod": 997,
+                     "mixed_all": False, "cue_slots": [2, 3]},
+    "indirect_mixed_mid": {"distractor_mod": 19, "weak_mod": 997, "mixed_mod": 5,
+                           "mixed_all": True, "cue_slots": [2, 3]},
 }
 DIFFICULTY_NOTES = {
     "easy": "clear single-register cues from guide slots 0-1 (fit-easy target)",
@@ -120,6 +132,10 @@ DIFFICULTY_NOTES = {
     "mixed4_mid5": "fresh replacement: midpoint conflict density (4 per label in pilot; F-mid target)",
     "mixed3_hard": "fresh replacement: dense conflict rows (7 per label in pilot; F-hard/mixed target)",
     "mixed_hedged_dense": "fresh replacement: dense hedged/indirect cues (V-mixed target)",
+    "hard_rank2_all": "fresh replacement: all rows of the lowest-priority label carry a higher-priority conflicting cue (F-hard/mixed target)",
+    "hedged_mixed_mid": "fresh replacement: hedged indirect cues with sparse conflicts (V-mixed target)",
+    "indirect_all": "fresh replacement: all pilot rows use indirect cue slots with hedged cues (V-mixed target)",
+    "indirect_mixed_mid": "fresh replacement: indirect cues throughout with sparse conflicts (V-mixed target)",
 }
 
 
@@ -487,6 +503,84 @@ REPLACEMENT_CUES = {
             "could be laid aside without a date",
         ],
     },
+    "val-09": {
+        "fund": [
+            "should be approved for the full amount",
+            "needs to be given the requested grant",
+            "looks like it has a strong case for support",
+            "seems likely to get the money it asked for",
+            "might well deserve the award",
+            "could be the one worth backing",
+        ],
+        "table": [
+            "should be put off until the next cycle",
+            "needs to wait for a later review",
+            "looks like it could be left for another round",
+            "seems to be in no rush to go ahead",
+            "might be better kept for later",
+            "could wait until a future meeting",
+        ],
+        "kill": [
+            "should be turned down completely",
+            "needs to be rejected outright",
+            "looks like it has no route to approval",
+            "seems to have no case for going ahead",
+            "might need to be turned away",
+            "could end up being refused",
+        ],
+    },
+    "val-10": {
+        "sell": [
+            "should be sold off to a buyer",
+            "needs to be disposed of at market",
+            "looks like it could move to a buyer fairly soon",
+            "seems like parting with it could make sense",
+            "might be a good time to pass it on",
+            "could probably be sold without much trouble",
+        ],
+        "merge": [
+            "should be folded into the other unit",
+            "needs to be combined with the main group",
+            "looks like it could join up with the other team",
+            "seems like it might fit better alongside the rest",
+            "might make sense to bring it under one roof",
+            "could be better run as one with the others",
+        ],
+        "trim": [
+            "should be cut back to a smaller size",
+            "needs to be reduced to save costs",
+            "looks like it could do with a bit less scope",
+            "seems like there is room to slim it down",
+            "might be worth scaling it back",
+            "could probably be pared down a little",
+        ],
+    },
+    "val-11": {
+        "seal": [
+            "should be closed for dispatch",
+            "needs to be locked for shipping",
+            "looks like it could be shut and sent out",
+            "seems ready to be closed off for the courier",
+            "might be time to seal it for dispatch",
+            "could be locked up and handed over",
+        ],
+        "rent": [
+            "should be leased for another month",
+            "needs to be kept on hire",
+            "looks like it might stay on hire for a while",
+            "seems likely to be kept on lease",
+            "might be worth extending the rental",
+            "could continue on the current hire",
+        ],
+        "mail": [
+            "should be sent to the external list",
+            "needs to be posted to all recipients",
+            "looks like it could go out to the wider list",
+            "seems ready to be issued to everyone",
+            "might be time to send it out",
+            "could be posted off to the recipients",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -573,6 +667,35 @@ REPLACEMENT_DOMAINS = [
        "forbid": "denied under the spending rules"},
       ["budget", "fund", "allocation", "line", "request"],
       ["forbid", "suspend", "allocate"], "hard"),
+    d("fit", "fit-15", "folder archive",
+      ["file", "loan", "scan"],
+      {"file": "placed in the long-term cabinet",
+       "loan": "signed out to another office",
+       "scan": "digitized into the shared drive"},
+      ["folder", "binder", "ledger", "album", "journal"],
+      ["file", "loan", "scan"], "hard_rank2_all"),
+    d("fit", "fit-16", "tender decision",
+      ["award", "bid", "vet"],
+      {"award": "given to the highest scorer",
+       "bid": "opened for competitive offers",
+       "vet": "blocked by the review panel"},
+      ["contract", "tender", "proposal", "offer", "deal"],
+      ["award", "bid", "vet"], "hard_rank2_all"),
+    d("validation", "val-09", "funding decision",
+      ["fund", "table", "kill"], None,
+      ["grant", "application", "proposal", "request", "bid"],
+      ["kill", "table", "fund"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-09"]),
+    d("validation", "val-10", "asset review",
+      ["trim", "merge", "sell"], None,
+      ["asset", "business", "division", "unit", "holding"],
+      ["sell", "merge", "trim"], "indirect_mixed_mid",
+      cues=REPLACEMENT_CUES["val-10"]),
+    d("validation", "val-11", "shipment handling",
+      ["seal", "rent", "mail"], None,
+      ["package", "parcel", "consignment", "box", "carton"],
+      ["seal", "rent", "mail"], "hedged_mixed_mid",
+      cues=REPLACEMENT_CUES["val-11"]),
 ]
 
 
@@ -613,7 +736,11 @@ def _texts(domain: dict) -> dict:
             else:
                 cue = cues[lab][(i // len(subjects) + i) % 4]
             text = pattern.format(subject=subject, cue=cue)
-            mixed = (i % cfg["mixed_mod"] == 0) and (cfg["mixed_all"] or rank < 2)
+            if "mixed_rank_only" in cfg:
+                mixed = ((i % cfg["mixed_mod"] == 0)
+                         and rank in cfg["mixed_rank_only"])
+            else:
+                mixed = (i % cfg["mixed_mod"] == 0) and (cfg["mixed_all"] or rank < 2)
             if mixed:
                 if cfg["mixed_all"]:
                     others = [x for x in priority if x != lab]
