@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#12164edb)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab4ee196",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#203e9cad)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a4998d6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#25cdb1d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:b04ccdf6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#2b778150)",
+      "slots": [
+        {
+          "contentHash": "sha256:724d1da8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#2f4a6f5a)",
+      "slots": [
+        {
+          "contentHash": "sha256:03062d88",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#3ac0be3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a17e36b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#4350567f)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f81725b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#5169dce1)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0bcd103",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#545880b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:c2f47de8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#555760f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f8a44a7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#56150d61)",
+      "slots": [
+        {
+          "contentHash": "sha256:25f30151",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#578c98f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0ad6e5a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#5968d280)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd3d5417",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#5ed218ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:9bd66aab",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#6347a33c)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b64bb2e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#63f95d6e)",
+      "slots": [
+        {
+          "contentHash": "sha256:65c4aacc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#69da02b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f91f402",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#6b0791e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:687689a3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#6b129c7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:05a171ee",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#6b9193ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:71c07a5c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#6c138fe8)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf0352b4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#70c9d0cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:8da0b142",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#7505e7a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:3572aa01",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#77c5badf)",
+      "slots": [
+        {
+          "contentHash": "sha256:735b76cc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#7fa58891)",
+      "slots": [
+        {
+          "contentHash": "sha256:194b9607",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#8d22600f)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb831dbd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#91344622)",
+      "slots": [
+        {
+          "contentHash": "sha256:05b84568",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#91da051f)",
+      "slots": [
+        {
+          "contentHash": "sha256:77a03969",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#9dd44f86)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b7e802f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#9e369709)",
+      "slots": [
+        {
+          "contentHash": "sha256:f52ee550",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#9fb10b5e)",
+      "slots": [
+        {
+          "contentHash": "sha256:1aaa1696",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#a4aacaa0)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc19e56b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#aa86bc9c)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc563a5f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#aae0b432)",
+      "slots": [
+        {
+          "contentHash": "sha256:64f8c538",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#ac8e1eba)",
+      "slots": [
+        {
+          "contentHash": "sha256:11a3e907",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#acb9683b)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a16444e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#ad0d4b88)",
+      "slots": [
+        {
+          "contentHash": "sha256:09043303",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#ae8b87e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:f84b8d9f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#b0d2da44)",
+      "slots": [
+        {
+          "contentHash": "sha256:08459213",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#b6b76dc7)",
+      "slots": [
+        {
+          "contentHash": "sha256:b479de36",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#b7e1e1f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:99371988",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#b82f3161)",
+      "slots": [
+        {
+          "contentHash": "sha256:23bcfab3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#b921a9e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:d10b4ea7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#c68fa91f)",
+      "slots": [
+        {
+          "contentHash": "sha256:416e4391",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#ca99b6ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:306a354f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#cb46410a)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c35b02c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#d12f11f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:3985107e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#d2cbaf23)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a5bf6e1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#d75b50ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:15147df5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#d77d6cc2)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4cd30d3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#d865b424)",
+      "slots": [
+        {
+          "contentHash": "sha256:82110a27",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#db4a077f)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff379f32",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#dc7f644c)",
+      "slots": [
+        {
+          "contentHash": "sha256:c6745ad7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#e0bef338)",
+      "slots": [
+        {
+          "contentHash": "sha256:e06018b5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#e6f7dbca)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a6854ff",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#f206a7b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:72d93ed4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#fc681848)",
+      "slots": [
+        {
+          "contentHash": "sha256:62b87294",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#fcd32302)",
+      "slots": [
+        {
+          "contentHash": "sha256:5782343a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#fe2130c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:05869b6d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"finish\",\"halt\",\"start\"],\"state\":{\"text\":\"Read the message and choose exactly one of: start, halt, finish.\\nE#ff52f77b)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa09995c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

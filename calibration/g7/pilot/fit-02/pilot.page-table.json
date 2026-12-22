@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#002b87f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3e7e444",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#036663ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:f996d23c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#092eda28)",
+      "slots": [
+        {
+          "contentHash": "sha256:31bf4a21",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#0d67c80d)",
+      "slots": [
+        {
+          "contentHash": "sha256:d6a39d0f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#0fa77a11)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd012dec",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#127e3e3b)",
+      "slots": [
+        {
+          "contentHash": "sha256:affcf900",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#1d62641c)",
+      "slots": [
+        {
+          "contentHash": "sha256:23a09880",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#28d1c653)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b347a15",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#28f2968a)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa504644",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#2e80dab0)",
+      "slots": [
+        {
+          "contentHash": "sha256:d798d256",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#3086f299)",
+      "slots": [
+        {
+          "contentHash": "sha256:a790668d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#35163425)",
+      "slots": [
+        {
+          "contentHash": "sha256:bdd9d0eb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#39df43dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e368861",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#3e7cfa7b)",
+      "slots": [
+        {
+          "contentHash": "sha256:639cfa14",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#4205258d)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ab6574e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#43208f2c)",
+      "slots": [
+        {
+          "contentHash": "sha256:1151ffe5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#45a6ed8b)",
+      "slots": [
+        {
+          "contentHash": "sha256:575af836",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#4715b871)",
+      "slots": [
+        {
+          "contentHash": "sha256:811abb1b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#4faded2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:27ca2bf8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#55ba6d91)",
+      "slots": [
+        {
+          "contentHash": "sha256:1689b758",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#57c23efa)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b036552",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#60b8ebb9)",
+      "slots": [
+        {
+          "contentHash": "sha256:c29a95c7",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#61e026c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:8fe5c524",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#69c0dc1b)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d6c154c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#6b81ae01)",
+      "slots": [
+        {
+          "contentHash": "sha256:788c753b",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#6e12ae50)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa128b4f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#6e9ab464)",
+      "slots": [
+        {
+          "contentHash": "sha256:77248b24",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#7724b4f6)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e63bd0d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#7927b704)",
+      "slots": [
+        {
+          "contentHash": "sha256:d27cc7c6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#7a919334)",
+      "slots": [
+        {
+          "contentHash": "sha256:bbc4e953",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#7d84efd9)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae1094b9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#7e164554)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5f5b3dd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#819a7b72)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a6bc1c3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#85e6f5e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:e524a56d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#8d488384)",
+      "slots": [
+        {
+          "contentHash": "sha256:06e1de0e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#93c89ca4)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4d3e1a4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#9d8a52c7)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c050e60",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#a66472de)",
+      "slots": [
+        {
+          "contentHash": "sha256:606a03cc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#a9420cf7)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c0679dc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#ab0ead1b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee52e5df",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#ae36302f)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d064e96",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#ae561464)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4eb4127",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#b20807a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:470690b4",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#b3c7b9a3)",
+      "slots": [
+        {
+          "contentHash": "sha256:092dff7f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#b6334bd9)",
+      "slots": [
+        {
+          "contentHash": "sha256:51b62112",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#bc0766b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:fbcdf2a2",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#bc5fa70c)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb160c6f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#bceb9933)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd8b1979",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#c083651c)",
+      "slots": [
+        {
+          "contentHash": "sha256:c07cd3fa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#c2099250)",
+      "slots": [
+        {
+          "contentHash": "sha256:ec6a9b5e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#c928d7ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:53221ec5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#d8d22129)",
+      "slots": [
+        {
+          "contentHash": "sha256:02d13908",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#d9562576)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3ba4788",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#df8aacde)",
+      "slots": [
+        {
+          "contentHash": "sha256:868b2477",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#e283d581)",
+      "slots": [
+        {
+          "contentHash": "sha256:8ea61ecd",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#e9f65454)",
+      "slots": [
+        {
+          "contentHash": "sha256:77a98db0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#efca1547)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f9a6dbf",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#f2732627)",
+      "slots": [
+        {
+          "contentHash": "sha256:fca03d97",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#f3edf3e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ea8e0df",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"close\",\"extend\",\"schedule\"],\"state\":{\"text\":\"Read the message and choose exactly one of: schedule, extend, c#fb093a07)",
+      "slots": [
+        {
+          "contentHash": "sha256:98f7307c",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

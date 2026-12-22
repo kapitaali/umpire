@@ -1,0 +1,159 @@
+{
+  "bands": {
+    "easy": {
+      "accuracy": {
+        "max": 0.98,
+        "max_inclusive": false,
+        "min": 0.9,
+        "min_inclusive": true
+      },
+      "low_top_max": 6
+    },
+    "hard_mixed": {
+      "any_of": [
+        {
+          "accuracy": {
+            "max": 0.8,
+            "max_inclusive": false,
+            "min": 0.65,
+            "min_inclusive": true
+          }
+        },
+        {
+          "accuracy": {
+            "max": 0.88,
+            "max_inclusive": false,
+            "min": 0.72,
+            "min_inclusive": true
+          },
+          "low_top_min": 12
+        }
+      ]
+    },
+    "mid": {
+      "accuracy": {
+        "max": 0.9,
+        "max_inclusive": false,
+        "min": 0.8,
+        "min_inclusive": true
+      }
+    }
+  },
+  "capture_meta": {
+    "path": "calibration/g7/pilot/fit-05/pilot.meta.json",
+    "sha256": "c0226a834779d021bc5688384c99af1345eb89ee7e565f829846631797e103df"
+  },
+  "eligible": false,
+  "fit_stratum": {
+    "confident_max": 6,
+    "hard_mixed_min": 12,
+    "low_confidence_rows": 0,
+    "matched": [],
+    "pilot_n": 60,
+    "priority": [
+      "easy",
+      "hard_mixed",
+      "mid"
+    ],
+    "rule": "F-only fit strata with priority easy > hard_mixed > mid: easy iff accuracy in [0.90,0.98) and low-top <= 6/60; mid iff accuracy in [0.80,0.90); hard_mixed iff accuracy in [0.65,0.80) or (accuracy in [0.72,0.88) and low-top >= 12/60)",
+    "rules": {
+      "easy": {
+        "accuracy": {
+          "max": 0.98,
+          "max_inclusive": false,
+          "min": 0.9,
+          "min_inclusive": true
+        },
+        "low_top_max": 6
+      },
+      "hard_mixed": {
+        "any_of": [
+          {
+            "accuracy": {
+              "max": 0.8,
+              "max_inclusive": false,
+              "min": 0.65,
+              "min_inclusive": true
+            }
+          },
+          {
+            "accuracy": {
+              "max": 0.88,
+              "max_inclusive": false,
+              "min": 0.72,
+              "min_inclusive": true
+            },
+            "low_top_min": 12
+          }
+        ]
+      },
+      "mid": {
+        "accuracy": {
+          "max": 0.9,
+          "max_inclusive": false,
+          "min": 0.8,
+          "min_inclusive": true
+        }
+      }
+    },
+    "stratum": null,
+    "threshold": 0.95
+  },
+  "overconfidence": {
+    "accuracy": 0.983333,
+    "applied_as_floor": false,
+    "mean_top": 1.0,
+    "mean_top_minus_accuracy": 0.016667,
+    "pilot_n": 60,
+    "rule": "F-only descriptive tag: mean raw top probability - pilot accuracy >= +0.03 (not an eligibility floor for M_platt36)",
+    "tag": "not_overconfident",
+    "threshold": 0.03
+  },
+  "pilot_capture": {
+    "path": "calibration/g7/pilot/fit-05/pilot.raw.jsonl",
+    "sha256": "255aee2df5f8e219ff58b4985ac11a9d7d1dbf2c67f144782e02435e21c1149e"
+  },
+  "pilot_corpus": {
+    "path": "calibration/g7/pilot/fit-05/pilot.jsonl",
+    "sha256": "ec34b7d0833a44548e0519b16775e1c3066fc6c6665eb832f8cf8e436c8540bd"
+  },
+  "pin": {
+    "gguf_sha256": "sha256:66a17017845b71fcd2ddbcc6ed4e556c194e5bbb31b27c46a82bf25f3e055a7f",
+    "host_sha256": "sha256:1e769fcd99223f5a",
+    "id": "qwen3-1.7b",
+    "prompt_template_sha256": "sha256:548522885e4736c1e9563ce6990a7675ff4ec416dd4cbd2eda0ad16ab8fd1875",
+    "runner_binary_sha256": "sha256:0f60e0483ee8aa394f2fadf487dcdcc7799abdd5941127952f17277ebe4ec61c",
+    "weights_hash": "sha256:66a17017845b71fcd2ddbcc6ed4e556c194e5bbb31b27c46a82bf25f3e055a7f"
+  },
+  "pins": {
+    "path": "harness/pins.json",
+    "sha256": "5735dd6c7991c576cfa5a5ff769d885c1d3089a6f0ba75b236bc99b1425b391e"
+  },
+  "q1": {
+    "distinct": true,
+    "initials": [
+      "p",
+      "d",
+      "w"
+    ],
+    "labels": [
+      "pay",
+      "dispute",
+      "withhold"
+    ],
+    "rule": "Option A: every label has a pairwise-distinct first character",
+    "shared_initials": {}
+  },
+  "reason": "ineligible: accuracy 0.983333 with 0/60 low-top rows does not match any G7 fit stratum (easy / mid / hard_mixed)",
+  "role": "fit",
+  "schema": "umpire-g7-screen/0.1",
+  "seed": 7,
+  "set_id": "fit-05",
+  "stats": {
+    "accuracy": 0.983333,
+    "decoded": 60,
+    "n": 60,
+    "raw_brier": 0.016667
+  },
+  "validation_regime": null
+}

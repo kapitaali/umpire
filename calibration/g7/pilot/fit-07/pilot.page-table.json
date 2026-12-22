@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#02024dee)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f123a76",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#03c4778b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff7047ef",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#08180e2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:df27ee97",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#0f7f138f)",
+      "slots": [
+        {
+          "contentHash": "sha256:9abed17a",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#0fe69eaf)",
+      "slots": [
+        {
+          "contentHash": "sha256:83a2e2d7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#18d15468)",
+      "slots": [
+        {
+          "contentHash": "sha256:61e243cc",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#1be1807a)",
+      "slots": [
+        {
+          "contentHash": "sha256:05901de9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#1cc06910)",
+      "slots": [
+        {
+          "contentHash": "sha256:399be828",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#2420a7a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:af4199f2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#25c17e1b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ccafec25",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#273331b1)",
+      "slots": [
+        {
+          "contentHash": "sha256:31ffb132",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#2bcca4e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7fc1965",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#2da9670b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f1138fb3",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#34ecb268)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f68c233",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#36f81c33)",
+      "slots": [
+        {
+          "contentHash": "sha256:77995fe6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#3f0bb3ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:4803738e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#4b2463ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0a449c9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#4cc3b67c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ecf7329",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#4d2fea67)",
+      "slots": [
+        {
+          "contentHash": "sha256:87ec8df8",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#55e6c6f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:080eb2e1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#569e6360)",
+      "slots": [
+        {
+          "contentHash": "sha256:28d799d1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#59b0e3ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b915a64",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#6c3d1ee5)",
+      "slots": [
+        {
+          "contentHash": "sha256:b25b4a84",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#6c5cb505)",
+      "slots": [
+        {
+          "contentHash": "sha256:08dadcb5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#720c9b45)",
+      "slots": [
+        {
+          "contentHash": "sha256:dfeb3276",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#77bae183)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c638930",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#7ec74a74)",
+      "slots": [
+        {
+          "contentHash": "sha256:03b5ba56",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#81ac1cae)",
+      "slots": [
+        {
+          "contentHash": "sha256:f60f427e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#82e2bbe7)",
+      "slots": [
+        {
+          "contentHash": "sha256:47c60456",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#8390c5c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:fbc22938",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#8407ef14)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0d1d9fb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#8ca763bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:a487c1a8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#8d728743)",
+      "slots": [
+        {
+          "contentHash": "sha256:092d6eba",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#93ca6e0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:441b482f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#93caf9ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:0fa6bd91",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#9ba6d4b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:2096b0e5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#9e3bd41a)",
+      "slots": [
+        {
+          "contentHash": "sha256:e21b9308",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#9fcc60c3)",
+      "slots": [
+        {
+          "contentHash": "sha256:a61f10d5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#a875ebd3)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5c4ba73",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#ae825ef7)",
+      "slots": [
+        {
+          "contentHash": "sha256:1feee342",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#b0010ec9)",
+      "slots": [
+        {
+          "contentHash": "sha256:6193f0de",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#b4535650)",
+      "slots": [
+        {
+          "contentHash": "sha256:4d93585b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#b5c72891)",
+      "slots": [
+        {
+          "contentHash": "sha256:6bb6495f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#ba450f64)",
+      "slots": [
+        {
+          "contentHash": "sha256:c514a5ec",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#ba5fa864)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c7a8507",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#bcfcc113)",
+      "slots": [
+        {
+          "contentHash": "sha256:e706fe87",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#c0fd5525)",
+      "slots": [
+        {
+          "contentHash": "sha256:4d4db49f",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#c6c0db9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:81526c95",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#c949127b)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0dd0d15",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#cb85337d)",
+      "slots": [
+        {
+          "contentHash": "sha256:62b5cff4",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#d0757921)",
+      "slots": [
+        {
+          "contentHash": "sha256:59d003bb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#d60db92d)",
+      "slots": [
+        {
+          "contentHash": "sha256:4fd49636",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#d735aec6)",
+      "slots": [
+        {
+          "contentHash": "sha256:427ffab8",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#dbd4569e)",
+      "slots": [
+        {
+          "contentHash": "sha256:a7209c7a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#e679e6c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:f8b26074",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#e79aa04a)",
+      "slots": [
+        {
+          "contentHash": "sha256:c02aa210",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#f5c3c670)",
+      "slots": [
+        {
+          "contentHash": "sha256:73fc3d3c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#f6d0ad17)",
+      "slots": [
+        {
+          "contentHash": "sha256:b59f7e22",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#fe2c6ba3)",
+      "slots": [
+        {
+          "contentHash": "sha256:5158b019",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"expire\",\"mute\",\"notify\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notify, mute, expire.\\#feaea3e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3d3d1c9",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

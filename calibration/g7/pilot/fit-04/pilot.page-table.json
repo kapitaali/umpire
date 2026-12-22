@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#07da7a09)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e369f54",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#110f2404)",
+      "slots": [
+        {
+          "contentHash": "sha256:3bc1fbdc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#15977e36)",
+      "slots": [
+        {
+          "contentHash": "sha256:663a67e4",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#15c4f4a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:b680c8d6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#1ff97b35)",
+      "slots": [
+        {
+          "contentHash": "sha256:5774ec86",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#23b7d9a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:e988a688",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#2a695b80)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8edef80",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#2c4203b1)",
+      "slots": [
+        {
+          "contentHash": "sha256:20ff1e68",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#2cdf5f3e)",
+      "slots": [
+        {
+          "contentHash": "sha256:c01a0c3e",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#383d7a13)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a99d622",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#3af85d8e)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f79f111",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#3c2eb463)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6239548",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#3e84d5b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:4942cbaf",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#4b80902e)",
+      "slots": [
+        {
+          "contentHash": "sha256:1328fbe1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#4bcc7f16)",
+      "slots": [
+        {
+          "contentHash": "sha256:80fed1dc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#5022cff3)",
+      "slots": [
+        {
+          "contentHash": "sha256:abfdacbf",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#6765192e)",
+      "slots": [
+        {
+          "contentHash": "sha256:f28f43c1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#71523d57)",
+      "slots": [
+        {
+          "contentHash": "sha256:39723ba7",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#72774dc2)",
+      "slots": [
+        {
+          "contentHash": "sha256:996c1dc4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#73e4f6c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:da13bc1f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#7ac6344b)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd9f0ee6",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#7bdacdce)",
+      "slots": [
+        {
+          "contentHash": "sha256:48b02c5d",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#85d98832)",
+      "slots": [
+        {
+          "contentHash": "sha256:a73e7c0d",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#86d2c5f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:895232e5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#8773f376)",
+      "slots": [
+        {
+          "contentHash": "sha256:b68d5bc7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#88cf2bf5)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa8bf5ae",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#8a76af6b)",
+      "slots": [
+        {
+          "contentHash": "sha256:a16797b5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#91ed3273)",
+      "slots": [
+        {
+          "contentHash": "sha256:31d59af9",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#9646c644)",
+      "slots": [
+        {
+          "contentHash": "sha256:a793165a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#a1a733cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:56391e21",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#a927c573)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9777c34",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#a9d7d6c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:6da4e7a4",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#b6992d37)",
+      "slots": [
+        {
+          "contentHash": "sha256:379e6c21",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#b8be0bb4)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a2dc48b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#bea5aca6)",
+      "slots": [
+        {
+          "contentHash": "sha256:55b219c2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#c122d086)",
+      "slots": [
+        {
+          "contentHash": "sha256:7d820313",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#c22c6c6f)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d2f23f2",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#c4d33a2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:bba79096",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#c880017f)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1d40f6a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#cb0dd768)",
+      "slots": [
+        {
+          "contentHash": "sha256:cad2eeaf",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#cc0039b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:2fd4ba6a",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#cc6d45e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e3d4e11",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#cd7e653d)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b487221",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#d17063be)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5149b8b",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#d307f8a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:5431799d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#d5225f5b)",
+      "slots": [
+        {
+          "contentHash": "sha256:551f98b8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#d6c41a4b)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5f8a81b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#dfa217cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:f95d7a4f",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#e127e02a)",
+      "slots": [
+        {
+          "contentHash": "sha256:be9b0def",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#e2907437)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ab6b01f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#e53cf0c3)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7cc1f63",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#e6730e94)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4fc4d9e",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#e68d1f87)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f9a896d",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#e706e393)",
+      "slots": [
+        {
+          "contentHash": "sha256:9824c5a9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#ebce2734)",
+      "slots": [
+        {
+          "contentHash": "sha256:689ebb8b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#f50791ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:921ba450",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#f9f3e17e)",
+      "slots": [
+        {
+          "contentHash": "sha256:702994c6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#fd203f88)",
+      "slots": [
+        {
+          "contentHash": "sha256:c62fb5e4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#fe7c3dce)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e139c85",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"draft\",\"omit\",\"send\"],\"state\":{\"text\":\"Read the message and choose exactly one of: send, draft, omit.\\nExamp#fec10784)",
+      "slots": [
+        {
+          "contentHash": "sha256:76701a5e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

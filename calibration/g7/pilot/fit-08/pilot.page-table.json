@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#00f0ca5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:306b02d3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#0335cb8e)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f244600",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#08f558d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:97e0bf59",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#12e8ba56)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d0bad24",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#14e3acb3)",
+      "slots": [
+        {
+          "contentHash": "sha256:501a11e4",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#1546c1a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f70be91",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#1572b420)",
+      "slots": [
+        {
+          "contentHash": "sha256:b2d47b53",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#157e0575)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f244600",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#172509a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:73fab074",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#1d9d2209)",
+      "slots": [
+        {
+          "contentHash": "sha256:56332108",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#1e24e6be)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a9edd9c",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#1ef609a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ffc2049",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#29ed57ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd32e756",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#2acafb0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:da929005",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#3001ab67)",
+      "slots": [
+        {
+          "contentHash": "sha256:736aeda6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#312da318)",
+      "slots": [
+        {
+          "contentHash": "sha256:20a0ff1c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#36258c86)",
+      "slots": [
+        {
+          "contentHash": "sha256:29b44062",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#3e5bc8d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:f72d8a0b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#462ed26c)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb467536",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#52e42905)",
+      "slots": [
+        {
+          "contentHash": "sha256:1eba6fa9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#5346706d)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3cdb7d3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#55e105aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:166e057b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#586155cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:d462d1c2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#5f76fb2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d7c1953",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#600d47e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:f6524d81",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#62258518)",
+      "slots": [
+        {
+          "contentHash": "sha256:62d2c485",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#629c8ee1)",
+      "slots": [
+        {
+          "contentHash": "sha256:b5c07254",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#6737a032)",
+      "slots": [
+        {
+          "contentHash": "sha256:fee8f017",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#6a70989a)",
+      "slots": [
+        {
+          "contentHash": "sha256:254733ed",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#7bb94520)",
+      "slots": [
+        {
+          "contentHash": "sha256:b521adee",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#958d2c18)",
+      "slots": [
+        {
+          "contentHash": "sha256:696492d8",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#95dec0b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:cae38131",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#97e3365e)",
+      "slots": [
+        {
+          "contentHash": "sha256:9bdf215d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#a1452f9d)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8be6a57",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#aa335d6b)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f244600",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#adb93476)",
+      "slots": [
+        {
+          "contentHash": "sha256:01c9ffc5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#b132fa47)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f244600",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#b3da2950)",
+      "slots": [
+        {
+          "contentHash": "sha256:340a59be",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#b5abf610)",
+      "slots": [
+        {
+          "contentHash": "sha256:10225196",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#b5cff2d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c0986eb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#b6323d52)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b9ec265",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#b63f5413)",
+      "slots": [
+        {
+          "contentHash": "sha256:18d0c69f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#b7e2f588)",
+      "slots": [
+        {
+          "contentHash": "sha256:5eed8692",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#ba4f6ca0)",
+      "slots": [
+        {
+          "contentHash": "sha256:e2ece739",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#c20fbcec)",
+      "slots": [
+        {
+          "contentHash": "sha256:1dea16ad",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#c4a29e03)",
+      "slots": [
+        {
+          "contentHash": "sha256:455cbcfd",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#cb4ede56)",
+      "slots": [
+        {
+          "contentHash": "sha256:826df9bf",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#ceeb026f)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f984d24",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#d449fef1)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ca12013",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#d49fb83e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b18d0abb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#deb79877)",
+      "slots": [
+        {
+          "contentHash": "sha256:691351dd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#e0ada42e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3784c1dc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#ec952a81)",
+      "slots": [
+        {
+          "contentHash": "sha256:0cb6e777",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#ed66995a)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7b95689",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#ef66fcd0)",
+      "slots": [
+        {
+          "contentHash": "sha256:e81b61be",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#f0d53808)",
+      "slots": [
+        {
+          "contentHash": "sha256:76b69b53",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#f904daa5)",
+      "slots": [
+        {
+          "contentHash": "sha256:f1ac0a73",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#fb15d4de)",
+      "slots": [
+        {
+          "contentHash": "sha256:34cacde7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#fb512e56)",
+      "slots": [
+        {
+          "contentHash": "sha256:df35baad",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"accept\",\"counter\",\"drop\"],\"state\":{\"text\":\"Read the message and choose exactly one of: accept, counter, drop#fc21a586)",
+      "slots": [
+        {
+          "contentHash": "sha256:3606a335",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
