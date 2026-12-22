@@ -5,10 +5,12 @@ roster selection beyond the rule below, or scoring is authorized by this file.
 
 ## Authorization
 
-- Owner decision 2026-12-22: **2,040 pilot decisions cap**, covering up to 34 candidates x 60
-  dedicated pilot rows: the 29 committed candidates (14 test, 9 fit, 6 validation) plus up to
-  5 fresh replacement candidates if a fit stratum or validation regime is short. Per-candidate
-  cap: **60 decisions**.
+- Owner decision 2026-12-22: **pilot cap amended to 3,000 decisions** (originally 2,040; amended
+  pre-freeze after the initial fit/validation screens left the roster short, before any
+  replacement decode), covering up to 50 candidates x 60 dedicated pilot rows: the 29 committed
+  initial candidates (14 test, 9 fit, 6 validation) plus up to **21 fresh replacement candidates**
+  when any fit stratum, validation regime or test slot is short. Per-candidate cap: **60
+  decisions**.
 - Replacement candidates must be authored fresh with new ids and disjoint labels/rows; a
   screened-out candidate is never edited and re-piloted into eligibility (prereg section 4.1).
   Unused replacement headroom is not transferred to corpora.
@@ -62,7 +64,7 @@ python3 calibration/g7_screen.py write calibration/g7/pilot/<set_id>/screen.json
 
 Stop conditions: pin/hash drift aborts the candidate (screen tool refuses); a stopped capture
 may `--resume` under the identical pin without re-spending decoded rows; total decoded pilots
-must stay <= 2,040. Start the pinned server with `scripts/start-llama-server.sh` and stop it
+must stay <= 3,000. Start the pinned server with `scripts/start-llama-server.sh` and stop it
 with `scripts/start-llama-server.sh --stop` after the run.
 
 ## Roster selection rule (frozen here, applied after screening)

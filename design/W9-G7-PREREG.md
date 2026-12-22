@@ -175,14 +175,18 @@ INCONCLUSIVE must be stated in those words.
 
 ## 7. Budget, stop and deviation gates
 
-- **Pilot cap:** proposed `2,040` decisions = up to 34 candidates × 60 rows (initial 29 + up to 5
-  replacements). A separate dated `calibration/g7/PILOT-PLAN.md` records the owner authorization
-  before the first pilot decode.
+- **Pilot cap:** owner-amended 2026-12-22 to `3,000` decisions = up to 50 candidates × 60 rows
+  (initial 29 + up to 21 fresh replacements; originally `2,040` = up to 34 candidates / up to 5
+  replacements, amended before spending any replacement decision because the initial fit and
+  validation screens left fewer candidates than the roster required and test replacements were
+  also likely). A separate dated `calibration/g7/PILOT-PLAN.md` records the owner authorization
+  and amendment before pilot decode.
 - **Corpus cap:** `12,528` decisions = `(6 fit + 3 validation) × 432` + `10 test × 864`. A separate
   dated `calibration/g7/CAPTURE-PLAN.md` records the owner authorization before the first corpus
   decode.
-- **Cumulative cap:** proposed `14,568` decisions (pilot cap + corpus cap). Actual spend is
-  recorded; unused pilot headroom is not transferred to corpora without a new authorization.
+- **Cumulative cap:** owner-amended 2026-12-22 to `15,528` decisions (pilot cap `3,000` + corpus
+  cap `12,528`; originally `14,568`). Actual spend is recorded; unused pilot headroom is not
+  transferred to corpora without a new authorization.
 - Stop at a per-corpus cap; report the corpus as not-run rather than exceeding it. Resume
   granularity is one corpus; commit completed captures before the next. Pin/hash drift aborts the
   capture; `--resume` is allowed only under identical pin hashes and never re-spends decoded rows.
@@ -255,3 +259,15 @@ governance gate only; the §7 cap gates remain separate.
 stratum overlap priority `easy > hard_mixed > mid` and §5.1 clarifies that the fit roster takes
 the two lowest-id eligible candidates per stratum in ascending `set_id` order. No eligibility band,
 margin, grid, decision rule, roster size or cap changed.
+
+**Pre-freeze pilot-cap amendment (2026-12-22, after the first 19 initial pilot screens — all 9
+fit, all 6 validation, and test-01..test-04 — and before any replacement decode or corpus
+decode):** the initial fit/validation screens left fewer
+eligible candidates than the roster requires (fit: only `fit-09` eligible of `fit-01..fit-09`;
+validation: only V-confident-mid candidates eligible), so the owner amended §7's pilot cap from
+`2,040` (up to 34 candidates / 5 fresh replacements) to **`3,000` decisions = up to 50 candidates
+`× 60` rows (initial 29 + up to 21 fresh replacements)** and the cumulative cap from `14,568` to
+**`15,528`** decisions. Fresh replacements may be authored as needed when any fit stratum,
+validation regime or test slot is short; replacements use new ids and disjoint labels/rows and a
+screened-out candidate is never edited or re-piloted. No eligibility band, margin, grid, decision
+rule, roster size, corpus cap or frozen G3–G6 artefact changed.
