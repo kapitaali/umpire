@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#032ee1a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:842acff1",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#0332a313)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c85f4f7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#03586bed)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c8e62f8",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#05199492)",
+      "slots": [
+        {
+          "contentHash": "sha256:c76c4cad",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#0cd5022b)",
+      "slots": [
+        {
+          "contentHash": "sha256:275091d5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#0dab6c48)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7fd807e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#1645f0dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:21a3997d",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#1a0dab25)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7a6ff6e",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#22eb18e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:aea69e38",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#2654a486)",
+      "slots": [
+        {
+          "contentHash": "sha256:27b5fdae",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#2d16cf1f)",
+      "slots": [
+        {
+          "contentHash": "sha256:70ea003c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#2f0931fe)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb871e4c",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#3632f26d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3157e06f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#373ed236)",
+      "slots": [
+        {
+          "contentHash": "sha256:187490dd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#39f4fdb5)",
+      "slots": [
+        {
+          "contentHash": "sha256:0cbce0c3",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#436cd53b)",
+      "slots": [
+        {
+          "contentHash": "sha256:b88df28e",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#4bfc73da)",
+      "slots": [
+        {
+          "contentHash": "sha256:3dc0375a",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#4ca62aff)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f0c76c5",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#4d4f1eac)",
+      "slots": [
+        {
+          "contentHash": "sha256:2dc2eb30",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#4db8adf4)",
+      "slots": [
+        {
+          "contentHash": "sha256:9223e9fc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#4e4534af)",
+      "slots": [
+        {
+          "contentHash": "sha256:df8746a1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#505632b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ebe3c19",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#5a786ae1)",
+      "slots": [
+        {
+          "contentHash": "sha256:23abc1cd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#5c570444)",
+      "slots": [
+        {
+          "contentHash": "sha256:70606c78",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#5f30fee6)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ccda1bd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#6229c418)",
+      "slots": [
+        {
+          "contentHash": "sha256:8be942db",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#6d877bc0)",
+      "slots": [
+        {
+          "contentHash": "sha256:c8af5271",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#76ba5de8)",
+      "slots": [
+        {
+          "contentHash": "sha256:7da921fc",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#798a9b6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5156b98",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#7e31470a)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a5c463c",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#7f9bf9cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:82e92ca4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#82b0b012)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a73ee5e",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#8381fad1)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9bb3d0a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#83dd7dd3)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d74c894",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#84b2e147)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee6b2f51",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#87bd9439)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f45bd4d",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#8e39ea7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4722ac8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#9055013b)",
+      "slots": [
+        {
+          "contentHash": "sha256:331540f2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#9afd8c6f)",
+      "slots": [
+        {
+          "contentHash": "sha256:aed8eeea",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#a03abab5)",
+      "slots": [
+        {
+          "contentHash": "sha256:eca3f69b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#a4218aa1)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a6a6af5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#a7171258)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa984e61",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#aa072476)",
+      "slots": [
+        {
+          "contentHash": "sha256:192d1033",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#aa896d4b)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7e4ab43",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#ab5f5879)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ced57ed",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#ab8288c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5fc32c2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#b0e76892)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b0d8ca1",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#b245138f)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc1b6c2a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#c081d468)",
+      "slots": [
+        {
+          "contentHash": "sha256:99bd93c1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#c1c1f3be)",
+      "slots": [
+        {
+          "contentHash": "sha256:2116cd35",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#c896c22c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e5fb734",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#cbc5c84c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d306673b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#cfd8c234)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc64820c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#d0221610)",
+      "slots": [
+        {
+          "contentHash": "sha256:85bc8b1d",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#dfe44b91)",
+      "slots": [
+        {
+          "contentHash": "sha256:24cec537",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#e1485b77)",
+      "slots": [
+        {
+          "contentHash": "sha256:34c2e4ad",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#f00b5f7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5150c36",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#f060ad80)",
+      "slots": [
+        {
+          "contentHash": "sha256:104a1b2e",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#f1977e9f)",
+      "slots": [
+        {
+          "contentHash": "sha256:45dc0621",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"coat\",\"paint\",\"strip\"],\"state\":{\"text\":\"Read the message and choose exactly one of: paint, strip, coat.\\nExa#f5b76873)",
+      "slots": [
+        {
+          "contentHash": "sha256:3eb01332",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

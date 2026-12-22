@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#004ae5b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6971377",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#007324d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:641e3ddb",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#102549b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e52f328",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#1150b9e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:0f516547",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#15e50352)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f00f663",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#17b114d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e0c8379",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#18e20d00)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5ddd2b5",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#1deab5b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:fcd21870",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#26e56a8b)",
+      "slots": [
+        {
+          "contentHash": "sha256:b41818ce",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#2a1f410e)",
+      "slots": [
+        {
+          "contentHash": "sha256:47901036",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#2c8f464c)",
+      "slots": [
+        {
+          "contentHash": "sha256:0bc0c2c3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#33a4d99c)",
+      "slots": [
+        {
+          "contentHash": "sha256:790f3646",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#344900e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8d44340",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#3656f386)",
+      "slots": [
+        {
+          "contentHash": "sha256:20443873",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#4068ba82)",
+      "slots": [
+        {
+          "contentHash": "sha256:13c9cd8f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#40ad5a88)",
+      "slots": [
+        {
+          "contentHash": "sha256:57149ed8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#4997086d)",
+      "slots": [
+        {
+          "contentHash": "sha256:f91b8263",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#5347d81b)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b8c39ce",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#586cec97)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f97806e",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#5dc2cb23)",
+      "slots": [
+        {
+          "contentHash": "sha256:49eb5de5",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#5f461733)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a68b9ea",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#61578a28)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d568bf1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#690d49fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3c9ca30",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#697e2360)",
+      "slots": [
+        {
+          "contentHash": "sha256:299ffad9",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#6a5dc5fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:d64240d1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#72f60832)",
+      "slots": [
+        {
+          "contentHash": "sha256:b2a21b9f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#75447e45)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d7f1cc0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#7b7cd031)",
+      "slots": [
+        {
+          "contentHash": "sha256:4700636d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#80adcdbc)",
+      "slots": [
+        {
+          "contentHash": "sha256:1860385d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#8381400d)",
+      "slots": [
+        {
+          "contentHash": "sha256:adc6e728",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#85ad295b)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e5647cd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#85e381ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:772f79d0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#861c7c0c)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c19d3df",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#8f70f7d6)",
+      "slots": [
+        {
+          "contentHash": "sha256:69a52b63",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#938e8a56)",
+      "slots": [
+        {
+          "contentHash": "sha256:2615156f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#973d1db9)",
+      "slots": [
+        {
+          "contentHash": "sha256:86af431b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#97d1918f)",
+      "slots": [
+        {
+          "contentHash": "sha256:c725c9b4",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#9ac71f3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:48f5c447",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#a596dbc3)",
+      "slots": [
+        {
+          "contentHash": "sha256:82aca18e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#a6fd6266)",
+      "slots": [
+        {
+          "contentHash": "sha256:a984a2f3",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#ae080cb5)",
+      "slots": [
+        {
+          "contentHash": "sha256:89e8ec35",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#b1b659ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:fcf7348f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#b5780bd2)",
+      "slots": [
+        {
+          "contentHash": "sha256:e1bd43fe",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#bb537c72)",
+      "slots": [
+        {
+          "contentHash": "sha256:aed0e995",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#bbcf006b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6034d513",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#bd119b69)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8309881",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#bdd190ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:56b87e4c",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#c1a498d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3a71656",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#c4a414f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:a664a93f",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#cb26d339)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a5199b1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#d1194530)",
+      "slots": [
+        {
+          "contentHash": "sha256:da3e89f6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#d9daed4c)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf73509c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#e60fddf1)",
+      "slots": [
+        {
+          "contentHash": "sha256:6618e0aa",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#e6772b21)",
+      "slots": [
+        {
+          "contentHash": "sha256:9fe4e63c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#e782b18c)",
+      "slots": [
+        {
+          "contentHash": "sha256:5752b78c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#ee3f67e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4cea9f0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#f16d89e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:a87575df",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#f738bf80)",
+      "slots": [
+        {
+          "contentHash": "sha256:57090972",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#f752afde)",
+      "slots": [
+        {
+          "contentHash": "sha256:d71f3bf9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"dry\",\"rinse\",\"wash\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wash, rinse, dry.\\nExample#f8337c39)",
+      "slots": [
+        {
+          "contentHash": "sha256:22c54eac",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

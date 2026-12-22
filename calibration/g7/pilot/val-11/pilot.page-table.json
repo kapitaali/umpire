@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#04f5736e)",
+      "slots": [
+        {
+          "contentHash": "sha256:bcc0fc82",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#061f218e)",
+      "slots": [
+        {
+          "contentHash": "sha256:706a5bf9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#0dcac1a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:efe46a1d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#11efb891)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0ea7fd1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#142a10a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:bffa067e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#14ef0651)",
+      "slots": [
+        {
+          "contentHash": "sha256:1fd5598c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#18c59914)",
+      "slots": [
+        {
+          "contentHash": "sha256:34f4eb1b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#196d5097)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd947107",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#1c22ed4b)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1837d0c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#1c5d83b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:d2c1b9a8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#1c781c15)",
+      "slots": [
+        {
+          "contentHash": "sha256:c11f80f7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#1eb80dc4)",
+      "slots": [
+        {
+          "contentHash": "sha256:79ae3bb2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#1ee97f6b)",
+      "slots": [
+        {
+          "contentHash": "sha256:eebc3a45",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#1fc6cacf)",
+      "slots": [
+        {
+          "contentHash": "sha256:a9622f9d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#23244165)",
+      "slots": [
+        {
+          "contentHash": "sha256:f971eee5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#25db8a9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:09439354",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#28138986)",
+      "slots": [
+        {
+          "contentHash": "sha256:9c114dad",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#3427b2ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:597b6f0c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#374ac842)",
+      "slots": [
+        {
+          "contentHash": "sha256:f571df7c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#3973c005)",
+      "slots": [
+        {
+          "contentHash": "sha256:a5182dd2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#3a2bb2cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:07ba5c09",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#3a50904f)",
+      "slots": [
+        {
+          "contentHash": "sha256:975fd2de",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#454b2e71)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b7f542e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#50a5b06d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef424cb4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#671fe418)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc5e95e4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#68844276)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e00e4c3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#6d19220b)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e738489",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#6f7d41f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c393c5d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#76eb586d)",
+      "slots": [
+        {
+          "contentHash": "sha256:33de7828",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#795ed743)",
+      "slots": [
+        {
+          "contentHash": "sha256:2fa56570",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#82826af4)",
+      "slots": [
+        {
+          "contentHash": "sha256:0578a1a2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#880e048d)",
+      "slots": [
+        {
+          "contentHash": "sha256:1da09012",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#89267390)",
+      "slots": [
+        {
+          "contentHash": "sha256:92f59d9e",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#97b78e2d)",
+      "slots": [
+        {
+          "contentHash": "sha256:25197cd2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#9a749c7e)",
+      "slots": [
+        {
+          "contentHash": "sha256:db929b50",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#9ba8e123)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c37d06a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#aa629765)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4ac93b5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#b1fac46a)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c441560",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#b28d9502)",
+      "slots": [
+        {
+          "contentHash": "sha256:29c9d91c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#b4457a15)",
+      "slots": [
+        {
+          "contentHash": "sha256:9cb0895e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#b6aed3e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb31bec5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#b77167e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:11c77f7b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#b7fb08f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:20678d2b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#bdc4e253)",
+      "slots": [
+        {
+          "contentHash": "sha256:58f495fd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#cac5239e)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd38c6d6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#ccf0e439)",
+      "slots": [
+        {
+          "contentHash": "sha256:05a58f0f",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#ce347a33)",
+      "slots": [
+        {
+          "contentHash": "sha256:aeadae74",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#d03b95ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:726e3b2d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#d45cf587)",
+      "slots": [
+        {
+          "contentHash": "sha256:6af1a346",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#d7e52070)",
+      "slots": [
+        {
+          "contentHash": "sha256:058f7b97",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#db6fce03)",
+      "slots": [
+        {
+          "contentHash": "sha256:abd5b7c4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#dd26bdbe)",
+      "slots": [
+        {
+          "contentHash": "sha256:a56c2dd6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#dd3f8a30)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b284ae6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#e7d73d90)",
+      "slots": [
+        {
+          "contentHash": "sha256:ac8298b2",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#e9b859af)",
+      "slots": [
+        {
+          "contentHash": "sha256:4a942490",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#ed739d71)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a7808de",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#f1d88b2c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b501874",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#f815441a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ff3d4e9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#f8456a3a)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e40ff62",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"cool\",\"heat\",\"warm\"],\"state\":{\"text\":\"Read the message and choose exactly one of: cool, heat, warm.\\nExample#fccf99b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:2964e00b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

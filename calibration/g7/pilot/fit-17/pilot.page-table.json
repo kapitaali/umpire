@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#004296c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:df6d14f8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#0102a3b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:64e34771",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#0150840b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e6ac573",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#017338cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce3909fc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#05e170f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c51e810",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#110cab81)",
+      "slots": [
+        {
+          "contentHash": "sha256:47e0bff3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#1a22afdf)",
+      "slots": [
+        {
+          "contentHash": "sha256:d34c5ba7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#21242da1)",
+      "slots": [
+        {
+          "contentHash": "sha256:56e7c637",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#218ff14f)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ca79768",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#22f2b33d)",
+      "slots": [
+        {
+          "contentHash": "sha256:dbea177f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#2cd04e46)",
+      "slots": [
+        {
+          "contentHash": "sha256:42e9ac7f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#31a06057)",
+      "slots": [
+        {
+          "contentHash": "sha256:11350e8d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#33cae5b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2bcac52",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#3c7c81d8)",
+      "slots": [
+        {
+          "contentHash": "sha256:c66e6e0a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#3ee10e22)",
+      "slots": [
+        {
+          "contentHash": "sha256:71534b1f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#435d1c7a)",
+      "slots": [
+        {
+          "contentHash": "sha256:98a317aa",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#46adbd8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:610e16c3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#4e1e322a)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a99f5f9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#56418fc1)",
+      "slots": [
+        {
+          "contentHash": "sha256:7734c0c8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#632b7a25)",
+      "slots": [
+        {
+          "contentHash": "sha256:6006b03f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#63498d9e)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d23693e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#66587f53)",
+      "slots": [
+        {
+          "contentHash": "sha256:93b26337",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#67825aa7)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd1376b9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#67e7890d)",
+      "slots": [
+        {
+          "contentHash": "sha256:5497d62a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#700050fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:fdd722d9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#70429c34)",
+      "slots": [
+        {
+          "contentHash": "sha256:74a0e9e2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#7688fd29)",
+      "slots": [
+        {
+          "contentHash": "sha256:33cd9d41",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#770789af)",
+      "slots": [
+        {
+          "contentHash": "sha256:852773a1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#77f6c991)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd18a269",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#83c5234b)",
+      "slots": [
+        {
+          "contentHash": "sha256:efbb4199",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#8f4f4ddc)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9d48cba",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#90cc5cd5)",
+      "slots": [
+        {
+          "contentHash": "sha256:f92cc1ec",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#92056a4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0070d01",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#9b01ef5f)",
+      "slots": [
+        {
+          "contentHash": "sha256:c638c102",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#9c1611e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b311d9c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#9fe7ad0b)",
+      "slots": [
+        {
+          "contentHash": "sha256:5fd2b8c4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#a035000b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e1cca02",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#a03e4950)",
+      "slots": [
+        {
+          "contentHash": "sha256:14e46e75",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#a37a4610)",
+      "slots": [
+        {
+          "contentHash": "sha256:6cd1c31c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#aa139314)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef0e84c7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#ac96f535)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e522772",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#acc7d540)",
+      "slots": [
+        {
+          "contentHash": "sha256:d35aa055",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#b3d23f38)",
+      "slots": [
+        {
+          "contentHash": "sha256:6082cc63",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#bf1648df)",
+      "slots": [
+        {
+          "contentHash": "sha256:57ad5b08",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#c4af4de9)",
+      "slots": [
+        {
+          "contentHash": "sha256:a680f439",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#c515f8dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6b2771e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#c5e7257d)",
+      "slots": [
+        {
+          "contentHash": "sha256:2987d1f5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#c72d490b)",
+      "slots": [
+        {
+          "contentHash": "sha256:5b59012d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#cb53b1a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:802878db",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#ce5bb4a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b498250",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#cff97d42)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf0f36a8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#d1dd35b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:87cb6fca",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#d7d62c59)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b694812",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#d9d95539)",
+      "slots": [
+        {
+          "contentHash": "sha256:994d7115",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#e0806bc1)",
+      "slots": [
+        {
+          "contentHash": "sha256:dda2e0a4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#edd3b252)",
+      "slots": [
+        {
+          "contentHash": "sha256:a986dd5c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#f266afa2)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6fe3d92",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#f69db150)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a74b697",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#fbe000f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:6032ec7a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"attach\",\"bind\",\"post\"],\"state\":{\"text\":\"Read the message and choose exactly one of: attach, bind, post.\\nExa#fdf3ad76)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae262744",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#00d50032)",
+      "slots": [
+        {
+          "contentHash": "sha256:4128e080",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#084f7e63)",
+      "slots": [
+        {
+          "contentHash": "sha256:48bda7db",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#0bf92145)",
+      "slots": [
+        {
+          "contentHash": "sha256:f15d4d95",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#0df26809)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0920b50",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#12fc9a7b)",
+      "slots": [
+        {
+          "contentHash": "sha256:760e3d24",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#13e0c628)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea39239a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#15a094b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb695336",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#1ea38023)",
+      "slots": [
+        {
+          "contentHash": "sha256:0aea86bd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#20349569)",
+      "slots": [
+        {
+          "contentHash": "sha256:52b67fca",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#24f9254d)",
+      "slots": [
+        {
+          "contentHash": "sha256:4542e607",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#3190af8f)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad3a627e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#3964e34c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d350e284",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#39d2b223)",
+      "slots": [
+        {
+          "contentHash": "sha256:96cda692",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#3f5d3c29)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb1e9ddb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#41b2ed63)",
+      "slots": [
+        {
+          "contentHash": "sha256:836464ee",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#432b2f2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3d2212c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#448c6bdb)",
+      "slots": [
+        {
+          "contentHash": "sha256:9fb5ca10",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#46856b63)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4229fa4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#492efad0)",
+      "slots": [
+        {
+          "contentHash": "sha256:4dcec4c7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#4a0c2fa6)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c5913df",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#55b94b40)",
+      "slots": [
+        {
+          "contentHash": "sha256:861e3802",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#5aefe802)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9226538",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#68dd84b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:9dff7af5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#6d6d1e11)",
+      "slots": [
+        {
+          "contentHash": "sha256:08a81100",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#75f927ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3c9455e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#79585a52)",
+      "slots": [
+        {
+          "contentHash": "sha256:61bf7442",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#7faf00b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:127e1a33",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#83e980df)",
+      "slots": [
+        {
+          "contentHash": "sha256:44309d15",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#874e65c0)",
+      "slots": [
+        {
+          "contentHash": "sha256:12895a8b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#8caef1bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:662eb0ab",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#8f9d93a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:1875a3d6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#93f5020c)",
+      "slots": [
+        {
+          "contentHash": "sha256:17c23c8f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#976dd7eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:63805e48",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#9779a3ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:35a0d31c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#993e9f9f)",
+      "slots": [
+        {
+          "contentHash": "sha256:42a33996",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#9959529e)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed4c193f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#a3122dc3)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ab7bac6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#a5ff21f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca0cf18f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#ad09db72)",
+      "slots": [
+        {
+          "contentHash": "sha256:94d4ec9a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#b1e76e50)",
+      "slots": [
+        {
+          "contentHash": "sha256:1900a707",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#b69401dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:548ce4a2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#ba3179f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed237846",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#ba7993b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:85b5615c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#bdcc8190)",
+      "slots": [
+        {
+          "contentHash": "sha256:834151e1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#c934babb)",
+      "slots": [
+        {
+          "contentHash": "sha256:c59a8729",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#d09ebc88)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc0edf59",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#d616edd6)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e778534",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#d7391335)",
+      "slots": [
+        {
+          "contentHash": "sha256:976ef580",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#d7482399)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab20b7fc",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#d9de7cdb)",
+      "slots": [
+        {
+          "contentHash": "sha256:de2a402b",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#dd683c52)",
+      "slots": [
+        {
+          "contentHash": "sha256:4597f140",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#e1602378)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b85a974",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#e630034c)",
+      "slots": [
+        {
+          "contentHash": "sha256:a928caee",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#eb2c8419)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb6005d8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#f0e9d65c)",
+      "slots": [
+        {
+          "contentHash": "sha256:0a6de0e8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#fa49ede9)",
+      "slots": [
+        {
+          "contentHash": "sha256:68cf560e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#fa9e6c10)",
+      "slots": [
+        {
+          "contentHash": "sha256:3eb49d14",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#fdd8fd60)",
+      "slots": [
+        {
+          "contentHash": "sha256:10acd47a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#ff0a62a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb9006dd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"build\",\"check\",\"pack\"],\"state\":{\"text\":\"Read the message and choose exactly one of: build, check, pack.\\nExa#ff9f5274)",
+      "slots": [
+        {
+          "contentHash": "sha256:fcd90d2b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
