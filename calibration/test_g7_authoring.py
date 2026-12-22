@@ -155,7 +155,7 @@ class TestAuthoring(unittest.TestCase):
         modes = {d["difficulty"] for d in authoring.REPLACEMENT_DOMAINS}
         for needed in ("mixed4_sparse11", "mixed4_sparse10", "mixed4_mid5",
                        "mixed3_hard", "mixed_hedged_dense", "hard_rank2_all",
-                       "indirect_mixed_mid"):
+                       "indirect_all"):
             self.assertIn(needed, modes)
 
     def test_rank_restricted_mixed_profile_mixes_only_lowest_priority(self):
