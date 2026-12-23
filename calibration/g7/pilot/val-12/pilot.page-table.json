@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#00c99c13)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc3b5ccb",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#0202d71a)",
+      "slots": [
+        {
+          "contentHash": "sha256:7294cedd",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#030c5e62)",
+      "slots": [
+        {
+          "contentHash": "sha256:dca7092e",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#0d17e201)",
+      "slots": [
+        {
+          "contentHash": "sha256:33b2ef01",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#15fe4140)",
+      "slots": [
+        {
+          "contentHash": "sha256:f8e77304",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#2209f975)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b6f7b7d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#285ee981)",
+      "slots": [
+        {
+          "contentHash": "sha256:607d29ac",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#29e2dd91)",
+      "slots": [
+        {
+          "contentHash": "sha256:3b7ffb1a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#2bee4368)",
+      "slots": [
+        {
+          "contentHash": "sha256:0ea7b98d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#3023273e)",
+      "slots": [
+        {
+          "contentHash": "sha256:db967269",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#35b37180)",
+      "slots": [
+        {
+          "contentHash": "sha256:877fc3da",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#369c6ffb)",
+      "slots": [
+        {
+          "contentHash": "sha256:7fe6e669",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#3814c70f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9076a04",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#384a1561)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7bf067c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#39b55f13)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b2e109a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#3b38ec2f)",
+      "slots": [
+        {
+          "contentHash": "sha256:adb5b528",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#4a9e0170)",
+      "slots": [
+        {
+          "contentHash": "sha256:cdd86bb9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#4b00d0a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:0cbc1c4e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#4bb5fcaf)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee4d9e40",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#4d5fd340)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae4636de",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#4d77316f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e02c7977",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#566294ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:d7b121f1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#57a2d98d)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0becddb",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#5d0f3034)",
+      "slots": [
+        {
+          "contentHash": "sha256:8b554f5a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#647ec51b)",
+      "slots": [
+        {
+          "contentHash": "sha256:41f3a878",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#6bcf5ffc)",
+      "slots": [
+        {
+          "contentHash": "sha256:c316654a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#70062d99)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3d76207",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#76ecd4b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:3c04c5e9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#7ac9e4dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:eaad1186",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#7bc95001)",
+      "slots": [
+        {
+          "contentHash": "sha256:85efc4db",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#805013d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:ffbfba50",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#822b29a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:57aa7a6a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#8a99c868)",
+      "slots": [
+        {
+          "contentHash": "sha256:d8f141b4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#8b67acfb)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c49c5e3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#8f03ca7d)",
+      "slots": [
+        {
+          "contentHash": "sha256:94cdab5a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#958e0b2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:47257a74",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#9db5a107)",
+      "slots": [
+        {
+          "contentHash": "sha256:692c5c61",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#9e0d15eb)",
+      "slots": [
+        {
+          "contentHash": "sha256:73af696e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#a38baffd)",
+      "slots": [
+        {
+          "contentHash": "sha256:418acf9b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#aa9d1c6c)",
+      "slots": [
+        {
+          "contentHash": "sha256:7349c637",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#b524f9c9)",
+      "slots": [
+        {
+          "contentHash": "sha256:da2f2929",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#b649bf2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ddaa645c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#b6bbe181)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2339e9d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#b6c533fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:d59ec1e7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#bb1b5b19)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d1ed08a",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#bbfb710d)",
+      "slots": [
+        {
+          "contentHash": "sha256:1236d419",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#bd7d643c)",
+      "slots": [
+        {
+          "contentHash": "sha256:9752279a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#c334123c)",
+      "slots": [
+        {
+          "contentHash": "sha256:c20766b0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#c38a3828)",
+      "slots": [
+        {
+          "contentHash": "sha256:ffe97598",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#c3c91996)",
+      "slots": [
+        {
+          "contentHash": "sha256:4933110f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#cedecaca)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0d3970d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#d39093e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:72bfa98c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#dd670c0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:d81b6d06",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#ed1a9b71)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d031660",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#f094d04a)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa35f44e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#f2e1e773)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c29fdeb",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#f75f0364)",
+      "slots": [
+        {
+          "contentHash": "sha256:9fcd0d43",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#fc99bf1c)",
+      "slots": [
+        {
+          "contentHash": "sha256:281c1b9a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#fce9d60c)",
+      "slots": [
+        {
+          "contentHash": "sha256:81a30b47",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"copy\",\"note\",\"stamp\"],\"state\":{\"text\":\"Read the message and choose exactly one of: note, stamp, copy.\\nExamp#fd5e39ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:af47e2f8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

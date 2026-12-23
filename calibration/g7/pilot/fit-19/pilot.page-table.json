@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#04c469b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:cfd5aac7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#16ad9411)",
+      "slots": [
+        {
+          "contentHash": "sha256:644f3326",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#16c85ab3)",
+      "slots": [
+        {
+          "contentHash": "sha256:eb8ed8ba",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#18b16a8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:1685c5d2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#1da40b51)",
+      "slots": [
+        {
+          "contentHash": "sha256:544a48d2",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#211df8fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f453daa",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#23634a45)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b1ad24d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#24b1bee8)",
+      "slots": [
+        {
+          "contentHash": "sha256:488aba9e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#2569fb4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:df7de88e",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#27309c1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9a0f0fa",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#306b2b9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae7733e4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#33160f7f)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd3d08f4",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#33d487a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:96678c87",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#36901510)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9513144",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#3e54eba5)",
+      "slots": [
+        {
+          "contentHash": "sha256:dd35b199",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#405f2a0e)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc767d47",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#53ed021d)",
+      "slots": [
+        {
+          "contentHash": "sha256:8670757f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#6305e5ea)",
+      "slots": [
+        {
+          "contentHash": "sha256:c344275e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#79a06b64)",
+      "slots": [
+        {
+          "contentHash": "sha256:8572b182",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#7d577ec5)",
+      "slots": [
+        {
+          "contentHash": "sha256:81f11c0e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#8307a223)",
+      "slots": [
+        {
+          "contentHash": "sha256:4814f3b7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#859bc11b)",
+      "slots": [
+        {
+          "contentHash": "sha256:5647ced9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#897e2f8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:7774455e",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#8c3ff679)",
+      "slots": [
+        {
+          "contentHash": "sha256:5c9e1762",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#8d529918)",
+      "slots": [
+        {
+          "contentHash": "sha256:4eaf922a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#8d717a71)",
+      "slots": [
+        {
+          "contentHash": "sha256:e904dba5",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#8d889e6a)",
+      "slots": [
+        {
+          "contentHash": "sha256:a7a8e8a8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#9317ead3)",
+      "slots": [
+        {
+          "contentHash": "sha256:b56cccb7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#9cec052c)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f1186ca",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#9f03649c)",
+      "slots": [
+        {
+          "contentHash": "sha256:21473957",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#a3cbf412)",
+      "slots": [
+        {
+          "contentHash": "sha256:e49ec983",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#a40187f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:e51ca741",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#abfbd829)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d47b4f9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#acfbaed9)",
+      "slots": [
+        {
+          "contentHash": "sha256:da2f0f08",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#aeea201d)",
+      "slots": [
+        {
+          "contentHash": "sha256:407fc717",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#b4b9c96b)",
+      "slots": [
+        {
+          "contentHash": "sha256:76b02ecb",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#b5f7b485)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e3c0a41",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#bac3141f)",
+      "slots": [
+        {
+          "contentHash": "sha256:bda0a3fd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#c40e492f)",
+      "slots": [
+        {
+          "contentHash": "sha256:3c9450cc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#cafe3fd2)",
+      "slots": [
+        {
+          "contentHash": "sha256:91e87de3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#ccb84b72)",
+      "slots": [
+        {
+          "contentHash": "sha256:759b0123",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#cd0f7d90)",
+      "slots": [
+        {
+          "contentHash": "sha256:03aed32d",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#cd52b138)",
+      "slots": [
+        {
+          "contentHash": "sha256:c054262a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#cf3afe48)",
+      "slots": [
+        {
+          "contentHash": "sha256:33116d06",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#cf6829f6)",
+      "slots": [
+        {
+          "contentHash": "sha256:07dd2a65",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#d1a82864)",
+      "slots": [
+        {
+          "contentHash": "sha256:559079e4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#db8d368b)",
+      "slots": [
+        {
+          "contentHash": "sha256:59dbeb8b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#de530296)",
+      "slots": [
+        {
+          "contentHash": "sha256:37cf4a8b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#df458676)",
+      "slots": [
+        {
+          "contentHash": "sha256:d6a9f89d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#e04c45c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c2b8243",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#e09f082e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8077a624",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#e2e48034)",
+      "slots": [
+        {
+          "contentHash": "sha256:dbc925a0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#e9f74585)",
+      "slots": [
+        {
+          "contentHash": "sha256:30e264c5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#ea021d0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d8590926",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#ea0d78a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b9d2bd1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#ec3e9e7a)",
+      "slots": [
+        {
+          "contentHash": "sha256:94cdf75e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#ef0a8cf4)",
+      "slots": [
+        {
+          "contentHash": "sha256:5aca6f50",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#f6101900)",
+      "slots": [
+        {
+          "contentHash": "sha256:4225897f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#f84ea6ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9cd40c3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"mark\",\"print\",\"tag\"],\"state\":{\"text\":\"Read the message and choose exactly one of: mark, tag, print.\\nExample#f9a01b9e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9894fc9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
