@@ -971,6 +971,32 @@ REPLACEMENT_CUES = {
             "could be included on the roster",
         ],
     },
+    "val-20": {
+        "minutes": [
+            "should be written up in the minutes",
+            "needs to be noted down in the minutes",
+            "looks like it belongs with the written papers, even if an etched mark might also be added",
+            "seems like it belongs with the noted papers, even if a mark might also be etched",
+            "might need to be set down with the written papers, rather than etched on the cover",
+            "could be recorded with the noted papers, more than etched on the cover",
+        ],
+        "etch": [
+            "should be etched on the cover",
+            "needs to have a mark etched on the cover",
+            "looks like it should be etched on the cover, though a minutes entry could be added too",
+            "seems like it belongs with the etched papers, even if it might be entered in the minutes",
+            "might need to be etched on the cover, though a minutes note could go with it",
+            "could be recorded in the written minutes, more than etched on the cover",
+        ],
+        "agenda": [
+            "should be added to the agenda",
+            "needs to be included on the agenda",
+            "looks like it should be added to the agenda",
+            "seems like it should be entered on the agenda",
+            "might need to be added to the agenda",
+            "could be included on the agenda",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1175,6 +1201,11 @@ REPLACEMENT_DOMAINS = [
       ["file", "folder", "sheet", "card", "form"],
       ["brief", "engrave", "roster"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-19"]),
+    d("validation", "val-20", "office record",
+      ["minutes", "etch", "agenda"], None,
+      ["dossier", "folder", "sheet", "card", "form"],
+      ["minutes", "etch", "agenda"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-20"]),
 ]
 
 
