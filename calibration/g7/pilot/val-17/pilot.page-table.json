@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#02de5eda)",
+      "slots": [
+        {
+          "contentHash": "sha256:d6bcdb2f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#0a64e9bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:1973081e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#0d803ef0)",
+      "slots": [
+        {
+          "contentHash": "sha256:b850d67f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#0ff2537a)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b6c48f2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#10c6dc38)",
+      "slots": [
+        {
+          "contentHash": "sha256:7f83e848",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#10cec053)",
+      "slots": [
+        {
+          "contentHash": "sha256:5e3fde18",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#11f54c98)",
+      "slots": [
+        {
+          "contentHash": "sha256:10f5be29",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#13620c92)",
+      "slots": [
+        {
+          "contentHash": "sha256:41ffcd30",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#2146bc45)",
+      "slots": [
+        {
+          "contentHash": "sha256:7650388c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#227ccb0e)",
+      "slots": [
+        {
+          "contentHash": "sha256:1973081e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#28114b9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b16f6ca",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#3419e59c)",
+      "slots": [
+        {
+          "contentHash": "sha256:1973081e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#379c537e)",
+      "slots": [
+        {
+          "contentHash": "sha256:d21d20bf",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#37cd3ab7)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f0f2533",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#3a144288)",
+      "slots": [
+        {
+          "contentHash": "sha256:374c099e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#3ab2e0bc)",
+      "slots": [
+        {
+          "contentHash": "sha256:e50aa7a9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#4a3a3732)",
+      "slots": [
+        {
+          "contentHash": "sha256:625219fb",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#4d24ffdb)",
+      "slots": [
+        {
+          "contentHash": "sha256:4f56aa7b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#52de2fcd)",
+      "slots": [
+        {
+          "contentHash": "sha256:472cad08",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#58cda4e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:781ff506",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#5911cde5)",
+      "slots": [
+        {
+          "contentHash": "sha256:ecf6efc8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#5e0af4ed)",
+      "slots": [
+        {
+          "contentHash": "sha256:1973081e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#6f5e71f6)",
+      "slots": [
+        {
+          "contentHash": "sha256:1973081e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#7b028ed9)",
+      "slots": [
+        {
+          "contentHash": "sha256:71bacb43",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#817308fc)",
+      "slots": [
+        {
+          "contentHash": "sha256:1973081e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#87fd58fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:e9f6a42f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#8bff39de)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc7d5d5d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#8dc9c564)",
+      "slots": [
+        {
+          "contentHash": "sha256:6001b753",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#8f7a8e44)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a1f09e5",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#90371d05)",
+      "slots": [
+        {
+          "contentHash": "sha256:15d74064",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#963501aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:a79b7300",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#98bfa376)",
+      "slots": [
+        {
+          "contentHash": "sha256:405814fe",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#9b65589a)",
+      "slots": [
+        {
+          "contentHash": "sha256:471d2894",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#9c5a5715)",
+      "slots": [
+        {
+          "contentHash": "sha256:a74251e7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#9c86df2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b330b204",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#9de0ebcf)",
+      "slots": [
+        {
+          "contentHash": "sha256:bfe194ba",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#a2859a81)",
+      "slots": [
+        {
+          "contentHash": "sha256:02fa4245",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#a4a53f3e)",
+      "slots": [
+        {
+          "contentHash": "sha256:05ff9153",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#a72993fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd7633d9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#a96f1b56)",
+      "slots": [
+        {
+          "contentHash": "sha256:74ddc0e9",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#acdbf5ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f757ee5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#b1b0a768)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f8954a7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#b4172839)",
+      "slots": [
+        {
+          "contentHash": "sha256:8abac981",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#b8a49955)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0cfc609",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#b9b9530c)",
+      "slots": [
+        {
+          "contentHash": "sha256:c6c6c054",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#c2ff8a27)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0407ce6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#cc5f7fcc)",
+      "slots": [
+        {
+          "contentHash": "sha256:9e137e3d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#d613248f)",
+      "slots": [
+        {
+          "contentHash": "sha256:1ab07b7b",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#d741186d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a01b6d0d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#da79c747)",
+      "slots": [
+        {
+          "contentHash": "sha256:f9d2d7e3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#db7e7856)",
+      "slots": [
+        {
+          "contentHash": "sha256:a02066fa",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#e1a125c5)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0e58c8b",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#e2aa2084)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d35a8fc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#e647faf4)",
+      "slots": [
+        {
+          "contentHash": "sha256:f417912d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#e72ccc90)",
+      "slots": [
+        {
+          "contentHash": "sha256:01241919",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#e8626184)",
+      "slots": [
+        {
+          "contentHash": "sha256:20b1003c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#eb7051b4)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3c7294f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#ed8df658)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6f64c42",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#f8d3fc95)",
+      "slots": [
+        {
+          "contentHash": "sha256:1973081e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"diary\",\"emboss\",\"ledger\"],\"state\":{\"text\":\"Read the message and choose exactly one of: diary, emboss, ledger#fd5fb774)",
+      "slots": [
+        {
+          "contentHash": "sha256:39dc7cd7",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
