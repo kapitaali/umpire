@@ -893,6 +893,32 @@ REPLACEMENT_CUES = {
             "could be added to the list",
         ],
     },
+    "val-17": {
+        "diary": [
+            "should be written up in the diary",
+            "needs to be noted down in the diary",
+            "looks like it should be written up in the diary",
+            "seems like it could be noted down in the written diary",
+            "might need to be entered in the diary",
+            "could be written up in the diary",
+        ],
+        "emboss": [
+            "should be embossed on the cover",
+            "needs to have an embossed mark on the cover",
+            "looks like it should be embossed on the cover, though a diary entry could be added too",
+            "seems like it belongs with the embossed papers, even if it might be entered in the diary",
+            "might need to be embossed on the cover, though a diary note could go with it",
+            "could be given an embossed mark on the cover, more than written up in the diary",
+        ],
+        "ledger": [
+            "should be entered in the ledger",
+            "needs to be recorded in the ledger",
+            "looks like it should be entered in the ledger",
+            "seems like it could be recorded in the ledger, though an embossed mark might also go on the cover",
+            "might need to be entered in the ledger",
+            "could be recorded in the ledger",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1082,6 +1108,11 @@ REPLACEMENT_DOMAINS = [
       ["ledger", "binder", "dossier", "folder", "card"],
       ["journal", "imprint", "list"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-16"]),
+    d("validation", "val-17", "bound record",
+      ["diary", "emboss", "ledger"], None,
+      ["memo", "folder", "page", "form", "card"],
+      ["diary", "emboss", "ledger"], "indirect_all",
+      cues=REPLACEMENT_CUES["val-17"]),
 ]
 
 
