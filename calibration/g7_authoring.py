@@ -1283,6 +1283,32 @@ REPLACEMENT_CUES = {
             "could be included on the docket",
         ],
     },
+    "val-32": {
+        "marginalia": [
+            "should be written up in the marginalia",
+            "needs to be noted down in the marginalia",
+            "seems like it belongs in the written record, even if a stenciled mark might also be added",
+            "seems like it belongs in the written record, even though a stenciled mark might also be added",
+            "seems like it belongs in the written record, while a stenciled mark might also be added",
+            "looks like it should be written up in the marginalia",
+        ],
+        "stencil": [
+            "should be stenciled on the cover",
+            "needs to have a mark stenciled on the cover",
+            "looks like it should be stenciled on the cover",
+            "seems like it should be stenciled on the cover",
+            "might need to be stenciled on the cover",
+            "could be stenciled on the cover",
+        ],
+        "chart": [
+            "should be added to the chart",
+            "needs to be included on the chart",
+            "looks like it should be added to the chart",
+            "seems like it should be entered on the chart",
+            "might need to be added to the chart",
+            "could be included on the chart",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1547,6 +1573,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["album", "grade", "docket"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-31"]),
+    d("validation", "val-32", "office record",
+      ["marginalia", "stencil", "chart"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["marginalia", "stencil", "chart"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-32"]),
 ]
 
 
