@@ -18,6 +18,12 @@ file.
   covering up to **54 candidates x 60 dedicated pilot rows**: the 29 initial candidates plus up
   to **25 fresh replacement candidates**. The 240-decision increment is for fresh candidates
   only; no screened candidate may be edited or re-piloted.
+- Owner decision 2026-12-23 (second amendment): after 3,240/3,240 decisions the roster was still
+  short the same two slots (`fit-20` ineligible, `val-13` eligible only as V-easy), so the owner
+  authorized a further **240 decisions**, amending the pilot cap to **3,480 decisions** covering
+  up to **58 candidates x 60 dedicated pilot rows**: the 29 initial candidates plus up to **29
+  fresh replacement candidates**. The increment is for fresh candidates only; no screened
+  candidate may be edited or re-piloted.
 - Replacement candidates must be authored fresh with new ids and disjoint labels/rows; a
   screened-out candidate is never edited and re-piloted into eligibility (prereg section 4.1).
   Unused replacement headroom is not transferred to corpora.
@@ -71,7 +77,7 @@ python3 calibration/g7_screen.py write calibration/g7/pilot/<set_id>/screen.json
 
 Stop conditions: pin/hash drift aborts the candidate (screen tool refuses); a stopped capture
 may `--resume` under the identical pin without re-spending decoded rows; total decoded pilots
-must stay <= 3,240. Start the pinned server with `scripts/start-llama-server.sh` and stop it
+must stay <= 3,480. Start the pinned server with `scripts/start-llama-server.sh` and stop it
 with `scripts/start-llama-server.sh --stop` after the run.
 
 ## Roster selection rule (frozen here, applied after screening)
