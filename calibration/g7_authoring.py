@@ -789,6 +789,58 @@ REPLACEMENT_CUES = {
             "could be assigned a reference code",
         ],
     },
+    "fit-22": {
+        "connect": [
+            "should be connected to the main folder",
+            "needs to be fastened to the main file",
+            "looks like it should be connected to the main folder",
+            "seems like it should be connected up to the main file",
+            "might need to be connected to the main folder",
+            "could be fastened on to the main file",
+        ],
+        "bundle": [
+            "should be bundled together in one pack",
+            "needs to be gathered into a single pack",
+            "looks like it should be bundled in one pack, though a connect mark or display note could be added too",
+            "seems like it belongs with the bundled papers, even if it might be connected or displayed in the file",
+            "might need to be bundled for the file, though a connect mark could go with it",
+            "could be given a bundle mark, more than connected or displayed",
+        ],
+        "display": [
+            "should be displayed on the notice board",
+            "needs to be shown on the board for everyone",
+            "looks like it should be displayed on the notice board",
+            "seems like it should be shown on the board for everyone",
+            "might need to be displayed on the notice board",
+            "could be shown on the board for everyone",
+        ],
+    },
+    "val-15": {
+        "register": [
+            "should be written up in the register",
+            "needs to be noted down in the record",
+            "looks like it should be entered in the register",
+            "seems like it belongs in the written record",
+            "might need to be registered in the book",
+            "could be noted down in the register",
+        ],
+        "press": [
+            "should be pressed with the office stamp",
+            "needs to have the office stamp pressed on it",
+            "looks like it should be pressed on the cover, though a register entry could be added too",
+            "seems like it belongs with the pressed papers, even if it might be entered in the register",
+            "might need to be pressed for the file, though a register entry could go with it",
+            "could be given an office press mark, more than written up in the register",
+        ],
+        "index": [
+            "should be given a reference index",
+            "needs to be listed under a reference index",
+            "looks like it should be indexed for the file",
+            "seems like it belongs with the indexed papers",
+            "might need to be indexed for the group",
+            "could be assigned a reference index",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -958,6 +1010,16 @@ REPLACEMENT_DOMAINS = [
       ["dossier", "folder", "page", "form", "card"],
       ["log", "seal", "code"], "indirect_all",
       cues=REPLACEMENT_CUES["val-14"]),
+    d("fit", "fit-22", "file assembly",
+      ["connect", "bundle", "display"], None,
+      ["packet", "sleeve", "folder", "pouch", "binder"],
+      ["connect", "bundle", "display"], "indirect_all",
+      cues=REPLACEMENT_CUES["fit-22"]),
+    d("validation", "val-15", "register action",
+      ["register", "press", "index"], None,
+      ["binder", "sheet", "packet", "envelope", "sleeve"],
+      ["register", "press", "index"], "indirect_all",
+      cues=REPLACEMENT_CUES["val-15"]),
 ]
 
 
