@@ -919,6 +919,32 @@ REPLACEMENT_CUES = {
             "could be recorded in the ledger",
         ],
     },
+    "val-18": {
+        "memo": [
+            "should be written up in the memo",
+            "needs to be noted down in the memo",
+            "looks like it should be written up in the memo, though a brand could be added too",
+            "seems like it belongs in the written record, even if a brand might also be added",
+            "might need to be entered in the memo rather than branded",
+            "could be written up in the memo, more than branded on the cover",
+        ],
+        "brand": [
+            "should be branded on the cover",
+            "needs to have the office brand pressed on the cover",
+            "looks like it should be branded on the cover, though a memo entry could be added too",
+            "seems like it belongs with the branded papers, even if it might be entered in the memo",
+            "might need to be branded on the cover, though a memo note could go with it",
+            "could be given an office brand on the cover, more than written up in the memo",
+        ],
+        "roll": [
+            "should be added to the roll",
+            "needs to be included on the roll",
+            "looks like it should be added to the roll",
+            "seems like it should be entered on the roll",
+            "might need to be added to the roll",
+            "could be included on the roll",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1113,6 +1139,11 @@ REPLACEMENT_DOMAINS = [
       ["memo", "folder", "page", "form", "card"],
       ["diary", "emboss", "ledger"], "indirect_all",
       cues=REPLACEMENT_CUES["val-17"]),
+    d("validation", "val-18", "office record",
+      ["memo", "brand", "roll"], None,
+      ["folder", "dossier", "page", "form", "card"],
+      ["memo", "brand", "roll"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-18"]),
 ]
 
 
