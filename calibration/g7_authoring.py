@@ -737,6 +737,58 @@ REPLACEMENT_CUES = {
             "could be placed in the correct group",
         ],
     },
+    "fit-21": {
+        "join": [
+            "should be joined to the main folder",
+            "needs to be fastened to the main file",
+            "looks like it should go with the main folder, though it could also sit in a pouch",
+            "seems like it belongs in the main file, even if it might slip into a pouch too",
+            "might need to be joined up with the main folder rather than tied off",
+            "could be fastened to the main file, more than bundled on its own",
+        ],
+        "tie": [
+            "should be tied together in one bundle",
+            "needs to be fastened into a single bundle",
+            "looks like it should be held in one bundle, though it could also go in the main folder",
+            "seems like it belongs in a single bundle, even if it might slip into the main file",
+            "might need to be tied into one bundle rather than joined to the folder",
+            "could be gathered into a bundle, more than fixed to the main file",
+        ],
+        "show": [
+            "should be shown on the notice board",
+            "needs to be put up on the board for everyone",
+            "looks like it should be shown on the notice board, though it could also be filed away",
+            "seems like it belongs where the team can see it, rather than in a folder",
+            "might need to be put up on the board instead of joined to the folder",
+            "could be displayed on the notice board for everyone to read",
+        ],
+    },
+    "val-14": {
+        "log": [
+            "should be written up in the log book",
+            "needs to be noted down in the register",
+            "looks like it should be entered in the log book",
+            "seems like it belongs in the written record",
+            "might need to be logged in the register",
+            "could be noted down in the log",
+        ],
+        "seal": [
+            "should be sealed on the cover",
+            "needs to have the office seal pressed on it",
+            "looks like it should be sealed on the cover, though a log entry or code could be added too",
+            "seems like it belongs with the sealed papers, even if it might be logged or coded in the file",
+            "might need to be sealed for the file, though a log entry could go with it",
+            "could be given an office seal, more than written up in the log",
+        ],
+        "code": [
+            "should be given a reference code",
+            "needs to have a code assigned to it",
+            "looks like it should be coded for the file",
+            "seems like it belongs with the coded papers",
+            "might need to be coded for the group",
+            "could be assigned a reference code",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -896,6 +948,16 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["record", "label", "sort"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-13"]),
+    d("fit", "fit-21", "paper handling",
+      ["join", "tie", "show"], None,
+      ["packet", "sleeve", "folder", "pouch", "binder"],
+      ["join", "tie", "show"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["fit-21"]),
+    d("validation", "val-14", "record handling",
+      ["log", "seal", "code"], None,
+      ["dossier", "folder", "page", "form", "card"],
+      ["log", "seal", "code"], "indirect_all",
+      cues=REPLACEMENT_CUES["val-14"]),
 ]
 
 
