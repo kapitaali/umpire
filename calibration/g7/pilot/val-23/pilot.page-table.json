@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#002da3d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:bca6fcfc",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#09c38909)",
+      "slots": [
+        {
+          "contentHash": "sha256:9cbe2646",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#0b112e03)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3068249",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#129c07e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a6d6047",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#16938c40)",
+      "slots": [
+        {
+          "contentHash": "sha256:7dbf65de",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#1964c8b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:6fbfe9ae",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#19b73870)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8e51210",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#1d91201c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f0c6d4b5",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#226b4c50)",
+      "slots": [
+        {
+          "contentHash": "sha256:6db021e3",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#2458a8bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:a64a2a4f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#282f219f)",
+      "slots": [
+        {
+          "contentHash": "sha256:50e5a9c0",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#2a4195fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3a52150",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#2d5cd161)",
+      "slots": [
+        {
+          "contentHash": "sha256:d76e9046",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#2d9cf906)",
+      "slots": [
+        {
+          "contentHash": "sha256:f1d75d5e",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#2f69fd4d)",
+      "slots": [
+        {
+          "contentHash": "sha256:2779a0fa",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#2feccb09)",
+      "slots": [
+        {
+          "contentHash": "sha256:59711443",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#307df6e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:c9bb21b8",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#35fe5546)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed16f559",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#39f5cd50)",
+      "slots": [
+        {
+          "contentHash": "sha256:1c8b1487",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#3a9ee9a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b183baf",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#3dc01ff9)",
+      "slots": [
+        {
+          "contentHash": "sha256:f86c7ccd",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#483db399)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b2f06ac",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#4b13ce9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c4671b7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#4dd16ead)",
+      "slots": [
+        {
+          "contentHash": "sha256:cded6ef8",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#4df164e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:8cce229c",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#525145a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:469863ba",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#52fd5c04)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0b1e132",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#59bbf9ad)",
+      "slots": [
+        {
+          "contentHash": "sha256:690497bb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#5dc62f26)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4f15569",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#64492716)",
+      "slots": [
+        {
+          "contentHash": "sha256:a96df74f",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#6b55c9e5)",
+      "slots": [
+        {
+          "contentHash": "sha256:43075c33",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#6d2f3be7)",
+      "slots": [
+        {
+          "contentHash": "sha256:c1943084",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#6d657090)",
+      "slots": [
+        {
+          "contentHash": "sha256:d65142d7",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#6f10d85b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6585afa0",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#6f4a9d50)",
+      "slots": [
+        {
+          "contentHash": "sha256:9440766b",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#7262fa43)",
+      "slots": [
+        {
+          "contentHash": "sha256:8682e93a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#75745f9e)",
+      "slots": [
+        {
+          "contentHash": "sha256:5fb4b3be",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#7c7e14e6)",
+      "slots": [
+        {
+          "contentHash": "sha256:d512fe9a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#7ea09ae7)",
+      "slots": [
+        {
+          "contentHash": "sha256:8a0d6510",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#80a21d2a)",
+      "slots": [
+        {
+          "contentHash": "sha256:44040824",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#85f387c1)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c9362eb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#94c6d0a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:133607f0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#96e9f418)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c6ef129",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#97808cd5)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d7c1c6a",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#ab94e4c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:afb99fb9",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#b02d3218)",
+      "slots": [
+        {
+          "contentHash": "sha256:6cc18b87",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#b066edfc)",
+      "slots": [
+        {
+          "contentHash": "sha256:2080f047",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#bb27b1e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:75c13388",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#d2e3aae9)",
+      "slots": [
+        {
+          "contentHash": "sha256:931d4492",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#d7d632ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:49e9ab28",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#d87a426f)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e780d3d",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#d9b4bc11)",
+      "slots": [
+        {
+          "contentHash": "sha256:6810f952",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#e24d2d3b)",
+      "slots": [
+        {
+          "contentHash": "sha256:26dd87c1",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#e8854552)",
+      "slots": [
+        {
+          "contentHash": "sha256:9b197c70",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#ea79e4d0)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe8e9530",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#ed94468b)",
+      "slots": [
+        {
+          "contentHash": "sha256:82f36c0e",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#f47bb81c)",
+      "slots": [
+        {
+          "contentHash": "sha256:020e39ad",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#f4a41c36)",
+      "slots": [
+        {
+          "contentHash": "sha256:72621aef",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#fa19c230)",
+      "slots": [
+        {
+          "contentHash": "sha256:81995ccf",
+          "tokens": 39
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"calendar\",\"scribe\",\"transcript\"],\"state\":{\"text\":\"Read the message and choose exactly one of: transcript, sc#fd155fa0)",
+      "slots": [
+        {
+          "contentHash": "sha256:b92686cb",
+          "tokens": 38
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
