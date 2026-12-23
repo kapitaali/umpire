@@ -1179,6 +1179,32 @@ REPLACEMENT_CUES = {
             "could be included on the timetable",
         ],
     },
+    "val-28": {
+        "synopsis": [
+            "should be written up in the synopsis",
+            "needs to be noted down in the synopsis",
+            "seems like it belongs in the written record, even if an incised mark might also be added",
+            "seems like it belongs in the written record, even though an incised mark might also be added",
+            "seems like it belongs in the written record, while an incised mark might also be added",
+            "seems like it belongs in the written record, even if a mark might also be incised",
+        ],
+        "incise": [
+            "should be incised on the cover",
+            "needs to have a mark incised on the cover",
+            "looks like it should be incised on the cover",
+            "seems like it should be incised on the cover",
+            "might need to be incised on the cover",
+            "could be incised on the cover",
+        ],
+        "menu": [
+            "should be added to the menu",
+            "needs to be included on the menu",
+            "looks like it should be added to the menu",
+            "seems like it should be entered on the menu",
+            "might need to be added to the menu",
+            "could be included on the menu",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1423,6 +1449,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["recap", "indent", "timetable"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-27"]),
+    d("validation", "val-28", "office record",
+      ["synopsis", "incise", "menu"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["synopsis", "incise", "menu"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-28"]),
 ]
 
 
