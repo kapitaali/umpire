@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#08bca2e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:7c5b674c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#0c903a6b)",
+      "slots": [
+        {
+          "contentHash": "sha256:5257b3eb",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#0cce9423)",
+      "slots": [
+        {
+          "contentHash": "sha256:262beb8e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#145af55e)",
+      "slots": [
+        {
+          "contentHash": "sha256:c3b68fba",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#171bab25)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0f1f5e7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#1b2604ae)",
+      "slots": [
+        {
+          "contentHash": "sha256:ba7fe89a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#1bf27921)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f32511d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#1e1a7543)",
+      "slots": [
+        {
+          "contentHash": "sha256:138bdd05",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#1fb653c6)",
+      "slots": [
+        {
+          "contentHash": "sha256:456a2415",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#2801ba71)",
+      "slots": [
+        {
+          "contentHash": "sha256:dff4093e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#2d9b2dab)",
+      "slots": [
+        {
+          "contentHash": "sha256:b688fbeb",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#2dc2dba1)",
+      "slots": [
+        {
+          "contentHash": "sha256:88ba8334",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#2f68ac61)",
+      "slots": [
+        {
+          "contentHash": "sha256:090a08f0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#2fe1dd46)",
+      "slots": [
+        {
+          "contentHash": "sha256:1463c4a2",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#31e2d6fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:118c7c76",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#33e496da)",
+      "slots": [
+        {
+          "contentHash": "sha256:30a9d9dc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#3a930025)",
+      "slots": [
+        {
+          "contentHash": "sha256:f8f400dd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#3d793d60)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a9aeec9",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#3ea4f0b1)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f6d583e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#40160511)",
+      "slots": [
+        {
+          "contentHash": "sha256:d994eedd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#43b64597)",
+      "slots": [
+        {
+          "contentHash": "sha256:e1436c6f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#4a7a8b06)",
+      "slots": [
+        {
+          "contentHash": "sha256:155f886c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#4db78234)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ae1c41d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#54b5dd2c)",
+      "slots": [
+        {
+          "contentHash": "sha256:fdf2f19e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#56209d56)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc62c33b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#58eff0b7)",
+      "slots": [
+        {
+          "contentHash": "sha256:76a93d14",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#6117ca8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:f13f925b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#62a373d2)",
+      "slots": [
+        {
+          "contentHash": "sha256:118ee50f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#65dfdf03)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb336f6c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#66eb50d4)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c959476",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#67251d44)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4ecf45e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#6b646f36)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e3f262e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#72fae04f)",
+      "slots": [
+        {
+          "contentHash": "sha256:3154de95",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#74e15e2b)",
+      "slots": [
+        {
+          "contentHash": "sha256:89915a74",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#781aa39d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3dcac444",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#7a2c9d43)",
+      "slots": [
+        {
+          "contentHash": "sha256:8556758b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#868ac7f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:d44459c1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#9957c4f8)",
+      "slots": [
+        {
+          "contentHash": "sha256:23ce4faf",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#9f21c3bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f9fc708",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#a812c3a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:1fbfc180",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#a8ee02cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:d8411c5a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#b40d8f2c)",
+      "slots": [
+        {
+          "contentHash": "sha256:da19588f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#b71981d9)",
+      "slots": [
+        {
+          "contentHash": "sha256:9248945c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#b78fd718)",
+      "slots": [
+        {
+          "contentHash": "sha256:4371d94c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#c557612b)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f33694c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#c5603635)",
+      "slots": [
+        {
+          "contentHash": "sha256:6258d0fa",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#cb3112ab)",
+      "slots": [
+        {
+          "contentHash": "sha256:51c9b561",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#ce8f8dbf)",
+      "slots": [
+        {
+          "contentHash": "sha256:3de4f824",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#cf27bc4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:8047d52c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#d054a812)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7935039",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#d44f4c25)",
+      "slots": [
+        {
+          "contentHash": "sha256:34af7009",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#e12fdbb8)",
+      "slots": [
+        {
+          "contentHash": "sha256:404275b2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#e36bc5a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:4c39cb2e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#e6c5695c)",
+      "slots": [
+        {
+          "contentHash": "sha256:be3463b8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#e7518883)",
+      "slots": [
+        {
+          "contentHash": "sha256:0eac6f45",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#e8bdc866)",
+      "slots": [
+        {
+          "contentHash": "sha256:b0370763",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#eb2a7603)",
+      "slots": [
+        {
+          "contentHash": "sha256:eedb6a6f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#f08427ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:9bdb9095",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#f9e8bed6)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6bb7894",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"fold\",\"load\",\"wrap\"],\"state\":{\"text\":\"Read the message and choose exactly one of: wrap, load, fold.\\nExample#fd499a66)",
+      "slots": [
+        {
+          "contentHash": "sha256:8332cad5",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
