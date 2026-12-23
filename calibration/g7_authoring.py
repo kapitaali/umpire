@@ -633,6 +633,58 @@ REPLACEMENT_CUES = {
             "could be hung up until all the dampness is gone",
         ],
     },
+    "fit-19": {
+        "mark": [
+            "should be marked with a highlighter",
+            "needs to be highlighted for the file",
+            "looks like it should be marked in yellow, though it could also be given a red tag",
+            "seems like it belongs with the marked items, even if it might also take a tag",
+            "might need to be highlighted rather than tagged up",
+            "could be marked with a colour pen, more than tagged on the corner",
+        ],
+        "tag": [
+            "should be tagged on the corner",
+            "needs to be given a small label",
+            "looks like it should have a tag on it, though it could also be highlighted in yellow",
+            "seems like it belongs with the tagged items, even if it might also be marked later",
+            "might need to be tagged up rather than highlighted with a pen",
+            "could be given a tag on the corner, more than marked in colour",
+        ],
+        "print": [
+            "should be printed out on paper",
+            "needs to be run off on the office printer",
+            "looks like it should be printed for the meeting, though it could also be tagged for follow-up",
+            "seems like it belongs in the printed pack, even if it might also be marked later",
+            "might need to be printed out rather than tagged on the corner",
+            "could be run off on paper, more than held back for marking",
+        ],
+    },
+    "val-12": {
+        "note": [
+            "should be written up on the case file",
+            "needs to be noted in the record",
+            "looks like it should be noted in the file, though it could also be stamped for the record",
+            "seems like it belongs in the notes, even if a stamp might also be added",
+            "might need to be noted down rather than stamped",
+            "could be written up in the file, more than stamped on the cover",
+        ],
+        "stamp": [
+            "should be stamped with the date",
+            "needs to be marked with the office stamp",
+            "looks like it should be stamped on the cover, though a note could be added too",
+            "seems like it belongs with the stamped papers, even if it might be noted in the file",
+            "might need to be stamped for the record rather than noted in writing",
+            "could be given a date stamp, more than written up in the notes",
+        ],
+        "copy": [
+            "should be copied for the team",
+            "needs to be duplicated for the file",
+            "looks like it should be copied for everyone, and a note could go with it",
+            "seems like it belongs with the copied papers, though a stamp might follow later",
+            "might need to be copied for the group",
+            "could be duplicated for the file",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -772,6 +824,16 @@ REPLACEMENT_DOMAINS = [
        "coat": "given a protective finish"},
       ["wall", "door", "panel", "board", "frame"],
       ["paint", "strip", "coat"], "mixed4_mid5"),
+    d("fit", "fit-19", "document marking",
+      ["mark", "tag", "print"], None,
+      ["notice", "memo", "sheet", "card", "form"],
+      ["mark", "tag", "print"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["fit-19"]),
+    d("validation", "val-12", "record action",
+      ["note", "stamp", "copy"], None,
+      ["record", "file", "page", "form", "dossier"],
+      ["note", "stamp", "copy"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-12"]),
 ]
 
 
