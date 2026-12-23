@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#0135b487)",
+      "slots": [
+        {
+          "contentHash": "sha256:727f8d10",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#0e777686)",
+      "slots": [
+        {
+          "contentHash": "sha256:3d30671f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#0ea09e82)",
+      "slots": [
+        {
+          "contentHash": "sha256:e993ed32",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#131ef71b)",
+      "slots": [
+        {
+          "contentHash": "sha256:137c188c",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#149faeae)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d942f62",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#15548044)",
+      "slots": [
+        {
+          "contentHash": "sha256:9064b213",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#16e8d066)",
+      "slots": [
+        {
+          "contentHash": "sha256:5893483b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#1874be94)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a8392b2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#228ae321)",
+      "slots": [
+        {
+          "contentHash": "sha256:e50e4fec",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#29c9b074)",
+      "slots": [
+        {
+          "contentHash": "sha256:48253839",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#30e6a768)",
+      "slots": [
+        {
+          "contentHash": "sha256:844d4c28",
+          "tokens": 31
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#36652231)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4b1fdfb",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#40c38eaa)",
+      "slots": [
+        {
+          "contentHash": "sha256:f549c271",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#45a741e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:118f80bd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#4aaf5388)",
+      "slots": [
+        {
+          "contentHash": "sha256:5ded746f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#4e27d893)",
+      "slots": [
+        {
+          "contentHash": "sha256:5de192a9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#5041d080)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b3a8b5f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#54cd53f4)",
+      "slots": [
+        {
+          "contentHash": "sha256:943a12c1",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#572556bd)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7eab5fa",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#616276a6)",
+      "slots": [
+        {
+          "contentHash": "sha256:69068096",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#660ab7ff)",
+      "slots": [
+        {
+          "contentHash": "sha256:a15fce26",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#73336e4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:e70c3c86",
+          "tokens": 31
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#74ca07d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd221157",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#7b2b5d16)",
+      "slots": [
+        {
+          "contentHash": "sha256:90615b1a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#804abd3c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3234af2c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#88caaa68)",
+      "slots": [
+        {
+          "contentHash": "sha256:16843d1d",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#894b5a65)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b41bcee",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#91d52b4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:b519a24a",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#966895ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c345554",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#967c3b7d)",
+      "slots": [
+        {
+          "contentHash": "sha256:dcf20919",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#99171502)",
+      "slots": [
+        {
+          "contentHash": "sha256:dfdab57f",
+          "tokens": 31
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#9febc66c)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad6b31be",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#a2f5984f)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e7fb376",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#a52ff5e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:443c62d9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#a898400f)",
+      "slots": [
+        {
+          "contentHash": "sha256:4b625ab5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#ab2b0858)",
+      "slots": [
+        {
+          "contentHash": "sha256:d04292f6",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#acd8a5e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:8264c1f3",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#b12c7011)",
+      "slots": [
+        {
+          "contentHash": "sha256:35c3d026",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#b3decc0f)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0b4535d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#b6389b95)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b9846ee",
+          "tokens": 31
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#bb724bb6)",
+      "slots": [
+        {
+          "contentHash": "sha256:8646deef",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#c18ea01e)",
+      "slots": [
+        {
+          "contentHash": "sha256:5a0e5241",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#c1bc2f48)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9854eed",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#c8074e91)",
+      "slots": [
+        {
+          "contentHash": "sha256:b69e664b",
+          "tokens": 31
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#d1c8a744)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e79e697",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#d37cbb08)",
+      "slots": [
+        {
+          "contentHash": "sha256:2d560642",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#d3b7130d)",
+      "slots": [
+        {
+          "contentHash": "sha256:46cc136f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#d7e996c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:18529869",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#d82b7e0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d36404a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#dbd0bc4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e28482c",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#deaecad5)",
+      "slots": [
+        {
+          "contentHash": "sha256:26ef4297",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#df008db3)",
+      "slots": [
+        {
+          "contentHash": "sha256:81bf09c4",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#e6af61fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:40087ef5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#ee0fbbc6)",
+      "slots": [
+        {
+          "contentHash": "sha256:520d8ca7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#f3a4cf47)",
+      "slots": [
+        {
+          "contentHash": "sha256:877aa121",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#f50763ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb3200f1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#f72dbbcc)",
+      "slots": [
+        {
+          "contentHash": "sha256:871aa22e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#f77fe8a4)",
+      "slots": [
+        {
+          "contentHash": "sha256:90619f34",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#f8605334)",
+      "slots": [
+        {
+          "contentHash": "sha256:c45ae2eb",
+          "tokens": 31
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"clip\",\"pin\",\"tape\"],\"state\":{\"text\":\"Read the message and choose exactly one of: clip, pin, tape.\\nExamples:#ff0115ba)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc24c5f9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
