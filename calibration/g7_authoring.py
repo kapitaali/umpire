@@ -1127,6 +1127,32 @@ REPLACEMENT_CUES = {
             "could be included on the queue",
         ],
     },
+    "val-26": {
+        "digest": [
+            "should be written up in the digest",
+            "needs to be noted down in the digest",
+            "seems like it belongs in the written record, even if a notched mark might also be added",
+            "seems like it belongs in the written record, even though a notched mark might also be added",
+            "seems like it belongs in the written record, while a notched mark might also be added",
+            "seems like it belongs in the written record, even if a mark might also be notched",
+        ],
+        "notch": [
+            "should be notched on the cover",
+            "needs to have a mark notched on the cover",
+            "looks like it should be notched on the cover",
+            "seems like it should be notched on the cover",
+            "might need to be notched on the cover",
+            "could be notched on the cover",
+        ],
+        "inventory": [
+            "should be added to the inventory",
+            "needs to be included on the inventory",
+            "looks like it should be added to the inventory",
+            "seems like it should be entered on the inventory",
+            "might need to be added to the inventory",
+            "could be included on the inventory",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1361,6 +1387,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["notepad", "chisel", "queue"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-25"]),
+    d("validation", "val-26", "office record",
+      ["digest", "notch", "inventory"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["digest", "notch", "inventory"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-26"]),
 ]
 
 
