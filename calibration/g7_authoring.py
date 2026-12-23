@@ -1153,6 +1153,32 @@ REPLACEMENT_CUES = {
             "could be included on the inventory",
         ],
     },
+    "val-27": {
+        "recap": [
+            "should be written up in the recap",
+            "needs to be noted down in the recap",
+            "seems like it belongs in the written record, even if an indented mark might also be added",
+            "seems like it belongs in the written record, even though an indented mark might also be added",
+            "seems like it belongs in the written record, while an indented mark might also be added",
+            "seems like it belongs in the written record, even if a mark might also be indented",
+        ],
+        "indent": [
+            "should be indented on the cover",
+            "needs to have a mark indented on the cover",
+            "looks like it should be indented on the cover",
+            "seems like it should be indented on the cover",
+            "might need to be indented on the cover",
+            "could be indented on the cover",
+        ],
+        "timetable": [
+            "should be added to the timetable",
+            "needs to be included on the timetable",
+            "looks like it should be added to the timetable",
+            "seems like it should be entered on the timetable",
+            "might need to be added to the timetable",
+            "could be included on the timetable",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1392,6 +1418,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["digest", "notch", "inventory"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-26"]),
+    d("validation", "val-27", "office record",
+      ["recap", "indent", "timetable"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["recap", "indent", "timetable"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-27"]),
 ]
 
 
