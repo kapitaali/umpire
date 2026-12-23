@@ -1205,6 +1205,32 @@ REPLACEMENT_CUES = {
             "could be included on the menu",
         ],
     },
+    "val-29": {
+        "scrapbook": [
+            "should be written up in the scrapbook",
+            "needs to be noted down in the scrapbook",
+            "seems like it belongs in the written record, even if a gouged mark might also be added",
+            "seems like it belongs in the written record, even though a gouged mark might also be added",
+            "seems like it belongs in the written record, while a gouged mark might also be added",
+            "looks like it should be written up in the scrapbook",
+        ],
+        "gouge": [
+            "should be gouged on the cover",
+            "needs to have a mark gouged on the cover",
+            "looks like it should be gouged on the cover",
+            "seems like it should be gouged on the cover",
+            "might need to be gouged on the cover",
+            "could be gouged on the cover",
+        ],
+        "manifest": [
+            "should be added to the manifest",
+            "needs to be included on the manifest",
+            "looks like it should be added to the manifest",
+            "seems like it should be entered on the manifest",
+            "might need to be added to the manifest",
+            "could be included on the manifest",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1454,6 +1480,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["synopsis", "incise", "menu"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-28"]),
+    d("validation", "val-29", "office record",
+      ["scrapbook", "gouge", "manifest"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["scrapbook", "gouge", "manifest"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-29"]),
 ]
 
 
