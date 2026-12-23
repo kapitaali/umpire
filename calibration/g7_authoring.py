@@ -1023,6 +1023,32 @@ REPLACEMENT_CUES = {
             "could be included on the program",
         ],
     },
+    "val-22": {
+        "notes": [
+            "should be written up in the notes",
+            "needs to be noted down in the notes",
+            "seems like it belongs in the written record, even if a mark might also be scratched",
+            "seems like it belongs in the written record, even if a mark might also be scratched",
+            "seems like it belongs in the written record, even if a mark might also be scratched",
+            "seems like it belongs in the written record, even if a mark might also be scratched",
+        ],
+        "scratch": [
+            "should be scratched on the cover",
+            "needs to have a mark scratched on the cover",
+            "looks like it should be scratched on the cover, though a notes entry could be added too",
+            "seems like it belongs in the written record, even if it might be scratched on the cover",
+            "might need to be scratched on the cover, though a notes note could go with it",
+            "could be recorded in the written notes, more than scratched on the cover",
+        ],
+        "directory": [
+            "should be added to the directory",
+            "needs to be included on the directory",
+            "looks like it should be added to the directory",
+            "seems like it should be entered on the directory",
+            "might need to be added to the directory",
+            "could be included on the directory",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1237,6 +1263,11 @@ REPLACEMENT_DOMAINS = [
       ["binder", "folder", "sheet", "card", "form"],
       ["summary", "carve", "program"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-21"]),
+    d("validation", "val-22", "office record",
+      ["notes", "scratch", "directory"], None,
+      ["dossier", "pouch", "envelope", "packet", "sleeve"],
+      ["notes", "scratch", "directory"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-22"]),
 ]
 
 
