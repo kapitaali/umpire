@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#039d4927)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#07895e9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1fd39db",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#0b695fe4)",
+      "slots": [
+        {
+          "contentHash": "sha256:f1ab1840",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#0d0e78e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd62f1d6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#16d2bfa1)",
+      "slots": [
+        {
+          "contentHash": "sha256:69869de6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#1ba181fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:48be2ae0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#222e7dc7)",
+      "slots": [
+        {
+          "contentHash": "sha256:b620bb02",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#250b2c81)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#25dfdd0a)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#2697cf52)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca53bb3c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#29700edf)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6938951",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#2fe40c7b)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4c7792d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#37dc5072)",
+      "slots": [
+        {
+          "contentHash": "sha256:c8e88a4e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#3a2abf16)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#40e14bc8)",
+      "slots": [
+        {
+          "contentHash": "sha256:db5ce0ea",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#4138919a)",
+      "slots": [
+        {
+          "contentHash": "sha256:493e5c81",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#4325407c)",
+      "slots": [
+        {
+          "contentHash": "sha256:ce953287",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#4d730949)",
+      "slots": [
+        {
+          "contentHash": "sha256:a302859c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#4f21367c)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#51a05be2)",
+      "slots": [
+        {
+          "contentHash": "sha256:0b9ed27b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#5215d95c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f79e22c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#5273a51a)",
+      "slots": [
+        {
+          "contentHash": "sha256:510d9ee9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#56d5fce5)",
+      "slots": [
+        {
+          "contentHash": "sha256:3aea1df3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#5a79f6c7)",
+      "slots": [
+        {
+          "contentHash": "sha256:9d3e42c3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#5b268ca3)",
+      "slots": [
+        {
+          "contentHash": "sha256:6eafc1a7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#650efab0)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#68c50265)",
+      "slots": [
+        {
+          "contentHash": "sha256:75ccd49d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#6e497ca5)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#6ecdf8f9)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#6f168d55)",
+      "slots": [
+        {
+          "contentHash": "sha256:7acdf3e8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#88cec79c)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#8cb1dc15)",
+      "slots": [
+        {
+          "contentHash": "sha256:1fbf44ea",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#93fd1ff8)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#9b9c4037)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#9be7a11f)",
+      "slots": [
+        {
+          "contentHash": "sha256:09738afb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#9e5a7cf0)",
+      "slots": [
+        {
+          "contentHash": "sha256:8d499ac0",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#a2fd23a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#a7f6be3a)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b4d1f8a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#afdeccae)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#b25d53b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#b2d2b172)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#b6fac4f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b007ca4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#b8b07711)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#b954752a)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc687d5b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#c4503ba1)",
+      "slots": [
+        {
+          "contentHash": "sha256:df1fdc75",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#c6164ea2)",
+      "slots": [
+        {
+          "contentHash": "sha256:2e527ad1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#c7706a1a)",
+      "slots": [
+        {
+          "contentHash": "sha256:702b588d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#cbc0e255)",
+      "slots": [
+        {
+          "contentHash": "sha256:586e2973",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#cd56e33d)",
+      "slots": [
+        {
+          "contentHash": "sha256:14d4c0d0",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#ce4b487f)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#d27af32e)",
+      "slots": [
+        {
+          "contentHash": "sha256:0c80a02b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#d4e0a471)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#d6e5308e)",
+      "slots": [
+        {
+          "contentHash": "sha256:8455b36d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#dbb85151)",
+      "slots": [
+        {
+          "contentHash": "sha256:e56be30f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#dd25ebbd)",
+      "slots": [
+        {
+          "contentHash": "sha256:740e6af9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#e6ef6e72)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#e84dcc06)",
+      "slots": [
+        {
+          "contentHash": "sha256:0e30c258",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#f6e9a3ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:747e129f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#fa2887c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4baa22f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"album\",\"docket\",\"grade\"],\"state\":{\"text\":\"Read the message and choose exactly one of: album, grade, docket.\\#fdc7ed5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:6c01fac7",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
