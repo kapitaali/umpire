@@ -1309,6 +1309,32 @@ REPLACEMENT_CUES = {
             "could be included on the chart",
         ],
     },
+    "val-33": {
+        "rundown": [
+            "should be written up in the rundown",
+            "needs to be noted down in the rundown",
+            "seems like it belongs in the written record, even if a stippled mark might also be added",
+            "seems like it belongs in the written record, even though a stippled mark might also be added",
+            "seems like it belongs in the written record, while a stippled mark might also be added",
+            "looks like it should be written up in the rundown",
+        ],
+        "stipple": [
+            "should be stippled on the cover",
+            "needs to have a mark stippled on the cover",
+            "looks like it should be stippled on the cover",
+            "seems like it should be stippled on the cover",
+            "might need to be stippled on the cover",
+            "could be stippled on the cover",
+        ],
+        "tally": [
+            "should be added to the tally",
+            "needs to be included on the tally",
+            "looks like it should be added to the tally",
+            "seems like it should be entered on the tally",
+            "might need to be added to the tally",
+            "could be included on the tally",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1578,6 +1604,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["marginalia", "stencil", "chart"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-32"]),
+    d("validation", "val-33", "office record",
+      ["rundown", "stipple", "tally"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["rundown", "stipple", "tally"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-33"]),
 ]
 
 
