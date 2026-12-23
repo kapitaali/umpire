@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#02f6b027)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d3d3be7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#0ece8b93)",
+      "slots": [
+        {
+          "contentHash": "sha256:114fe010",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#11092aef)",
+      "slots": [
+        {
+          "contentHash": "sha256:5f12b282",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#143e3a81)",
+      "slots": [
+        {
+          "contentHash": "sha256:dcf6d2e2",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#17f96649)",
+      "slots": [
+        {
+          "contentHash": "sha256:b063c705",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#199a4e0e)",
+      "slots": [
+        {
+          "contentHash": "sha256:d072d989",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#1a378311)",
+      "slots": [
+        {
+          "contentHash": "sha256:fc0bb0ec",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#1aa70a2e)",
+      "slots": [
+        {
+          "contentHash": "sha256:867a08ed",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#1c3ec1e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:e70d6be1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#207de85e)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0255505",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#29661035)",
+      "slots": [
+        {
+          "contentHash": "sha256:60351fa8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#32f925a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:040640a0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#37bce937)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a273775",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#3a5679da)",
+      "slots": [
+        {
+          "contentHash": "sha256:34021575",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#409f1a1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf154555",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#42abcb3a)",
+      "slots": [
+        {
+          "contentHash": "sha256:744dc0de",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#471af979)",
+      "slots": [
+        {
+          "contentHash": "sha256:42048766",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#49b6fbff)",
+      "slots": [
+        {
+          "contentHash": "sha256:146e4e69",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#4ca4e50d)",
+      "slots": [
+        {
+          "contentHash": "sha256:a2df6fa8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#4eacbf42)",
+      "slots": [
+        {
+          "contentHash": "sha256:13e05a31",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#57d9bda7)",
+      "slots": [
+        {
+          "contentHash": "sha256:ebc11181",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#608b4629)",
+      "slots": [
+        {
+          "contentHash": "sha256:a6def0a0",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#60dfd2f1)",
+      "slots": [
+        {
+          "contentHash": "sha256:ca3e92af",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#64b9d531)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee750fb9",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#655c7368)",
+      "slots": [
+        {
+          "contentHash": "sha256:22a3089d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#6639a7bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:202d20e1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#68bb42aa)",
+      "slots": [
+        {
+          "contentHash": "sha256:58879cac",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#68f27214)",
+      "slots": [
+        {
+          "contentHash": "sha256:74a6aa10",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#692290cb)",
+      "slots": [
+        {
+          "contentHash": "sha256:6478bb78",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#6d8df614)",
+      "slots": [
+        {
+          "contentHash": "sha256:a9321276",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#6dbd11e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:5fda760e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#7f9ec0ce)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f0e9f62",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#8269ed22)",
+      "slots": [
+        {
+          "contentHash": "sha256:d95e0802",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#84650126)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ff6ce74",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#8bae55cf)",
+      "slots": [
+        {
+          "contentHash": "sha256:48c9cf71",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#8ff53615)",
+      "slots": [
+        {
+          "contentHash": "sha256:6a13e97a",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#921bd600)",
+      "slots": [
+        {
+          "contentHash": "sha256:09e84e78",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#97f39ba1)",
+      "slots": [
+        {
+          "contentHash": "sha256:74e36c19",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#99d8dcc9)",
+      "slots": [
+        {
+          "contentHash": "sha256:7fd272ba",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#aef95ef2)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5b553af",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#af20a763)",
+      "slots": [
+        {
+          "contentHash": "sha256:70534a1d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#af656eb0)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c66a0b2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#b030fb65)",
+      "slots": [
+        {
+          "contentHash": "sha256:be01d661",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#b1c18553)",
+      "slots": [
+        {
+          "contentHash": "sha256:cd58920e",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#b63b247e)",
+      "slots": [
+        {
+          "contentHash": "sha256:c2aeb886",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#bb8221e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:b60db5de",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#be78e686)",
+      "slots": [
+        {
+          "contentHash": "sha256:78e640b3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#beefe34d)",
+      "slots": [
+        {
+          "contentHash": "sha256:e289a3c1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#bfb0f39d)",
+      "slots": [
+        {
+          "contentHash": "sha256:61aef50d",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#c6bdf134)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ee5f2d0",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#d6918f95)",
+      "slots": [
+        {
+          "contentHash": "sha256:6b474dbc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#db227f89)",
+      "slots": [
+        {
+          "contentHash": "sha256:545d3e29",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#df86dfec)",
+      "slots": [
+        {
+          "contentHash": "sha256:bcbee69d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#e34e02c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff07e4d5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#e859d1b2)",
+      "slots": [
+        {
+          "contentHash": "sha256:7158975f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#e8f18122)",
+      "slots": [
+        {
+          "contentHash": "sha256:735a4fb2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#ea49f945)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad37126b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#eabf1cf7)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc737e43",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#ed6672df)",
+      "slots": [
+        {
+          "contentHash": "sha256:e8a3fde3",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"brand\",\"memo\",\"roll\"],\"state\":{\"text\":\"Read the message and choose exactly one of: memo, brand, roll.\\nExamp#f62e7cae)",
+      "slots": [
+        {
+          "contentHash": "sha256:f14febd2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
