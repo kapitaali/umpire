@@ -1231,6 +1231,32 @@ REPLACEMENT_CUES = {
             "could be included on the manifest",
         ],
     },
+    "val-30": {
+        "compendium": [
+            "should be written up in the compendium",
+            "needs to be noted down in the compendium",
+            "seems like it belongs in the written record, even if an inscribed mark might also be added",
+            "seems like it belongs in the written record, even though an inscribed mark might also be added",
+            "seems like it belongs in the written record, while an inscribed mark might also be added",
+            "looks like it should be written up in the compendium",
+        ],
+        "inscribe": [
+            "should be inscribed on the cover",
+            "needs to have a mark inscribed on the cover",
+            "looks like it should be inscribed on the cover",
+            "seems like it should be inscribed on the cover",
+            "might need to be inscribed on the cover",
+            "could be inscribed on the cover",
+        ],
+        "rota": [
+            "should be added to the rota",
+            "needs to be included on the rota",
+            "looks like it should be added to the rota",
+            "seems like it should be entered on the rota",
+            "might need to be added to the rota",
+            "could be included on the rota",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1485,6 +1511,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["scrapbook", "gouge", "manifest"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-29"]),
+    d("validation", "val-30", "office record",
+      ["compendium", "inscribe", "rota"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["compendium", "inscribe", "rota"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-30"]),
 ]
 
 
