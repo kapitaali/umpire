@@ -945,6 +945,32 @@ REPLACEMENT_CUES = {
             "could be included on the roll",
         ],
     },
+    "val-19": {
+        "brief": [
+            "should be written up in the brief",
+            "needs to be noted down in the brief",
+            "looks like it belongs in the written record, even if an engraved mark might also be added",
+            "seems like it belongs with the noted papers, even if a mark might also be engraved",
+            "might need to be set down in the record rather than engraved on the cover",
+            "could be recorded in the written papers, more than engraved on the cover",
+        ],
+        "engrave": [
+            "should be engraved on the cover",
+            "needs to have the office mark engraved on the cover",
+            "looks like it should be engraved on the cover, though a brief entry could be added too",
+            "seems like it belongs in the written record, even if it might be engraved on the cover",
+            "might need to be engraved on the cover, though a brief note could go with it",
+            "could be recorded in the written brief, more than engraved on the cover",
+        ],
+        "roster": [
+            "should be added to the roster",
+            "needs to be included on the roster",
+            "looks like it should be added to the roster",
+            "seems like it should be entered on the roster",
+            "might need to be added to the roster",
+            "could be included on the roster",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1144,6 +1170,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "dossier", "page", "form", "card"],
       ["memo", "brand", "roll"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-18"]),
+    d("validation", "val-19", "office record",
+      ["brief", "engrave", "roster"], None,
+      ["file", "folder", "sheet", "card", "form"],
+      ["brief", "engrave", "roster"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-19"]),
 ]
 
 
