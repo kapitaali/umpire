@@ -1075,6 +1075,32 @@ REPLACEMENT_CUES = {
             "could be included on the calendar",
         ],
     },
+    "val-24": {
+        "notebook": [
+            "should be written up in the notebook",
+            "needs to be noted down in the notebook",
+            "seems like it belongs in the written record, even if a mark might also be scored",
+            "seems like it belongs in the written record, even if a mark might also be scored",
+            "seems like it belongs in the written record, even if a mark might also be scored",
+            "seems like it belongs in the written record, even if a mark might also be scored",
+        ],
+        "score": [
+            "should be scored on the cover",
+            "needs to have a mark scored on the cover",
+            "looks like it should be scored on the cover, though a notebook entry could be added too",
+            "seems like it belongs in the written record, even if it might be scored on the cover",
+            "might need to be scored on the cover, though a notebook note could go with it",
+            "could be recorded in the written notebook, more than scored on the cover",
+        ],
+        "listing": [
+            "should be added to the listing",
+            "needs to be included on the listing",
+            "looks like it should be added to the listing",
+            "seems like it should be entered on the listing",
+            "might need to be added to the listing",
+            "could be included on the listing",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1299,6 +1325,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["transcript", "scribe", "calendar"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-23"]),
+    d("validation", "val-24", "office record",
+      ["notebook", "score", "listing"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["notebook", "score", "listing"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-24"]),
 ]
 
 
