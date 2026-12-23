@@ -175,18 +175,19 @@ INCONCLUSIVE must be stated in those words.
 
 ## 7. Budget, stop and deviation gates
 
-- **Pilot cap:** owner-amended 2026-12-23 to `4,200` decisions = up to 70 candidates × 60 rows
-  (initial 29 + up to 41 fresh replacements; previously `3,960` = 66/37, `3,480` = 58/29,
-  `3,240` = 54/25, `3,000` = 50/21, `2,040` = 34/5). A separate dated
+- **Pilot cap:** owner-amended 2026-12-23 to `4,440` decisions = up to 74 candidates × 60 rows
+  (initial 29 + up to 45 fresh replacements; previously `4,200` = 70/41, `3,960` = 66/37,
+  `3,480` = 58/29, `3,240` = 54/25, `3,000` = 50/21, `2,040` = 34/5). A separate dated
   `calibration/g7/PILOT-PLAN.md` records the owner authorizations and amendments before each
   pilot decode.
 - **Corpus cap:** `12,528` decisions = `(6 fit + 3 validation) × 432` + `10 test × 864`. A separate
   dated `calibration/g7/CAPTURE-PLAN.md` records the owner authorization before the first corpus
   decode.
-- **Cumulative cap:** owner-amended 2026-12-23 to `16,728` decisions (pilot cap `4,200` + corpus
-  cap `12,528`; previously `16,488` at pilot `3,960`, `16,008` at pilot `3,480`, `15,768` at
-  pilot `3,240`, `15,528` at pilot `3,000` amended 2026-12-22, originally `14,568`). Actual spend
-  is recorded; unused pilot headroom is not transferred to corpora without a new authorization.
+- **Cumulative cap:** owner-amended 2026-12-23 to `16,968` decisions (pilot cap `4,440` + corpus
+  cap `12,528`; previously `16,728` at pilot `4,200`, `16,488` at pilot `3,960`, `16,008` at
+  pilot `3,480`, `15,768` at pilot `3,240`, `15,528` at pilot `3,000` amended 2026-12-22,
+  originally `14,568`). Actual spend is recorded; unused pilot headroom is not transferred to
+  corpora without a new authorization.
 - Stop at a per-corpus cap; report the corpus as not-run rather than exceeding it. Resume
   granularity is one corpus; commit completed captures before the next. Pin/hash drift aborts the
   capture; `--resume` is allowed only under identical pin hashes and never re-spends decoded rows.
@@ -317,3 +318,13 @@ to 41 fresh replacements)** and the cumulative cap becomes **`16,728`** decision
 240-decision increment is for fresh replacement candidates only; no screened candidate may be
 edited or re-piloted. No eligibility band, margin, grid, decision rule, roster size, corpus cap
 or frozen G3–G6 artefact changed.
+
+**Fifth post-cap pilot-cap amendment (2026-12-23, before any decode beyond the 4,200-decision
+cap):** the 4,200/4,200 pilot decisions screened 70 candidates (29 initial + 41 fresh
+replacements). Fit and test were filled; `val-26` screened 1.0000 ineligible and validation
+mixed remained short (`val-22` nearest: 0.8333 accuracy, 11/60 low-top, need >= 15/60). The
+owner authorized a further **240 decisions**: §7's pilot cap becomes **`4,440` decisions = up
+to 74 candidates × 60 rows (initial 29 + up to 45 fresh replacements)** and the cumulative cap
+becomes **`16,968`** decisions. The 240-decision increment is for fresh replacement candidates
+only; no screened candidate may be edited or re-piloted. No eligibility band, margin, grid,
+decision rule, roster size, corpus cap or frozen G3–G6 artefact changed.
