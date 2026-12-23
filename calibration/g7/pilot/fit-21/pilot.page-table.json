@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#018e09c8)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4789f71",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#02caedd1)",
+      "slots": [
+        {
+          "contentHash": "sha256:d8d2830c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#0849b21a)",
+      "slots": [
+        {
+          "contentHash": "sha256:f759889b",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#0c321b5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:73b6eaf5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#0e1cdbf7)",
+      "slots": [
+        {
+          "contentHash": "sha256:45780f57",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#13366999)",
+      "slots": [
+        {
+          "contentHash": "sha256:5da8ad85",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#147a2d9b)",
+      "slots": [
+        {
+          "contentHash": "sha256:4764dbe0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#16ae7ce7)",
+      "slots": [
+        {
+          "contentHash": "sha256:62e75840",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#16e0dec0)",
+      "slots": [
+        {
+          "contentHash": "sha256:449f3dfc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#1afbf5df)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7a50d5e",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#1d1ecf96)",
+      "slots": [
+        {
+          "contentHash": "sha256:5828e4da",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#1d87207e)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7e51ee7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#2159960e)",
+      "slots": [
+        {
+          "contentHash": "sha256:18d97e8e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#2e6697b5)",
+      "slots": [
+        {
+          "contentHash": "sha256:7ae12170",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#30711cf4)",
+      "slots": [
+        {
+          "contentHash": "sha256:13edb0d4",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#36e61cb0)",
+      "slots": [
+        {
+          "contentHash": "sha256:3c847ee0",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#3c75a14c)",
+      "slots": [
+        {
+          "contentHash": "sha256:0d0b1a26",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#4561fce3)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf161503",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#47313b56)",
+      "slots": [
+        {
+          "contentHash": "sha256:2a71623c",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#4d627801)",
+      "slots": [
+        {
+          "contentHash": "sha256:df8b2854",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#51b68e3d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ed5a615d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#64e1518d)",
+      "slots": [
+        {
+          "contentHash": "sha256:12ff9715",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#65410ff1)",
+      "slots": [
+        {
+          "contentHash": "sha256:2166c49f",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#6b53c763)",
+      "slots": [
+        {
+          "contentHash": "sha256:174a5439",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#6bf2be9e)",
+      "slots": [
+        {
+          "contentHash": "sha256:4150643d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#6d1f6a23)",
+      "slots": [
+        {
+          "contentHash": "sha256:3e985a14",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#76e6546e)",
+      "slots": [
+        {
+          "contentHash": "sha256:26f68245",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#88c742a7)",
+      "slots": [
+        {
+          "contentHash": "sha256:33015f8d",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#8e4aa8bb)",
+      "slots": [
+        {
+          "contentHash": "sha256:66cef363",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#96e59f56)",
+      "slots": [
+        {
+          "contentHash": "sha256:457d6fb3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#96f5fb6d)",
+      "slots": [
+        {
+          "contentHash": "sha256:98b26e32",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#9881a382)",
+      "slots": [
+        {
+          "contentHash": "sha256:45284ce6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#9e790684)",
+      "slots": [
+        {
+          "contentHash": "sha256:769bfe46",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#a3385c80)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd62975f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#a4be11b3)",
+      "slots": [
+        {
+          "contentHash": "sha256:313ede6e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#a59d1111)",
+      "slots": [
+        {
+          "contentHash": "sha256:df570260",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#ab4d5431)",
+      "slots": [
+        {
+          "contentHash": "sha256:b17db54f",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#b2029c06)",
+      "slots": [
+        {
+          "contentHash": "sha256:3fefaf0c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#bc763977)",
+      "slots": [
+        {
+          "contentHash": "sha256:2292db24",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#bec3e6d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ba13ee8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#c24078d5)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d589831",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#c56edbe3)",
+      "slots": [
+        {
+          "contentHash": "sha256:081b3096",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#c8e84712)",
+      "slots": [
+        {
+          "contentHash": "sha256:0515381d",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#c98d26e9)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa8b097f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#ca28d75a)",
+      "slots": [
+        {
+          "contentHash": "sha256:d894c71c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#ce4b7379)",
+      "slots": [
+        {
+          "contentHash": "sha256:aeadb29d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#cf6afe46)",
+      "slots": [
+        {
+          "contentHash": "sha256:a85ee9bc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#d91d51cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:399f491b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#dcf8179f)",
+      "slots": [
+        {
+          "contentHash": "sha256:0790599a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#ded54121)",
+      "slots": [
+        {
+          "contentHash": "sha256:d1504113",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#df112735)",
+      "slots": [
+        {
+          "contentHash": "sha256:1275c650",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#dfa645f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:3fdced36",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#e38bcbb1)",
+      "slots": [
+        {
+          "contentHash": "sha256:76c210bf",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#e4a17334)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6d9872a",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#eb379219)",
+      "slots": [
+        {
+          "contentHash": "sha256:c669bb10",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#ef94c17f)",
+      "slots": [
+        {
+          "contentHash": "sha256:56ec1ad5",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#f001d293)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2065ae8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#f6c5b77f)",
+      "slots": [
+        {
+          "contentHash": "sha256:178c2576",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#f981ea64)",
+      "slots": [
+        {
+          "contentHash": "sha256:df34e515",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"join\",\"show\",\"tie\"],\"state\":{\"text\":\"Read the message and choose exactly one of: join, tie, show.\\nExamples:#fb9d076f)",
+      "slots": [
+        {
+          "contentHash": "sha256:badb7ae2",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}

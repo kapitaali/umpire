@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#042dca14)",
+      "slots": [
+        {
+          "contentHash": "sha256:736784d5",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#078c7636)",
+      "slots": [
+        {
+          "contentHash": "sha256:19e90f4a",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#0fd0a3b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:4287250f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#15539f6f)",
+      "slots": [
+        {
+          "contentHash": "sha256:279cdff6",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#181969f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:cc5869dc",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#1b45f8dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd81f146",
+          "tokens": 31
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#1c59f0af)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f2199a4",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#1df826c2)",
+      "slots": [
+        {
+          "contentHash": "sha256:76940e9e",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#304c0315)",
+      "slots": [
+        {
+          "contentHash": "sha256:39315af8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#338122e8)",
+      "slots": [
+        {
+          "contentHash": "sha256:482e26db",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#41583c17)",
+      "slots": [
+        {
+          "contentHash": "sha256:d4d89dbe",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#4223a31f)",
+      "slots": [
+        {
+          "contentHash": "sha256:6afbc6ed",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#450417db)",
+      "slots": [
+        {
+          "contentHash": "sha256:8dde7120",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#4b2cb06a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3ca5df11",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#4bbb6027)",
+      "slots": [
+        {
+          "contentHash": "sha256:3c9a9b23",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#51277fde)",
+      "slots": [
+        {
+          "contentHash": "sha256:21180bce",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#5c63c67d)",
+      "slots": [
+        {
+          "contentHash": "sha256:c5d4668f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#60dbc8f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:dc739394",
+          "tokens": 31
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#62ed4723)",
+      "slots": [
+        {
+          "contentHash": "sha256:fe832ac8",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#6fb1f79e)",
+      "slots": [
+        {
+          "contentHash": "sha256:af04abc8",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#70aff10d)",
+      "slots": [
+        {
+          "contentHash": "sha256:2f1ee8be",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#71e0e013)",
+      "slots": [
+        {
+          "contentHash": "sha256:282ffce9",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#728e16d7)",
+      "slots": [
+        {
+          "contentHash": "sha256:86b81780",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#7aac7389)",
+      "slots": [
+        {
+          "contentHash": "sha256:e13e0e51",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#86e11105)",
+      "slots": [
+        {
+          "contentHash": "sha256:97034436",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#87a8d0dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:20889694",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#8a153785)",
+      "slots": [
+        {
+          "contentHash": "sha256:0d816aec",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#8fee3d7b)",
+      "slots": [
+        {
+          "contentHash": "sha256:8c77a9e3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#964eb9f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:169129cd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#9af58f9a)",
+      "slots": [
+        {
+          "contentHash": "sha256:d6e463d0",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#9faafbfc)",
+      "slots": [
+        {
+          "contentHash": "sha256:41d399f8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#a59c9140)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ae0bccd",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#a5d15c4c)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3943b4b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#ab48ed3a)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5f86473",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#ab64b858)",
+      "slots": [
+        {
+          "contentHash": "sha256:3576a667",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#b5d9e56c)",
+      "slots": [
+        {
+          "contentHash": "sha256:2b2908df",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#be624907)",
+      "slots": [
+        {
+          "contentHash": "sha256:b6d1e889",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#bed76489)",
+      "slots": [
+        {
+          "contentHash": "sha256:06b13244",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#c0c4833b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f4b7ed88",
+          "tokens": 31
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#c42a3975)",
+      "slots": [
+        {
+          "contentHash": "sha256:81ab432f",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#c6fe4aca)",
+      "slots": [
+        {
+          "contentHash": "sha256:b001b01f",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#c8f79bf0)",
+      "slots": [
+        {
+          "contentHash": "sha256:51e07b46",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#cbd3b9a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:021df58a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#cd13511b)",
+      "slots": [
+        {
+          "contentHash": "sha256:d10e37e9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#d310fbb6)",
+      "slots": [
+        {
+          "contentHash": "sha256:56ffb10a",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#d39329dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:081b55c6",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#d57c223c)",
+      "slots": [
+        {
+          "contentHash": "sha256:66567f05",
+          "tokens": 32
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#d71feaea)",
+      "slots": [
+        {
+          "contentHash": "sha256:17881429",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#da3280cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:20342768",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#dc2b13a2)",
+      "slots": [
+        {
+          "contentHash": "sha256:e4b8fc57",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#ddb44c01)",
+      "slots": [
+        {
+          "contentHash": "sha256:8792cc26",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#debd7a89)",
+      "slots": [
+        {
+          "contentHash": "sha256:f374ad4b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#e171c51c)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f89feab",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#e51c4354)",
+      "slots": [
+        {
+          "contentHash": "sha256:11914334",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#ea4659f3)",
+      "slots": [
+        {
+          "contentHash": "sha256:971db254",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#ecc17c91)",
+      "slots": [
+        {
+          "contentHash": "sha256:b8fc6590",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#eebbecd0)",
+      "slots": [
+        {
+          "contentHash": "sha256:56647c85",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#ef5bd29f)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e6cc184",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#f24d37cc)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4e16d69",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"code\",\"log\",\"seal\"],\"state\":{\"text\":\"Read the message and choose exactly one of: log, seal, code.\\nExamples:#fe55d4e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:f975cdcc",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
