@@ -841,6 +841,58 @@ REPLACEMENT_CUES = {
             "could be assigned a reference index",
         ],
     },
+    "fit-23": {
+        "wrap": [
+            "should be wrapped in brown paper",
+            "needs to be wrapped up in brown paper",
+            "looks like it should be wrapped in brown paper",
+            "seems like it should be wrapped up in brown paper",
+            "might need to be wrapped in brown paper",
+            "could be wrapped up in brown paper",
+        ],
+        "load": [
+            "should be loaded into the delivery van",
+            "needs to be loaded into the van for dispatch",
+            "looks like it should be wrapped in brown paper, even though it might also need to be loaded into the delivery van",
+            "seems like it should be wrapped up in brown paper, even if it might be loaded later",
+            "might need to be loaded into the delivery van for dispatch",
+            "could be wrapped in brown paper rather than loaded into the delivery van",
+        ],
+        "fold": [
+            "should be folded flat for filing",
+            "needs to be folded down for storage",
+            "looks like it should be folded flat for filing",
+            "seems like it should be folded down for storage",
+            "might need to be folded flat for filing",
+            "could be folded down for storage",
+        ],
+    },
+    "val-16": {
+        "journal": [
+            "should be written up in the journal",
+            "needs to be noted down in the journal",
+            "looks like it should be written up in the journal, though an imprint could be added too",
+            "seems like it belongs in the written journal, even if an imprint might also be added",
+            "might need to be entered in the journal rather than imprinted",
+            "could be written up in the journal, more than imprinted on the cover",
+        ],
+        "imprint": [
+            "should be imprinted on the cover",
+            "needs to have an imprint pressed on the cover",
+            "looks like it should be imprinted on the cover, though a journal entry could be added too",
+            "seems like it belongs with the imprinted papers, even if it might be entered in the journal",
+            "might need to be imprinted on the cover, though a journal note could go with it",
+            "could be given an imprint on the cover, more than written up in the journal",
+        ],
+        "list": [
+            "should be added to the list",
+            "needs to be included on the list",
+            "looks like it should be listed for the file",
+            "seems like it belongs with the listed papers",
+            "might need to be listed for the group",
+            "could be added to the list",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1020,6 +1072,16 @@ REPLACEMENT_DOMAINS = [
       ["binder", "sheet", "packet", "envelope", "sleeve"],
       ["register", "press", "index"], "indirect_all",
       cues=REPLACEMENT_CUES["val-15"]),
+    d("fit", "fit-23", "delivery handling",
+      ["wrap", "load", "fold"], None,
+      ["carton", "parcel", "crate", "box", "bale"],
+      ["wrap", "load", "fold"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["fit-23"]),
+    d("validation", "val-16", "document record",
+      ["journal", "imprint", "list"], None,
+      ["ledger", "binder", "dossier", "folder", "card"],
+      ["journal", "imprint", "list"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-16"]),
 ]
 
 
