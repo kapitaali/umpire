@@ -997,6 +997,32 @@ REPLACEMENT_CUES = {
             "could be included on the agenda",
         ],
     },
+    "val-21": {
+        "summary": [
+            "should be written up in the summary",
+            "needs to be noted down in the summary",
+            "seems like it belongs in the written record, even if a carved mark might also be added",
+            "seems like it belongs in the written record, even though a carved mark might also be added",
+            "seems like it belongs in the written record, while a carved mark might also be added",
+            "seems like it belongs in the written record, even if a mark might also be carved",
+        ],
+        "carve": [
+            "should be carved on the cover",
+            "needs to have a mark carved on the cover",
+            "looks like it should be carved on the cover, though a summary entry could be added too",
+            "seems like it belongs in the written record, even if it might be carved on the cover",
+            "might need to be carved on the cover, though a summary note could go with it",
+            "could be recorded in the written summary, more than carved on the cover",
+        ],
+        "program": [
+            "should be added to the program",
+            "needs to be included on the program",
+            "looks like it should be added to the program",
+            "seems like it should be entered on the program",
+            "might need to be added to the program",
+            "could be included on the program",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1206,6 +1232,11 @@ REPLACEMENT_DOMAINS = [
       ["dossier", "folder", "sheet", "card", "form"],
       ["minutes", "etch", "agenda"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-20"]),
+    d("validation", "val-21", "office record",
+      ["summary", "carve", "program"], None,
+      ["binder", "folder", "sheet", "card", "form"],
+      ["summary", "carve", "program"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-21"]),
 ]
 
 
