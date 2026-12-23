@@ -1,7 +1,8 @@
-# G7 pilot capture plan (frozen before decode)
+# G7 pilot capture plan (frozen before decode; amended 2026-12-23 before further decode)
 
-Status: **owner-authorized 2026-12-22**, pilot stage only. No corpus decode, corpus freeze,
-roster selection beyond the rule below, or scoring is authorized by this file.
+Status: **owner-authorized 2026-12-22, cap amended 2026-12-23**, pilot stage only. No corpus
+decode, corpus freeze, roster selection beyond the rule below, or scoring is authorized by this
+file.
 
 ## Authorization
 
@@ -11,6 +12,12 @@ roster selection beyond the rule below, or scoring is authorized by this file.
   initial candidates (14 test, 9 fit, 6 validation) plus up to **21 fresh replacement candidates**
   when any fit stratum, validation regime or test slot is short. Per-candidate cap: **60
   decisions**.
+- Owner decision 2026-12-23: after the 3,000/3,000 cap was spent and the owner first chose "Stop
+  at 3,000", the roster remained two slots short (one F-hard/mixed fit, one V-mixed validation).
+  The owner authorized a further **240 decisions**, amending the pilot cap to **3,240 decisions**
+  covering up to **54 candidates x 60 dedicated pilot rows**: the 29 initial candidates plus up
+  to **25 fresh replacement candidates**. The 240-decision increment is for fresh candidates
+  only; no screened candidate may be edited or re-piloted.
 - Replacement candidates must be authored fresh with new ids and disjoint labels/rows; a
   screened-out candidate is never edited and re-piloted into eligibility (prereg section 4.1).
   Unused replacement headroom is not transferred to corpora.
@@ -64,7 +71,7 @@ python3 calibration/g7_screen.py write calibration/g7/pilot/<set_id>/screen.json
 
 Stop conditions: pin/hash drift aborts the candidate (screen tool refuses); a stopped capture
 may `--resume` under the identical pin without re-spending decoded rows; total decoded pilots
-must stay <= 3,000. Start the pinned server with `scripts/start-llama-server.sh` and stop it
+must stay <= 3,240. Start the pinned server with `scripts/start-llama-server.sh` and stop it
 with `scripts/start-llama-server.sh --stop` after the run.
 
 ## Roster selection rule (frozen here, applied after screening)
