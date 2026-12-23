@@ -175,8 +175,8 @@ INCONCLUSIVE must be stated in those words.
 
 ## 7. Budget, stop and deviation gates
 
-- **Pilot cap:** owner-amended 2026-12-23 to `3,960` decisions = up to 62 candidates × 60 rows
-  (initial 29 + up to 33 fresh replacements; previously `3,480` = 58/29, `3,240` = 54/25,
+- **Pilot cap:** owner-amended 2026-12-23 to `3,960` decisions = up to 66 candidates × 60 rows
+  (initial 29 + up to 37 fresh replacements; previously `3,480` = 58/29, `3,240` = 54/25,
   `3,000` = 50/21, `2,040` = 34/5). A separate dated
   `calibration/g7/PILOT-PLAN.md` records the owner authorizations and amendments before each
   pilot decode.
@@ -288,10 +288,13 @@ cap):** the 3,480/3,480 pilot decisions screened 58 candidates (29 initial + 29 
 replacements); `fit-22` and `val-15` both screened 1.0000 ineligible, so the roster remained one
 F-hard/mixed fit slot short (`fit-17` is 1/2) and one V-mixed validation slot short (0/1). The
 owner authorized a further **480 decisions**: §7's pilot cap becomes **`3,960` decisions = up
-to 62 candidates × 60 rows (initial 29 + up to 33 fresh replacements)** and the cumulative cap
+to 66 candidates × 60 rows (initial 29 + up to 37 fresh replacements)** and the cumulative cap
 becomes **`16,488`** decisions. The 480-decision increment is for fresh replacement candidates
 only; no screened candidate may be edited or re-piloted. No eligibility band, margin, grid,
-decision rule, roster size, corpus cap or frozen G3–G6 artefact changed.
+decision rule, roster size, corpus cap or frozen G3–G6 artefact changed. Arithmetic correction
+recorded before any further decode: 480 decisions / 60 = 8 fresh candidates; 29 initial + 37
+fresh = 66 candidates × 60 = 3,960 decisions (the first transcription misstated 62/33; the
+owner-authorized `3,960` cap was unchanged).
 
 **Second post-cap pilot-cap amendment (2026-12-23, before any decode beyond the 3,240-decision
 cap):** the 3,240/3,240 pilot decisions screened 54 candidates (29 initial + 25 fresh

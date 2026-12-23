@@ -27,7 +27,7 @@ file.
 - Owner decision 2026-12-23 (third amendment): after 3,480/3,480 decisions the roster was still
   short the same two slots (`fit-22` and `val-15` both 1.0000 ineligible), so the owner
   authorized a further **480 decisions**, amending the pilot cap to **3,960 decisions** covering
-  up to **62 candidates x 60 dedicated pilot rows**: the 29 initial candidates plus up to **33
+  up to **66 candidates x 60 dedicated pilot rows**: the 29 initial candidates plus up to **37
   fresh replacement candidates**. The increment is for fresh candidates only; no screened
   candidate may be edited or re-piloted.
 - Replacement candidates must be authored fresh with new ids and disjoint labels/rows; a
