@@ -1257,6 +1257,32 @@ REPLACEMENT_CUES = {
             "could be included on the rota",
         ],
     },
+    "val-31": {
+        "album": [
+            "should be written up in the album",
+            "needs to be noted down in the album",
+            "seems like it belongs in the written record, even if a mark might also be graded",
+            "seems like it belongs in the written record, even if a mark might also be graded",
+            "seems like it belongs in the written record, even if a mark might also be graded",
+            "seems like it belongs in the written record, even if a mark might also be graded",
+        ],
+        "grade": [
+            "should be graded on the cover",
+            "needs to have a mark graded on the cover",
+            "looks like it should be graded on the cover",
+            "seems like it should be graded on the cover",
+            "might need to be graded on the cover",
+            "could be graded on the cover",
+        ],
+        "docket": [
+            "should be added to the docket",
+            "needs to be included on the docket",
+            "looks like it should be added to the docket",
+            "seems like it should be entered on the docket",
+            "might need to be added to the docket",
+            "could be included on the docket",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1516,6 +1542,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["compendium", "inscribe", "rota"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-30"]),
+    d("validation", "val-31", "office record",
+      ["album", "grade", "docket"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["album", "grade", "docket"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-31"]),
 ]
 
 
