@@ -685,6 +685,58 @@ REPLACEMENT_CUES = {
             "could be duplicated for the file",
         ],
     },
+    "fit-20": {
+        "clip": [
+            "should be clipped to the top corner",
+            "needs to be held with a paper clip",
+            "looks like it should be clipped at the corner, though it could also be pinned up",
+            "seems like it belongs in the clipped stack, even if it might be taped down too",
+            "might need to be held with a clip rather than pinned to the board",
+            "could be clipped to the top, more than stuck down with tape",
+        ],
+        "pin": [
+            "should be pinned to the board",
+            "needs to be fixed with a push pin",
+            "looks like it should be pinned to the board, though it could also be clipped at the corner",
+            "seems like it belongs with the pinned sheets, even if it might be taped up too",
+            "might need to be fixed with a pin rather than taped along the edge",
+            "could be pinned to the board, more than held with a clip",
+        ],
+        "tape": [
+            "should be taped along the edge",
+            "needs to be stuck down with tape",
+            "looks like it should be taped along the edge, though it could also be pinned up",
+            "seems like it belongs with the taped pages, even if it might be clipped at the corner",
+            "might need to be stuck down with tape rather than pinned to the board",
+            "could be taped down along the edge, more than held with a clip",
+        ],
+    },
+    "val-13": {
+        "record": [
+            "should be written up in the record",
+            "needs to be set down in the minutes",
+            "looks like it should be written in the record, though it could also be labeled for the file",
+            "seems like it belongs in the written record, even if a label might also be added",
+            "might need to be recorded in writing rather than labeled on the cover",
+            "could be set down in the record, more than labeled on the file",
+        ],
+        "label": [
+            "should be labeled on the cover",
+            "needs to have a label fixed to it",
+            "looks like it should be labeled on the file, though a record could be written too",
+            "seems like it belongs with the labeled folders, even if it might be recorded in the register",
+            "might need to be given a label rather than recorded in writing",
+            "could have a label stuck on the cover, more than written up in the record",
+        ],
+        "sort": [
+            "should be sorted into the right pile",
+            "needs to be placed in its correct group",
+            "looks like it should be sorted into the usual pile, and a record could be kept",
+            "seems like it belongs in the sorted stack, though a label might follow later",
+            "might need to be sorted into the right tray",
+            "could be placed in the correct group",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -834,6 +886,16 @@ REPLACEMENT_DOMAINS = [
       ["record", "file", "page", "form", "dossier"],
       ["note", "stamp", "copy"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-12"]),
+    d("fit", "fit-20", "notice fixing",
+      ["clip", "pin", "tape"], None,
+      ["notice", "memo", "sheet", "card", "form"],
+      ["clip", "pin", "tape"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["fit-20"]),
+    d("validation", "val-13", "filing action",
+      ["record", "label", "sort"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["record", "label", "sort"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-13"]),
 ]
 
 
