@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#02c4bc7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:e7052073",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#0447a46a)",
+      "slots": [
+        {
+          "contentHash": "sha256:12628d18",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#0cba954b)",
+      "slots": [
+        {
+          "contentHash": "sha256:07ed3fcd",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#1611d5d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ea65d3b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#19a80fda)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ea65d3b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#19fc5eb9)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ea65d3b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#26ac8235)",
+      "slots": [
+        {
+          "contentHash": "sha256:bf9449b1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#2996ceda)",
+      "slots": [
+        {
+          "contentHash": "sha256:d5da6880",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#2a049723)",
+      "slots": [
+        {
+          "contentHash": "sha256:c4aba097",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#2a95cb99)",
+      "slots": [
+        {
+          "contentHash": "sha256:88b37f5a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#2b355d52)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ea65d3b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#2f64cf51)",
+      "slots": [
+        {
+          "contentHash": "sha256:969d5acb",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#3309eaf3)",
+      "slots": [
+        {
+          "contentHash": "sha256:97d1442d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#351348d2)",
+      "slots": [
+        {
+          "contentHash": "sha256:7e6ee45e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#3609933d)",
+      "slots": [
+        {
+          "contentHash": "sha256:7fc40a0e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#3817576c)",
+      "slots": [
+        {
+          "contentHash": "sha256:31b9d026",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#3a4ae54c)",
+      "slots": [
+        {
+          "contentHash": "sha256:ff4f0af6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#44e2184e)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ea65d3b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#464ce363)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ea65d3b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#4d74194b)",
+      "slots": [
+        {
+          "contentHash": "sha256:9f92af14",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#6386fc8a)",
+      "slots": [
+        {
+          "contentHash": "sha256:10480dee",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#64987a49)",
+      "slots": [
+        {
+          "contentHash": "sha256:52164b4d",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#649b0ed5)",
+      "slots": [
+        {
+          "contentHash": "sha256:46080143",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#68ba7b16)",
+      "slots": [
+        {
+          "contentHash": "sha256:9951e98c",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#6f1351ac)",
+      "slots": [
+        {
+          "contentHash": "sha256:810b2306",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#71a67852)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ea65d3b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#74752c11)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e6766f2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#77f6f762)",
+      "slots": [
+        {
+          "contentHash": "sha256:fb2713fe",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#798ce56a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f3bb233",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#7de1d2fb)",
+      "slots": [
+        {
+          "contentHash": "sha256:df6e9b00",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#83afe2f5)",
+      "slots": [
+        {
+          "contentHash": "sha256:6300d18d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#844d513f)",
+      "slots": [
+        {
+          "contentHash": "sha256:ecdefeab",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#88441449)",
+      "slots": [
+        {
+          "contentHash": "sha256:2402aeb0",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#8a9f8fa5)",
+      "slots": [
+        {
+          "contentHash": "sha256:f193acb6",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#8f9f5699)",
+      "slots": [
+        {
+          "contentHash": "sha256:f5f43dff",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#967986b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:7977aaab",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#9a7b8287)",
+      "slots": [
+        {
+          "contentHash": "sha256:63510ee8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#9d640bea)",
+      "slots": [
+        {
+          "contentHash": "sha256:884c3a76",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#9fafedd0)",
+      "slots": [
+        {
+          "contentHash": "sha256:08ae75be",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#a536cdd6)",
+      "slots": [
+        {
+          "contentHash": "sha256:6cc2e6ce",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#a8b5b4f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:e254d0d9",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#ab7b245e)",
+      "slots": [
+        {
+          "contentHash": "sha256:e6cb1f5e",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#ac436437)",
+      "slots": [
+        {
+          "contentHash": "sha256:89fc516f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#b2761cfc)",
+      "slots": [
+        {
+          "contentHash": "sha256:b52413e8",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#be89d7b9)",
+      "slots": [
+        {
+          "contentHash": "sha256:b4a1746f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#beaba455)",
+      "slots": [
+        {
+          "contentHash": "sha256:39728d01",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#c18f6b72)",
+      "slots": [
+        {
+          "contentHash": "sha256:4e0c6521",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#c5d35212)",
+      "slots": [
+        {
+          "contentHash": "sha256:76744206",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#d5081dc0)",
+      "slots": [
+        {
+          "contentHash": "sha256:da25907e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#dbe56bc8)",
+      "slots": [
+        {
+          "contentHash": "sha256:6d856003",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#dd60c895)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ea65d3b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#debb4198)",
+      "slots": [
+        {
+          "contentHash": "sha256:9a379851",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#e2eff2bf)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0be58fa",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#e353aeec)",
+      "slots": [
+        {
+          "contentHash": "sha256:c0f06005",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#e4877b1c)",
+      "slots": [
+        {
+          "contentHash": "sha256:78f9f527",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#e67fde29)",
+      "slots": [
+        {
+          "contentHash": "sha256:9ea65d3b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#ea3ae29b)",
+      "slots": [
+        {
+          "contentHash": "sha256:f50f4291",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#ea854de4)",
+      "slots": [
+        {
+          "contentHash": "sha256:a14a6682",
+          "tokens": 37
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#fb8e0dae)",
+      "slots": [
+        {
+          "contentHash": "sha256:1179830c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"chisel\",\"notepad\",\"queue\"],\"state\":{\"text\":\"Read the message and choose exactly one of: notepad, chisel, que#fdb3ce39)",
+      "slots": [
+        {
+          "contentHash": "sha256:55a582c4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
