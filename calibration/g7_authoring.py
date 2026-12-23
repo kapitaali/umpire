@@ -1049,6 +1049,32 @@ REPLACEMENT_CUES = {
             "could be included on the directory",
         ],
     },
+    "val-23": {
+        "transcript": [
+            "should be written up in the transcript",
+            "needs to be noted down in the transcript",
+            "seems like it might perhaps belong in the written record, even if a mark could maybe also be scribed",
+            "seems like it could perhaps belong in the written record, even if a mark might maybe also be scribed",
+            "seems like it might maybe belong in the written record, even if a mark could also perhaps be scribed",
+            "seems like it could maybe belong in the written record, even if a mark might also perhaps be scribed",
+        ],
+        "scribe": [
+            "should be scribed on the cover",
+            "needs to have a mark scribed on the cover",
+            "looks like it should be scribed on the cover, though a transcript entry could be added too",
+            "seems like it belongs in the written record, even if it might be scribed on the cover",
+            "might need to be scribed on the cover, though a transcript note could go with it",
+            "could be recorded in the written transcript, more than scribed on the cover",
+        ],
+        "calendar": [
+            "should be added to the calendar",
+            "needs to be included on the calendar",
+            "looks like it should be added to the calendar",
+            "seems like it should be entered on the calendar",
+            "might need to be added to the calendar",
+            "could be included on the calendar",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1268,6 +1294,11 @@ REPLACEMENT_DOMAINS = [
       ["dossier", "pouch", "envelope", "packet", "sleeve"],
       ["notes", "scratch", "directory"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-22"]),
+    d("validation", "val-23", "office record",
+      ["transcript", "scribe", "calendar"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["transcript", "scribe", "calendar"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-23"]),
 ]
 
 
