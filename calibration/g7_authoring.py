@@ -1335,6 +1335,32 @@ REPLACEMENT_CUES = {
             "could be included on the tally",
         ],
     },
+    "val-34": {
+        "abstract": [
+            "should be written up in the abstract",
+            "needs to be noted down in the abstract",
+            "seems like it belongs in the written record, even if a pricked mark might also be added",
+            "seems like it belongs in the written record, even though a pricked mark might also be added",
+            "seems like it belongs in the written record, while a pricked mark might also be added",
+            "looks like it should be written up in the abstract",
+        ],
+        "prick": [
+            "should be pricked on the cover",
+            "needs to have a mark pricked on the cover",
+            "looks like it should be pricked on the cover",
+            "seems like it should be pricked on the cover",
+            "might need to be pricked on the cover",
+            "could be pricked on the cover",
+        ],
+        "slate": [
+            "should be added to the slate",
+            "needs to be included on the slate",
+            "looks like it should be added to the slate",
+            "seems like it should be entered on the slate",
+            "might need to be added to the slate",
+            "could be included on the slate",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1609,6 +1635,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["rundown", "stipple", "tally"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-33"]),
+    d("validation", "val-34", "office record",
+      ["abstract", "prick", "slate"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["abstract", "prick", "slate"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-34"]),
 ]
 
 
