@@ -1101,6 +1101,32 @@ REPLACEMENT_CUES = {
             "could be included on the listing",
         ],
     },
+    "val-25": {
+        "notepad": [
+            "should be written up in the notepad",
+            "needs to be noted down in the notepad",
+            "seems like it belongs in the written record, even if a mark might also be chiseled",
+            "seems like it belongs in the written record, even if a mark might also be chiseled",
+            "seems like it belongs in the written record, even if a mark might also be chiseled",
+            "seems like it belongs in the written record, even if a mark might also be chiseled",
+        ],
+        "chisel": [
+            "should be chiseled on the cover",
+            "needs to have a mark chiseled on the cover",
+            "looks like it should be chiseled on the cover, though a notepad entry could be added too",
+            "seems like it belongs in the written record, even if it might be chiseled on the cover",
+            "might need to be chiseled on the cover, though a notepad note could go with it",
+            "could be recorded in the written notepad, more than chiseled on the cover",
+        ],
+        "queue": [
+            "should be added to the queue",
+            "needs to be included on the queue",
+            "looks like it should be added to the queue",
+            "seems like it should be entered on the queue",
+            "might need to be added to the queue",
+            "could be included on the queue",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1330,6 +1356,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["notebook", "score", "listing"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-24"]),
+    d("validation", "val-25", "office record",
+      ["notepad", "chisel", "queue"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["notepad", "chisel", "queue"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-25"]),
 ]
 
 
