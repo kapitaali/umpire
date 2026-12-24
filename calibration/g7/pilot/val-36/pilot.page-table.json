@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#073f5933)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d4b188e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#08dd20cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:b765d2a9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#0d09167e)",
+      "slots": [
+        {
+          "contentHash": "sha256:1421a64e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#14dfc24e)",
+      "slots": [
+        {
+          "contentHash": "sha256:d178118c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#1654817e)",
+      "slots": [
+        {
+          "contentHash": "sha256:69a0ad22",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#1adabd4a)",
+      "slots": [
+        {
+          "contentHash": "sha256:a685b2a1",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#1aeee0b0)",
+      "slots": [
+        {
+          "contentHash": "sha256:1380f322",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#1b9e885b)",
+      "slots": [
+        {
+          "contentHash": "sha256:adce2ac8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#1f632e56)",
+      "slots": [
+        {
+          "contentHash": "sha256:1d830724",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#276f5597)",
+      "slots": [
+        {
+          "contentHash": "sha256:dbdf1b4c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#2a24c933)",
+      "slots": [
+        {
+          "contentHash": "sha256:aea544ac",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#2b4d69f0)",
+      "slots": [
+        {
+          "contentHash": "sha256:1da94055",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#2e2b2c14)",
+      "slots": [
+        {
+          "contentHash": "sha256:2171f46e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#31c89462)",
+      "slots": [
+        {
+          "contentHash": "sha256:0518b176",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#377a5fb5)",
+      "slots": [
+        {
+          "contentHash": "sha256:2ea5b4f6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#3837e90a)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc51ecc3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#39ea0742)",
+      "slots": [
+        {
+          "contentHash": "sha256:50a51eeb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#3b5e85a9)",
+      "slots": [
+        {
+          "contentHash": "sha256:9185c829",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#42b572f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:1b550fc6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#446e6448)",
+      "slots": [
+        {
+          "contentHash": "sha256:d0f536a6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#499d8e32)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9241aa9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#5124199f)",
+      "slots": [
+        {
+          "contentHash": "sha256:53461c6a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#52e93d15)",
+      "slots": [
+        {
+          "contentHash": "sha256:d968cf97",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#5982d695)",
+      "slots": [
+        {
+          "contentHash": "sha256:8727b308",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#59dc62e4)",
+      "slots": [
+        {
+          "contentHash": "sha256:f13212f9",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#5ff23e67)",
+      "slots": [
+        {
+          "contentHash": "sha256:2fd34cb7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#66df9fbb)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef454924",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#6df6c045)",
+      "slots": [
+        {
+          "contentHash": "sha256:b3924907",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#730d3e83)",
+      "slots": [
+        {
+          "contentHash": "sha256:0939673d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#75ee6a1c)",
+      "slots": [
+        {
+          "contentHash": "sha256:f384d584",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#77f0cbbc)",
+      "slots": [
+        {
+          "contentHash": "sha256:57661800",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#7c43f2a1)",
+      "slots": [
+        {
+          "contentHash": "sha256:e1b908e1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#7c71f646)",
+      "slots": [
+        {
+          "contentHash": "sha256:4aaaf79c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#7df295e3)",
+      "slots": [
+        {
+          "contentHash": "sha256:040dd972",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#82b87193)",
+      "slots": [
+        {
+          "contentHash": "sha256:fd26add3",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#8472f870)",
+      "slots": [
+        {
+          "contentHash": "sha256:7453d6ab",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#96134d2a)",
+      "slots": [
+        {
+          "contentHash": "sha256:29f38dde",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#a1c3983b)",
+      "slots": [
+        {
+          "contentHash": "sha256:75be7aa2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#a29e802e)",
+      "slots": [
+        {
+          "contentHash": "sha256:5bdee426",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#a5135a31)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb4b2688",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#a5677ede)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9d7293c",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#a623c50c)",
+      "slots": [
+        {
+          "contentHash": "sha256:392aae39",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#a70ec149)",
+      "slots": [
+        {
+          "contentHash": "sha256:f1592746",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#b5c303a8)",
+      "slots": [
+        {
+          "contentHash": "sha256:4ed9c094",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#b61c716d)",
+      "slots": [
+        {
+          "contentHash": "sha256:cf073bbf",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#b7574f0d)",
+      "slots": [
+        {
+          "contentHash": "sha256:7b878f31",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#b9d205a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4f5aa87",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#c07e3a20)",
+      "slots": [
+        {
+          "contentHash": "sha256:aa4c0776",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#c1529b3a)",
+      "slots": [
+        {
+          "contentHash": "sha256:449fdc32",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#c32c887d)",
+      "slots": [
+        {
+          "contentHash": "sha256:b627c005",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#c41757d1)",
+      "slots": [
+        {
+          "contentHash": "sha256:91f1abad",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#c6f8a696)",
+      "slots": [
+        {
+          "contentHash": "sha256:4949e48b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#c745633c)",
+      "slots": [
+        {
+          "contentHash": "sha256:4894e056",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#ca1fabed)",
+      "slots": [
+        {
+          "contentHash": "sha256:361303cb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#d9cc7515)",
+      "slots": [
+        {
+          "contentHash": "sha256:04b9f4b1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#d9ec9957)",
+      "slots": [
+        {
+          "contentHash": "sha256:8972a58c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#db0e28fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:24d5fdb4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#e3d6446f)",
+      "slots": [
+        {
+          "contentHash": "sha256:0d40b93e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#e570bf7c)",
+      "slots": [
+        {
+          "contentHash": "sha256:fa1412c6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"board\",\"dossier\",\"punch\"],\"state\":{\"text\":\"Read the message and choose exactly one of: dossier, punch, board#fa1725b8)",
+      "slots": [
+        {
+          "contentHash": "sha256:fcb89868",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
