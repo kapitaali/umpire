@@ -1,132 +1,203 @@
-# G7 pilot capture and screen report (2026-12-22/23) — stopped at 3,000-decision cap
+# G7 pilot capture and screen report (2026-12-22/24) — roster complete and frozen
 
-**Status: pilot screen stopped at the owner cap; roster NOT complete and NOT frozen.
-Corpus capture/freeze, scoring and verdict are NOT authorized and NOT run; no verdict or
-`calibration/g7/roster.json` exists.**
+**Status: pre-freeze pilot screen COMPLETE at 5,100 / 5,400 owner-authorized decisions; roster
+COMPLETE and FROZEN in `calibration/g7/roster.json`
+(`sha256:05568b64f3625c4c…`). No corpus decode, corpus freeze, scoring or verdict has run:
+`calibration/g7/CAPTURE-PLAN.md` does not exist and whole-experiment corpus capture requires
+a separate owner cap (`design/W9-G7-PREREG.md` §7).**
 
-Authorization: owner amended the pilot cap from `2,040` to **`3,000` decisions**
-(50 candidates × 60 dedicated pilot rows: 29 initial + up to 21 fresh replacements) on
-2026-12-22 (`5863b75`, recorded in `design/W9-G7-PREREG.md` and `calibration/g7/PILOT-PLAN.md`)
-before any replacement decode. After the full 3,000 decisions were spent, two roster slots
-remained short (one F-hard/mixed fit candidate and one V-mixed validation candidate). Asked to
-authorize more decisions, the owner chose **“Stop at 3,000”** on 2026-12-23. No further model
-call was made. **Decisions spent: 3,000 / 3,000** across 50 candidates (29 initial + 21 fresh
-replacement candidates; 60 rows each). Pinned local llama-server, localhost only, $0, server
-stopped after the run.
+Authorization trail (owner decisions recorded in `design/W9-G7-PREREG.md` and
+`calibration/g7/PILOT-PLAN.md` before each further decode): initial cap `2,040`; amended to
+`3,000` (`5863b75`), `3,240` (`741dbbf`), `3,480` (`6674b72`), `3,960` (`2fc06f1`; arithmetic
+correction `d62ef5a`), `4,200` (`da9dbdd`), `4,440` (`02bbaa7`), `4,680` (`a5499c0`), `4,920`
+(`9f2ac7e`), and finally **`5,400` decisions** (`0db30f1`, eighth post-cap amendment,
+2026-12-24: up to 90 candidates = 29 initial + 61 fresh replacements, 60 dedicated pilot rows
+each). At the 3,000-decision stop the owner first chose "Stop at 3,000" (2026-12-23); after
+each later cap exhaustion the owner authorized the next increment. The roster filled on the
+56th fresh replacement (`val-41`), so the run stopped at **5,100 decisions across 85
+candidates** (29 initial + 56 fresh; 15 candidates / 300 decisions of cap headroom unused).
+Pinned local `qwen3-1.7b` (`runner sha256:0f60e0483ee8aa39…`, GGUF
+`sha256:66a17017845b71fc…`, template `sha256:548522885e4736c1…`, seed 7, host
+`sha256:1e769fcd99223f5a`), localhost only, $0; server stopped after the run.
 
-Pinned inputs verified per capture and re-checked by `calibration/g7_screen.py`
-(`umpire-g7-screen/0.1`, F-only): pin `qwen3-1.7b`, runner
-`sha256:0f60e0483ee8aa39…`, GGUF `sha256:66a17017845b71fc…`, prompt template
-`sha256:548522885e4736c1…`, seed 7, host `sha256:1e769fcd99223f5a`. Every one of the 50
-`screen.json` records passes `g7_screen.py check` (pin, hashes, recomputation and Q1).
+Every one of the 85 `screen.json` records passes `calibration/g7_screen.py check` (pin, hashes,
+recomputation and Q1 Option A). Every capture is 60/60 complete. All candidate pools are
+globally disjoint: initial pool `--check` reports 29 candidates (18,576 corpus rows + 1,740
+pilot rows); replacement pool `--check --replacements` reports 56 fresh candidates (27,216
+corpus rows + 3,360 pilot rows); no screened candidate was edited or re-piloted.
 
 ## Method
 
 - F-only screening on 60 dedicated pilot rows: raw accuracy and raw Brier of the top
   probability. Test: accuracy `[0.65, 0.97]` & raw Brier `[0.02, 0.28]`. Fit strata with
-  priority `easy > hard_mixed > mid`: easy accuracy `[0.90, 0.98)` & low-top ≤ 6/60; mid
-  accuracy `[0.80, 0.90)`; hard/mixed accuracy `[0.65, 0.80)` or accuracy `[0.72, 0.88)` &
-  low-top ≥ 12/60. Validation regimes: easy accuracy `[0.90, 0.98)` & raw Brier `[0.02, 0.08]`;
-  confident-mid accuracy `(0.75, 0.90)` & low-top ≤ 6/60; mixed accuracy `(0.70, 0.90)` &
-  low-top ≥ 15/60. Low-top = raw top probability `< 0.95`.
-- Q1 Option A: every label vocabulary has pairwise-distinct first-character initials.
+  priority `easy > hard_mixed > mid`: easy accuracy `[0.90, 0.98)` & low-top <= 6/60; mid
+  accuracy `[0.80, 0.90)`; hard_mixed accuracy `[0.65, 0.80)` or accuracy `[0.72, 0.88)` &
+  low-top >= 12/60. Validation regimes: easy accuracy `[0.90, 0.98)` & raw Brier `[0.02, 0.08]`;
+  confident-mid accuracy `(0.75, 0.90)` & low-top <= 6/60; mixed accuracy `(0.70, 0.90)` &
+  low-top >= 15/60. Low-top = raw top probability `< 0.95`.
+- Q1 Option A: every 3-label vocabulary has pairwise-distinct first-character initials.
 - The descriptive overconfidence tag (`mean raw top - accuracy >= 0.03`) is recorded for every
-  eligible candidate and is NOT an eligibility floor for the `M_platt36` headline.
+  test candidate and is NOT an eligibility floor for the `M_platt36` headline.
 - Selection rule frozen pre-decode (`PILOT-PLAN.md`): eligible only; fit 2 per stratum in
   ascending `set_id`; validation lowest-id eligible per regime; test lowest 10 eligible in
   ascending `set_id`; every non-selected candidate recorded under `dropped` with F-only stats
   and reason. No arm delta (A/D/Z/M/T_i) was computed or consulted.
-- Candidate pools: `calibration/g7_authoring.py --check` reports 29 initial candidates
-  (18,576 corpus rows + 1,740 pilot rows) and `--check --replacements` reports 21 fresh
-  replacements (12,096 corpus rows + 1,260 pilot rows); labels/rows are globally disjoint and
-  Q1 initials are distinct. No screened candidate was edited or re-piloted. Four unscreened
-  fresh candidates (`val-10`, `val-11`, `fit-17`, `fit-18`) were revised before their first
-  pilot decode (`21a079a`, `642642e`).
+- Pre-pilot revisions of unscreened candidates (`val-10`, `val-11`, `fit-17`, `fit-18`) were
+  committed before their first decode (`21a079a`, `642642e`); part/finished captures were
+  resumed with `--resume` under the identical pin (zero re-spend). No screened candidate was
+  edited.
 
 ## Screening table (F-only: raw accuracy and raw Brier)
 
-| candidate | role | accuracy | raw Brier | stratum / regime (low-top) or overconfidence tag | eligible |
-|---|---|---|---|---|---|
-| fit-01 | fit | 1.0000 | 0.0000 | none (low=0) | no |
-| fit-02 | fit | 1.0000 | 0.0000 | none (low=0) | no |
-| fit-03 | fit | 0.9833 | 0.0122 | none (low=1) | no |
-| fit-04 | fit | 0.9833 | 0.0093 | none (low=1) | no |
-| fit-05 | fit | 0.9833 | 0.0167 | none (low=0) | no |
-| fit-06 | fit | 1.0000 | 0.0009 | none (low=1) | no |
-| fit-07 | fit | 1.0000 | 0.0034 | none (low=2) | no |
-| fit-08 | fit | 1.0000 | 0.0041 | none (low=2) | no |
-| fit-09 | fit | 0.8667 | 0.1336 | mid (low=1) | yes |
-| fit-10 | fit | 0.9667 | 0.0333 | easy (low=0) | yes |
-| fit-11 | fit | 0.9667 | 0.0320 | easy (low=0) | yes |
-| fit-12 | fit | 0.9000 | 0.0995 | easy (low=0) | yes |
-| fit-13 | fit | 0.8833 | 0.1166 | mid (low=0) | yes |
-| fit-14 | fit | 0.9167 | 0.0735 | easy (low=3) | yes |
-| fit-15 | fit | 0.9000 | 0.0543 | none (low=13) | no |
-| fit-16 | fit | 1.0000 | 0.0000 | none (low=0) | no |
-| fit-17 | fit | 0.7333 | 0.1713 | hard_mixed (low=33) | yes |
-| fit-18 | fit | 0.9500 | 0.0392 | easy (low=2) | yes |
-| val-01 | validation | 0.9833 | 0.0167 | none (low=0) | no |
-| val-02 | validation | 0.8333 | 0.1672 | confident_mid (low=1) | yes |
-| val-03 | validation | 0.8000 | 0.1567 | none (low=11) | no |
-| val-04 | validation | 1.0000 | 0.0000 | none (low=0) | no |
-| val-05 | validation | 0.7667 | 0.2313 | confident_mid (low=2) | yes |
-| val-06 | validation | 0.8667 | 0.1312 | confident_mid (low=1) | yes |
-| val-07 | validation | 0.9667 | 0.0333 | easy (low=0) | yes |
-| val-08 | validation | 1.0000 | 0.0000 | none (low=0) | no |
-| val-09 | validation | 0.8833 | 0.0813 | none (low=7) | no |
-| val-10 | validation | 0.8667 | 0.1094 | none (low=7) | no |
-| val-11 | validation | 0.6667 | 0.3316 | none (low=0) | no |
-| test-01 | test | 0.9833 | 0.0083 | not_overconfident | no |
-| test-02 | test | 0.9833 | 0.0129 | not_overconfident | no |
-| test-03 | test | 1.0000 | 0.0000 | not_overconfident | no |
-| test-04 | test | 0.9667 | 0.0318 | overconfident | yes |
-| test-05 | test | 0.9667 | 0.0337 | overconfident | yes |
-| test-06 | test | 0.8833 | 0.0995 | overconfident | yes |
-| test-07 | test | 0.9667 | 0.0304 | not_overconfident | yes |
-| test-08 | test | 0.9833 | 0.0047 | not_overconfident | no |
-| test-09 | test | 0.9833 | 0.0166 | not_overconfident | no |
-| test-10 | test | 0.8500 | 0.1311 | overconfident | yes |
-| test-11 | test | 0.9167 | 0.0427 | overconfident | yes |
-| test-12 | test | 1.0000 | 0.0003 | not_overconfident | no |
-| test-13 | test | 0.9000 | 0.0858 | overconfident | yes |
-| test-14 | test | 1.0000 | 0.0000 | not_overconfident | no |
-| test-15 | test | 0.9833 | 0.0239 | not_overconfident | no |
-| test-16 | test | 0.9833 | 0.0144 | not_overconfident | no |
-| test-17 | test | 0.9833 | 0.0144 | not_overconfident | no |
-| test-18 | test | 1.0000 | 0.0000 | not_overconfident | no |
-| test-19 | test | 0.9667 | 0.0330 | overconfident | yes |
-| test-20 | test | 0.9167 | 0.0820 | overconfident | yes |
-| test-21 | test | 0.9167 | 0.0645 | overconfident | yes |
+| candidate | role | accuracy | raw Brier | low-top | stratum / regime / tag | eligible |
+|---|---|---:|---:|---:|---|---|
+| fit-01 | fit | 1.0000 | 0.0000 | 0/60 | none | no |
+| fit-02 | fit | 1.0000 | 0.0000 | 0/60 | none | no |
+| fit-03 | fit | 0.9833 | 0.0122 | 1/60 | none | no |
+| fit-04 | fit | 0.9833 | 0.0093 | 1/60 | none | no |
+| fit-05 | fit | 0.9833 | 0.0167 | 0/60 | none | no |
+| fit-06 | fit | 1.0000 | 0.0009 | 1/60 | none | no |
+| fit-07 | fit | 1.0000 | 0.0034 | 2/60 | none | no |
+| fit-08 | fit | 1.0000 | 0.0041 | 2/60 | none | no |
+| fit-09 | fit | 0.8667 | 0.1336 | 1/60 | mid | yes |
+| fit-10 | fit | 0.9667 | 0.0333 | 0/60 | easy | yes |
+| fit-11 | fit | 0.9667 | 0.0320 | 0/60 | easy | yes |
+| fit-12 | fit | 0.9000 | 0.0995 | 0/60 | easy | yes |
+| fit-13 | fit | 0.8833 | 0.1166 | 0/60 | mid | yes |
+| fit-14 | fit | 0.9167 | 0.0735 | 3/60 | easy | yes |
+| fit-15 | fit | 0.9000 | 0.0543 | 13/60 | none | no |
+| fit-16 | fit | 1.0000 | 0.0000 | 0/60 | none | no |
+| fit-17 | fit | 0.7333 | 0.1713 | 33/60 | hard_mixed | yes |
+| fit-18 | fit | 0.9500 | 0.0392 | 2/60 | easy | yes |
+| fit-19 | fit | 1.0000 | 0.0058 | 4/60 | none | no |
+| fit-20 | fit | 1.0000 | 0.0000 | 0/60 | none | no |
+| fit-21 | fit | 0.5833 | 0.3877 | 9/60 | none | no |
+| fit-22 | fit | 1.0000 | 0.0000 | 0/60 | none | no |
+| fit-23 | fit | 0.7333 | 0.2555 | 1/60 | hard_mixed | yes |
+| test-01 | test | 0.9833 | 0.0083 | 1/60 | not_overconfident | no |
+| test-02 | test | 0.9833 | 0.0129 | 1/60 | not_overconfident | no |
+| test-03 | test | 1.0000 | 0.0000 | 0/60 | not_overconfident | no |
+| test-04 | test | 0.9667 | 0.0318 | 0/60 | overconfident | yes |
+| test-05 | test | 0.9667 | 0.0337 | 1/60 | overconfident | yes |
+| test-06 | test | 0.8833 | 0.0995 | 6/60 | overconfident | yes |
+| test-07 | test | 0.9667 | 0.0304 | 3/60 | not_overconfident | yes |
+| test-08 | test | 0.9833 | 0.0047 | 1/60 | not_overconfident | no |
+| test-09 | test | 0.9833 | 0.0166 | 0/60 | not_overconfident | no |
+| test-10 | test | 0.8500 | 0.1311 | 6/60 | overconfident | yes |
+| test-11 | test | 0.9167 | 0.0427 | 8/60 | overconfident | yes |
+| test-12 | test | 1.0000 | 0.0003 | 1/60 | not_overconfident | no |
+| test-13 | test | 0.9000 | 0.0858 | 6/60 | overconfident | yes |
+| test-14 | test | 1.0000 | 0.0000 | 0/60 | not_overconfident | no |
+| test-15 | test | 0.9833 | 0.0239 | 2/60 | not_overconfident | no |
+| test-16 | test | 0.9833 | 0.0144 | 1/60 | not_overconfident | no |
+| test-17 | test | 0.9833 | 0.0144 | 2/60 | not_overconfident | no |
+| test-18 | test | 1.0000 | 0.0000 | 0/60 | not_overconfident | no |
+| test-19 | test | 0.9667 | 0.0330 | 0/60 | overconfident | yes |
+| test-20 | test | 0.9167 | 0.0820 | 3/60 | overconfident | yes |
+| test-21 | test | 0.9167 | 0.0645 | 8/60 | overconfident | yes |
+| val-01 | validation | 0.9833 | 0.0167 | 0/60 | none | no |
+| val-02 | validation | 0.8333 | 0.1672 | 1/60 | confident_mid | yes |
+| val-03 | validation | 0.8000 | 0.1567 | 11/60 | none | no |
+| val-04 | validation | 1.0000 | 0.0000 | 0/60 | none | no |
+| val-05 | validation | 0.7667 | 0.2313 | 2/60 | confident_mid | yes |
+| val-06 | validation | 0.8667 | 0.1312 | 1/60 | confident_mid | yes |
+| val-07 | validation | 0.9667 | 0.0333 | 0/60 | easy | yes |
+| val-08 | validation | 1.0000 | 0.0000 | 0/60 | none | no |
+| val-09 | validation | 0.8833 | 0.0813 | 7/60 | none | no |
+| val-10 | validation | 0.8667 | 0.1094 | 7/60 | none | no |
+| val-11 | validation | 0.6667 | 0.3316 | 0/60 | none | no |
+| val-12 | validation | 0.8333 | 0.1239 | 11/60 | none | no |
+| val-13 | validation | 0.9667 | 0.0309 | 5/60 | easy | yes |
+| val-14 | validation | 0.5833 | 0.3554 | 16/60 | none | no |
+| val-15 | validation | 1.0000 | 0.0005 | 2/60 | none | no |
+| val-16 | validation | 0.8833 | 0.0974 | 8/60 | none | no |
+| val-17 | validation | 1.0000 | 0.0000 | 0/60 | none | no |
+| val-18 | validation | 1.0000 | 0.0053 | 5/60 | none | no |
+| val-19 | validation | 0.7667 | 0.2077 | 8/60 | none | no |
+| val-20 | validation | 0.6167 | 0.3647 | 3/60 | none | no |
+| val-21 | validation | 0.6333 | 0.2311 | 25/60 | none | no |
+| val-22 | validation | 0.8333 | 0.1476 | 11/60 | none | no |
+| val-23 | validation | 0.8000 | 0.1967 | 7/60 | none | no |
+| val-24 | validation | 0.5500 | 0.2821 | 27/60 | none | no |
+| val-25 | validation | 0.8333 | 0.1510 | 7/60 | none | no |
+| val-26 | validation | 1.0000 | 0.0000 | 0/60 | none | no |
+| val-27 | validation | 0.7333 | 0.2325 | 11/60 | none | no |
+| val-28 | validation | 0.6667 | 0.1977 | 16/60 | none | no |
+| val-29 | validation | 0.7167 | 0.2828 | 0/60 | none | no |
+| val-30 | validation | 1.0000 | 0.0000 | 0/60 | none | no |
+| val-31 | validation | 1.0000 | 0.0000 | 0/60 | none | no |
+| val-32 | validation | 0.7167 | 0.2830 | 0/60 | none | no |
+| val-33 | validation | 0.7833 | 0.1731 | 9/60 | none | no |
+| val-34 | validation | 0.8000 | 0.1887 | 8/60 | none | no |
+| val-35 | validation | 0.5333 | 0.3578 | 23/60 | none | no |
+| val-36 | validation | 0.9667 | 0.0312 | 17/60 | easy | yes |
+| val-37 | validation | 0.8333 | 0.1680 | 1/60 | confident_mid | yes |
+| val-38 | validation | 0.5500 | 0.4190 | 5/60 | none | no |
+| val-39 | validation | 0.8333 | 0.1473 | 3/60 | confident_mid | yes |
+| val-40 | validation | 0.6667 | 0.3333 | 0/60 | none | no |
+| val-41 | validation | 0.8167 | 0.1228 | 16/60 | mixed | yes |
 
-## Outcome and shortfall
+## Outcome
 
-- **Totals:** 50 candidates screened, 3,000/3,000 decisions; **22 eligible / 28 ineligible**.
-  - Fit: **8 eligible** — easy: fit-10, fit-11, fit-12, fit-14, fit-18; mid: fit-09, fit-13;
-    hard/mixed: fit-17.
-  - Validation: **4 eligible** — easy: val-07; confident-mid: val-02, val-05, val-06; mixed:
-    **none**.
-  - Test: **10 eligible** — test-04, test-05, test-06, test-07, test-10, test-11, test-13,
-    test-19, test-20, test-21.
-- **Shortfall:** `calibration/g7_roster.py report` refuses with
-  `fit stratum 'hard_mixed': 1 eligible candidate(s), need 2`. The validation roster also
-  cannot be filled because no `mixed` candidate is eligible (best near-miss: val-03 accuracy
-  0.8000 with 11/60 low-top rows, one short of the 15/60 mixed threshold; val-09 and val-10
-  each had 7/60 low-top; val-11 accuracy 0.6667 was below the mixed minimum; fit-15 at
-  accuracy 0.9000 with 13/60 low-top missed every fit band; fit-18 was eligible as easy, not
-  hard/mixed).
-- **If the roster rule were applied now**, the filled slots would be fit-10/fit-11 (easy),
-  fit-09/fit-13 (mid), val-07 (easy), val-02 (confident-mid), and all 10 test slots; fit-17
-  fills only 1 of 2 hard/mixed slots, and validation has no mixed candidate. Eligible
-  non-selected candidates are fit-12, fit-14, fit-18 (easy slots full) and val-05, val-06
-  (confident-mid slot full). **No `roster.json` was written and no roster is frozen.**
-- **Replacement history:** 21 fresh replacements across four batches — first 7
-  (`fit-10..14`, `val-07..08`), first test batch 5 (`test-15..19`), second fit/validation batch 5
-  (`fit-15..16`, `val-09..11`), final 4 (`fit-17..18`, `test-20..21`). All have fresh ids,
-  globally disjoint labels/rows, and Q1 distinct initials. All 60-row pilots are complete;
-  partial captures were resumed with `--resume` under the identical pin (zero re-spend).
-- **Consequence:** corpus freeze/capture (`calibration/g7/CAPTURE-PLAN.md`, manifest, corpus
-  decode, scoring) has NOT run and cannot start without a separate owner corpus cap; the
-  shortfall above is the pre-freeze status to report.
+- **Totals:** 85 candidates screened, **5,100 decisions** spent; **28 eligible / 57
+  ineligible**. The roster selects 19 candidates (6 fit + 3 validation + 10 test); 66
+  candidates are recorded under `dropped` (57 ineligible + 9 eligible but not selected).
+- **Fit (23 candidates; 9 eligible, 14 ineligible):** selected by ascending `set_id` at 2 per
+  stratum: easy **fit-10** (0.9667 acc / 0.0333 Brier, 0 low-top) and **fit-11** (0.9667 /
+  0.0320, 0 low-top); mid **fit-09** (0.8667 / 0.1336, 1 low-top) and **fit-13** (0.8833 /
+  0.1166, 0 low-top); hard_mixed **fit-17** (0.7333 / 0.1713, 33 low-top) and **fit-23**
+  (0.7333 / 0.2555, 1 low-top). Eligible not selected: fit-12, fit-14, fit-18 (easy slots
+  full).
+- **Validation (41 candidates; 9 eligible, 32 ineligible):** selected lowest-id eligible per
+  regime: easy **val-07** (0.9667 / 0.0333, 0 low-top); confident_mid **val-02** (0.8333 /
+  0.1672, 1 low-top); mixed **val-41** (0.8167 / 0.1228, **16/60 low-top**; the first eligible
+  mixed candidate, authored as the 56th fresh replacement). Eligible not selected: val-05,
+  val-06, val-13, val-36, val-37, val-39 (respective regime slots full). Near misses included
+  val-22 (0.8333 / 11 low-top), val-12 (0.8333 / 11), val-03 (0.8000 / 11), and val-28/val-14
+  (16/60 low-top but accuracy 0.6667/0.5833 below the mixed floor); val-36 was eligible only as
+  easy (0.9667, 17 low-top) and val-37/val-39 only as confident_mid.
+- **Test (21 candidates; exactly 10 eligible, 11 ineligible):** selected all 10 eligible in
+  ascending `set_id`: test-04, test-05, test-06, test-07, test-10, test-11, test-13, test-19,
+  test-20, test-21. Descriptive pilot tags on selected test sets: 9 overconfident, 1 not
+  overconfident (test-07); not an eligibility floor.
+- **Shortfall:** none. `calibration/g7_roster.py check calibration/g7/roster.json` reports
+  `OK — calibration/g7/roster.json reproduces (10 test / 6 fit / 3 validation)`. Roster file
+  sha256 `05568b64f3625c4cc9e87b6ad373ac005d46ba95ddb44fd5db7bb5823313d5cd`.
+
+## Replacement history
+
+- **Initial round (under cap 3,000): 21 fresh replacements** in four batches: 7
+  (`d44d176`: fit-10..14, val-07..08), 5 test (`90cff4c`: test-15..19), 5 (`77345f3`:
+  fit-15..16, val-09..11), 4 (`d37b7b9`: fit-17..18, test-20..21).
+- **Post-cap rounds:** cap 3,240: fit-19, val-12 (`98c05aa`), fit-20, val-13 (`7e8a449`);
+  cap 3,480: fit-21, val-14 (`2801b40`), fit-22, val-15 (`1cdc289`); cap 3,960: fit-23,
+  val-16 (`88c67be`), val-17 (`c8a388d`), val-18 (`4ce0374`), val-19 (`e8ca40c`), val-20
+  (`d53e63a`), val-21 (`7aa1048`), val-22 (`875b2bc`); cap 4,200: val-23 (`167dbcb`), val-24
+  (`9a96f81`), val-25 (`f0b455c`), val-26 (`ee2a6e3`); cap 4,440: val-27 (`e3fb8e0`), val-28
+  (`9a8eb9e`), val-29 (`5bf3e96`), val-30 (`4e7ee9a`); cap 4,680: val-31 (`0151d83`), val-32
+  (`cac5765`), val-33 (`55c5324`), val-34 (`87b6280`); cap 4,920: val-35 (`1a11a25`), val-36
+  (`9108625`), val-37 (`fa49b30`), val-38 (`41cbd05`); cap 5,400: val-39 (`11f9daa`), val-40
+  (`5a99837`), val-41 (`eb861c6`). All 56 have fresh ids, globally disjoint 3-label
+  vocabularies/rows, and Q1 pairwise-distinct initials; 5 fresh candidate slots of the 5,400
+  cap remain unused.
+- Screening commits are in the G7 pilot trail (`6599961` through `7d14a04`; cap amendments
+  `5863b75`, `741dbbf`, `6674b72`, `2fc06f1`, `d62ef5a`, `da9dbdd`, `02bbaa7`, `a5499c0`,
+  `9f2ac7e`, `0db30f1`). The prior 3,000-stop record is
+  `reports/RR-W9G7PILOT-20261223.md`; final record is
+  `reports/RR-W9G7PILOT-20261224.md`.
+
+## Consequence and boundaries
+
+- Roster is complete and frozen in `calibration/g7/roster.json`; the selection rule is frozen
+  there and in `PILOT-PLAN.md`. This does NOT authorize corpus work. No corpus decode, corpus
+  freeze (`calibration/g7/manifest.json` not written), scoring or verdict has run; a separate
+  owner-authorized `calibration/g7/CAPTURE-PLAN.md` is required before the first corpus decode.
+- Pilot rows never enter corpora; `make_corpus_g7.py` and the offline evaluator re-check
+  pilot/corpus disjointness at build/load. Frozen G3–G6 artefacts, corpora and verdicts remain
+  untouched. No push.
+- Claim ceiling: synthetic agent-assisted single-author corpora (`blind-single-author`),
+  screened-regime claim only; no cost/saving, paging-quality, model-quality, safety or
+  model-output determinism claim beyond page-table derivation.
 
 ## Repro commands
 
@@ -136,20 +207,12 @@ python3 calibration/g7_authoring.py --check --replacements
 for p in calibration/g7/pilot/*/screen.json; do
   python3 calibration/g7_screen.py check "$p" || exit 1
 done
-python3 - <<'PY'
-import json, pathlib
-r = [json.loads(p.read_text()) for p in pathlib.Path("calibration/g7/pilot").glob("*/screen.json")]
-print(len(r), sum(x["stats"]["n"] for x in r), sum(x["stats"]["decoded"] for x in r),
-      sum(x["eligible"] for x in r))
-PY
-python3 calibration/g7_roster.py report   # exits 1: fit hard_mixed 1 eligible, need 2
+python3 -c 'import json,pathlib; r=[json.loads(p.read_text()) for p in pathlib.Path("calibration/g7/pilot").glob("*/screen.json")]; print(len(r), sum(x["stats"]["n"] for x in r), sum(x["stats"]["decoded"] for x in r), sum(x["eligible"] for x in r))'
+python3 calibration/g7_roster.py check calibration/g7/roster.json
+python3 calibration/g7_roster.py report
+sha256sum calibration/g7/roster.json
 bash tools/run-ci.sh
 python3 tools/ci-rehearsal.py
 ```
 
-## Boundaries and claim ceiling
-
-Synthetic agent-assisted single-author corpora (`blind-single-author`), screened-regime claim
-only; no cost, cost-saving, paging-quality, model-quality, safety or model-output determinism
-claim beyond page-table derivation. Frozen G3–G6 artefacts, corpora and verdicts remain
-untouched. No corpus decode, no freeze, no verdict, no push.
+Expected census output: `85 5100 5100 28`.

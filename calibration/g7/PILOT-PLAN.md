@@ -1,6 +1,6 @@
-# G7 pilot capture plan (frozen before decode; amended 2026-12-23 before further decode)
+# G7 pilot capture plan (frozen before decode; amended through 2026-12-24 before each further decode)
 
-Status: **owner-authorized 2026-12-22, cap amended 2026-12-23**, pilot stage only. No corpus
+Status: **owner-authorized 2026-12-22, cap amended through 2026-12-24**, pilot stage only. No corpus
 decode, corpus freeze, roster selection beyond the rule below, or scoring is authorized by this
 file.
 
