@@ -1413,6 +1413,32 @@ REPLACEMENT_CUES = {
             "could be included on the board",
         ],
     },
+    "val-37": {
+        "entry": [
+            "should be written up in the entry",
+            "needs to be noted down in the entry",
+            "seems like it belongs in the written record, even if a struck mark might also be added",
+            "seems like it belongs in the written record, even though a struck mark might also be added",
+            "seems like it belongs in the written record, while a struck mark might also be added",
+            "looks like it should be written up in the entry",
+        ],
+        "strike": [
+            "should be struck on the cover",
+            "needs to have a mark struck on the cover",
+            "looks like it should be struck on the cover, though an entry could be added too",
+            "seems like it belongs in the written record, even if it might be struck on the cover",
+            "might need to be struck on the cover, though an entry note could go with it",
+            "could be recorded in the written entry, more than struck on the cover",
+        ],
+        "bill": [
+            "should be added to the bill",
+            "needs to be included on the bill",
+            "looks like it should be added to the bill",
+            "seems like it should be entered on the bill",
+            "might need to be added to the bill",
+            "could be included on the bill",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1702,6 +1728,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["dossier", "punch", "board"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-36"]),
+    d("validation", "val-37", "office record",
+      ["entry", "strike", "bill"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["entry", "strike", "bill"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-37"]),
 ]
 
 
