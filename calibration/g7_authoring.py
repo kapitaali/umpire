@@ -1465,6 +1465,32 @@ REPLACEMENT_CUES = {
             "could be included on the portfolio",
         ],
     },
+    "val-39": {
+        "document": [
+            "should be written up in the document",
+            "needs to be noted down in the document",
+            "seems like it belongs in the written record, even if a pierced mark might also be added",
+            "seems like it belongs in the written record, even though a pierced mark might also be added",
+            "seems like it belongs in the written record, while a pierced mark might also be added",
+            "looks like it should be written up in the document",
+        ],
+        "pierce": [
+            "should be pierced on the cover",
+            "needs to have a mark pierced on the cover",
+            "looks like it should be pierced on the cover, though a document could be added too",
+            "seems like it belongs in the written record, even if it might be pierced on the cover",
+            "might need to be pierced on the cover, though a document note could go with it",
+            "could be recorded in the written document, more than pierced on the cover",
+        ],
+        "sheet": [
+            "should be added to the sheet",
+            "needs to be included on the sheet",
+            "looks like it should be added to the sheet",
+            "seems like it should be entered on the sheet",
+            "might need to be added to the sheet",
+            "could be included on the sheet",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1764,6 +1790,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["folder", "rivet", "portfolio"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-38"]),
+    d("validation", "val-39", "office record",
+      ["document", "pierce", "sheet"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["document", "pierce", "sheet"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-39"]),
 ]
 
 
