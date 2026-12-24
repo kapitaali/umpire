@@ -1361,6 +1361,32 @@ REPLACEMENT_CUES = {
             "could be included on the slate",
         ],
     },
+    "val-35": {
+        "overview": [
+            "should be written up in the overview",
+            "needs to be noted down in the overview",
+            "seems like it belongs in the written record, even if a nicked mark might also be added",
+            "seems like it belongs in the written record, even though a nicked mark might also be added",
+            "seems like it belongs in the written record, while a nicked mark might also be added",
+            "looks like it should be written up in the overview",
+        ],
+        "nick": [
+            "should be nicked on the cover",
+            "needs to have a mark nicked on the cover",
+            "seems like it belongs with the nicked papers, even if it might be entered in the overview",
+            "looks like it belongs with the nicked papers, even if it might be entered in the overview",
+            "seems like it belongs with the nicked papers, even though it might be written in the overview",
+            "looks like it belongs with the nicked papers, even if it might be noted in the overview",
+        ],
+        "panel": [
+            "should be added to the panel",
+            "needs to be included on the panel",
+            "looks like it should be added to the panel",
+            "seems like it should be entered on the panel",
+            "might need to be added to the panel",
+            "could be included on the panel",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1640,6 +1666,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["abstract", "prick", "slate"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-34"]),
+    d("validation", "val-35", "office record",
+      ["overview", "nick", "panel"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["overview", "nick", "panel"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-35"]),
 ]
 
 
