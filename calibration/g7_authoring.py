@@ -1491,6 +1491,32 @@ REPLACEMENT_CUES = {
             "could be included on the sheet",
         ],
     },
+    "val-40": {
+        "outline": [
+            "should be written up in the outline",
+            "needs to be noted down in the outline",
+            "seems like it belongs in the written record, even if a grooved mark might also be added",
+            "seems like it belongs in the written record, even though a grooved mark might also be added",
+            "seems like it belongs in the written record, while a grooved mark might also be added",
+            "seems like it belongs in the written record, even if a mark might also be grooved",
+        ],
+        "groove": [
+            "should be grooved on the cover",
+            "needs to have a mark grooved on the cover",
+            "looks like it should be grooved on the cover",
+            "seems like it should be grooved on the cover",
+            "might need to be grooved on the cover",
+            "could be grooved on the cover",
+        ],
+        "lineup": [
+            "should be added to the lineup",
+            "needs to be included on the lineup",
+            "looks like it should be added to the lineup",
+            "seems like it should be entered on the lineup",
+            "might need to be added to the lineup",
+            "could be included on the lineup",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1795,6 +1821,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["document", "pierce", "sheet"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-39"]),
+    d("validation", "val-40", "office record",
+      ["outline", "groove", "lineup"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["outline", "groove", "lineup"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-40"]),
 ]
 
 
