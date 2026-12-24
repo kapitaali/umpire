@@ -1517,6 +1517,32 @@ REPLACEMENT_CUES = {
             "could be included on the lineup",
         ],
     },
+    "val-41": {
+        "briefing": [
+            "should be written up in the briefing",
+            "needs to be noted down in the briefing",
+            "seems like it belongs in the written record, even if a chased mark might also be added",
+            "seems like it belongs in the written record, even though a chased mark might also be added",
+            "seems like it belongs in the written record, while a chased mark might also be added",
+            "seems like it belongs in the written record, even if a mark might also be chased",
+        ],
+        "chase": [
+            "should be chased on the cover",
+            "needs to have a mark chased on the cover",
+            "looks like it should be chased on the cover",
+            "seems like it should be chased on the cover",
+            "might need to be chased on the cover",
+            "could be chased on the cover",
+        ],
+        "stack": [
+            "should be added to the stack",
+            "needs to be included on the stack",
+            "looks like it should be added to the stack",
+            "seems like it should be entered on the stack",
+            "might need to be added to the stack",
+            "could be included on the stack",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1826,6 +1852,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["outline", "groove", "lineup"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-40"]),
+    d("validation", "val-41", "office record",
+      ["briefing", "chase", "stack"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["briefing", "chase", "stack"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-41"]),
 ]
 
 
