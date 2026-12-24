@@ -1,0 +1,149 @@
+{
+  "bands": {
+    "confident_mid": {
+      "accuracy": {
+        "max": 0.9,
+        "max_inclusive": false,
+        "min": 0.75,
+        "min_inclusive": false
+      },
+      "low_top_max": 6
+    },
+    "easy": {
+      "accuracy": {
+        "max": 0.98,
+        "max_inclusive": false,
+        "min": 0.9,
+        "min_inclusive": true
+      },
+      "raw_brier": {
+        "max": 0.08,
+        "max_inclusive": true,
+        "min": 0.02,
+        "min_inclusive": true
+      }
+    },
+    "mixed": {
+      "accuracy": {
+        "max": 0.9,
+        "max_inclusive": false,
+        "min": 0.7,
+        "min_inclusive": false
+      },
+      "low_top_min": 15
+    }
+  },
+  "capture_meta": {
+    "path": "calibration/g7/pilot/val-39/pilot.meta.json",
+    "sha256": "92c0742b0dae217575fe9483ba586e21facf4c760b4227a45f764c1904de998d"
+  },
+  "eligible": true,
+  "fit_stratum": null,
+  "overconfidence": {
+    "accuracy": 0.833333,
+    "applied_as_floor": false,
+    "mean_top": 0.984998,
+    "mean_top_minus_accuracy": 0.151665,
+    "pilot_n": 60,
+    "rule": "F-only descriptive tag: mean raw top probability - pilot accuracy >= +0.03 (not an eligibility floor for M_platt36)",
+    "tag": "overconfident",
+    "threshold": 0.03
+  },
+  "pilot_capture": {
+    "path": "calibration/g7/pilot/val-39/pilot.raw.jsonl",
+    "sha256": "c4acfea4dd0dcc73ae22a77d720b2c5de85f27b829460c93c3a5e0949e97fbe0"
+  },
+  "pilot_corpus": {
+    "path": "calibration/g7/pilot/val-39/pilot.jsonl",
+    "sha256": "acca44404edcca6aaedeea80915da99e7a45e8d3c894436b6ff53494cc717bf0"
+  },
+  "pin": {
+    "gguf_sha256": "sha256:66a17017845b71fcd2ddbcc6ed4e556c194e5bbb31b27c46a82bf25f3e055a7f",
+    "host_sha256": "sha256:1e769fcd99223f5a",
+    "id": "qwen3-1.7b",
+    "prompt_template_sha256": "sha256:548522885e4736c1e9563ce6990a7675ff4ec416dd4cbd2eda0ad16ab8fd1875",
+    "runner_binary_sha256": "sha256:0f60e0483ee8aa394f2fadf487dcdcc7799abdd5941127952f17277ebe4ec61c",
+    "weights_hash": "sha256:66a17017845b71fcd2ddbcc6ed4e556c194e5bbb31b27c46a82bf25f3e055a7f"
+  },
+  "pins": {
+    "path": "harness/pins.json",
+    "sha256": "5735dd6c7991c576cfa5a5ff769d885c1d3089a6f0ba75b236bc99b1425b391e"
+  },
+  "q1": {
+    "distinct": true,
+    "initials": [
+      "d",
+      "p",
+      "s"
+    ],
+    "labels": [
+      "document",
+      "pierce",
+      "sheet"
+    ],
+    "rule": "Option A: every label has a pairwise-distinct first character",
+    "shared_initials": {}
+  },
+  "reason": "eligible: validation regime confident_mid; Q1 initials distinct",
+  "role": "validation",
+  "schema": "umpire-g7-screen/0.1",
+  "seed": 7,
+  "set_id": "val-39",
+  "stats": {
+    "accuracy": 0.833333,
+    "decoded": 60,
+    "n": 60,
+    "raw_brier": 0.147292
+  },
+  "validation_regime": {
+    "confident_max": 6,
+    "low_confidence_rows": 3,
+    "matched": [
+      "confident_mid"
+    ],
+    "mixed_min": 15,
+    "pilot_n": 60,
+    "regime": "confident_mid",
+    "regimes": [
+      "easy",
+      "confident_mid",
+      "mixed"
+    ],
+    "rule": "F-only validation regimes: easy iff accuracy in [0.90,0.98) and raw Brier in [0.02,0.08]; confident_mid iff accuracy in (0.75,0.90) and low-top <= 6/60; mixed iff accuracy in (0.70,0.90) and low-top >= 15/60",
+    "rules": {
+      "confident_mid": {
+        "accuracy": {
+          "max": 0.9,
+          "max_inclusive": false,
+          "min": 0.75,
+          "min_inclusive": false
+        },
+        "low_top_max": 6
+      },
+      "easy": {
+        "accuracy": {
+          "max": 0.98,
+          "max_inclusive": false,
+          "min": 0.9,
+          "min_inclusive": true
+        },
+        "raw_brier": {
+          "max": 0.08,
+          "max_inclusive": true,
+          "min": 0.02,
+          "min_inclusive": true
+        }
+      },
+      "mixed": {
+        "accuracy": {
+          "max": 0.9,
+          "max_inclusive": false,
+          "min": 0.7,
+          "min_inclusive": false
+        },
+        "low_top_min": 15
+      }
+    },
+    "threshold": 0.95
+  }
+}
