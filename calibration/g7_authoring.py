@@ -1439,6 +1439,32 @@ REPLACEMENT_CUES = {
             "could be included on the bill",
         ],
     },
+    "val-38": {
+        "folder": [
+            "should be written up in the folder",
+            "needs to be noted down in the folder",
+            "seems like it belongs in the written record, even if a riveted mark might also be added",
+            "seems like it belongs in the written record, even though a riveted mark might also be added",
+            "seems like it belongs in the written record, while a riveted mark might also be added",
+            "looks like it should be written up in the folder",
+        ],
+        "rivet": [
+            "should be riveted on the cover",
+            "needs to have a mark riveted on the cover",
+            "looks like it should be riveted on the cover, though a folder could be added too",
+            "seems like it belongs in the written record, even if it might be riveted on the cover",
+            "might need to be riveted on the cover, though a folder note could go with it",
+            "could be recorded in the written folder, more than riveted on the cover",
+        ],
+        "portfolio": [
+            "should be added to the portfolio",
+            "needs to be included on the portfolio",
+            "looks like it should be added to the portfolio",
+            "seems like it should be entered on the portfolio",
+            "might need to be added to the portfolio",
+            "could be included on the portfolio",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1733,6 +1759,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["entry", "strike", "bill"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-37"]),
+    d("validation", "val-38", "office record",
+      ["folder", "rivet", "portfolio"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["folder", "rivet", "portfolio"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-38"]),
 ]
 
 
