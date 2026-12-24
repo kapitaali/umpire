@@ -164,6 +164,21 @@ corpus rows + 3,360 pilot rows); no screened candidate was edited or re-piloted.
   `OK — calibration/g7/roster.json reproduces (10 test / 6 fit / 3 validation)`. Roster file
   sha256 `05568b64f3625c4cc9e87b6ad373ac005d46ba95ddb44fd5db7bb5823313d5cd`.
 
+## Realized test-roster scope (recorded 2026-12-24)
+
+- All 10 selected test sets lie in the high-accuracy/high-confidence corner: pilot accuracy
+  **0.8500–0.9667**, raw Brier **0.0304–0.1311**. The 11 ineligible test candidates all failed
+  the pre-registered upper bounds: accuracy **0.9833–1.0000**, raw Brier **0.0000–0.0239**
+  (`< 0.024`).
+- The pre-registered test band (accuracy `[0.65, 0.97]`, raw Brier `[0.02, 0.28]`) is
+  therefore wider than the realized roster: G7 contains **no mid- or low-accuracy test set**.
+  Any G7 PASS / INCONCLUSIVE / FAIL statement is scoped to this high-accuracy/high-confidence
+  corner of the screened regime and does not speak to mid- or low-accuracy test sets.
+- Analytical implication (not measured; no arm delta computed or consulted): on these easy
+  sets raw top probability is already close to `T_i`, so the headline condition
+  `CI_upper(mean Δ(X, raw)) <= 0.00` is expected to be the comparatively tight/binding
+  constraint relative to the Δ-vs-`T_i` conditions.
+
 ## Replacement history
 
 - **Initial round (under cap 3,000): 21 fresh replacements** in four batches: 7
@@ -208,6 +223,7 @@ for p in calibration/g7/pilot/*/screen.json; do
   python3 calibration/g7_screen.py check "$p" || exit 1
 done
 python3 -c 'import json,pathlib; r=[json.loads(p.read_text()) for p in pathlib.Path("calibration/g7/pilot").glob("*/screen.json")]; print(len(r), sum(x["stats"]["n"] for x in r), sum(x["stats"]["decoded"] for x in r), sum(x["eligible"] for x in r))'
+python3 -c 'import json,pathlib; xs=[json.loads(p.read_text()) for p in pathlib.Path("calibration/g7/pilot").glob("test-*/screen.json")]; [print(e, len(s), min(x["accuracy"] for x in s), max(x["accuracy"] for x in s), min(x["raw_brier"] for x in s), max(x["raw_brier"] for x in s)) for e in (True,False) for s in [[x["stats"] for x in xs if x["eligible"] is e]]]'
 python3 calibration/g7_roster.py check calibration/g7/roster.json
 python3 calibration/g7_roster.py report
 sha256sum calibration/g7/roster.json
