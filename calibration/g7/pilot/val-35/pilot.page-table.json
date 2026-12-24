@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#004843cd)",
+      "slots": [
+        {
+          "contentHash": "sha256:dac62179",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#08105c7a)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9b3635f",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#0925125d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ae7c68fe",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#11559b94)",
+      "slots": [
+        {
+          "contentHash": "sha256:c148079a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#190487e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:7d74acf4",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#251424f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:b35bd185",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#298e9ce7)",
+      "slots": [
+        {
+          "contentHash": "sha256:f88f0cc9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#36d86c1d)",
+      "slots": [
+        {
+          "contentHash": "sha256:4eaece0d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#38bb1afb)",
+      "slots": [
+        {
+          "contentHash": "sha256:81c11e61",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#48533342)",
+      "slots": [
+        {
+          "contentHash": "sha256:8adb9f03",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#4df8a503)",
+      "slots": [
+        {
+          "contentHash": "sha256:d010abb2",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#4f04e63a)",
+      "slots": [
+        {
+          "contentHash": "sha256:c993ddac",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#5296d793)",
+      "slots": [
+        {
+          "contentHash": "sha256:832300ba",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#52aaac12)",
+      "slots": [
+        {
+          "contentHash": "sha256:6e01f328",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#57aae94f)",
+      "slots": [
+        {
+          "contentHash": "sha256:71311414",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#59727cca)",
+      "slots": [
+        {
+          "contentHash": "sha256:7652b840",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#5ddad502)",
+      "slots": [
+        {
+          "contentHash": "sha256:8fd859a4",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#60358208)",
+      "slots": [
+        {
+          "contentHash": "sha256:15d74601",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#60f0b557)",
+      "slots": [
+        {
+          "contentHash": "sha256:c323b152",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#68b65857)",
+      "slots": [
+        {
+          "contentHash": "sha256:d54febff",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#6d184240)",
+      "slots": [
+        {
+          "contentHash": "sha256:60473d41",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#6e040563)",
+      "slots": [
+        {
+          "contentHash": "sha256:318326a3",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#722d5fa5)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd336467",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#7696ac8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:ba643995",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#7dd60ab7)",
+      "slots": [
+        {
+          "contentHash": "sha256:e0ead333",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#7f180ae3)",
+      "slots": [
+        {
+          "contentHash": "sha256:9fc7e515",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#80ff5aa2)",
+      "slots": [
+        {
+          "contentHash": "sha256:1698d920",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#84c47836)",
+      "slots": [
+        {
+          "contentHash": "sha256:c7b70c31",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#856b882e)",
+      "slots": [
+        {
+          "contentHash": "sha256:ee8527bb",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#869c79e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:75a1b0ef",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#8e051444)",
+      "slots": [
+        {
+          "contentHash": "sha256:02f72b7e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#95ba6d63)",
+      "slots": [
+        {
+          "contentHash": "sha256:42f06c4e",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#97c09d4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:91b4f678",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#9a8d275d)",
+      "slots": [
+        {
+          "contentHash": "sha256:bc36d6e8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#9cdb71ca)",
+      "slots": [
+        {
+          "contentHash": "sha256:cb297de7",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#9f97afff)",
+      "slots": [
+        {
+          "contentHash": "sha256:063780d1",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#a15a72e7)",
+      "slots": [
+        {
+          "contentHash": "sha256:8cdb74eb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#a37b7036)",
+      "slots": [
+        {
+          "contentHash": "sha256:bd23ff38",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#a3adc43f)",
+      "slots": [
+        {
+          "contentHash": "sha256:45dbefba",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#a5b0fd1c)",
+      "slots": [
+        {
+          "contentHash": "sha256:c083172e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#ad999380)",
+      "slots": [
+        {
+          "contentHash": "sha256:96525b3b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#ade30658)",
+      "slots": [
+        {
+          "contentHash": "sha256:47feffc6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#b7354df6)",
+      "slots": [
+        {
+          "contentHash": "sha256:d279f31e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#baaf8af5)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c95c15d",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#bf6478fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:615d5c7a",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#c10b8279)",
+      "slots": [
+        {
+          "contentHash": "sha256:a3b9b777",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#c513d331)",
+      "slots": [
+        {
+          "contentHash": "sha256:1e71990d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#c745e8ef)",
+      "slots": [
+        {
+          "contentHash": "sha256:d260f00b",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#c79b0e80)",
+      "slots": [
+        {
+          "contentHash": "sha256:0640ebe2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#cf75fe2a)",
+      "slots": [
+        {
+          "contentHash": "sha256:3636da68",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#d1d07fc1)",
+      "slots": [
+        {
+          "contentHash": "sha256:b95a8f43",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#d4eb502d)",
+      "slots": [
+        {
+          "contentHash": "sha256:8e498d25",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#d7dc84ea)",
+      "slots": [
+        {
+          "contentHash": "sha256:b955b45f",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#e79e29f7)",
+      "slots": [
+        {
+          "contentHash": "sha256:6ae832f8",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#e85f7657)",
+      "slots": [
+        {
+          "contentHash": "sha256:f227891c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#f0881059)",
+      "slots": [
+        {
+          "contentHash": "sha256:ef492dfb",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#f3fd292f)",
+      "slots": [
+        {
+          "contentHash": "sha256:d9522914",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#f9d98af9)",
+      "slots": [
+        {
+          "contentHash": "sha256:99e06614",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#fa17c1df)",
+      "slots": [
+        {
+          "contentHash": "sha256:e41d8a97",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"nick\",\"overview\",\"panel\"],\"state\":{\"text\":\"Read the message and choose exactly one of: overview, nick, panel#fb6429fa)",
+      "slots": [
+        {
+          "contentHash": "sha256:372cadad",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
