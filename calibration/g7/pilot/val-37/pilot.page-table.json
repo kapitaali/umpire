@@ -1,0 +1,617 @@
+{
+  "format": "decide-page-table/0.1",
+  "session": {
+    "agentId": "umpire",
+    "model": "qwen3-1.7b",
+    "provider": "local",
+    "budgetTokens": 0,
+    "tokenizerId": "apx4-char"
+  },
+  "pages": [
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#0f9cfc4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:7886d8f7",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#10d8d756)",
+      "slots": [
+        {
+          "contentHash": "sha256:e5d413c6",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#1102df6b)",
+      "slots": [
+        {
+          "contentHash": "sha256:e797b85a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#11885d61)",
+      "slots": [
+        {
+          "contentHash": "sha256:45705393",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#133f216a)",
+      "slots": [
+        {
+          "contentHash": "sha256:2c9eec66",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#1451ed4c)",
+      "slots": [
+        {
+          "contentHash": "sha256:6711ac52",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#171304d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:1fff693d",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#2358b5b6)",
+      "slots": [
+        {
+          "contentHash": "sha256:b812ac9b",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#26b866c4)",
+      "slots": [
+        {
+          "contentHash": "sha256:d53f7598",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#2a8a8771)",
+      "slots": [
+        {
+          "contentHash": "sha256:348bfd85",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#38853a04)",
+      "slots": [
+        {
+          "contentHash": "sha256:6f51d1ec",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#39f953df)",
+      "slots": [
+        {
+          "contentHash": "sha256:9937ef7c",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#3fc4ab88)",
+      "slots": [
+        {
+          "contentHash": "sha256:51954451",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#43e77b1e)",
+      "slots": [
+        {
+          "contentHash": "sha256:1f1a8389",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#50cb56dd)",
+      "slots": [
+        {
+          "contentHash": "sha256:00206817",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#5702edeb)",
+      "slots": [
+        {
+          "contentHash": "sha256:c8e7df45",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#58b7d8ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:a997f38a",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#5d2c85dc)",
+      "slots": [
+        {
+          "contentHash": "sha256:a0221d51",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#611ebe8d)",
+      "slots": [
+        {
+          "contentHash": "sha256:f3317092",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#69077a5c)",
+      "slots": [
+        {
+          "contentHash": "sha256:29aed861",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#73b4b095)",
+      "slots": [
+        {
+          "contentHash": "sha256:0566928c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#7bd3a10f)",
+      "slots": [
+        {
+          "contentHash": "sha256:68e13af2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#7d27f743)",
+      "slots": [
+        {
+          "contentHash": "sha256:35cac0fa",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#7d9a83e0)",
+      "slots": [
+        {
+          "contentHash": "sha256:b20416e8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#7e54e26d)",
+      "slots": [
+        {
+          "contentHash": "sha256:f82c014f",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#8ab45ae5)",
+      "slots": [
+        {
+          "contentHash": "sha256:534eeda2",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#8ea1725c)",
+      "slots": [
+        {
+          "contentHash": "sha256:10cac6db",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#8f7d6f68)",
+      "slots": [
+        {
+          "contentHash": "sha256:01e0b397",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#93a67364)",
+      "slots": [
+        {
+          "contentHash": "sha256:56bc42e9",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#9409b680)",
+      "slots": [
+        {
+          "contentHash": "sha256:8f96b30e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#9c89ae8b)",
+      "slots": [
+        {
+          "contentHash": "sha256:ad70960d",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#9d4d14af)",
+      "slots": [
+        {
+          "contentHash": "sha256:f861f8a3",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#9d6b1c4f)",
+      "slots": [
+        {
+          "contentHash": "sha256:3699540b",
+          "tokens": 33
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#a416394d)",
+      "slots": [
+        {
+          "contentHash": "sha256:b7094ab5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#a94e95f2)",
+      "slots": [
+        {
+          "contentHash": "sha256:34f88aed",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#a952b38d)",
+      "slots": [
+        {
+          "contentHash": "sha256:b9beca7e",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#acd35bd8)",
+      "slots": [
+        {
+          "contentHash": "sha256:1a51e324",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#b4f198d3)",
+      "slots": [
+        {
+          "contentHash": "sha256:12117ebc",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#b946d30a)",
+      "slots": [
+        {
+          "contentHash": "sha256:200fb812",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#b9d2637d)",
+      "slots": [
+        {
+          "contentHash": "sha256:3f205a73",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#bc9cf576)",
+      "slots": [
+        {
+          "contentHash": "sha256:3405f4ba",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#bf42d90a)",
+      "slots": [
+        {
+          "contentHash": "sha256:55194325",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#c755a057)",
+      "slots": [
+        {
+          "contentHash": "sha256:5d3076d8",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#c83b17a5)",
+      "slots": [
+        {
+          "contentHash": "sha256:d3a01a5c",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#cb40874b)",
+      "slots": [
+        {
+          "contentHash": "sha256:4d5134d5",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#ced3e2a0)",
+      "slots": [
+        {
+          "contentHash": "sha256:e3857ca8",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#d2935788)",
+      "slots": [
+        {
+          "contentHash": "sha256:bb65dcc1",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#d7b75aee)",
+      "slots": [
+        {
+          "contentHash": "sha256:96605c37",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#d94582fd)",
+      "slots": [
+        {
+          "contentHash": "sha256:4703d64d",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#dcf808e2)",
+      "slots": [
+        {
+          "contentHash": "sha256:94e003b5",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#de10da5f)",
+      "slots": [
+        {
+          "contentHash": "sha256:f2745e11",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#debc7c54)",
+      "slots": [
+        {
+          "contentHash": "sha256:7a5ec6b2",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#e1f777e1)",
+      "slots": [
+        {
+          "contentHash": "sha256:28c6fa49",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#e6d81762)",
+      "slots": [
+        {
+          "contentHash": "sha256:ab36b2ba",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#e83fff95)",
+      "slots": [
+        {
+          "contentHash": "sha256:970a2b07",
+          "tokens": 34
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#e98bab4e)",
+      "slots": [
+        {
+          "contentHash": "sha256:9986765b",
+          "tokens": 36
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#e9eca38d)",
+      "slots": [
+        {
+          "contentHash": "sha256:8402c806",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#ee8d2556)",
+      "slots": [
+        {
+          "contentHash": "sha256:ea23cfec",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#f15984ee)",
+      "slots": [
+        {
+          "contentHash": "sha256:93065f26",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    },
+    {
+      "ref": "tool:decide({\"labels\":[\"bill\",\"entry\",\"strike\"],\"state\":{\"text\":\"Read the message and choose exactly one of: entry, strike, bill.\\nE#fc46baba)",
+      "slots": [
+        {
+          "contentHash": "sha256:a4d62abd",
+          "tokens": 35
+        }
+      ],
+      "faults": []
+    }
+  ],
+  "stats": {
+    "decisions": 60,
+    "declared_slots": 60,
+    "re_decides": 0
+  }
+}
