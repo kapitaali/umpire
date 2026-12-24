@@ -1387,6 +1387,32 @@ REPLACEMENT_CUES = {
             "could be included on the panel",
         ],
     },
+    "val-36": {
+        "dossier": [
+            "should be written up in the dossier",
+            "needs to be noted down in the dossier",
+            "seems like it belongs in the written record, even if a punched mark might also be added",
+            "seems like it belongs in the written record, even though a punched mark might also be added",
+            "seems like it belongs in the written record, while a punched mark might also be added",
+            "looks like it should be written up in the dossier",
+        ],
+        "punch": [
+            "should be punched on the cover",
+            "needs to have a mark punched on the cover",
+            "looks like it should be punched on the cover",
+            "seems like it belongs with the punched papers, even if it might be entered in the dossier",
+            "looks like it belongs with the punched papers, even if it might be noted in the dossier",
+            "seems like it belongs with the punched papers, even though it might be written in the dossier",
+        ],
+        "board": [
+            "should be added to the board",
+            "needs to be included on the board",
+            "looks like it should be added to the board",
+            "seems like it should be entered on the board",
+            "might need to be added to the board",
+            "could be included on the board",
+        ],
+    },
 }
 
 REPLACEMENT_DOMAINS = [
@@ -1671,6 +1697,11 @@ REPLACEMENT_DOMAINS = [
       ["folder", "binder", "page", "form", "card"],
       ["overview", "nick", "panel"], "mixed_hedged",
       cues=REPLACEMENT_CUES["val-35"]),
+    d("validation", "val-36", "office record",
+      ["dossier", "punch", "board"], None,
+      ["folder", "binder", "page", "form", "card"],
+      ["dossier", "punch", "board"], "mixed_hedged",
+      cues=REPLACEMENT_CUES["val-36"]),
 ]
 
 
